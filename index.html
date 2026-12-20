@@ -60,18 +60,23 @@ canvas{display:block}
   <div class="t2" id="__loadinfo">从 GitHub 加载资源…</div>
   <div class="t2" id="__loadmirror">加载卡住？ <a href="https://omori-api.nag1batorpom.workers.dev/omori/" style="color:#ff8a80">切换到镜像线路</a></div>
 </div>
+<script src="assets_list.js"></script>
 <script type="text/javascript">
 window.__OM_ASSETS = "https://lpsr8670-droid.github.io/omori-zh-assets/";
 (function(){
   var A = window.__OM_ASSETS;
+  var M = {};
+  (window.__OM_ASSET_LIST || []).forEach(function(p){ M[p.toLowerCase()] = p; });
+  function enc(rel){ return rel.split("/").map(encodeURIComponent).join("/"); }
   function fix(u){
     if (typeof u !== "string" || /^(blob:|data:|javascript:)/i.test(u)) return u;
     if (u.indexOf(A) === 0) return u;
     var p = u.indexOf("://") >= 0 ? u.slice(u.indexOf("/", u.indexOf("://") + 3)) : u;
     var m = /(?:^|\/)(img|audio|movies)\//i.exec(p);
-    if (m) { var i = m.index + (m[0].charAt(0) === "/" ? 1 : 0); return A + p.slice(i); }
+    if (m) { var i = m.index + (m[0].charAt(0) === "/" ? 1 : 0); var rel = p.slice(i); var real = M[rel.toLowerCase()]; return A + enc(real || rel); }
     return u;
   }
+  window.__omAssetFix = fix;
   var o = XMLHttpRequest.prototype.open;
   XMLHttpRequest.prototype.open = function(m, u) {
     try { arguments[1] = fix(u); } catch (e) {}
