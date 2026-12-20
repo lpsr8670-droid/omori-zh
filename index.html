@@ -77,6 +77,20 @@ window.__OM_ASSETS = "https://omori-api.nag1batorpom.workers.dev/assets/";
     try { arguments[1] = fix(u); } catch (e) {}
     return o.apply(this, arguments);
   };
+  function wrapSrc(proto) {
+    if (!proto) return;
+    var d = Object.getOwnPropertyDescriptor(proto, "src");
+    if (!d || !d.set) return;
+    Object.defineProperty(proto, "src", {
+      configurable: true,
+      enumerable: d.enumerable,
+      get: d.get,
+      set: function(v) { return d.set.call(this, fix(v)); }
+    });
+  }
+  wrapSrc(window.HTMLImageElement && HTMLImageElement.prototype);
+  wrapSrc(window.HTMLMediaElement && HTMLMediaElement.prototype);
+  wrapSrc(window.HTMLSourceElement && HTMLSourceElement.prototype);
 })();
 </script>
 <script src="fs_manifest.js"></script>
