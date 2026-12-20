@@ -1,5 +1,9 @@
 @font-face {
     font-family: GameFont;
+    src: url("OMORI_GAME2.ttf");
+}
+@font-face {
+    font-family: GameFontCJK;
     src: url("NotoSansSC-Regular.otf");
 }
 

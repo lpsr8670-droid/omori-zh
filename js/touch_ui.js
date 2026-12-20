@@ -15,7 +15,8 @@
             var code = parseInt(b.getAttribute('data-key'), 10);
             var down = false;
             function on(e) {
-                e.preventDefault(); e.stopPropagation();
+                if (code !== 115) e.preventDefault();
+                e.stopPropagation();
                 if (down) return;
                 down = true; b.classList.add('down'); send(code, true);
             }

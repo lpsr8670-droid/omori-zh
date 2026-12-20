@@ -22,7 +22,7 @@
     'js/rpg_managers.js', 'js/rpg_objects.js', 'js/rpg_scenes.js', 'js/rpg_sprites.js', 'js/rpg_windows.js',
     'js/plugin_patch.js', 'js/api_logger.js', 'js/plugins.js', 'js/zh_cjk.js', 'js/main.js'
   ];
-  var SCRIPTS_B = ['js/cloudsave.js', 'js/touch_ui.js'];
+  var SCRIPTS_B = ['js/fs_patch.js', 'js/cloudsave.js', 'js/touch_ui.js'];
   var BG_CONC = 6;
 
   function encPath(p){ return p.split('/').map(encodeURIComponent).join('/'); }
@@ -199,6 +199,7 @@
           clearInterval(wait);
           mark('title_shown');
           titleReached = true;
+          startBg();
           if (bootEl.style.display !== 'none') {
             bootEl.classList.add('hide');
             setTimeout(function(){ bootEl.style.display = 'none'; }, 600);
@@ -249,7 +250,7 @@
     });
   }
 
-  function boot(){ startGame().then(startBg); }
+  function boot(){ startGame(); }
 
   if (!('serviceWorker' in navigator) || !window.caches || !window.fetch) { boot(); return; }
 
@@ -275,8 +276,6 @@
   }).then(function(){
     mark('game_launch');
     return startGame();
-  }).then(function(){
-    startBg();
   }).catch(function(err){
     console.warn('preload failed, booting directly', err);
     boot();
