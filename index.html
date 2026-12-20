@@ -288,12 +288,6 @@ if (window.PluginManager) {
             if(window.__lastB!==s.b){ window.__lastB=s.b; window.__lastT=sec; }
             var wait1=stall>=6 && stall<45;
             var mirrorLinks=' <a href="'+MIRRORS[0]+'" style="color:#ff8a80;text-decoration:underline">切换到镜像线路</a>';
-            if((stall>=15 || failed>=3) && onGithub && !autoTried){
-                autoTried=true;
-                diag('mirror_switch','stall='+stall+'s failed='+failed+' at '+s.n+' files last='+last+' '+netInfo());
-                toMirror();
-                return;
-            }
             if(stall>=6 && slowReported<1){ slowReported=1; diag('slow_load','stalled '+stall+'s at '+mb+'MB ('+s.n+' files, '+sec+'s total) last='+last+' '+netInfo()); }
             if(wait1) infoEl.innerHTML='网络较慢，仍在继续加载…（已等待 '+sec+' 秒）'+mirrorLinks+'\n'+last.replace(/[<>&]/g,'');
             else infoEl.textContent='正在加载 '+s.n+' 个文件 · '+mb+' MB · '+sec+' 秒\n'+last;
