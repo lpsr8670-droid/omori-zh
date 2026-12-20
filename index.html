@@ -99,6 +99,24 @@ window.__OM_ASSETS = "https://lpsr8670-droid.github.io/omori-zh-assets/";
 })();
 </script>
 <script src="fs_manifest.js"></script>
+<script type="text/javascript">
+(function(){
+  var F = window.__FS_FILES || {}, base = location.origin + location.pathname.replace(/[^/]*$/, '');
+  var want = [];
+  function add(k){ if (F[k]) want.push(F[k]); }
+  Object.keys(F).forEach(function(k){ if (/^languages\/en\/.*\.hero$/.test(k)) add(k); });
+  ['actors','classes','skills','items','weapons','armors','enemies','troops','states','animations','tilesets','commonevents','system','mapinfos'].forEach(function(n){ add('data/' + n + '.kel'); });
+  ['atlas','notes'].forEach(function(n){ add('data/' + n + '.pluto'); });
+  add('data/quests.yaml');
+  var i = 0;
+  function next(){
+    if (i >= want.length) return;
+    var u = base + want[i++].split('/').map(encodeURIComponent).join('/');
+    fetch(u, { cache: 'force-cache' }).then(function(r){ if (r.ok) return r.arrayBuffer(); }).catch(function(){}).then(next);
+  }
+  for (var n = 0; n < 10; n++) next();
+})();
+</script>
 <script type="text/javascript" src="js/libs/pixi.js"></script>
 <script type="text/javascript" src="js/libs/pixi-tilemap.js"></script>
 <script type="text/javascript" src="js/libs/pixi-picture.js"></script>
