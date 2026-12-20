@@ -73,7 +73,7 @@ window.__OM_ASSETS = "https://lpsr8670-droid.github.io/omori-zh-assets/";
     if (u.indexOf(A) === 0) return u;
     var p = u.indexOf("://") >= 0 ? u.slice(u.indexOf("/", u.indexOf("://") + 3)) : u;
     var m = /(?:^|\/)(img|audio|movies)\//i.exec(p);
-    if (m) { var i = m.index + (m[0].charAt(0) === "/" ? 1 : 0); var rel = p.slice(i); var real = M[rel.toLowerCase()]; return A + enc(real || rel); }
+    if (m) { var i = m.index + (m[0].charAt(0) === "/" ? 1 : 0); var rel = p.slice(i); try { rel = decodeURIComponent(rel); } catch (e) {} var real = M[rel.toLowerCase()]; return A + enc(real || rel); }
     return u;
   }
   window.__omAssetFix = fix;
