@@ -33,6 +33,12 @@ canvas{display:block}
 #touch .ok.glow{border-color:#fff;color:#fff;background:rgba(90,90,90,.9);box-shadow:0 0 14px rgba(255,255,255,.75)}
 #touch .top{position:absolute;right:calc(10px + env(safe-area-inset-right));top:calc(8px + env(safe-area-inset-top));display:flex;gap:8px}
 #touch .top button{width:46px;height:46px}
+#__load .bar{width:min(440px,74vw);height:12px;background:#1c1c22;border-radius:6px;overflow:hidden;box-shadow:inset 0 0 0 1px #2a2a30}
+#__load .fill{height:100%;width:0%;background:linear-gradient(90deg,#8c1d18,#c0392b);transition:width .25s linear}
+#__load .t3{font-size:12px;color:#5f5a52;text-align:center;line-height:1.6;padding:0 16px}
+#__bg{position:fixed;left:50%;top:0;transform:translateX(-50%);width:min(420px,86vw);z-index:110;display:none;background:rgba(8,8,10,.86);color:#cfc9bb;font:12px/1.45 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;padding:6px 10px 8px;border-radius:0 0 8px 8px;box-shadow:0 2px 10px rgba(0,0,0,.5);user-select:none}
+#__bg .bar{height:6px;background:#22222a;border-radius:3px;overflow:hidden;margin-top:4px}
+#__bg .fill{height:100%;width:0%;background:linear-gradient(90deg,#8c1d18,#c0392b);transition:width .25s linear}
 </style>
 
 </head>
@@ -57,14 +63,17 @@ canvas{display:block}
 <div id="__load">
   <div class="ring"></div>
   <div class="t1">正在加载 OMORI（中文）…</div>
-  <div class="t2" id="__loadinfo">从 GitHub 加载资源…</div>
-  <div class="t2" id="__loadmirror">加载卡住？ <a href="https://omori-api.nag1batorpom.workers.dev/omori/" style="color:#ff8a80">切换到镜像线路</a></div>
+  <div class="bar"><div class="fill" id="__loadfill"></div></div>
+  <div class="t2" id="__loadinfo">…</div>
+  <div class="t3">Первый запуск скачивает все ресурсы игры (≈1,7 ГБ) в кэш браузера.<br>Дальше игра запускается из кэша, без повторной загрузки. 首次会下载全部资源到缓存，之后直接从缓存启动。</div>
+  <div class="t2" id="__loadmirror">加载卡住？ <a href="https://omori-api.nag1batorpom.workers.dev/omori/" style="color:#ff8a80">切换到镜像线路</a> <a href="javascript:location.reload()" style="color:#ff8a80;margin-left:10px">重试 / Повторить</a></div>
 </div>
+<div id="__bg"><div id="__bgtext"></div><div class="bar"><div class="fill" id="__bgfill"></div></div></div>
 <script src="assets_list.js"></script>
 <script type="text/javascript">
 window.__OM_ASSETS = "https://lpsr8670-droid.github.io/omori-zh-assets/";
 (function(){
-  var A = window.__OM_ASSETS;
+  var A = window.__OM_ASSET_BASE_OVERRIDE || window.__OM_ASSETS;
   var M = {};
   (window.__OM_ASSET_LIST || []).forEach(function(p){ M[p.toLowerCase()] = p; });
   function enc(rel){ return rel.split("/").map(encodeURIComponent).join("/"); }
@@ -99,324 +108,7 @@ window.__OM_ASSETS = "https://lpsr8670-droid.github.io/omori-zh-assets/";
 })();
 </script>
 <script src="fs_manifest.js"></script>
-<script type="text/javascript">
-(function(){
-  var F = window.__FS_FILES || {}, base = location.origin + location.pathname.replace(/[^/]*$/, '');
-  var want = [];
-  function add(k){ if (F[k]) want.push(F[k]); }
-  Object.keys(F).forEach(function(k){ if (/^languages\/en\/.*\.hero$/.test(k)) add(k); });
-  ['actors','classes','skills','items','weapons','armors','enemies','troops','states','animations','tilesets','commonevents','system','mapinfos'].forEach(function(n){ add('data/' + n + '.kel'); });
-  ['atlas','notes'].forEach(function(n){ add('data/' + n + '.pluto'); });
-  add('data/quests.yaml');
-  var i = 0;
-  function next(){
-    if (i >= want.length) return;
-    var u = base + want[i++].split('/').map(encodeURIComponent).join('/');
-    fetch(u, { cache: 'force-cache' }).then(function(r){ if (r.ok) return r.arrayBuffer(); }).catch(function(){}).then(next);
-  }
-  for (var n = 0; n < 10; n++) next();
-})();
-</script>
-<script type="text/javascript" src="js/libs/pixi.js"></script>
-<script type="text/javascript" src="js/libs/pixi-tilemap.js"></script>
-<script type="text/javascript" src="js/libs/pixi-picture.js"></script>
-<script type="text/javascript" src="js/libs/fpsmeter.js"></script>
-<script type="text/javascript" src="js/libs/lz-string.js"></script>
-<script type="text/javascript" src="js/libs/iphone-inline-video.browser.js"></script>
-<script type="text/javascript" src="js/rpg_core.js"></script>
-<script>
-(function(){
-  var base = location.origin + location.pathname.replace(/[^/]*$/, '');
-  window.process = { platform:'win32', env:{}, argv:[], versions:{}, version:'v12.0.0', mainModule:{ filename: base + 'index.html' } };
-  window.nw = { App: { argv: [] }, Window: { get: function(){ return { on: function(){}, show: function(){}, moveTo: function(){}, resizeTo: function(){}, focus: function(){} }; } }, Shell: {} };
-  var FILES = window.__FS_FILES, DIRS = window.__FS_DIRS;
-  function norm(p){
-    p = String(p).replace(/\\/g, '/');
-    var prefix = '';
-    var m = p.match(/^https?:\/\/[^\/]+/);
-    if (m) { prefix = m[0]; p = p.slice(prefix.length); }
-    p = p.replace(/\/+/g, '/');
-    var lead = p.charAt(0) === '/';
-    var out = [];
-    p.split('/').forEach(function(x){
-      if (!x || x === '.') return;
-      if (x === '..') { out.pop(); return; }
-      out.push(x);
-    });
-    return prefix + (lead ? '/' : '') + out.join('/');
-  }
-  var BASE = norm(location.origin + location.pathname.replace(/[^\/]*$/, ''));
-  function rel(p){
-    p = norm(p);
-    if (p.indexOf(BASE) === 0) p = p.slice(BASE.length);
-    return p.replace(/^\/+/, '');
-  }
-  function actual(p){
-    var r = rel(p), low = r.toLowerCase();
-    if (FILES[low]) return FILES[low];
-    var base = low.replace(/\.[^.\/]+$/, '');
-    var exts = /\.(ya?ml)$/.test(low) ? (base.indexOf('languages/') === 0 ? ['.hero', '.pluto'] : ['.pluto']) :
-               /\.json$/.test(low) ? (base.indexOf('maps/') === 0 ? ['.aubrey'] : base.indexOf('js/plugins/') === 0 ? ['.omori', '.js'] : ['.kel', '.pluto']) :
-               /\.pluto$/.test(low) ? ['.yaml', '.yml'] : [];
-    for (var i = 0; i < exts.length; i++) if (FILES[base + exts[i]]) return FILES[base + exts[i]];
-    return r;
-  }
-  window.__resolveURL = function(p){ return BASE + '/' + actual(p); };
-  function xhr(url){
-    var x = new XMLHttpRequest();
-    x.open('GET', url, false);
-    x.overrideMimeType('text/plain; charset=utf-8');
-    x.send(null);
-    if ((x.status >= 200 && x.status < 300) || x.status === 0) return x.responseText;
-    throw new Error('ENOENT ' + url);
-  }
-  function read(p){
-    var low = rel(p).toLowerCase();
-    if (/cutscene\.json$/.test(low)) return '{}';
-    return xhr(BASE + '/' + actual(p));
-  }
-  var path = {
-    sep: '/', delimiter: ':',
-    dirname: function(p){ p = String(p).replace(/\\/g, '/').replace(/\/+$/, ''); var i = p.lastIndexOf('/'); return i < 0 ? '.' : (i === 0 ? '/' : p.slice(0, i)); },
-    basename: function(p, e){ p = String(p).replace(/\\/g, '/'); var b = p.slice(p.lastIndexOf('/') + 1); if (e && b.slice(-e.length) === e) b = b.slice(0, -e.length); return b; },
-    extname: function(p){ var b = this.basename(p); var i = b.lastIndexOf('.'); return i <= 0 ? '' : b.slice(i); },
-    normalize: norm,
-    join: function(){ return norm(Array.prototype.slice.call(arguments).filter(function(x){ return x !== '' && x !== undefined && x !== null; }).join('/')); },
-    resolve: function(){ return norm(Array.prototype.slice.call(arguments).join('/')); },
-    isAbsolute: function(p){ return /^([a-zA-Z]:[\\/]|[\\/])/.test(p) || /^https?:/.test(p); },
-    relative: function(a, b){ return b; }
-  };
-  var fs = {
-    readFileSync: function(p, o){ return read(p); },
-    readFile: function(p, o, cb){ if (typeof o === 'function') { cb = o; } (window.__rflog = window.__rflog || []).push(String(p)); try { var t = read(p); setTimeout(function(){ cb(null, t); }, 0); } catch (e) { (window.__rflog = window.__rflog || []).push('ERR ' + e); setTimeout(function(){ cb(e); }, 0); } },
-    readdirSync: function(p){ var k = rel(p).replace(/\/+/g, '/').replace(/\/$/, '').toLowerCase(); if (DIRS[k] === undefined) { throw new Error('ENOENT dir ' + p); } return DIRS[k].slice(); },
-    existsSync: function(p){ var k = rel(p).replace(/\/$/, '').toLowerCase(); return !!(FILES[k] || DIRS[k] !== undefined); },
-    statSync: function(p){ var k = rel(p).replace(/\/$/, '').toLowerCase(); if (DIRS[k] !== undefined) return { isFile: function(){return false;}, isDirectory: function(){return true;}, size: 0 }; return { isFile: function(){return true;}, isDirectory: function(){return false;}, size: 0 }; },
-    lstatSync: function(p){ return this.statSync(p); },
-    mkdirSync: function(){},
-    writeFileSync: function(p, d){ try { localStorage.setItem('__fs:' + rel(p), String(d)); } catch (e) {} },
-    writeFile: function(p, d, o, cb){ if (typeof o === 'function') { cb = o; } try { localStorage.setItem('__fs:' + rel(p), String(d)); } catch (e) {} if (cb) setTimeout(function(){ cb(null); }, 0); },
-    unlinkSync: function(){}, renameSync: function(){}, copyFileSync: function(){},
-    createReadStream: function(){ throw new Error('no stream'); },
-    watch: function(){}, promises: {}
-  };
-  var mods = {};
-  function loadMod(file){
-    if (mods[file]) return mods[file].exports;
-    var m = { exports: {} }; mods[file] = m;
-    var code = read(file);
-    var fn = new Function('require', 'module', 'exports', '__filename', '__dirname', code + '\n//# sourceURL=' + file);
-    fn(function(n){ return req(n, file); }, m, m.exports, file, path.dirname(file));
-    return m.exports;
-  }
-  function req(name, from){
-    if (name === 'path') return path;
-    if (name === 'fs') return fs;
-    if (name === 'crypto') return { createDecipheriv: function(){ return { update: function(x){ return x; }, final: function(){ return ''; } }; }, createCipheriv: function(){ return { update: function(x){ return x; }, final: function(){ return ''; } }; } };
-    var winStub = { on: function(){}, show: function(){}, moveTo: function(){}, resizeTo: function(){}, focus: function(){}, close: function(){}, isFullscreen: function(){return false;}, enterFullscreen: function(){}, leaveFullscreen: function(){}, minimize: function(){}, restore: function(){}, setAlwaysOnTop: function(){}, setShowInTaskbar: function(){} };
-    if (name === 'nw.gui') return { Window: { get: function(){ return winStub; } }, Screen: { Init: function(){}, on: function(){}, screens: [] }, App: { argv: [] }, Shell: {}, Menu: function(){} };
-    if (name === 'os') return { platform: function(){ return 'windows'; } };
-    if (name === 'child_process') return { exec: function(){} };
-    if (name === 'pixi.js') return window.PIXI;
-    if (name.indexOf('js-yaml-master') >= 0) return loadMod('js/libs/js-yaml-master/index.js');
-    if (name === './js/libs/greenworks') return new Proxy({ initAPI: function(){ return false; }, getAchievement: function(n, cb){ if (typeof cb === 'function') cb(false); }, getNumberOfAchievements: function(){ return 0; }, getAchievementNames: function(){ return []; } }, { get: function(t, k){ if (k in t) return t[k]; return function(){}; } });
-    if (/^\.\.?\//.test(name)) {
-      var p = norm(path.dirname(from || '') + '/' + name);
-      var f = p.toLowerCase();
-      if (FILES[f]) return loadMod(FILES[f]);
-      if (FILES[f + '.js']) return loadMod(FILES[f + '.js']);
-      return {};
-    }
-    return {};
-  }
-  window.require = function(n){ return req(n, 'index.html'); };
-  window.Encryption = { decrypt: function(x){ return x; }, encrypt: function(x){ return x; } };
-  if (window.Utils) window.Utils.isNwjs = function(){ return false; };
-})();
-</script>
-<script type="text/javascript" src="js/rpg_managers.js"></script>
-<script type="text/javascript" src="js/rpg_objects.js"></script>
-<script type="text/javascript" src="js/rpg_scenes.js"></script>
-<script type="text/javascript" src="js/rpg_sprites.js"></script>
-<script type="text/javascript" src="js/rpg_windows.js"></script>
-<script>
-if (window.PluginManager) {
-  PluginManager.loadScript = function(name) {
-    if (!/\.js$/i.test(name)) name += '.js';
-    var url = this._path + name;
-    var script = document.createElement('script');
-    script.type = 'text/javascript';
-    script.src = url;
-    script.async = false;
-    script.onerror = this.onError.bind(this);
-    script._url = url;
-    document.body.appendChild(script);
-  };
-}
-</script>
-<script type="text/javascript">
-(function(){
-    var loadEl=document.getElementById('__load');
-    var infoEl=document.getElementById('__loadinfo');
-    var TOTAL=9000000;
-    var t0=Date.now();
-    var MIRRORS=['https://omori-api.nag1batorpom.workers.dev/omori/'];
-    var onGithub=/\.github\.io$/i.test(location.hostname);
-    var autoTried=false;
-    function pushSavesBeacon(){
-        try{
-            if(!navigator.sendBeacon) return;
-            var cid=localStorage.getItem('OM_CLIENT_ID')||'';
-            var saves={};
-            for(var i=0;i<localStorage.length;i++){
-                var k=localStorage.key(i), m=k&&k.match(/^RPG (File\d+|Global|Config)$/);
-                if(m) saves[m[1]]=localStorage.getItem(k);
-            }
-            if(Object.keys(saves).length) navigator.sendBeacon('https://omori-api.nag1batorpom.workers.dev/api/saves', new Blob([JSON.stringify({clientId:cid,saves:saves})],{type:'application/json'}));
-        }catch(x){}
-    }
-    function toMirror(){
-        try{ if(sessionStorage.getItem('mirrorTried')) return; sessionStorage.setItem('mirrorTried','1'); }catch(x){}
-        pushSavesBeacon();
-        setTimeout(function(){ location.replace(MIRRORS[0]); }, 150);
-    }
-    function diag(type, details){
-        try{
-            fetch('https://omori-api.nag1batorpom.workers.dev/api/log', { method:'POST', mode:'cors', keepalive:true, headers:{'Content-Type':'application/json'},
-                body:JSON.stringify({type:type, details:String(details||'').slice(0,1900)}) }).catch(function(){});
-        }catch(x){}
-    }
-    function netInfo(){
-        var c=navigator.connection||navigator.mozConnection||navigator.webkitConnection||{};
-        return 'online='+navigator.onLine+' net='+(c.effectiveType||'?')+' down='+(c.downlink||'?')+'Mbps rtt='+(c.rtt||'?')+' lang='+(navigator.language||'?');
-    }
-    function stats(){
-        var e=performance.getEntriesByType('resource'), bytes=0;
-        for(var i=0;i<e.length;i++){ bytes += (e[i].transferSize || e[i].encodedBodySize || 0); }
-        return {n:e.length, b:bytes};
-    }
-    var slowReported=0, failed=0;
-    window.addEventListener('error', function(e){
-        if(e.target && e.target.tagName && (e.target.tagName==='SCRIPT'||e.target.tagName==='LINK')) failed++;
-    }, true);
-    var iv=setInterval(function(){
-        try{
-            var s=stats();
-            var mb=(s.b/1048576).toFixed(1);
-            var sec=Math.floor((Date.now()-t0)/1000);
-            var e=performance.getEntriesByType('resource');
-            var last=e.length?e[e.length-1].name.split('/').slice(-2).join('/'):'…';
-            try{ last=decodeURIComponent(last); }catch(_){}
-            var stall=sec-(window.__lastB===s.b?window.__lastT:window.__lastT=sec);
-            if(window.__lastB!==s.b){ window.__lastB=s.b; window.__lastT=sec; }
-            var wait1=stall>=6 && stall<45;
-            var mirrorLinks=' <a href="'+MIRRORS[0]+'" style="color:#ff8a80;text-decoration:underline">切换到镜像线路</a>';
-            if(stall>=6 && slowReported<1){ slowReported=1; diag('slow_load','stalled '+stall+'s at '+mb+'MB ('+s.n+' files, '+sec+'s total) last='+last+' '+netInfo()); }
-            if(wait1) infoEl.innerHTML='网络较慢，仍在继续加载…（已等待 '+sec+' 秒）'+mirrorLinks+'\n'+last.replace(/[<>&]/g,'');
-            else infoEl.textContent='正在加载 '+s.n+' 个文件 · '+mb+' MB · '+sec+' 秒\n'+last;
-        }catch(x){}
-    },300);
-    var wait=setInterval(function(){
-        try{
-            var sc=window.SceneManager&&SceneManager._scene;
-            if(!sc) return;
-            if((window.Scene_OmoriTitleScreen && sc instanceof Scene_OmoriTitleScreen) || (window.Scene_Map && sc instanceof Scene_Map)){
-                clearInterval(wait);clearInterval(iv);
-                loadEl.classList.add('hide');
-                setTimeout(function(){loadEl.style.display='none';},600);
-                var s=stats();
-                diag('loaded','ready in '+Math.floor((Date.now()-t0)/1000)+'s, '+s.n+' files, '+(s.b/1048576).toFixed(1)+'MB '+netInfo());
-            }
-        }catch(x){}
-    },200);
-})();
-</script>
-<script type="text/javascript">
-(function() {
-    var API = 'https://omori-api.nag1batorpom.workers.dev';
-    var clientId = '';
-    try { clientId = localStorage.getItem('OM_CLIENT_ID') || ''; } catch (x) {}
-    window.__omClientId = clientId;
-    function setClientId(id) {
-        clientId = id; window.__omClientId = id;
-        try { localStorage.setItem('OM_CLIENT_ID', id); } catch (x) {}
-        try { window.dispatchEvent(new CustomEvent('om-client-id', { detail: id })); } catch (x) {}
-    }
-    function ping() {
-        fetch(API + '/api/ping?clientId=' + encodeURIComponent(clientId), { mode: 'cors' })
-            .then(function(r) { return r.json(); })
-            .then(function(d) { if (d && d.clientId && d.clientId !== clientId) setClientId(d.clientId); })
-            .catch(function() {});
-    }
-    ping();
-    setInterval(ping, 30000);
-    document.addEventListener('visibilitychange', function() { if (!document.hidden) ping(); });
-    window.addEventListener('pageshow', ping);
-    window.addEventListener('focus', ping);
-    var seen = {}, sent = 0;
-    function report(msg) {
-        msg = String(msg || '').slice(0, 1900);
-        if (!msg || seen[msg] || sent >= 30) return;
-        if (/play\(\) (failed because the user didn't interact|can only be initiated)|not allowed to start|The operation was aborted|FetchEvent\.respondWith|^Promise: Load failed$/i.test(msg)) return;
-        seen[msg] = 1; sent++;
-        fetch(API + '/api/log', { method: 'POST', mode: 'cors', keepalive: true, headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ type: 'error', details: msg, clientId: clientId }) }).catch(function() {});
-    }
-    window.addEventListener('error', function(e) {
-        if (e.target && e.target !== window && e.target.tagName) {
-            report('Resource: <' + e.target.tagName.toLowerCase() + '> ' + (e.target.src || e.target.href || ''));
-            return;
-        }
-        var err = e.error && e.error.stack ? e.error.stack : (e.message || 'Error');
-        report('JS: ' + err + ' @ ' + (e.filename || '?') + ':' + (e.lineno || 0) + ':' + (e.colno || 0));
-    }, true);
-    window.addEventListener('unhandledrejection', function(e) {
-        var r = e.reason;
-        report('Promise: ' + (r && r.stack ? r.stack : (r && r.message ? r.message : String(r))));
-    });
-    var ce = console.error;
-    console.error = function() {
-        try {
-            report('console.error: ' + Array.prototype.map.call(arguments, function(a) {
-                return a && a.stack ? a.stack : (typeof a === 'object' ? JSON.stringify(a) : String(a));
-            }).join(' '));
-        } catch (x) {}
-        return ce.apply(console, arguments);
-    };
-    function reportGameError(e) {
-        try {
-            var msg = e && e.stack ? (e.name ? e.name + ': ' + e.stack : e.stack) : (e && e.message ? e.message : String(e));
-            report('Game: ' + msg);
-        } catch (x) {}
-    }
-    function wrapCatch() {
-        try {
-            if (window.SceneManager && SceneManager.catchException && !SceneManager.catchException.__reported) {
-                var orig = SceneManager.catchException;
-                var wrapped = function(e) { reportGameError(e); return orig.apply(this, arguments); };
-                wrapped.__reported = true;
-                SceneManager.catchException = wrapped;
-            }
-        } catch (x) {}
-    }
-    wrapCatch();
-    window.addEventListener('load', function() { wrapCatch(); setTimeout(wrapCatch, 3000); });
-    function leave() {
-        if (!clientId) return;
-        try {
-            var body = JSON.stringify({ clientId: clientId });
-            if (navigator.sendBeacon) navigator.sendBeacon(API + '/api/disconnect', new Blob([body], { type: 'application/json' }));
-            else fetch(API + '/api/disconnect', { method: 'POST', mode: 'cors', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: body }).catch(function() {});
-        } catch (x) {}
-    }
-    window.addEventListener('pagehide', leave);
-    window.addEventListener('beforeunload', leave);
-})();
-</script>
-<script type="text/javascript" src="js/plugins.js"></script>
-<script>if (typeof $plugins !== 'undefined') $plugins.push({name:'zh_cjk_wrap', status:true, description:'CJK wrap', parameters:{}});</script>
-<script type="text/javascript" src="js/main.js"></script>
-<script type="text/javascript" src="js/cloudsave.js"></script>
-<script type="text/javascript" src="js/touch_ui.js"></script>
+<script src="preload_manifest.js"></script>
+<script type="text/javascript" src="js/boot.js"></script>
 </body>
 </html>
