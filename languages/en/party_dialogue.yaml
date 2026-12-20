@@ -1,0 +1,1524 @@
+message_1:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel看啊，奥默里！我打赌你能把这根树根砍断！\!<br>来吧，试试看！
+message_2:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel我就知道你能做到！<br>让那树根知道谁才是老大！
+message_10:
+  text: 按 \DII[pageup] 打开猜词游戏菜单。
+message_11:
+  text: 按 \DII[pagedown] 打开脑内世界地图。
+message_12:
+  text: 只有一片沙沙的杂音。
+message_20:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub奥默里！谢天谢地你来了！
+message_21:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 20
+  text: \kel你见过贝瑟尔吗？\!我们到处都找不到他...
+message_22:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her我们该去告诉玛丽你没事了。\!<br>她一直担心得不行！
+message_30:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar奥默里！你没事！
+message_31:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar别这样吓我嘛。
+message_32:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar贝瑟尔呢？\!他没和你在一起吗，奥默里？
+message_33:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her没有……\!恐怕是没有。\!我最后的记忆，是在贝瑟尔家里和他一起整理照片……
+message_39:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her然后等我回过神来……\!我就和奥布里、凯尔一起在\c[11]邻居的房间\c[0]醒来了。
+message_34:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub至少我们找到你了，奥默里……\!但我希望贝瑟尔没事。\!要是不在我们身边，谁来保护他呢？
+message_35:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: 别这么丧气嘛，奥布里！\!我们一定会找到贝瑟尔的！\kel
+message_36:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar你说得太对了，凯尔。\!<br>这种时候就该保持乐观！
+message_37:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her嗯……\!我们不如回贝瑟尔家看看吧？\!<br>也许有什么被我们漏掉了。
+message_38:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar就是这样，希罗。\!<br>和往常一样，需要我的时候，我一直都在！
+message_40:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub这些花……\!它们都快枯了……<br>\!在贝瑟尔回来之前，我们要尽力照顾好它们。
+message_41:
+  text: 你装备了\c[13]浇水壶\c[0]。
+message_42:
+  text: 奥布里装备了\c[13]浇水壶\c[0]。
+message_43:
+  text: 凯尔装备了\c[13]浇水壶\c[0]。
+message_44:
+  text: 希罗装备了\c[13]浇水壶\c[0]。
+message_45:
+  text: 你把\c[13]浇水壶\c[0]留在了发现它的地方。
+message_51:
+  text: 壁炉里的火还在烧，和贝瑟尔离开时一样。
+message_52:
+  text: 一张看起来很舒服的床。
+message_53:
+  text: 一个书架。\!有点落灰了。
+message_66:
+  text: ……\!啊……\!啊……\!\sinv[1]啊————
+message_67:
+  text: \{\sinv[1]阿嚏\{\OOOO\{OOOOO！！\sinv[1]
+message_54:
+  text: 一些小植物。\!看起来有点蔫蔫的。
+message_64:
+  text: 火变得小了一些。
+message_65:
+  text: 火已经熄灭了。
+message_55:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her嗯……似乎没什么不太对劲的地方。
+message_56:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 29
+  text: \kel你说，贝瑟尔会不会没跟我们说一声就出去了？
+message_57:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub不知道……这不太像他的作风。<br>\!这种事他平时都会很贴心地告诉我们的。
+message_58:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 5
+  text: \aub……\!大家，我好担心。\!我们就一点办法都没有吗？
+message_59:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 12
+  text: \aub万一我们找不到他怎么办？\!万一他有危险怎么办？
+message_60:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 43
+  text: \her冷静点，奥布里……\!我也很担心，但这样什么也解决不了。\!我们去森林里找找看吧。也许他只是乱跑迷路了。
+message_61:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: \kel就是！振作点，奥布里！我们一定能找到贝瑟尔的！
+message_62:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 5
+  text: \aub吸鼻子……\!你们说得对……
+message_63:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: \aub好吧！我们不能放弃希望！<br>\!去\c[11]巨大森林\c[0]找贝瑟尔吧。
+message_70:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel\{\{\sinv[1]贝————瑟————尔——！！
+message_71:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub\{\sinv[1]贝瑟尔，你到底在哪里？
+message_72:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 16
+  text: \kel我知道！\!我敢打包票，我的宠物石头肯定知道该怎么办！
+message_73:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: \kel\c[13]赫克托\c[0]，要乖哦。去把贝瑟尔找回来！
+message_74:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 35
+  text: \n<赫克托>……
+message_75:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 26
+  text: \kel……\!你已经尽力了，伙计。
+message_76:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub现在不是闹着玩的时候，凯尔！
+message_77:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: \kel喂！你说什么……\!\c[13]赫克托\c[0]只是想帮忙而已！
+message_78:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 42
+  text: \her别吵了，你们两个……\!我们得集中精神。
+message_79:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub这梯子可真够长的啊？
+message_80:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 26
+  text: \kel呃……这个挺高的……\!但没有树桩东边那个高\!那个一直通到太空里去了！
+message_81:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub你还真是怕高啊，奥默里？\!没关系的……\!我们可以不去上面找。
+message_90:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar大家好！怎么样啦？\!你们找到贝瑟尔了吗？
+message_91:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her嗨，玛丽……\!恐怕到现在还没找到……
+message_92:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar啊……\!对不起，大家。\!<br>真希望我能找到更多能帮上忙的办法。
+message_93:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 36
+  text: \her我们都在尽力了……\!也许我们该去森林外面找找看。
+message_94:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel我知道！\!要不我们去爬那个超长的梯子吧？\!<br>就是树桩东边那个！
+message_95:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub不行！奥默里怕高啊！
+message_96:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: \kel可万一贝瑟尔就在上面呢？<br>总要试一试才行啊！
+message_97:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub我知道……\!可是……
+message_98:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar奥默里！\!你每天都变得越来越强了。\!<br>爬个梯子你肯定没问题，对吧？\!<br>加油吧，小弟弟。直面你的恐惧！
+message_99:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: \her刚开始会紧张是正常的，但你要知道，我们都相信你。
+message_100:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: \kel拜托啦，奥默里！不就是一架小小的梯子嘛……\!<br>能出什么事呢？
+message_101:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub我有点不太放心……\!<br>你真的没问题吗，奥默里？
+message_102:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: \aub好吧！你没问题的话，那我也没问题！\!<br>不过要是你害怕了……随时都可以指望我支持你。
+message_103:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 36
+  text: \her谢谢你，奥默里。你真的很勇敢。
+message_104:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel\{\{\Com[2]呜呼——！！\}\}<br><br>走吧！走吧！去树桩东边的那架梯子！
+message_105:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: \aub玛丽，我们等会儿见！
+message_106:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar再见啦！要小心哦！<br>\!记住，奥默里！你比你想象的更坚强！
+message_107:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: \aub没关系的……你慢慢来就好。
+message_108:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 20
+  text: \kel哎呀……拜托啦，奥默里！<br>\!贝瑟尔不见了，我们不能就这么干等着！
+message_109:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her奥默里，我们必须要去。\!我们大家都在这里支持你……\!而且要是出了什么事，我们也会在这里保护你！\!对吧，奥布里？
+message_110:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub是啊……我想你说得对。
+message_111:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 36
+  text: \her只要我们在一起，你就没什么好怕的。\!贝瑟尔现在可能孤零零一个……\!他现在需要我们！
+message_112:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar奥默里，为了贝瑟尔，你必须面对自己的恐惧……<br>\!我支持你！
+message_113:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: \her你要是想，我们也可以慢慢来！<br>\!只要最后能到那儿就行。
+message_114:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel\{\{\Com[2]呜呼——！！\}\}<br><br>走吧！走吧！去树桩东边的那架梯子！
+message_115:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: \aub玛丽，我们等会儿见！
+message_116:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar再见啦！要小心哦！<br>\!记住，奥默里！你比你想象的更坚强！
+message_117:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel等等，奥默里，这架梯子不对！\!我说的是树桩东边的那架梯子。
+message_118:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 16
+  text: \kel首先你要往上走……我是说往北，从游乐场一直走，直到看见我们的树桩……\!然后从那儿右转，一直走就能看到它了！
+message_119:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: \kel至少我很确定该怎么走。\!抱歉，这片森林真的\sinv[1]广阔\sinv[0]！嘿嘿……
+message_125:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her记住玛丽说的话，奥默里！<br>\!你比你想象的更坚强！
+message_126:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 2
+  text: \aub别担心，我们就在你后面！
+message_127:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel是啊……而且你要是掉下去，我们也会在这儿接住你！
+message_128:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 9
+  text: \aub凯尔，别吓他了！\!你不会掉下去的，奥默里……\!我保证！
+message_130:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her唉……我知道我们从没爬过这架梯子肯定是有原因的，可我就是想不起来。
+message_131:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 42
+  text: \her就在嘴边……
+message_132:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her那好吧……\! 豁出去了！
+message_140:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 16
+  text: \kel原来这就是\c[11]垃圾场\c[0]啊？
+message_141:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: \kel该开始挖了！
+message_143:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 16
+  text: \kel我们到底在找什么来着？
+message_144:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 8
+  text: \aub太空男友的\c[4]特制混音带\c[0]……
+message_145:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 16
+  text: \kel好嘞！
+message_146:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel嘿，快看，我找到一个\c[5]罐子\c[0]！
+message_147:
+  text: 你得到了一个\c[5]罐子\c[0]。
+message_148:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: \aub唉……\! 那也算是个开始吧。
+message_160:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar大家好呀！\! 找贝瑟尔找得怎么样了？
+message_161:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: \her嗯，玛丽……\! 我们好像稍微绕了点远路。\!<br>只是想帮帮有需要的人嘛，你说是吧？
+message_162:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: \aub快看，玛丽！我拿到了\c[4]刨冰兑换券\c[0]！
+message_163:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar哇，那可真不错，奥布里！
+message_164:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: \aub谢谢！
+message_165:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel玛丽！看我会这个！
+message_166:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar这个也……\! 很棒哦，凯尔！
+message_167:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel我也这么觉得，对吧！？
+message_168:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her真是奇怪。\! 我们到处都找遍了，可连贝瑟尔的一点影子都没见到。
+message_169:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar唉，贝瑟尔……\! 他到底能去哪儿呢。
+message_170:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar一定有什么是我们漏掉的……<br>\!奥默里，你有什么线索吗？
+message_175:
+  text: 谱架上的乐谱。\!<br>音符全都被涂掉了。
+message_176:
+  text: 钢琴上的乐谱。\!<br>音符全都被涂掉了。
+message_177:
+  text: 门锁上了。
+message_180:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: \aub嗨，玛丽！快看！奥默里来了！
+message_181:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar奥默里！
+message_182:
+  faceset: MainCharacter_Mari
+  faceindex: 5
+  text: \mar\com[2]别再那样一声不吭地消失了！
+message_183:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar你知道的，我会受不了的。
+message_500:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar嗯……\! 还是没有贝瑟尔的踪迹吗？<br>\!他会在哪儿呢？
+message_185:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her我们也不确定……<br>\!我们到处找他，可还是……一点线索都没有。
+message_503:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub唉……\! 希望贝瑟尔没事……<br>\!我好想他。
+message_186:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 20
+  text: \kel是啊！我好怀念听他讲他喜欢的那些东西...\! 比如那些花啊...\! 还有拍照啊...\! 还有画画啊...\! 还有看书啊...
+message_187:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 5
+  text: \aub我的头发打结了。\!<br>我好怀念贝瑟尔帮我梳头发的时候。
+message_188:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: \aub奥默里，你帮我梳好不好？
+message_189:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 26
+  text: \kel嗯，我也怀念贝瑟尔提醒我洗手的时候。\!<br>看！我的手好脏！
+message_190:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub噫！凯尔！
+message_191:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: \her凯尔……不管怎么说，你都该洗洗手了。
+message_502:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar大家……我知道现在很难熬，但我们一定要保持乐观！\! 我们都该学学贝瑟尔！\! 就算贝瑟尔难过的时候，他也总能笑出来。
+message_192:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar那么……还有哪里没找过吗？
+message_193:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her嗯...\! 树桩西边有一片森林，不过...
+message_194:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel那里又脏又全是蜘蛛！
+message_195:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 48
+  text: \her呃...\! \quake[1]蜘蛛...\quake[0]
+message_196:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar嗯...你知道那意味着什么。
+message_197:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar又一次到了直面恐惧的时候，弟弟！
+message_198:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar这也包括你哦，希罗！
+message_199:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 48
+  text: \her……
+message_200:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel别这样啊，哥哥！你现在可不能退缩。<br>\!就像奥默里那样。<br>\!我们会一直支持你的！
+message_201:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: \her是啊，你说得对...\! 哈哈...\! 我就是犯傻而已...
+message_202:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: \aub别担心，大家！\! 如果有谁、有什么东西想伤害你们，<br>我就把它砸飞！\! 包在我身上！
+message_203:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar也别忘了我哦！\!<br>我也会一直帮忙的。
+message_204:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: \her是啊...\! 是啊！\! 我们可以一起做到的！
+message_205:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: \her我、我们去树桩西边的森林吧。<br>\!带路吧，奥默里！
+message_206:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: 准备好了吗，奥默里？\kel
+message_207:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 2
+  text: 如果你需要我们，我们会一直在这儿...\! 对吧，希罗？\aub
+message_208:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: 诶、诶？\! 是啊！当然！\her
+message_209:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: 奥默里...\! 谢谢你替大家出头。\her
+message_210:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 7
+  text: \aub贝瑟尔！你在吗！？
+message_211:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 33
+  text: \kel\Com[2]\sinv[1]\{贝瑟尔尔尔！！你到底在哪儿！？
+message_212:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her嗯...看起来贝瑟尔也不在这儿。
+message_213:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 2
+  text: \aub嘿，快看，是玛丽！
+message_214:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: \aub玛丽，玛丽！
+message_215:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar哦，大家好呀！\! 你们都穿过森林了！\! 我真为你们骄傲！
+message_216:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 41
+  text: \her玛丽……！\! 我……！\! 我好害怕！
+message_217:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar希罗……！\! 有点难为情呢……
+message_218:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 28
+  text: \kel唉……\! 这种时候我真希望贝瑟尔能在这里。<br><br><br>他可以跟希罗说说蜘蛛其实没害处，对大自然还有好处之类的。\! 说不定这样他就不会觉得蜘蛛那么吓人了。
+message_219:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: \aub我不确定现在这样对他有没有帮助。
+message_220:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar哦，希罗……！\! 你终究得面对这件事。\! 而且时间越久，情况只会越来越糟。
+message_221:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 38
+  text: \her也许吧...\! 或者我会自然长大摆脱它！\!<br>未来会带来什么，谁知道呢！嘿嘿...
+message_230:
+  text: \n<芽鼹鼠>啊！你们好，长得奇怪的芽鼹鼠们。\! 你们是来看甜心的《寻找真心》吗？<br><br>如果是的话，那你们就来对地方了！\! 这场一票难求的盛大演出马上就要开始了！
+message_231:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 2
+  text: \aub等一下！这个节目我知道！<br>\!我们还有前排的\c[4]演出门票\c[0]呢！
+message_232:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 14
+  text: \aub啊……我能想象出来了！\! 一个绚丽又宏大、讲述爱情艰辛的故事！
+message_233:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 2
+  text: \aub\sinv[1]心碎...\! 背叛...\! 绝望...\! 孤独...\!<br>好戏剧性！\sinv[0]
+message_234:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: \aub这会很有趣的！\!<br>我迫不及待想被一把抱起了！
+message_235:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her我不知道...\! 我觉得看起来... 很有趣？\!<br>但现在好像不是时候。
+message_236:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 5
+  text: \aub但你答应过我们可以早点去的！\!<br>求你了，HERO！我们至少应该去看看。
+message_237:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub\sinv[2]拜托了，拜托了，拜托了，拜托了，拜托了！
+message_238:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 42
+  text: \her嗯……！\! 好吧。\! 希望这不会花太久。
+message_240:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel嘿，是玛丽！
+message_241:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: \kel玛丽！玛丽！救救我们，我们被困在\c[11]地牢\C[0]里了！
+message_242:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar哦不！
+message_243:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar给你！\!<br>现在过来和我一起享受野餐吧。\!<br>我保证你马上就会感觉好起来！
+message_250:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar奥默里……你来了。 \!我真高兴你找到我了。
+message_251:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar凯尔、奥布里、希罗，还有所有孩子都不见了。
+message_252:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar浓雾笼罩着整片森林……\!<br>到处都是雾，唯独这里没有。\! 也许我们的朋友就在水的那一边。
+message_253:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar我们一起去找他们吧。\! 你愿意和我一起吗？
+message_254:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar谢谢你，弟弟。我就知道你能依靠。\!<br>我会一直陪着你，让你不会孤单。\!<br>我知道你其实很讨厌这样。
+message_255:
+  faceset: MainCharacter_Mari
+  faceindex: 1
+  text: \mar我知道你很害怕……但我也知道你做得到。\! 慢慢准备，多久都没关系。\! 你准备好了的时候，我会一直在这儿。
+message_256:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar别怕，奥默里。\!只要有我在，没什么能伤害你。
+message_257:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar抱歉，奥默里。能慢一点吗？\!你知道我的膝盖受不了的。
+message_258:
+  faceset: MainCharacter_Mari
+  faceindex: 5
+  text: \mar奥默里！我刚才怎么说的！？<br>\!别逼我对你大吼！
+message_260:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar跟紧点，弟弟。\!<br>别担心。\!只要有我在，他们伤不了你。
+message_265:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar奥默里，我真为你骄傲。\!<br>你一路游到这里，就算你一直都很怕水。
+message_266:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar但还有一件大事让你害怕，对吧？<br>\!那个……\!更难克服一点的东西。
+message_270:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar这张可怜的照片……\!它都快散架了。
+message_275:
+  text: \mar……\!奥默里……
+message_276:
+  text: \mar你好像忘了什么重要的事。\!<br>这样没关系吗？
+message_277:
+  text: \mar我想是吧……
+message_278:
+  text: \mar我不太确定……
+message_279:
+  text: \mar你以前见过这道帘子。<br>\!就在我们上次去湖边的时候。
+message_280:
+  text: \mar不过，我这站就该下车了。
+message_281:
+  text: \mar我知道我不该来的……\!<br>只是大家不在，有点孤单。
+message_282:
+  text: \mar我已经没资格多说了，但是……\!<br>我希望你还在那里……\! \n[8]……\!<br>我真的很想你。
+message_283:
+  faceset: MainCharacter_Mari
+  faceindex: 20
+  text: \mar再见了……\|弟弟。
+message_290:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: \kel嘿，玛丽！看看谁终于舍得出现了！
+message_291:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar奥默里！\!又见到你真是太好了！
+message_292:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar怎么了，奥默里？\!<br>见到姐姐你不开心吗？
+message_293:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 26
+  text: \kel哦，奥默里就是这样啦。\!<br>他长这样也不能怪他啊！
+message_294:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel总之，我刚说到哪儿了……\!打工能赚钱，但一点都不刺激。\!所以我和奥默里要去找奥布里和希罗……\!然后……
+message_850:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 27
+  text: \kel我们要去……
+message_295:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar找……\!贝瑟尔？
+message_851:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel\sinv[1]哦——哦——耶！\!\sinv[0] 我们就是要去干这个！
+message_852:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar呵呵……\!能帮上忙我很开心。\!还需要什么就告诉我哦？
+message_296:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel不用，别担心，玛丽。<br>\!老板超爱我！我们进出\c[11]最后的乐园\c[0]可快了，没问题！
+message_297:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar好吧……你说是就是吧，凯尔。
+message_298:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel走吧，奥默里！我都等不及让你见见老板了。<br>\!他超厉害的！
+message_305:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 8
+  text: \aub别闹了。
+message_310:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel\sinv[1]\{呜呼！我们这帮人又回来啦！！
+message_311:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel大家击个掌吧！
+message_312:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 0
+  text: \aub那么……\! 有人记得我们是怎么到这里的吗？
+message_313:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her你知道吗……\! 我做了个特别奇怪的梦。
+message_314:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her我们当时……\! 全都在往一个深不见底的黑洞里掉……\! 然后等我反应过来，我就用一份合同把一辈子都签出去了！
+message_315:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel俗话说得好……<br>人生真是奇妙啊，谁知道会把你带到哪儿！
+message_316:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 16
+  text: \kel所以我们来这儿是要干嘛来着？<br>\!我们是在找贝瑟尔什么的，对吧？
+message_330:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel哇！快看看这地方！
+message_332:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 16
+  text: \kel这附近有好多好酷的草。<br>\!我敢说贝瑟尔肯定会喜欢这里的。
+message_333:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 20
+  text: \kel贝瑟尔……\! 他肯定会很喜欢的……\! 对吧，大家？
+message_334:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her是啊……\! 我肯定他会喜欢的。
+message_335:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub……
+message_336:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 20
+  text: \kel咦？\! 怎么了？
+message_337:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her喂……\! 我有个很严肃的问题。<br>\!你们有人还记得贝瑟尔长什么样吗？
+message_338:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub你为什么这么问，希罗？
+message_339:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her让我想想……\! 贝瑟尔……\! 贝瑟尔喜欢照顾花……\! 还喜欢给朋友们拍照。<br><br>他很温暖、很沉稳、很温柔……\! 就算他难过的时候……<br>\!也总是会努力挤出一个微笑。
+message_340:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her剩下的……\! 就开始有点模糊了。
+message_342:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 20
+  text: \kel没关系的……\! 我也是啊，希罗。\! 好像我还是很想他，但是……\! 又有点想不起来是为什么了。
+message_341:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub但那又改变不了什么，对吧？\! 就算我们的记忆不如以前那么牢固了……\! 我们也必须把他救回来。
+message_354:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub贝瑟尔是我们的朋友……\! 而且更重要的是，他需要我们的帮助！
+message_352:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her你说得对，奥布里。\! 我觉得我们和贝瑟尔分开得太久了。
+message_353:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: \her但我相信我们一定能找到他……\! 只要有奥默里带路就不会走错。
+message_344:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 5
+  text: \aub这段时间里，贝瑟尔一直在等我们。\! 他可能迷路了……\! 很孤单……\! 或者很害怕……
+message_345:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub我敢说他现在特别需要一个大大的拥抱！
+message_346:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel等我们再聚在一起的时候……\! 我们就一起给他一个大大的拥抱吧！嘿，嘿……
+message_347:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 38
+  text: \her哎呀……\! 难得看到你们俩这么和睦，真好。\! 我现在真想抱抱你们两个！
+message_348:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 6
+  text: \aub哈-哈？！\! 我和凯尔……\! 处-处得来？
+message_349:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: \kel你、你在说什么啊，希罗？\! 别这么怪！
+message_350:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: \her哈哈……\! 你俩放松点，我只是开个玩笑。
+message_351:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 36
+  text: \her等等，贝瑟尔。我们快到了。\! 我们很快就能再聚在一起。
+message_355:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel哇！这里好多好酷的植物啊！
+message_356:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 24
+  text: \kel嗯……\! 贝瑟尔……
+message_357:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her贝瑟尔？
+message_358:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel这是这种植物的名字。
+message_359:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: \aub哎呀……好可爱哦！\! 这让我想起了某样东西……
+message_364:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub可是……\! 我想不起是什么了……
+message_361:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her那么……\! 有人记得我们来这里是要干嘛吗？
+message_362:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub我怎么知道……\! 凯尔，你呢？
+message_363:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 16
+  text: \kel我哪知道！
+message_370:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: \aub嘿，看！是 \c[4]花环\c[0]！
+message_389:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 5
+  text: \aub……\! 糟糕了……\! 花都被弄伤了……
+message_371:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub这是……\! 看起来有点眼熟。\! 不知道这是谁的东西。\!<br>你觉得我们要不要把它还给人家？
+message_372:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her这个\c[4]花环\c[0]的状态好糟糕啊。\!<br>我想不会有人想要这种东西的。
+message_373:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub嗯，也许你说得对……
+message_374:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub凯尔！你干嘛啊？
+message_375:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel没事啦！\! 你没听到希罗怎么说吗！<br>没人会想要那种被弄烂的花的！
+message_376:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 9
+  text: \aub可是……\!那是别人的东西！\!<br>把它踢下悬崖也太过分了。
+message_377:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: \kel啊？为什么？\! 花反正还会再长出来的吧？
+message_378:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 43
+  text: \her好了，冷静点，你们两个！\!<br>凯尔！\! 向奥布里道歉！
+message_379:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 26
+  text: \kel……\! 好吧。\!<br>对不起……\! 奥布里……
+message_380:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub不接受道歉！
+message_381:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 9
+  text: \aub哼！
+message_400:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel嘿，看！这台摄像机正在实时拍我们呢。<br>\!笑一个！
+message_401:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: \aub哎呀……我们好可爱啊！
+message_402:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: \her呵……\! 真让人希望我们也有一台相机。
+message_403:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: \kel呃……别担心！\! 我们拍了超多合照的，对吧？
+message_404:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 2
+  text: \aub我们有合照？\! 在哪儿？
+message_405:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 26
+  text: \kel可是……\! 偏偏都是些完全没料到的时候拍的……
+message_406:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 8
+  text: \her你在说什么啊，凯尔？
+message_407:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 28
+  text: \kel一些特别的东西……\! 关于每个人都过着自己的生活……
+message_408:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: \aub嗯……\! 你现在有点奇怪。
+message_409:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel咦？\! 嗯……
+message_410:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: \kel不……算了。\! 大概也就是些小事吧！
+message_411:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 16
+  text: \kel看吧，这就是为什么大家不该想太多！<br>想太多只会把所有人都搞糊涂！
+message_412:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her我们继续往前走吧。\!<br>我们得解开这些谜题。\!<br>那炸弹随时都可能爆炸！
+message_413:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub就是啊，快走吧，凯尔！我们的命可就悬在这儿呢！
+message_420:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 48
+  text: 呼……\! 好险啊。\her
+message_421:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: 是啊……\! 可千万别小看饿肚子的威力。\kel
+message_422:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 7
+  text: 真的好可怕…… \}呼……\aub
+message_423:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 不过你知道吗…… \}呼……\aub
+message_424:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: 至少我们是一起挺过来的！\aub
+message_425:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel那你们现在想干点什么？
+message_426:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: \aub嗯……我也不确定！\! 我们不是在找什么东西吗？
+message_427:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 28
+  text: \kel等等，希罗之前是不是也提过这个？
+message_428:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her是啊，我们只是在跟着甜心……但是……
+message_429:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: \her那种状况……好像已经自己解决了。
+message_430:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub不是……我敢肯定还有别的事……
+message_431:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel奥布里，你总是在瞎操心！\! <br>拜托！你该学着放松一点，偶尔也享受享受生活嘛。
+message_432:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub也许你说得对……\! 我也确实有点烦老是这么操心了。
+message_600:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub各位……\! 我总觉得我们好像漏掉了什么重要的事。
+message_433:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 28
+  text: \kel奥布里……\! 现在连我也要被你搞得心里发毛了。
+message_601:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: \her嘿，我有个主意！\! 你知道我们好久没做过什么了吗？\! 打打牌啊！
+message_602:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel好主意，哥！\! 奥布里，你大概只是到处跑了太久，累着了。
+message_603:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel我觉得我们最需要的是回\c[11]邻居的房间\c[0]好好休息一下！
+message_604:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub说得也是……你说得对。\!<br>感觉我们好久都没回过家了。
+message_605:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: \kel不过别休息得太舒服哦！\! 不然我又要在牌桌上把你们打得落花流水！\! 你们也太容易让我赢了！
+message_606:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub\sinv[1]哦……真的吗？\sinv[0]\! 那可说不定……\! 我们走着瞧！
+message_607:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her拜托了，各位。\! 把力气留到牌局上吧！
+message_435:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: \her在回去之前，奥默里，你是不是有什么想在这边做的事？\! 我们都听你的！
+message_440:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: \aub玛丽！
+message_441:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar大家好呀！\! 看来是逛累了，来休息一下吧。\! 你们玩得开心吗？
+message_442:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel是啊，好久没这样了。\!<br>不过说真的……\! 我这双腿就是闲不下来！
+message_443:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar哦，凯尔闲不住了呀？\! 那我还真知道有个你会感兴趣的东西。
+message_444:
+  faceset: MainCharacter_Mari
+  faceindex: 7
+  text: \mar听说在游乐场南边那片大雾后面，有一栋又旧又空的房子。
+message_445:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 6
+  text: \aub又旧又空的房子？\! 听起来有点吓人呢……
+message_446:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: \her玛丽……\! 你就爱干这种吓人的事。\!<br>你怎么受得了啊？
+message_447:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar我也不清楚……\!<br>有时候稍微吓一跳也挺好玩的，你不觉得吗？
+message_448:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel我完全懂你，玛丽。\!<br>来吧，各位！你们的冒险精神呢？\!<br>别告诉我你们全是胆小鬼！
+message_449:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 8
+  text: \aub好吧好吧……\! 我去就是了。
+message_450:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 42
+  text: \her唉……既然大家都要去，那我也一起吧。
+message_451:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar就是这样，大家。\!<br>别害怕，我们一起去！
+message_455:
+  text: 一场还没打完的牌局。
+message_460:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar这里不是去空房子的路哦！<br>\!那你们要不要改去别的什么地方？
+message_461:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar没问题！\! 等你们准备好了，就来游乐场南边的小路找我吧！
+message_462:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar那我们回森林小路去吧……<br>就是游乐场南边那条！
+message_465:
+  text: 一朵枯萎的花。
+message_470:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar太好了！大家都到齐了。\! 空房子就在这条路的尽头。
+message_471:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar太好了！大家都到齐了！
+message_472:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar房子就在这条路的尽头。
+message_473:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar走吧！
+message_494:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar唉……\! 看来这里果然什么都没有。
+message_495:
+  text: 离下面还很远呢……\| 你要跳下去吗？
+message_497:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar奥默里！你在干什么？<br>\!你刚才看起来就要掉进去了！
+message_498:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar别丢下我，奥默里……\! 我不想再失去你一次。
+message_499:
+  text: 离下面还很远呢……
+message_501:
+  text: 黑色的门没有影子。\! 你想怎么做？
+message_520:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 2
+  text: 嗨，奥默里！我们还盼着你快来呢。\!<br>要和我们一起打牌吗？我们刚好要开新的一局！\aub
+message_521:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 哦！\! 哎呀……\! 算了。\aub
+message_522:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: 啊，拜托……奥布里你干嘛啊！？\!<br>你把牌全弄乱了！\!<br>我明明都要赢了……\kel
+message_523:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: 别这样嘛，凯尔。没必要生气的。\!<br>毕竟只是个游戏而已。\her
+message_524:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: 少来了，希罗！<br>你那么说只是因为你快输了。\kel
+message_525:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 42
+  text: ……\her
+message_526:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: \her你好啊，\n[1]！我们一直在等你呢！
+message_527:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her\n[3]和\n[2]又吵得不可开交了……\!<br>本来以为吵一阵子他们就会腻了，可这两个家伙精力就是旺盛得很。
+message_528:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 36
+  text: \her那你打算什么时候出发？\!<br>玛丽和贝瑟尔邀请我们去野餐呢！
+message_529:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 38
+  text: \her好了，大家……\! 走吧！
+message_530:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: \her好吧，没问题！需要我们的时候，我们就在这儿。
+message_531:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel奥默里，我想谢谢你当我最好的朋友。\!<br>作为回报，这是我送给你的礼物……
+message_532:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 26
+  text: \kel\Com[2]\sinv[2]啐！
+message_533:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 16
+  text: \kel现在你也往自己手上吐口水。
+message_534:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: \kel这是兄弟间的握手礼。\! 只要你现在和我握手，我就认你当我最好的兄弟！
+message_535:
+  text: 你握了凯尔湿漉漉的手。\! 好恶心……
+message_536:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel\sinv[1]\com[2]呜呼！\sinv[0] 就这么定了！\! 我们注定要当一辈子的好兄弟！\! 那希罗现在也是你的好兄弟了！嘿嘿……
+message_537:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 16
+  text: \kel啊……\! 好吧，没关系。
+message_538:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel反正我已经把你当自己的好兄弟了！<br>嘿嘿……
+message_539:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 9
+  text: \aub凯尔老是欺负我……\! 他就没点别的事可做吗？\! 总有一天，我要把\c[3]生命果酱\c[0]全倒在他头上，看他还喜欢不喜欢！
+message_540:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: 这不是去玛丽野餐地点的路！\! 就在树桩南边的游乐场。\! 你应该还记得路吧？\her
+message_550:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: 玛丽！贝瑟尔！\aub
+message_551:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: 哦，你好，奥布里！大家好！\!<br>今天过得怎么样？\mar
+message_552:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \{\Com[2]凯尔又欺负我了！！\aub
+message_553:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: 哦，不！\! 又来了……\! 他怎么能这样？\mar
+message_554:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 25
+  text: 切，我才没欺负人！是奥布里太爱哭鼻子了。\kel
+message_555:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: 嗯，凯尔！\! 你说得好有说服力啊！\! <br>我现在都不知道该信谁了！\mar
+message_556:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: \Com[2]\{相信我！！\kel\}
+message_557:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \Com[2]\{不，相信我！！\aub\}
+message_558:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: 唉……\! 你俩冷静一点……\!<br>\}为什么每次都要这样呢？\her
+message_559:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: 加油啊，希罗！你看你，这么有责任感。\mar
+message_560:
+  faceset: MainCharacter_Mari
+  faceindex: 7
+  text: 我真的很喜欢你这一点……呵呵……\mar
+message_561:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: 啊，别闹了，玛丽！\! 现在别开玩笑了……\her
+message_562:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: 哦，希罗，你知道我只是逗你玩的。<br>\!你慌张的样子好可爱！\mar
+message_563:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: ……\her
+message_564:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: 呵呵呵……\mar
+message_565:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: 贝瑟尔，你现在是想给我们看你的\c[4]相册\c[0]吗？\mar
+message_566:
+  faceset: MainCharacter_Basil
+  faceindex: 0
+  text: 啊，好吧……\! 不过没什么了不起的。\bas
+message_567:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 2
+  text: 哦，贝瑟尔！别怀疑自己啦！<br>我相信一定很棒的。\aub
+message_568:
+  faceset: MainCharacter_Basil
+  faceindex: 6
+  text: 你说得对，奥布里。\!<br>对不起……\! 我会试着多相信自己的。\bas
+message_569:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: 给！\! 这样大家都能看见。\bas
+message_570:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: 这些照片都好可爱啊，贝瑟尔。\!<br>你真的很会捕捉瞬间呢！\her
+message_571:
+  faceset: MainCharacter_Basil
+  faceindex: 0
+  text: 谢谢……\! 不过不全是拍的。\!<br>玛丽有时候会偷拿我的相机。\bas
+message_572:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: 只是有时候啦！\mar
+message_573:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas翻看这些照片的时候，我觉得能拥有你们这样的朋友真的很幸运。
+message_574:
+  faceset: MainCharacter_Basil
+  faceindex: 0
+  text: \bas在遇到你们之前，我只知道孤单是什么感觉。
+message_591:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas但是你们教会了我好多事……\! 怎么去关心别人，也怎么去关心我自己！
+message_575:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar哎呀……贝瑟尔！你太贴心了。\! 我们对你的感觉也一样！
+message_576:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: \aub是啊，我们什么都愿意为对方做！
+message_577:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel不管发生什么，我们都会互相支持！
+message_578:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 38
+  text: \her糟糕……\! \sinv[1]我有种要被大家抱住的预感。
+message_579:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar你知道吗，希罗？\! 你说得对。\! 我觉得我也是这么想的！
+message_580:
+  faceset: MainCharacter_Basil
+  faceindex: 0
+  text: \bas什-什么？抱在一起？现在？
+message_581:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel\com[2]我先来！
+message_582:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her喂！别把我和玛丽排除在外啊！
+message_583:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: \aub来吧！你也来，奥默里！
+message_584:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar大家再靠近一点！
+message_585:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: \her刚才那场面要是拍下来，一定是张好照片。
+message_586:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar没关系的……我们不一定需要照片。
+message_587:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: \aub这不只是回忆而已……\! 是我们啊！\! 我知道我们会一直是好朋友，很久很久。
+message_588:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel我们会永远在一起的……\! 就像一个幸福的大家庭。
+message_589:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas哇……\! 你们真的是最棒的。
+message_590:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas我会永远珍惜你们的。
+message_595:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas大家好呀！\! 想一起翻翻我们的\c[4]相册\c[0]吗？
+message_596:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas能拥有你们这样的朋友，我真的很幸运。\!<br>我会永远珍惜你们。
+message_700:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 20
+  text: \kel嗯……\! 不太妙啊，大家……\! 我觉得贝瑟尔不在这片森林里。
+message_701:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub可我们还没找遍整个森林呢！\! 现在不能停下来！
+message_702:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her如果我们还是找不到贝瑟尔，也许该去游乐场和玛丽会合，再商量接下来怎么办。
+message_708:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 36
+  text: \her振作一点，奥布里。\! 我们会一直找下去，直到找到他。
+message_710:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her贝瑟尔一定就在这附近的某个地方。
+message_703:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel嘿！你觉得贝瑟尔会不会就在森林的这片地方？
+message_704:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub这里不是到处都是虫子和那些东西吗？\! 奥默里和希罗都很怕蜘蛛的……
+message_705:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 48
+  text: \her呃……\! \quake[1]蜘蛛……\quake[0]
+message_706:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 28
+  text: 喂希罗，你还好吗？\kel
+message_707:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: 咦？哦-哦，我没事！\! 那个……\! 我们先去问问玛丽怎么想吧！\her
+message_1000:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas嘿，奥默里……\!谢谢你一直陪在我身边。\!<br>这是我做给你的东西！
+message_1001:
+  text: 你获得了\c[13]花环\c[0]。
+message_1002:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas希望戴着合适。\! 不合适的话我可以再改一改。
+message_1012:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 49
+  text: \her多谢了，好心人！\! 你的帮助真是帮了大忙。

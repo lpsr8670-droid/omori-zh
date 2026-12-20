@@ -1,0 +1,432 @@
+message_500:
+  text: 你确定要走吗？
+message_50:
+  text: 屏幕也这样注视着你。
+message_501:
+  text: 黑色的门投下淡淡的阴影。\!<br>你想做什么？
+message_502:
+  text: 里面一片纯白。
+message_510:
+  text: 你觉得不舒服……
+message_511:
+  text: 现在还不能出去。
+message_512:
+  text: 你觉得不舒服...\! 去一趟洗手间应该会好一些。
+message_550:
+  text: 这里有一个洞。
+message_551:
+  text: 这里有一个洞。
+message_552:
+  text: 这里有一个洞。\! 要伸手进洞里吗？
+message_553:
+  text: 你感觉到一阵冷风。
+message_554:
+  text: 你感觉到有人牵住了你的手。
+message_555:
+  text: 这里有一个洞。\! 要往洞里看吗？
+message_556:
+  text: 你什么也没看见。
+message_557:
+  text: 这里有一个洞。\! 要钻进洞里吗？
+message_558:
+  text: 这个架子的一部分被清空了。\!<br>这里有个洞。\! 要探头看看吗？
+message_570:
+  text: 你得到了一盘贴着“BIRTH”标签的磁带。
+message_571:
+  text: 是你朋友们的照片。\! 所有的脸都被涂掉了。
+message_0:
+  text: 你看见一个男孩把闪亮的东西放进了箱子里。
+message_1:
+  text: 你看见一个男孩在房间的角落里哭泣。
+message_2:
+  text: 你看见一个男孩在抓自己的指关节。
+message_3:
+  text: 你看见一个男孩望着窗外。
+message_4:
+  text: 你看见两个男孩和他们的狗在外面玩。
+message_5:
+  text: 你看见一个男孩锁上了门。
+message_6:
+  text: 你看见一个男孩盯着墙壁。
+message_7:
+  text: 你看见一个男孩用铅笔在课桌上戳洞。
+message_8:
+  text: 你看见一个男孩把什么东西埋进了草地里。
+message_9:
+  text: 你看见一个男孩坐在漆黑的房间里。\!<br>男孩一直在撒谎，一遍又一遍。
+message_10:
+  text: 你看见一个男孩坐在钢琴前。\!<br>男孩弹了几个音符，又自言自语地嘟囔着什么。
+message_11:
+  text: 你看见一个男孩把床单翻了个面。
+message_12:
+  text: 你看到一个男孩正盯着自己的手指。\! <br>他疼得低声呜咽。
+message_13:
+  text: 你看见一个男人关上车门，开车离开了。
+message_14:
+  text: 你看见一个男人在后院拼命地砍一棵树。
+message_20:
+  text: 你对着箱子大声呼喊，但没有人听见。
+message_21:
+  text: 你听见妈妈在低声哭泣。\!<br>\"乖，乖哦…… \n[8]……\! 我们会保护你的……\!<br>一切都会好起来的……\"
+message_22:
+  text: 你听见妈妈在低声哭泣。\! <br>\"在哪里……\! 你的小提琴在哪里？\"
+message_23:
+  text: 你听见箱子里传来一个含糊的声音。
+message_24:
+  text: \fn<OMORI_GAME>那是意外。那是意外。那是意外。 <br>那是意外。那是意外。那是意外。 <br>那是意外。那是意外。 \quake[1]那是意外。\quake[0]
+message_25:
+  text: 你发现了一个笔记本。\! 上面一遍又一遍<br>写着同一句话。
+message_26:
+  text: \fn<OMORI_GAME>\quake[1]都是我的错。都是我的错。都是我的错。 <br>都是我的错。都是我的错。都是我的错。 <br>都是我的错。都是我的错。\quake[0] 都是我的错。
+message_35:
+  text: 你看向箱子里面，但里面什么都没有。
+message_27:
+  text: 一条被剥了皮的蛇。\! 它被整齐地切开，笔直地摆成一条直线。
+message_28:
+  text: 你摇响了铃铛……\! 但它没有发出任何声音。
+message_29:
+  text: 一块蛋糕。\! 你想吃掉它吗？
+message_30:
+  text: 咀嚼的时候，你开始听到骨头碎裂的声音。
+message_31:
+  text: 你嚼得慢了一点……\! 然后发现臼齿不见了。
+message_32:
+  text: 一株白鹭兰。
+message_33:
+  text: 你想游泳吗？
+message_34:
+  text: 你想停止游泳吗？
+message_36:
+  text: \n<LITTLE ONE>\}救救我……
+message_37:
+  text: \n<LITTLE ONE>\}奥默里……我好难过……
+message_38:
+  text: 这里以前有东西。
+message_39:
+  text: 你很害怕。
+message_40:
+  text: 一张空白的拍立得照片。
+message_41:
+  text: 这是你的照片。
+message_42:
+  text: 你找到了☐☐☐！
+message_43:
+  text: 你获得了☐☐ ☐☐！
+message_44:
+  text: 你吃掉了什么东西。
+message_47:
+  text: 你获得了「关键」食材！
+message_45:
+  text: 这张课桌上刻着一只芽鼹鼠的涂鸦。
+message_46:
+  text: 这扇门被「关键」食材锁住了。
+message_48:
+  text: 你打开了门。
+message_100:
+  text: \bas啊……\! 你终于来了……\! 真的很抱歉。\! 我可能已经没救了，但请一定要救救我，好吗？\! 答应我，\n[8]？
+message_101:
+  text: \n<KEL>嗨，奥默里！\^
+message_102:
+  text: \n<鹿头>你还认得出自己的家吗？
+message_103:
+  text: 你想游回大陆吗？
+message_104:
+  text: 真的好热。
+message_105:
+  text: \n<螃蟹>我等不及要晒黑了！
+message_106:
+  text: 螃蟹快不行了。
+message_107:
+  text: 这是一棵棕榈树。
+message_110:
+  text: 风向标指着西方。
+message_111:
+  text: 风向标指着北方。
+message_112:
+  text: 风向标指着东方。
+message_120:
+  text: 你吃掉了牛排。
+message_121:
+  text: 一面漂浮的镜子。\! 你孤身一人。\!<br>想玩捉迷藏吗？
+message_122:
+  text: 5...\| 4...\| 3...\| 2...\| 1!
+message_123:
+  text: 找到你了！
+message_124:
+  text: 你想再玩一次吗？
+message_125:
+  text: 你看到了什么东西，但觉得那并不适合你。
+message_126:
+  text: 你吃得太饱，跑不动了。
+message_127:
+  text: \n<swethort>我很完羙
+message_128:
+  text: \n<swothert>哦呵呵
+message_129:
+  text: \n<swumphart>眼睛在这李
+message_115:
+  text: \n<破碎的奥默里>5...\| 4...\| 3...\| 2...\| 1！
+message_130:
+  text: \n<OMOLI>\}饿...
+message_131:
+  text: \n<OMOLI>\}求求给钱...
+message_132:
+  text: 把二十美元交给OMOLI吗？
+message_133:
+  text: 你没有二十美元。
+message_134:
+  text: \n<OMOLI>\}谢射...
+message_135:
+  text: \n<大口袋>我要跳舞啦！
+message_136:
+  text: 你想跳舞吗？
+message_137:
+  text: 你不知道该怎么跳。
+message_138:
+  text: PLUTO看起来不太对劲。\!<br>你觉得还是别打扰他比较好。
+message_139:
+  text: \n<LOOMY>哦！这不是我的老朋友吗！\! 我有靠穿过厕所快速往返各地的能力！
+message_140:
+  text: \n<LOOMY>点我上场，我就演示给你看，奥默里！
+message_141:
+  text: 你不认识这个人。
+message_142:
+  text: \n<LOOMY>点我上场吧，奥默里！
+message_143:
+  text: \n<LOOMY>嘿，点我上场啊！
+message_144:
+  text: 你想见见你的朋友们。
+message_145:
+  text: \n<PINATA GUY>\sinv[1]\{\{哇哦哦哦哦哦哦哦哦哦哦哦！！
+message_150:
+  text: 你得到了二十美元！
+message_151:
+  text: 欢迎来到金钱空间。\!<br>这里只允许凯尔进入。
+message_155:
+  text: 兄弟……\! 你能来真是太好了……
+message_160:
+  text: 看看你都干了些什么。
+message_165:
+  text: \n<DADDY LONGLEGS>啊……\! 你已经往下走了好长一段路了。\!<br>不过，趁现在还来得及，你该回头了。
+message_170:
+  text: \n<HERO>嘿，奥默里！\! 你饿了吗？
+message_171:
+  text: \n<HERO>我刚打算下厨做点东西，可是少了些重要的食材。\! 你去找找看，然后拿给我好吗？
+message_172:
+  text: \n<HERO>找到能下锅的东西了？\!<br>马上就好！
+message_173:
+  text: \n<HERO>呃……\! 做出来的样子跟我想的不太一样，不过不给你也太浪费了，所以……
+message_174:
+  text: \n<HERO>请慢用！
+message_180:
+  text: 有个毛绒玩具挡在路中间。
+message_181:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: 你收下了我的情书……<br>那就代表我们要去约会了，对吧？\aub
+message_182:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 0
+  text: 我爱你，奥默里！请和我交往吧！\aub
+message_183:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 0
+  text: 我会永远跟着你的！\aub
+message_184:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 你说过昨天要一起玩的，所以下午剩下的时间我就借走了哦，好吗？\aub
+message_185:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: 呵呵……让你等久了吗？\! 让女孩子等是很没礼貌的哦……走吧！我们走！\aub
+message_186:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 5
+  text: 那个笨蛋凯尔又把我的毛绒玩具藏起来了……\!<br>你会帮我找出来的吧？\aub
+message_187:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \com[2]你来晚了，奥默里！\! 怎么这么久才到？\aub
+message_188:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 2
+  text: 奥默里...\! 我-\aub
+message_189:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: 等一下……你身后那些女生是谁？\aub
+message_190:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: 我在和奥默里约会呢！\aub
+message_191:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \com[2]才不是，我在和奥默里约会呢！\aub
+message_192:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 9
+  text: 唉，我们又不可能人人都跟奥默里约会……\aub
+message_193:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 0
+  text: 嗯？怎么了？\aub
+message_194:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 8
+  text: 所以说……竟然走到了这一步。\aub
+message_195:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 6
+  text: 呼...\! 呼...\! 呼...\aub
+message_196:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 5
+  text: 呼...\! 呼...\! 呼...\aub
+message_197:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 5
+  text: 你……\! 你还挺厉害的……\aub
+message_198:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 6
+  text: 你也没那么糟糕...\! 你自己...\aub
+message_199:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \com[2]该是我们做个了断的时候了！\aub
+message_200:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: 放弃吧！\aub
+message_201:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 9
+  text: \com[2]我永远都不会输给你！\aub
+message_202:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: 这里...\!似乎哪儿都去不了...\aub
+message_203:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 5
+  text: 我再也打不动了...\! 我好累...\aub
+message_204:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 9
+  text: 只有一个办法才能真正解决这件事...\aub
+message_205:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \com[2]奥默里！\aub
+message_206:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \com[2]你到底要跟我们中的谁交往！？\aub
+message_207:
+  text: 奥布里在左边
+message_208:
+  text: 没错，奥布里
+message_209:
+  text: '...\! 你一定是打盹了...'
+message_210:
+  text: \n<FACELESS>就算你把什么东西藏起来，它也永远都会在那里。
+message_211:
+  text: \n<FACELESS>抱歉，我不记得你是谁了。
+message_212:
+  text: 无面者们正低声交头接耳。
+message_213:
+  text: \n<FACELESS>你看起来长大了，奥默里……\!<br>但并没有变得更聪明。
+message_214:
+  text: \n<FACELESS>我以为你已经离开我们，去找你的其他朋友了。\!<br>你回来真好。
+message_215:
+  text: \n<FACELESS>希望你没有我们玩得开心。
+message_216:
+  text: \n<FACELESS>我看到有人在等你。\!<br>我觉得你该去见见他。
+message_217:
+  text: \n<FACELESS>小心栏杆。
+message_218:
+  text: \n<FACELESS>你到底要把我们关在这里多久？
+message_219:
+  text: \n<FACELESS>别走。
+message_230:
+  text: \n<HEROSAURUS>你还会接受我吗？
+message_300:
+  text: 外面透进诡异的红光。\!<br>你莫名地被它吸引着。
+message_301:
+  text: 门锁住了。
+message_400:
+  text: OMOCAT
+message_401:
+  text: 原型
+message_402:
+  text: TDS
+message_403:
+  text: 甜瓜小子
+message_404:
+  text: 海洋
+message_405:
+  text: 困困卡雅
+message_406:
+  text: 阴
+message_407:
+  text: 急救服务
+message_408:
+  text: 剁碎
+message_409:
+  text: 佩德罗
+message_410:
+  text: RAI
+message_411:
+  text: 罗谢尔
+message_412:
+  text: KIM
+message_310:
+  text: \.\.\.\.\.\.\.\.\.\.\.\.\!\.\.\.\.\.\.\.\.\.\.\.\.\.\.
+message_311:
+  text: \aub嘿，奥默里……\!我觉得你姐姐在无视我们。\!你也许该去跟她聊聊。
+message_312:
+  text: \kel没有玛丽，我们就没法野餐啦！
+message_313:
+  text: \her玛丽已经很久没回家了……\!她只是需要一点空间来适应。
+message_315:
+  text: \n<VEGGIE KID>我最喜欢的枕头又不见了！\!<br>没有它我根本睡不着……
+message_316:
+  text: \n<VEGGIE KID>你找到了吗？
+message_317:
+  text: 你找到了一个枕头。
+message_318:
+  text: \n<VEGGIE KID>这不是我的枕头……\!不过还是谢谢你！
+message_319:
+  text: \n<PILLOW HIDER>他们都叫我枕头藏匿者！我可是藏枕头的高手。
+message_320:
+  text: \n<SPROUT MOLE>哦，你把它找到了。\! 藏枕头那件事就别提了……我决定还是藏点别的更好。
+message_321:
+  text: \n<SPROUT MOLE>奥默里。
+message_575:
+  text: 一盘标签上写着“奥默里”的录像带。\! 你想把它捡起来吗？
+message_576:
+  text: 一盘标签上写着“贝瑟尔”的录像带。\! 你想把它捡起来吗？
+message_233:
+  text: 一张巨大的蜘蛛网挡住了门口。
+message_250:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \who\fn<OMORI_GAME>...
+message_251:
+  text: 玛丽在这里。
+message_252:
+  text: 希罗在这里。
+message_253:
+  text: 贝瑟尔在这里。
+message_254:
+  text: 奥布里在这里。
+message_255:
+  text: 凯尔在这里。
+message_260:
+  text: 箱子里传出低低的耳语声。
+message_261:
+  text: \}\n<???>\fn<OMORI_GAME>你还认得自己的家吗？
+message_262:
+  text: \}\n<???>\fn<OMORI_GAME>玛丽已经很久没回过家了……

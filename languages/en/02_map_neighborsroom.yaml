@@ -1,0 +1,90 @@
+message_1:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel\c[13]赫克特\c[0]可是史上最酷的宠物石头！
+message_2:
+  text: 不能丢下朋友们就这样离开。
+message_3:
+  text: 一只眼睛从架子里盯着你。
+message_4:
+  text: 电视上正在放电影。\!<br>四个男孩走在铁轨上。
+message_5:
+  text: 一张照片，上面的人看起来很眼熟。
+message_6:
+  text: 一个毛茸茸的抱枕，形状是个女孩的头。
+message_7:
+  text: \n<SNAKE>\sinv[1]嘶嘶嘶嘶嘶嘶……？\sinv[0]\!（在等什么事情发生吗？）
+message_8:
+  text: 一个猫形的洞。
+message_9:
+  text: 你能感觉到门后有个东西的存在。\!<br>要透过锁孔看看吗？
+message_10:
+  text: 一份包装得整整齐齐的礼物。
+message_11:
+  text: 一台搅拌机。
+message_12:
+  text: 盘子里只放着一颗豆子。
+message_13:
+  text: 要做一份烤焦吗？
+message_14:
+  text: 你做出了烤焦。
+message_15:
+  text: 一个棒球和一根球棒。
+message_16:
+  text: 一根触手从地里冒了出来。
+message_17:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas咦？有树根挡在这里……\!<br>这些是怎么跑到这来的？
+message_18:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: \aub别担心，贝瑟尔！\!<br>对奥默里来说，\c[1]切\c[0]断这些肯定是小菜一碟！
+message_19:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: \aub加油，奥默里！\!你可以的！
+message_30:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: \aub加油，奥默里！\!你可以的！
+message_100:
+  text: \n<SNAKE>\sinv[1]嘶嘶嘶嘶嘶嘶嘶……？\!\sinv[0]（要出门吗，奥默里？）\!<br>\sinv[1]嘶嘶嘶嘶嘶嘶……！\!\sinv[0]（这是你今天的零花钱。）
+message_101:
+  text: 你获得了 \v[1001] 蛤币。
+message_102:
+  text: \n<SNAKE>\sinv[1]嘶嘶嘶嘶嘶嘶……！\!\sinv[0]（慢走。）
+message_103:
+  text: \n<SNAKE>\sinv[1]嘶嘶嘶嘶嘶嘶……？\!\sinv[0]（在等什么事情发生吗？）
+message_110:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas等等，奥默里……我们不是要去我家吗！\!就在操场南边那条小路再往前走一点。
+message_111:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas我刚种好了一些小芽，想给大家看看。\!快来！真的超可爱的！
+message_112:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: \her奥默里，你要去哪儿？\!我们去看玛丽和贝瑟尔吧！\!他们的野餐可不能白白浪费啊！
+message_113:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her奥默里，你要去哪儿？\!我们去看玛丽吧。\!她担心死你了。
+message_114:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar奥默里，我们去看那栋鬼屋吧！\!别害怕。\!我们大家都一起呢！
+message_115:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub奥默里，你要去哪儿？\!我们得去找贝瑟尔……
+message_120:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: \aub嗨，奥默里！\!能见到你真好！
+message_121:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 16
+  text: \kel怎么样啊，好朋友？\!想我了吧？嘿嘿……

@@ -1,0 +1,130 @@
+message_0:
+  text: 咕噜，咕噜……\! 咕噜，咕噜，咕噜……\ber
+message_1:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: 嘿，VAN？BERLY 是不是有点不对劲？\!<br>她看起来有点……\!难过。\her
+message_2:
+  text: 哦...\!那个啊...\!嗯，是这样的...\n<VAN>
+message_3:
+  text: 唉...\!让我来解释一下。 \ber
+message_4:
+  text: \{\Com[2]快来看这根柱子！！\}\!<br>\Com[2]你敢相信吗！？ \ber
+message_5:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 26
+  text: 我们看什么呢？ \kel
+message_6:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 8
+  text: 就是啊，我什么都没看到。 \aub
+message_7:
+  text: 没错！\! 拴球绳上的球不见了。\!<br>范刚才用手甩得太用力，球现在飞到不知道什么地方去了...\ber
+message_8:
+  text: 再也见不到了。\ber
+message_9:
+  text: 我说过别用手，VAN。\!<br>你得用脑子……\!就像这样！\ber
+message_10:
+  text: 抱歉啦，伯利……\!<br>老是用脑子想事情，头会疼的。\n<VAN>
+message_11:
+  text: 那就是因为你没有我这么铁的脑袋\！\ber
+message_12:
+  text: 哦！刚才有东西撞到我！\!<br>我好像看见球往那个方向飞走了！\n<VAN>
+message_13:
+  text: 掉进\c[11]大森林\c[0]了？\! 呃……\! 这下再也找不到了。\! 八成永远都找不回来了！\ber
+message_14:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 36
+  text: 嘿，别担心，贝莉。我们会帮你找球的！\her
+message_15:
+  text: 呵。\! 你确定要这么做吗？\!<br>\c[11]大森林\c[0]可是相当危险的地方哦？\ber
+message_16:
+  text: 有一次，我还跟一个长着死气沉沉的空洞双眼、张着大嘴的丑陋<br>植物怪物进行了一场超级惨烈的搏斗。\ber
+message_17:
+  text: 当然，我凭聪明才智赢了她，毕竟我又酷又聪明。\!<br>全宇宙没有任何怪物能跑得过我！\ber
+message_18:
+  text: \Com[2]\SINV[2]\{哈\{哈哈哈\{哈哈哈！！\ber\}\}\LECLEAR
+message_19:
+  text: 我说奥默里，你和你的朋友们陪贝莉一起去吧，顺便看着她别惹麻烦。\! 我倒是想去，可是……\n<VAN>
+message_20:
+  text: \Com[2]\SINV[1]范恩恩恩恩\{恩恩恩恩！！\}\!<br>\Com[2]布劳斯又撞到班格斯了\！\SINV[0]\hap
+message_21:
+  text: 哎呀，该我出场了……\!<br>我来了，开心！\n<VAN>
+message_22:
+  text: 你们在外面小心点。等你们回来再见！\n<VAN>
+message_23:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 36
+  text: 走吧，贝莉。我们去把你的\c[4]丢失的球\c[0]找回来。\!<br>只要我们在一起，就没什么好担心的！\her
+message_24:
+  text: 呵，好吧。\! 等我展示我那超级厉害的\c[1]铁头功\c[0]时，可别挡我的路！\ber
+message_25:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 8
+  text: 呃……\! 赶紧解决吧。\aub
+message_26:
+  text: 贝莉加入了你的队伍。
+message_100:
+  text: 你们准备好去找我\c[4]丢失的球\c[0]了吗！？\!<br>\}又不是说我很需要你们的帮助……\ber
+message_38:
+  text: 可算等到了！\! 快走吧。\! 我要无聊死了！\ber
+message_101:
+  text: \com[2]什么？为什么不？\! 我都要在这儿睡着了！\ber
+message_102:
+  text: 一根孤单的摇摆球柱。
+message_39:
+  text: 抽噎抽噎……\! 抽噎抽噎……\ber
+message_40:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 22
+  text: 贝莉，拜托……我保证我今天洗过澡了。\kel
+message_41:
+  text: 我闻到了……\! ……\! ……\! 我的\c[4]丢失的球\c[0]！<br>\!我想是这样。\ber
+message_42:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 28
+  text: 你确定？\kel
+message_43:
+  text: 就在附近，我能感觉到！\!<br>规矩你懂的，把这地方翻个底朝天！\ber
+message_27:
+  text: \{\com[2]太棒了！我的\c[4]丢失的球\c[0]在那儿！！\ber
+message_28:
+  text: \{\sinv[1]到手！\ber
+message_29:
+  text: 终于！\! 把这小家伙带回操场吧！\!<br>我都手痒想玩几局摇摆球了！\ber
+message_30:
+  text: 喂，去操场可不是这么走的！\! 你走反了！\ber
+message_31:
+  text: 你找到了一个\c[4]丢失的球\c[0]。
+message_32:
+  text: 好吧，刚才真有趣……\! 才怪！\!<br>我要去玩摇摆球了！\ber
+message_33:
+  text: 回见啦，短吻鳄！我走啦！\ber
+message_34:
+  text: 贝莉离开了你的队伍。
+message_35:
+  text: 不过说真的，走之前来看我一下。\!<br>我给你准备了特别的东西。\ber
+message_36:
+  text: 喂，我的\c[4]丢失的球\c[0]可不是往这边走的！\! 你们是不是还有别的事要忙？\ber
+message_37:
+  text: 要是你们要去别的地方，直接说就行了嘛！\!<br>我会在操场等你们的。\ber
+message_61:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 0
+  text: 这里有条树根，不过看起来能砍断。\!<br>这活儿就交给你了，奥默里！\aub
+message_78:
+  faceset: MainCharacter_Mari
+  faceindex: 1
+  text: 哦，又见面了，大家！\!<br>在\c[11]广袤森林\c[0]里逛了这么久，一定累坏了吧。\mar
+message_79:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: 从我这里的野餐上拿点吃的吧？\!<br>吃了马上就能精神起来！\mar
+message_80:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: 好了，这下舒服了吧。\!还有什么需要就跟我说。\mar
+message_81:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: 哦对了，要是你迷路了或者不知道该怎么办，<br>就来跟我说吧。\!我能帮你找回方向！\mar

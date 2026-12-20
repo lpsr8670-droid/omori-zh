@@ -1,0 +1,726 @@
+message_0:
+  text: \n<SHAMBOO>JAWSUM 和我……\!我们有很多事要商量……\!没错……\!很多很多事……
+message_1:
+  text: null
+message_2:
+  text: \n<NEREENE>哟！好久没见到你们四个了。\!又在做什么坏事吧？
+message_3:
+  text: \n<NEREENE>从隧道里跑出来之后，长记性了吗？\!下次可就没这么好运了！
+message_4:
+  text: null
+message_5:
+  text: \n<GUAVA>我一点都不介意等！\!<br>等待本来就是生活的一部分。
+message_6:
+  text: \n<GUAVA>我等了好久的火车……\!我都记不得自己为什么要来这里了！
+message_7:
+  text: \n<MIMI>哇……好大的苹果！
+message_8:
+  text: null
+message_9:
+  text: \n<MIRA>嗨！我是 MIRA！\!我刚来这里！
+message_10:
+  text: \n<MIRA>嗨，老板！\!今天的事都办好了，你可以放心休息啦！
+message_11:
+  text: \n<SILKER>日复一日，全都一个样。\!<br>无所谓啦……\! 我想就当是份工作吧。\! 至少……要是我真能拿到工钱的话。
+message_12:
+  text: null
+message_13:
+  text: \n<JUSSIE>老哥让我在这儿等着，但我不知道他会不会很快回来。\! 你认识叫什么“了不起先生”的人吗？\!<br>老哥说他有生意要跟他谈……
+message_14:
+  text: null
+message_15:
+  text: \n<HAYES>啊……\! 终于能休息一下了，真好。
+message_16:
+  text: \n<HAYES>你们也是从城里来的？\! 看起来就像城里来的小孩。\! 东西挺好吃，但下水道糟透了，对吧？
+message_17:
+  text: null
+message_18:
+  text: \n<TURMOIL>呸……肯定又把烟棒忘在家里了……
+message_19:
+  text: null
+message_20:
+  text: \n<RUSSELL>哼嗯……哼嗯……\! 如果我数得没错的话……\! 那就是……\!<br>哼嗯……哼嗯……
+message_21:
+  text: null
+message_22:
+  text: \n<ALBACORE>你们是逃了过路费才跑到这儿的吧？\! 这周我是第三次见到你们这种人了！
+message_23:
+  text: \n<ALBACORE>绕这么一大圈是挺麻烦的，但至少能保住你们那些可爱的蛤币。\! 不过最后那道关卡，你们还是得交钱。\! 相信我！
+message_24:
+  text: null
+message_25:
+  text: \n<JAMES>我最喜欢看着我辛苦赚来的钱投进这台机器，然后再也不出来。\! 就这么看着……\! 它们全部……\! 消失……
+message_26:
+  text: null
+message_27:
+  text: \n<HONEYDEW>老板叫我去开重要会议，可他现在没空……\! 我该怎么办……\! 是在这儿等，还是继续干活！？
+message_28:
+  text: null
+message_29:
+  text: \n<CRUSHER BLAST>被派来干杂活。\! 但管理层很坏。\!<br>预测帝国将灭亡。
+message_30:
+  text: \n<CRUSHER BLAST>哈。哈。\! 管理层换了。\! 正如所预测。
+message_31:
+  text: \n<CIPHER>她在这里的时候……\| 阳光都要更明亮些……
+message_32:
+  text: null
+message_33:
+  text: \n<GASCON>啊，糟糕，我把相机忘在家里了。\! 不能拍照的话，这趟露营还有什么意思！？
+message_34:
+  text: null
+message_35:
+  text: \n<TEACUP SPIRIT>\sinv[1]呜哦哦哦哦哦……我有个问题想问问你哦哦哦哦！\sinv[0]\!<br>你说，幽灵算不算气体呀？
+message_36:
+  text: null
+message_37:
+  text: \n<CANOPY>我用我的小眼睛一看……\!<br>看到一个长着好多条腿的彩虹伞东西！
+message_40:
+  text: null
+message_42:
+  text: null
+message_43:
+  text: \n<CHILD ON STILTS>我卡住了，下不来。
+message_44:
+  text: \n<CHILD ON STILTS>我这样挺好的。
+message_45:
+  text: \n<BARBRACOA>\sinv[1]哦！我亲爱的儿子们都在努力工作呢……\!\sinv[0]<br>你最好别去给他们添麻烦……\! 不然的话……
+message_46:
+  text: \n<BARBRACOA>我要\com[2]把你扁到明天去！
+message_47:
+  text: \n<DECAY>时间永远向前流逝。\! 最终，真相将会揭晓……\! 你很清楚这一点……\! 不是吗，做梦的人？
+message_48:
+  text: null
+message_49:
+  text: \n<DOWON>DOWON原来自以为很懂艺术……\! 可是来了这里之后，DOWON开始怀疑自己了。
+message_50:
+  text: null
+message_51:
+  text: \n<PARSNIP>我是MARINA的第八个实验品……\! 大概吧。\! 她还只是个小丫头的时候，用苔藓和豆芽做出了我。
+message_52:
+  text: \n<PARSNIP>\sinv[1]咿————呀……
+message_352:
+  text: \n<PARSNIP>\sinv[1]咿啊啊啊啊啊……
+message_53:
+  text: \n<RENBI>哈哈……老兄，这笑话真是太好笑了……\! ……\!<br>真是个好……\! 该死的……\! 笑话……
+message_54:
+  text: null
+message_55:
+  text: \n<BURRO>我是MARINA的第五个实验品。\! 她还只是个小孩子的时候，用硬纸板和\c[3]糖果\c[0]做出了我。
+message_350:
+  text: \n<BURRO>\com[2]哦！\! 我的糖果！
+message_351:
+  text: \n<BURRO>被人认可的感觉真好。
+message_57:
+  text: \n<PEEVE>我是MARINA的第六个实验品。\! 她还是个小丫头的时候，就用气球和魔法造出了我。
+message_353:
+  text: null
+message_354:
+  text: null
+message_56:
+  text: \n<GALLIPOT>你们好呀，年轻的旅行者们！\! 请尝尝我的饮料吧。\!<br>全是我亲手做的！
+message_58:
+  text: \n<GALLIPOT>要来杯新鲜的\c[3]橙汁\c[0]吗？150蛤币。\$
+message_59:
+  text: \n<GALLIPOT>要来杯新鲜的\c[3]桃子苏打\c[0]吗？130蛤币。\$
+message_60:
+  text: \n<GALLIPOT>要来杯新鲜的\c[3]牛奶\c[0]吗？150蛤币。\$
+message_62:
+  text: \n<GALLIPOT>这是我的招牌！\!<br>保持清爽吧，年轻的旅行者们！
+message_68:
+  text: \n<GALLIPOT>很抱歉，年轻的旅行者们。\!<br>恐怕你们的蛤币不够……
+message_61:
+  text: \n<SPOT>这里的空气很不错吧？\! 你能闻到“干净”的味道！
+message_103:
+  text: \n<SPOT>这里的空气真甜吧？\! 你能闻到糖的味道！
+message_63:
+  text: \n<GONZO>这条公路比我想象的还要长……\!<br>而且现在回去还得走回起点。\!<br>……\! 干脆继续往前走了。
+message_65:
+  text: \n<JOGEN>我是猜拳冠军！\! 只要你能在猜拳里赢我，我就把全部积蓄都给你！
+message_81:
+  text: 你要出什么？
+message_86:
+  text: 石头
+message_88:
+  text: 布
+message_90:
+  text: 剪刀
+message_92:
+  text: 什么都不出
+message_94:
+  text: \n<JOGEN>\{\com[2]\sinv[1]准——备——好——了——没——有……\| 开——始——……
+message_76:
+  text: \n<JOGEN>\com[2]哈！我赢了！\! 冠军依然是冠军！
+message_78:
+  text: \n<JOGEN>什么？\! 平局？！\! 下次我一定会赢！
+message_64:
+  text: \n<JOGEN>……\! 哦……\! 原来这就是失败啊。\! 你让我心服口服，挑战者。
+message_66:
+  text: \n<JOGEN>如你所愿，我的全部积蓄都归你了。
+message_70:
+  text: 你获得了3蛤币。
+message_72:
+  text: \n<JOGEN>请别在一个地方全花光了……
+message_74:
+  text: \n<JOGEN>我的全部积蓄都打水漂了……\! 看来得从头开始……\! 我一定会重新成为冠军的！
+message_83:
+  text: \n<JOGEN>想临阵脱逃啊？\! 这可一点都不英雄哦！
+message_67:
+  text: \n<DREW>嗨，我是新来的！\! 工作嘛就那样，但我超爱这里的同事。\! SILKER总是讲笑话！\! 他真是个有趣的人。
+message_69:
+  text: \n<MORGAN>我刚用那台回收机回收了几个罐子，居然拿到了个超棒的奖品！\! 回收果然有回报！
+message_71:
+  text: \n<URCHIN>无论如何都请避开我的尖刺。谢谢。
+message_73:
+  text: \n<SULLY>我是玛丽娜的第七个实验体……\!不过到了这里，编号就开始乱了。\!她还是个小丫头的时候，就用鸟类造出了我。
+message_355:
+  text: \n<SULLY>这让我怒火中烧。
+message_356:
+  text: \n<SULLY>这让我无比幸福。
+message_75:
+  text: \n<YELLOW>哎呀……真倒霉！\! 我还差一个\c[4]恐龙币\c[0]就能买\c[4]银汤匙\c[0]了！
+message_77:
+  text: \n<CHOW>我只见过这趟列车开过一次，还是好几年前……\!现在大概已经开到别的地方去了吧。
+message_105:
+  text: \n<CHOW>我以前从没来过这一站。\! 我好想去\c[11]橙色绿洲\c[0]看看……那片充满无限可能的土地！
+message_79:
+  text: \n<SYDNEY>背着腰包的金仓鼠基本上就是小袋鼠。
+message_80:
+  text: \n<TREBLE>啊……\!这里的景色真是壮观。
+message_82:
+  text: \n<ANDY>等太久我会坐立不安的！\! \com[2]得动一动！得动一动！
+message_84:
+  text: \n<FRED>我正在去处理要事的路上。\!之后，我还要去处理更重要的事。
+message_85:
+  text: \n<FRED>我在这里等待，是为了处理要事。\!之后，我还要去处理更重要的事。
+message_87:
+  text: \n<WHIZZY WHITNEY>没错！我跑得挺快的，但可没有火车那么快！\!<br>搞清楚自己的极限很重要！
+message_89:
+  text: \n<BATZY>我的朋友们以前住在这条隧道里，但她们都出去寻找失踪的头儿了……\!你觉得她们还会回来这里吗？
+message_101:
+  text: \n<BATZY>我的朋友们正在慢慢回来！\! 嗯……\! 至少大多数是这样。
+message_91:
+  text: \n<里科利·拉维奥利>欢迎来到\c[11]橙色绿洲\c[0]，这里的月亮更加明亮！\!我是里科利·拉维奥利，一名美食爱好者。
+message_93:
+  text: \n<GLUTEN>这些画……\!它们唤醒了我心里的某种东西。\!希望这只是暂时的。
+message_95:
+  text: \n<ARTICHOKE>这里展出的宝物来自世界各地\!<br>真希望有一天我能环游世界……
+message_96:
+  text: \n<FUCHSIA>我是玛丽娜的第一个实验体。\!她还是个小婴儿的时候，就用沙子和水果造出了我。
+message_97:
+  text: \n<FUCHSIA>呵呵……\!好痒……
+message_357:
+  text: FUCHSIA做了个侧手翻。
+message_98:
+  text: \n<GRUNTY>上次我玩\c[11]恐龙挖掘\c[0]的时候，挖到了好多不得了的宝贝！
+message_99:
+  text: \n<GRUNTY>可是这次我去玩\c[11]恐龙挖掘场\c[0]，只挖到了一些\c[3]燕麦棒\c[0]……
+message_100:
+  text: \n<FRANK>要是这队伍再不动的话……\!<br>我旁边那家伙要倒大霉了。
+message_102:
+  text: \n<KRISPY>下次我再随便挑个地方去度假，记得提醒我先查查评分。
+message_104:
+  text: \n<TUNA CAN>金枪鱼罐头都卖光啦！
+message_106:
+  text: \n<ZARF>今天人类好多啊……\!你们总是这么热衷于太空旅行。
+message_107:
+  text: \n<JORGE>嘿！你们是来度假的小孩，还是这里的员工啊？\! 工地都开工成这样了，他们好歹也该置办几套制服吧……
+message_108:
+  text: \n<可怜虫>今天我不小心撞到了一位工作人员...\! 结果她骂我大白痴，还用头把我顶得满屋子飞。
+message_109:
+  text: \n<可怜虫>谁能想到头撞会这么疼！？\! 我可真没想到。
+message_110:
+  text: \n<可怜虫>来的路上，我不小心踩到了一只芽鼹鼠的脚...\! 结果她骂我是个凄惨的小卒，还把我扇得晕头转向。
+message_111:
+  text: \n<可怜虫>唉...\! 我肯定把她的脚伤得不轻...
+message_112:
+  text: \n<欧旺吉>这地方太容易让我蛀牙了...\!<br>不过反正谁要牙齿啊！？
+message_113:
+  text: null
+message_114:
+  text: \n<苹果蝇>我是玛丽娜的第四个实验品。\! 她还是个小屁孩的时候，就用脏苹果把我造出来了。
+message_115:
+  text: \n<苹果蝇>哦？
+message_358:
+  text: \n<苹果蝇>好了，够了！
+message_370:
+  text: \n<苹果蝇>\sinv[1]嗡嗡嗡...\| 哦哦哦...\| 是啊...\| 嗡嗡嗡嗡嗡嗡...\!<br>嗯嗯嗯嗯嗯嗯...\! 就在果柄后面...
+message_116:
+  text: \n<纳格>正是在这样的时刻，让我想起我们的宇宙是多么美好！
+message_117:
+  text: null
+message_118:
+  text: \n<威利>\c[11]橙色绿洲\c[0]里基本都是些老骨头，一个个都待了谁知道多久了。
+message_119:
+  text: \n<威利>但我一直抱着希望...\! 总有一天，这里能变成一座繁荣的城市！\! 还有大片的土地可以开发呢！
+message_120:
+  text: \n<辛德>晕...我觉得好难受。\!<br>是整个地方在转，还是只有我在转？
+message_121:
+  text: null
+message_122:
+  text: \n<团子>我受不了跟这只蜜蜂说话。\! 他快把我逼疯了！
+message_123:
+  text: null
+message_124:
+  text: \n<阿莉安娜>天空真美啊！\! 知道外面有这么多人和我看着同一片天空，真好。
+message_125:
+  text: \n<盖恩>那场艰苦的徒步把我累瘫了！\! 我敢肯定，明天我的腿都感觉不到了。
+message_126:
+  text: \n<谢尔>糟糕...\! 我记得我把\c[3]甜甜圈\c[0]落在这附近的某个地方了...
+message_128:
+  text: \n<呆鹅>排这么长的队，正好给我补个美容觉！
+message_130:
+  text: \n<蒂芙尼·达令>\sinv[2]哟呵呵呵！\sinv[0]\! 又是我赢啦！\!<br>今天可是我的幸运日！
+message_134:
+  text: \n<蒂芙尼·达令>\sinv[2]这些蛤币拿去！我不需要！\!<br>我发财啦！我发财啦！你们也跟着发财啦！
+message_127:
+  text: 你获得了100个蛤币！
+message_129:
+  text: 你获得了500个蛤币！
+message_139:
+  text: 你获得了1000个蛤币！
+message_141:
+  text: 你获得了2000个蛤币！
+message_131:
+  text: \n<蒂芙尼·达令>\sinv[2]哟呵呵呵！\sinv[0]\! 这一场表演简直是绝妙！
+message_132:
+  text: \n<杰科>能不能叫前面那个人快点？\!<br>我们又不是没事干，知道吗？
+message_133:
+  text: \n<杰科>\com[2]这个老大干嘛叫大家等着啊？\!<br>他以为自己是谁啊！？\! 我们又不是没事干，知道吗？
+message_137:
+  text: \n<莫特>最近在这一带看到了一些鳄鱼怪...\!<br>那就说明老大又开始做生意了...<br><br>哈？\! 你没听说过老大？\! 那你很快就听说了。
+message_135:
+  text: \n<MOTT>超赞先生...\! 这个名字在这一带可真能引起大家的注意。
+message_136:
+  text: \n<MOTT>听说他是那种从来不肯亲自动手的人...\! 我一点也不怪他!\! 如果我也能打个响指就得到想要的东西，我也会这么做的!
+message_138:
+  text: \n<MIGGIE>我从城里千里迢迢赶到这儿就为了这个?\! 我需要从假期里再度个假...
+message_140:
+  text: \n<TAPIOCA>这里的水比山上洞穴里的水稍微暖和一些。
+message_142:
+  text: \n<BROOKE>我好像总是身处危险的境地。\!<br>不知道这算不算...
+message_143:
+  text: \n<BROOKE>我好像总是身处危险的境地。\!<br>不知道这算不算...
+message_144:
+  text: null
+message_145:
+  text: \n<MEGAPHONE>以前有很多火车穿过这片森林，现在只剩下一列了。
+message_146:
+  text: null
+message_147:
+  text: \n<CAT PYRAMID>多精彩的表演!\! 这趟从\c[11]橙色绿洲\c[0]赶来的旅程太值了!
+message_149:
+  text: \n<GASPER>\sinv[1]啦... 啦啦... 啦... 啦啦... 啦!\sinv[1]
+message_150:
+  text: \n<GASPER>我的歌声让我觉得时间过得飞快...\! 却让别人觉得过得好慢!
+message_152:
+  text: \n<COWBLIN>妈妈说要穿上外套，因为她觉得天要变冷了...
+message_153:
+  text: \n<COWBLIN>唉...\! 现在好热啊...\! 可是我不想把外套脱下来...\! 因为脱下来之后就得拿着它。
+message_154:
+  text: \n<COWBLIN>唉...\! 天气比刚才还要热了...
+message_155:
+  text: \n<SQUARE>\com[2]咔嚓! 咔嚓! 咔嚓!
+message_156:
+  text: \n<PELLET>这池水好清澈!\! 好像能透过它看到另一个世界一样!
+message_157:
+  text: \n<PELLET>这池水变得有点浑浊了...\! 发生什么了?\! 之前明明那么清澈...
+message_158:
+  text: \n<LOAM>\sinv[1]沃土...\! 沃土沃土...\! 沃土沃土...\! 沃土就是沃土。
+message_160:
+  text: \n<THIS GUY>我是玛丽娜的第二个实验品...\! 她还是个小婴儿的时候就用泥土和石头造出了我。
+message_159:
+  text: \n<THIS GUY>嗯...\! 用手指戳很酷...\! 但我更喜欢击掌。
+message_161:
+  text: \n<THIS GUY>嗯...\! 摸摸很酷...\! 但我更喜欢握手。
+message_162:
+  text: \n<RED SMILE>
+message_163:
+  text: null
+message_164:
+  text: \n<PORINU>我是玛丽娜的第三个实验品。\! 她还是个小娃娃的时候就用一只橡胶手套造出了我。
+message_165:
+  text: \n<PORINU>\com[2]什么!?\! 是谁在那里!?
+message_359:
+  text: \n<PORINU>\com[2]是谁干的!?\! 给我出来!
+message_166:
+  text: \n<SERENO>传说有一对双胞胎守护着\c[11]橙色绿洲\c[0]，时刻注视着这里。\! 据说他们拥有让死者复活的力量...\! 还有其他一些能力...
+message_167:
+  text: \n<SERENO>我不知道这些传说有几分真实，但那不是很有趣吗?
+message_168:
+  text: \n<BRELLE>哇... 这件作品让我感动不已...\! 这位艺术家毫无掩饰的巨大自我，真是令人叹为观止。
+message_169:
+  text: null
+message_170:
+  text: \n<MOONCAKE>布鲁基很容易就玩得开心，但有时候他只是需要有人听他说...\! 而那个人就是我!
+message_171:
+  text: null
+message_172:
+  text: \n<BLOOKIE>这里的每个人都好特别、好有趣...\! 我想知道，我有什么特别又有趣的地方呢...
+message_173:
+  text: null
+message_174:
+  text: \n<WHATEVER>我现在急需一大笔现金。
+message_175:
+  text: \n<WHATEVER>我需要一大笔现金。
+message_176:
+  text: null
+message_177:
+  text: \n<BABO>BABO喜欢冷的时候...\!让BABO感激温暖的时候...
+message_178:
+  text: null
+message_179:
+  text: \n<HOFFY>得休息一下老虎机了...\!<br>我的胳膊开始抽筋了。
+message_180:
+  text: null
+message_181:
+  text: \n<ANDREW>今天我一定要拿下大丰收！\!<br>哦哦，就是这样！积极思考！
+message_182:
+  text: null
+message_183:
+  text: \n<QUASPY>刚才徒步的时候，我看到悬崖上凹进去一张脸。\! 那到底是怎么回事呢？
+message_184:
+  text: null
+message_185:
+  text: \n<CITRUS>火车不太对我的胃口。\! 我只是来听音乐的！
+message_186:
+  text: null
+message_187:
+  text: \n<LULU>我好像订错巴士了...\! 这里跟广告上的样子不太一样啊...
+message_188:
+  text: null
+message_189:
+  text: \n<AMELIA>啊... 我怎么会落到这种破地方？\!<br>这周倒霉事一件接着一件...
+message_190:
+  text: \n<AMELIA>哇，这里还真是个气派的展厅呢...\! 不过，好奇怪哦。\! 我不记得这里以前有座城堡。\! 也许是我自己想错了吧...
+message_191:
+  text: \n<SOY SAUCE>啊，可恶！又输了！\! 我敢肯定这台机器被做了手脚！<br>\!我连左脚都敢押上去！
+message_192:
+  text: \n<SOY SAUCE>画廊就是用来展示酷炫东西的！\! 他们应该展示我才对！\! 我也很酷的啊！
+message_193:
+  text: \n<TATER>马上就会起来的。\! 就...再让我躺一会儿。
+message_194:
+  text: null
+message_195:
+  text: \n<普通蟑螂>\com[2]啊！我被发现了！\! 请别告诉别人我在这儿！\!<br>我只是喜欢在食品柜里翻来翻去……\! 我是说……谁不喜欢呢？
+message_196:
+  text: null
+message_197:
+  text: \n<SPAGHETTI>我旁边这家伙在搞什么名堂... 但我又说不上来...
+message_198:
+  text: null
+message_199:
+  text: \n<WOLLIE>有赢就有输...\!<br>至少，按理说应该是这样。\!<br>可我不是。\! 我只是一直输...\! 一直输。
+message_200:
+  text: null
+message_201:
+  text: \n<BAFINO>哇！花钱买这里的VIP体验，真是我做过的最棒的决定！
+message_202:
+  text: \n<BAFINO>我刚从一场仅限VIP的随便刷自助餐厅回来，还听说今晚有\c[3]豆腐\c[0]募捐活动！\! 算我一个！
+message_203:
+  text: null
+message_204:
+  text: \n<SCUBA>哦... 我又要迟交款项了...\! MR. JAWSUM要把我挂在杆子上了！\! 我完了... 我完了...
+message_205:
+  text: null
+message_207:
+  text: \n<DARVILLE>哦，天哪... 我麻烦大了...\!<br>唉...\! 为什么总是我！？
+message_209:
+  text: \n<DARVILLE>...\! 这不关你的事，小子。\! 交友要小心。\! 我是过来人！
+message_206:
+  text: \n<DARVILLE>哎呀，天哪...\! 又是我得告诉JAWSUM，又有个投资人要退出了！\! 这不怪我，行不行！？\! ...\! 但我绝不会告诉他。
+message_208:
+  text: \n<OBAAA>\sinv[1]欧巴啊啊啊啊啊啊啊啊啊！\sinv[0]
+message_210:
+  text: \n<DIVING MAN>我本想看到一些海洋生物...\!<br>但没想到会是这样...
+message_211:
+  text: null
+message_212:
+  text: \n<MAESTRO>我的好人们。\! 我在找一些艺术品。\!<br>别担心...\! 我会知道什么时候找到了！
+message_213:
+  text: \n<MAESTRO>唉，我竟然在一个最意想不到的地方找到了艺术！\!<br>那位夫人一定会很满意。
+message_214:
+  text: \n<MAESTRO>看哪！\! 这不就是你见过的最棒的艺术品吗？
+message_400:
+  text: \n<MR. OUTBACK>你好啊，牛仔？\! 我的名号是MR. OUTBACK……\! 我年轻时周游世界，忙得就像手套里的飞蛾一样！
+message_401:
+  text: \n<MR. OUTBACK>如今嘛……我变得低调多了\! 我就站在悬崖边上，给愿意请教的人指点指点。
+message_402:
+  text: \n<MR. OUTBACK>那些来了很久的人……\! 他们知道的，可比说出来的多得多……
+message_403:
+  text: \n<MR. OUTBACK>可以说，我们多长了第三只眼……\! 也就是第六感……\! 你懂我的意思吧。
+message_404:
+  text: \n<OUTBACK先生>你的三位紫发伙伴满是爱与活力...\! 但你，黑发的小孩...\! 你的气场歪七扭八的！
+message_405:
+  text: \n<MR. OUTBACK>又黑又扭曲……\! 而且一时半会儿也顺不回来\! 你前面还有一段真正的路要走呢。
+message_406:
+  text: \n<OUTBACK先生>我这么说可不是在打击你，孩子。\! 每个人都有属于自己的旅程……\! 而我很乐意帮你们走好自己的旅程！
+message_407:
+  text: \n<OUTBACK先生>我可以回答几个问题……\!<br>想问什么就尽管问吧！
+message_408:
+  text: \n<MR. OUTBACK>你不想听我这老头子说点啥？\! 随你高兴……\! 不过我会一直在这儿……\! 为你们加油……\!\sinv[1] 呐喊……\sinv[0]
+message_409:
+  text: 我在哪里？
+message_410:
+  text: 贝瑟尔在哪里？
+message_411:
+  text: 你多大了？
+message_412:
+  text: 什么都不问
+message_413:
+  text: \n<MR. OUTBACK>\sinv[1]嚯嚯\sinv[0]\! 这问题问得好\! 那该从哪儿说起呢\! 嗯……\! 我想，这地方从时间的开端就存在了。
+message_419:
+  text: \n<OUTBACK先生>每个人看到的样子都不一样……\! 不过这一次，大部分都挺色彩缤纷、挺可爱的……\! 而且还相当大呢！<br>你的想象力可真丰富啊，小家伙。
+message_414:
+  text: \n<MR. OUTBACK>我只能说，你的朋友不在这儿\! 但我想你知道，你有办法得到那个答案\! 当有人寻找真相时……\! 世界就会造出一组钥匙。<br>而那些钥匙……\! 会根据这个人的意志变成不同的样子\! 你知道你的钥匙长什么样，对吧\! 只要按下 \DII[pageup]！
+message_417:
+  text: \n<MR. OUTBACK>\com[2]你怎么能问老人家这种问题呢\! 我猜大概三万三千年吧……\! 不过都到这份上了，这个数字也不太重要了。
+message_415:
+  text: \n<奥巴克先生>你们最好赶紧溜！\! 前面的路还长着呢，小毛孩们！
+message_416:
+  text: \n<OUTBACK先生>我正在欢呼……\!\sinv[1]为你呐喊助威……\sinv[0]
+message_418:
+  text: \n<MR. OUTBACK>就说这么多吧\! 还想听我讲讲别的什么吗？
+message_420:
+  text: MR. OUTBACK变成了沙子。
+message_421:
+  text: 一个古怪老头的沙雕。
+message_422:
+  text: \n<???>你好呀！
+message_218:
+  text: \n<FIESTA>我受够了老虎机，可这附近也没别的什么好玩的……\! 我还是回城里去吧！
+message_219:
+  text: null
+message_220:
+  text: \n<TOUCHDOWN>我听说JAWSUM新招了个保镖，特别能打，但他绝对打不过我！
+message_221:
+  text: null
+message_222:
+  text: \n<TREVOR>我长大的地方从不下雪，可我还是很怀念当小孩的日子……\! 我都不知道是为什么……
+message_223:
+  text: null
+message_224:
+  text: \n<MOUNTAIN>能存在着，就是一种恩赐。
+message_225:
+  text: null
+message_226:
+  text: \n<CESAR>这里真是太棒了！\! 我玩得超级开心！
+message_227:
+  text: 瓶子里的信。\! 你想读一读吗？
+message_228:
+  text: \"当月亮照进你的眼睛，像一块大披萨饼，那就是…\"
+message_229:
+  text: 你读完了信，把瓶子扔回了湖里。
+message_230:
+  text: \n<柠檬贾什>我一直觉得自己是个脾气挺好的贾什……\!<br>但有一样东西我实在受不了……\! 就是插队的人……
+message_231:
+  text: \n<GIBS>没有\sinv[1]木料吗？\sinv[0]\! 没关系。\! 什么都行。\!<br>这首歌是我最喜欢的之一。\! 请享用吧！
+message_232:
+  text: \n<GIBS>唉……\! 不过也没关系。\! 反正都是\sinv[1]木头……\sinv[0]
+message_233:
+  text: \n<GUMBO>GUMBO…… \!\{\sinv[1]开心！\sinv[0]
+message_234:
+  text: 你相当确定这个泳池闹鬼。\!<br>你想进去吗？
+message_235:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: \kel\Com[2]\{啊啊啊啊啊啊啊，救命！！\!\}<br>是个丑死了的植物怪物！
+message_236:
+  text: \n<芽鼹鼠>喂，你说什么呢！\! 我才不是什么丑死了的植物怪物！\!<br>我是芽鼹鼠，一种非常高级又聪明的生物。
+message_237:
+  text: \n<芽鼹鼠>你说的那种是迷路的芽鼹鼠。\!<br>芽鼹鼠一旦迷路，经常会变得很有敌意，毫无预警地发动攻击！
+message_238:
+  text: \n<芽鼹鼠>嗯……\! 等等……\! 我在哪里？\!<br>…… \!难道说…… \!我迷路了？
+message_239:
+  text: \n<芽鼹鼠>呃……\! 突然之间，我觉得不太舒服……
+message_240:
+  text: \n<迷路的芽鼹鼠>……\| ……\| ……
+message_241:
+  text: \n<迷路的芽鼹鼠>\sinv[1]\{\com[2]啊啊\{啊啊啊啊\{啊啊啊啊啊啊啊啊！！！
+message_245:
+  text: 你得到了\c[5]橡皮筋\c[0]。
+message_246:
+  text: \n<鳄鱼佬>凯尔，你总算讨到老大的欢心了？\! 你这麻烦精，不过我会罩着你的。
+message_247:
+  text: \n<鳄鱼佬>老大有点不对劲……\! 好久没听他笑过了。\! ……\! 有点想念那笑声了……
+message_248:
+  text: \n<鳄鱼佬>我会很想你的，奥布里。\! 记得我们聊过的话，好吗？\! 别总是把什么都看得那么严重！\! 偶尔笑一笑也没关系。
+message_249:
+  text: 这条公路的尽头了。
+message_251:
+  text: \n<可疑的鼹鼠>\com[2]\quake[1]\{\{啊啊啊啊\{啊啊\{啊啊啊啊啊！！
+message_252:
+  text: 你想回到\c[11]最后的乐园\c[0]吗？
+message_253:
+  text: 你想回到\c[11]更深的井\c[0]吗？
+message_255:
+  text: \n<女仆鼹鼠>让我过去！你不知道我等了多久才看到甜心的最新作品！
+message_256:
+  text: \n<管家鼹鼠>请让我进去！我保证会给你们写好评的！
+message_257:
+  text: \n<管家鼹鼠>你们两个，回到各自的位置上去！\!<br>要知道，客人可是优先的！
+message_258:
+  text: \n<管家鼹鼠>此路不通！
+message_259:
+  text: \n<女仆鼹鼠>你们别闹了！\! 这样一点忙也帮不上啊！
+message_260:
+  text: \n<女仆鼹鼠>唉……\! 我们本该让哈罗德们守在演出入口……\! 但我听说他们全被舞厅和图书馆那边拖住了……
+message_261:
+  text: \n<女仆鼹鼠>能比甜心最新的展示会还重要，那现在发生的事一定很了不得！
+message_262:
+  text: \n<女仆鼹鼠>欢迎光临\c[11]皇家画廊\c[0]！\!<br>请随意享用\c[3]豆腐\c[0]！
+message_263:
+  text: \n<女仆鼹鼠>欢迎光临\c[11]皇家画廊\c[0]！\!<br>本月特展是\"甜心作品集\"！
+message_264:
+  text: 你得到了\c[3]豆腐\c[0]！
+message_265:
+  text: \n<管家鼹鼠>嘿，老兄……你还好吗？\! 你脸上一点血色都没有！
+message_266:
+  text: \n<管家鼹鼠>我和兄弟们这周打算去唱卡拉OK。\! 你们也该一起来加入！
+message_267:
+  text: \n<管家鼹鼠>这周我要在卡拉OK唱到嗓子冒烟！\! 没人能盖过我唱的《甜心不停》！
+message_268:
+  text: \n<女仆鼹鼠>我也想去唱卡拉OK……
+message_269:
+  text: \n<女仆鼹鼠>甜心什么都会！\! 她会画画、唱歌、跳舞，甚至还能拍电影！\! ……\! 我只希望她能注意到我……
+message_280:
+  text: \n<鳄鱼哥>放轻松。\! 我们不会跟你动手的……\!<br>至少下班时间不会。
+message_281:
+  text: \n<鳄鱼哥>储物柜里丢了东西我们概不负责。\!<br>贵重物品请带回家，各位！
+message_282:
+  text: \n<鳄鱼哥>我发誓……\! 下一个把剩鱼放进微波炉的人，我一定饶不了他……
+message_286:
+  text: \n<鳄鱼哥>这么说，你们终于决定要往前走了哈？\!<br>将来出人头地了可别忘了我们！
+message_285:
+  text: \n<鳄鱼哥>路上小心，小伙子们。\!<br>吸吸鼻子……你们这些孩子长得真快啊……
+message_287:
+  text: \n<鳄鱼哥>你们人类总是追求更好的东西。\! 遇到困难可别哭着跑回来！
+message_288:
+  text: \n<鳄鱼哥>希罗，你确定不再多留一会儿吗？\!<br>……\! 好吧……\! 试一下也不亏。
+message_290:
+  text: \n<鳄鱼哥>嘿，你回来了！\!<br>我就知道你忘不了我们，老板。
+message_289:
+  text: \n<鳄鱼哥>看看你们，都长大了……\!<br>要是我是你们妈妈，肯定很骄傲……
+message_291:
+  text: \n<鳄鱼哥>哟，看看谁来了！\!<br>我听说你是这地方的新老板。\!<br>你最好好好照顾我们，老板！
+message_292:
+  text: \n<鳄鱼哥>希罗！我就知道你会回来找我们！\!<br>最近过得顺利吗，大块头？
+message_300:
+  text: \n<米娜>你好，欢迎光临！\! 别客气，就把这儿当自己家！
+message_301:
+  text: \n<雷尔>这家里从来就没有安静的时候……\!<br>对吧，维克多？
+message_302:
+  text: \n<维克多>\sinv[1]呜哇……？
+message_303:
+  text: \n<乔乔>妈妈说如果不听话，就会被送去\c[11]幽暗深渊\c[0]……\! 不过管他呢！\! 我才不怕什么怪物！
+message_304:
+  text: \n<卢克>\sinv[1]呼噜噜噜噜……\! 就再吃一片意式香肠……求你了……
+message_305:
+  text: \n<诺娃>\sinv[2]蹦！蹦！蹦！
+message_306:
+  text: \n<阿多纳斯>我和兄弟们挖了一条\sinv[1]超——级——大\sinv[0]的隧道，但里面有个谁都不知道的秘密入口！
+message_307:
+  text: \n<NATHAN>我待会想去\c[11]恐龙挖掘场\c[0]找宝藏，不过还是得先问问妈妈同不同意……
+message_310:
+  text: \n<芽鼹鼠麦克>\com[2]嗝……\! ……\! \sinv[1]太空男友这个……\! 太空男友那个……\! 那芽鼹鼠麦克呢？
+message_311:
+  text: \n<鳄鱼哥>这里的气氛一流。\! 我敢说鲁本调的\sinv[1]好好好好喝的\c[3]果汁\c[0]……\sinv[0]
+message_312:
+  text: \n<鳄鱼哥>俱乐部三明治更是技高一筹。\!<br>鲁本和霍吉正在改变游戏规则！
+message_314:
+  text: \n<马克西穆斯四世大人>命运残酷，我一天之内失去了全家人…… \! 该死……\! 要是我再强一点就好了！
+message_315:
+  text: \n<马克西穆斯四世大人>唉……\! 鲁本……\! 再给我来一杯，为了我的伤心。
+message_316:
+  text: \n<鲁本>马上就来，马克斯！
+message_317:
+  text: \n<罗莎>呸！又是你们四个！\!<br>你们把我的生活毁了还不够吗！？
+message_318:
+  text: \n<罗莎>都怪你们，甜心现在下落不明！\!<br>你们自己满意了吧！
+message_319:
+  text: \n<最珍稀的熊>\sinv[1]呜嗷？
+message_320:
+  text: \n<芽鼹鼠>\{\sinv[1]救命！我不知道该怎么办！！
+message_321:
+  text: \n<EMS>\}哎呀，这不是希罗嘛！
+message_322:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: \her嗨，EMS！你还好吗？
+message_323:
+  text: \n<EMS>\}我还行……\! 霍吉把我罚坐到沙发了……
+message_324:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: \her咦？你在被罚坐？\! 你做了什么？
+message_325:
+  text: \n<EMS>\}没做什么……\! 我只是想尝尝那边的桌子……
+message_326:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: \her什么？\! 你想吃桌子？\! 这也行？
+message_327:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 42
+  text: \her哦……\! 原来如此……\! 桌子是用\c[3]面包\c[0]做的……
+message_328:
+  text: \n<EMS>\}我不吃桌子……\! 我不吃桌子……
+message_329:
+  text: \n<地球>……
+message_330:
+  text: \n<太空海盗>别跟别人说我说的，但是……\!<br>当太空海盗真不容易……
+message_331:
+  text: \n<太空海盗>今天这演出是怎么回事？\! 我这辈子听过不少冷笑话，但这个真是冷到极点！
+message_332:
+  text: \n<太空海盗>单口喜剧真难……
+message_333:
+  text: \n<太空海盗>\com[2]\sinv[2]\{\{哈哈哈哈哈哈哈哈！！
+message_334:
+  text: \n<太空海盗>嘿，你们听到了吗！？\! 地球太搞笑了！
+message_335:
+  text: \n<太空海盗>我们在这儿待了多久了？\!<br>你们觉得船长有没有发现我们不见了？
+message_41:
+  text: \n<伊齐>\sinv[1]放松一点……深呼吸。\!<br>该用音乐让大脑肌肉凉快一下了。
+message_39:
+  text: \n<布雷兹>\sinv[1]卸下包袱……放松一下。\! 欢迎来到悠闲小镇……
+message_340:
+  text: \n<PAPA CHIP>我是PAPA CHIP！
+message_341:
+  text: \n<BREAD KID>\quake[1]嘶...
+message_500:
+  text: \n<HUMPHREY>嘿，别这样嘛。\!你得选一个人！\!<br>帮个忙，好不好？
+message_601:
+  text: \n<BLANK>你的记忆并非免费。\!要得到一段记忆，就必须遮蔽另一段。\!然而……\!所有记忆终将褪色。
+message_615:
+  text: \n<BLANK>也许你已经察觉到了……\!那就是\c[11]更深之井\c[0]的诅咒。
+message_602:
+  text: \n<EMPTY>随着时间流逝，重要的东西也会改变。\!你必须选择留下什么，抛弃什么。
+message_613:
+  text: 有个生物在含糊不清地嘟囔着什么。
+message_603:
+  text: \n<NULL>人类是有界限的生物。\!正是你的局限定义了你。\!是什么让你成为人？
+message_604:
+  text: \n<AUGHT>当麻烦出现时，你总有逃跑这个选择。\!但总有一天，你很可能会发现自己是在独自逃跑。
+message_607:
+  text: \n<PARVENU>如果这全取决于你呢？\!如果只有你能决定呢？
+message_606:
+  text: \n<PARVENU>继续前进吧，做梦者。\!只有你能做到。
+message_609:
+  text: \n<ABSENT>宇宙中充满了你永远不会得到答案的问题。\!然而……\!也有一些问题，只有你能回答。<br>\!当真相揭晓时，你会怎么做？
+message_610:
+  text: \n<MINUS>还有人在等着你回去，你却沉睡这么久，真是太自私了。
+message_608:
+  text: \n<MUTE>一份不祥的重担已落在你肩上。\!你拥有改变未来的力量。\!你要怎么做，做梦者？\!你要怎么做？
+message_611:
+  text: \n<HOLLOW>上一次你落入深水之中……\!你真的获救了吗？\!还是说，你被诅咒了？
+message_612:
+  text: \n<VOID>为了救回朋友，你会走多远？
+message_614:
+  text: \n<EMPTY>并不是每个人都有那种选择。
+message_148:
+  text: \n<ROAMIN' COW>\sinv[1]流浪着...流浪着...流浪着...
+message_151:
+  text: \n<BURPMO>我是BURPMO，我只想做我自己！
+message_313:
+  text: \n<BURPMO>我是BURPMO，我对现在的一切都很满意！
+message_444:
+  text: \n<AUBREY?>抽泣……\| 抽泣……\| 奥默里……

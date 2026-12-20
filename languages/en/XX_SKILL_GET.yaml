@@ -1,0 +1,74 @@
+message_28:
+  text: '\plu刚才那趟车程怎么样？
+
+    '
+message_29:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: '\her环境舒适，音乐放松。<br>我给五颗星。
+
+    '
+message_30:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: '\kel呼... 呼...\! 说得轻巧！我的手臂好酸啊。
+
+    '
+message_31:
+  text: '\plu你知道吗，凯尔。刚才你死死抓住不放，真的做得很棒。
+
+    '
+message_32:
+  text: '\plu我看得出来，你有变得很强的潜力！\!<br>让我来教你一个\c[1]技能\c[0]，<br>以后也许能帮上忙。
+
+    '
+message_33:
+  text: '\plu咳咳...\! 跟我念。
+
+    '
+message_34:
+  text: '\plu\Com[2]\{\Sinv[1]当我\c[1]秀肌肉\c[0]，我感觉自己最棒！！\}
+
+    '
+message_35:
+  text: '\plu现在换你试试。
+
+    '
+message_36:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: '\kel\Com[2]\{\Sinv[1]当我\c[1]秀肌肉\c[0]，\}我感觉\}我的...
+
+    '
+message_37:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 16
+  text: '\kel\Sinv[1]最棒？
+
+    '
+message_38:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: '\kel\Com[2]\{哈！刚才那趟怎么样！？\!<br>耶！！我现在超有劲！！
+
+    '
+message_39:
+  text: '\plu\}嗯... 还得再练练。\! 不-不过... 总之...\{
+
+    '
+message_40:
+  text: '\plu你体内确实蕴藏着力量。<br>好好学会这一课，善用它吧。
+
+    '
+message_41:
+  text: '\plu再见了，孩子们。下次再见。
+
+    '
+message_42:
+  text: '凯尔学会了\c[1]秀肌肉\c[0]！
+
+    '
+message_43:
+  text: '奥默里学会了\c[1]观察\c[0]！
+
+    '

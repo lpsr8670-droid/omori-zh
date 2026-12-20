@@ -1,0 +1,196 @@
+message_1:
+  faceset: MainCharacters_Faraway
+  faceindex: 2
+  text: \aub你知道吗……\! 在大家渐渐疏远之后……\! 我觉得好孤单。
+message_2:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: \aub可是现在我明白了，其实是我在把大家推开。
+message_3:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: \aub玛丽死后的那几个月里……<br>一切都变得好快。<br><br>\n[8]和贝瑟尔变得越来越封闭……\! 凯尔靠运动交了一大堆朋友……\! 而希罗好像总是在忙着学习。
+message_4:
+  faceset: MainCharacters_Faraway
+  faceindex: 7
+  text: \aub生活还在继续下去，这让我非常生气。
+message_5:
+  faceset: MainCharacters_Faraway
+  faceindex: 4
+  text: \aub我觉得大家都抛弃了我……<br>也抛弃了玛丽……
+message_6:
+  faceset: MainCharacters_Faraway
+  faceindex: 2
+  text: \aub但我没能明白，大家都在用自己的方式面对痛苦。
+message_7:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: \aub在\n[8]不再来学校之后……\! 我看到贝瑟尔午饭时一个人坐着……\! 就问他要不要去他家一起念书……
+message_8:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: \aub他一开始好像有点不情愿……\! 但在我软磨硬泡之后，他还是答应了。
+message_30:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: \aub去那里的路上一路都很安静……\!<br>贝瑟尔连看都不愿意看我一眼。
+message_9:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: \aub到了他房间后，我想跟他聊聊……\!<br>可他说要上厕所，就跑掉了。
+message_50:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: \aub就在那时，我看到了他书架上的旧\c[4]相册\c[0]。\! 我只是想翻翻那些照片，因为……\! 呃……\! 我想我只是想再看到大家开心的样子。
+message_10:
+  faceset: MainCharacters_Faraway
+  faceindex: 2
+  text: \aub可是……\! 当我打开它的时候……
+message_11:
+  faceset: MainCharacters_Faraway
+  faceindex: 4
+  text: \aub贝瑟尔用马克笔把所有照片都涂黑了！
+message_12:
+  faceset: MainCharacters_Faraway
+  faceindex: 6
+  text: \aub我真是不敢相信……\! 他连玛丽的脸都涂黑了……
+message_13:
+  faceset: MainCharacters_Faraway
+  faceindex: 7
+  text: \aub我们所有的共同回忆...\!<br>感觉就像被全毁掉了！
+message_14:
+  faceset: MainCharacters_Faraway
+  faceindex: 7
+  text: \aub我当时好困惑...\!也很生气...\!<br>我以为他是个疯子。
+message_15:
+  faceset: MainCharacters_Faraway
+  faceindex: 2
+  text: \aub所以...\!我没有试着去理解他...\!而是偷了他的\c[4]相册\c[0]，还开始叫他“变态”之类的。
+message_16:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: \aub而到最后...\!就不只是我一个人这样叫他了。
+message_17:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: \aub...
+message_18:
+  faceset: MainCharacters_Faraway
+  faceindex: 7
+  text: \aub现在想想，我觉得自己简直是人渣。
+message_19:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: \aub不过，你知道吗...
+message_20:
+  faceset: MainCharacters_Faraway
+  faceindex: 2
+  text: \aub从那时起，我一直在想办法和大家断绝来往。
+message_21:
+  faceset: MainCharacters_Faraway
+  faceindex: 8
+  text: \aub有点可笑。\!我做的比贝瑟尔还过分，我却还在生他的气...
+message_22:
+  faceset: MainCharacters_Faraway
+  faceindex: 9
+  text: \aub抽鼻子...\!我真是个笨蛋。
+message_23:
+  faceset: MainCharacters_Faraway
+  faceindex: 32
+  text: \her嘿...\!没事的，奥布里。\!我们都犯过错。
+message_24:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: \kel那时候，我其实不太明白发生了什么...\!我怕自己会把事情弄得更糟...\!所以我就决定什么都不管。
+message_25:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \kel真的很对不起，奥布里...\!也对不起，\n[8]。\!<br>我真是个糟糕透顶的朋友。
+message_26:
+  faceset: MainCharacters_Faraway
+  faceindex: 32
+  text: \her你那时候还很小，凯尔，但我年纪最大...\!<br>所以我本该照顾好大家的。
+message_27:
+  faceset: MainCharacters_Faraway
+  faceindex: 40
+  text: \her我...\!我只是...
+message_28:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: \aub啊...\!没事的。
+message_29:
+  faceset: MainCharacters_Faraway
+  faceindex: 8
+  text: \aub现在大家都在这...\!所以没事了。
+message_31:
+  faceset: MainCharacters_Faraway
+  faceindex: 9
+  text: \aub抽鼻子...\!我...
+message_32:
+  faceset: MainCharacters_Faraway
+  faceindex: 9
+  text: \aub我不配拥有你们这样的朋友。
+message_33:
+  faceset: MainCharacters_Faraway
+  faceindex: 29
+  text: \her别傻了，奥布里。\!你当然配。
+message_34:
+  faceset: MainCharacters_Faraway
+  faceindex: 38
+  text: \her这么久以来，很明显你一直都很在乎我们...
+message_35:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: \her我是说...\!看看\c[4]相册\c[0]里的照片吧。\!<br>根本找不到你说的那些黑色痕迹！\!我们的脸都看得清清楚楚！
+message_36:
+  faceset: MainCharacters_Faraway
+  faceindex: 29
+  text: \her总不会是自己消失掉的吧？
+message_37:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: \aub...
+message_38:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel没事的，奥布里...\!<br>我保证，以后我会一直陪着你！
+message_39:
+  faceset: MainCharacters_Faraway
+  faceindex: 30
+  text: \her是啊...我也保证...\!我们都应该互相支持！
+message_40:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: \her...
+message_41:
+  faceset: MainCharacters_Faraway
+  faceindex: 29
+  text: \her嘿，你们知道吗？\!<br>我觉得现在是来个大家一起拥抱的好时机！
+message_42:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel\sinv[1]\{\{\Com[2]大家抱在一起!?
+message_43:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel\{\{\sinv[1]哦~好耶!算我一个!!
+message_44:
+  faceset: MainCharacters_Faraway
+  faceindex: 5
+  text: \aub等-等一下!
+message_45:
+  faceset: MainCharacters_Faraway
+  faceindex: 29
+  text: \her\sinv[1]\{管你们准备好没,我们来啦!
+message_47:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: \aub...
+message_48:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: \aub我们该去看看贝瑟尔今天晚些时候回家了没。
+message_49:
+  faceset: MainCharacters_Faraway
+  faceindex: 2
+  text: \aub我得跟他道歉...\!还有...\!我觉得现在...\!<br>他可能是最需要我们的那个人。

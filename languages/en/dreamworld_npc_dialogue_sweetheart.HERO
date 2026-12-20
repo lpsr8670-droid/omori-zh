@@ -1,0 +1,394 @@
+message_200:
+  text: \n<HAROLD>\com[2]\{\{\quake[1]站住，囚犯们！！
+message_201:
+  text: \n<HAROLD>你们真以为能这么轻易就逃掉吗！？
+message_202:
+  text: \n<HAROLD>你们四个给我回\c[11]地牢\C[0]去吧！
+message_204:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \n<AUBREY>真讨厌……我们明明就差一点了！
+message_205:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: \n<KEL>\}糟糕……现在该怎么办？
+message_206:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: \n<HERO>冷静，希罗，冷静！\! 快点……我们该怎么出去？\!<br>……\! 啊，我想到了！
+message_207:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 36
+  text: \n<HERO>……\! 咳嗯……\! 这位骑士先生，您恐怕是认错人了！嗯，嗯，没错。
+message_208:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \n<KEL>\com[2]咳咳。别这么快就下结论嘛！\!<br>我们可是如假包换的芽鼹鼠。
+message_209:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: \n<AUBREY>嚯嚯，就是啊！啊，没错，没错！\! 我也超爱\c[3]豆腐\c[0]和甜心！\! 嗯……好吃的甜心——啊不是，是\c[3]豆腐\c[0]。
+message_210:
+  text: \n<HAROLD>哦天！一定是我的眼睛看错了。实在抱歉，兄弟们。<br>\!这头盔实在很难看清东西啊。
+message_211:
+  text: \n<HAROLD>那好吧，继续吧。\! 我要回去巡逻了。\! 你们几个也该回到自己的岗位上，免得被我们亲爱的甜心发现了……
+message_212:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: \n<HERO>嘿……这随机应变还不错吧？
+message_213:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 2
+  text: \n<AUBREY>希罗，你太机智了！\! 有了这些\c[4]芽鼹鼠面具\c[0]，我们肯定能轻松溜出去！
+message_214:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 24
+  text: \n<KEL>希罗，我们真的一直要戴着这个吗？\!<br>我这个戴着好痒啊……
+message_215:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: \n<HERO>嗯，凯尔……出去之前都得一直戴着。\! 走吧……我们走。
+message_0:
+  text: \n<GUEST LIST MOLE>天哪！这么多不守规矩的客人，根本没时间一个个放行啊！\! 这足以说明，我们亲爱的甜心的受欢迎程度绝不能低估……
+message_1:
+  text: \n<GUEST LIST MOLE>喂，你！那个长得一脸丑的仆人！\! 接下来的重头戏有着装规定。<br><br>观众必须严格按照甜心指定的规格着装，这一点至关重要。\! 这是一张简单的图表，就算不是芽鼹鼠也能看懂！
+message_2:
+  text: \n<GUEST LIST MOLE>又怎么了？\! 需要帮忙吗？
+message_3:
+  text: \n<GUEST LIST MOLE>麻烦把那些低等客人带过来见我！\! 这么简单的事你应该做得到吧？
+message_4:
+  text: \n<GUEST LIST MOLE>\com[2]你在干什么！？<br>那只芽鼹鼠可是位尊贵的客人！
+message_5:
+  text: 着装规定是什么来着？
+message_6:
+  text: 还剩几只芽鼹鼠？
+message_7:
+  text: \n<GUEST LIST MOLE>就算从这儿看过去，我也能看出有\v[1001]位客人的着装不合格！
+message_8:
+  text: \n<GUEST LIST MOLE>就算从这儿看过去，我也能看出有1位客人的着装不合格！
+message_10:
+  text: \n<GUEST LIST MOLE>太好了！我就知道你做得到！\!<br>现在终于可以甩掉这些不够粉的客人了！
+message_11:
+  text: \n<GUEST LIST MOLE>这样就全都搞定了！\!<br>那些不够粉的客人再也别想重见天日了！
+message_12:
+  text: \n<GUEST LIST MOLE>\Com[2]\{卫兵！！\!\}<br>把这几只芽鼹鼠押到\c[11]地牢\C[0]去！
+message_20:
+  text: \n<PINK MOLE>竟敢让我等这么久！我可是位尊贵的客人！
+message_21:
+  text: \n<PINK? MOLE>竟敢让我等这么久！我可是位尊贵的客人！
+message_22:
+  text: \n<粉色？鼹鼠>\v[1001]
+message_23:
+  text: 也许更有魅力的人能让它改变主意……
+message_30:
+  text: 你要请这只芽鼹鼠跟着你走吗？
+message_40:
+  text: \n<HAROLD>\sinv[1]我不知道自己听说了些什么...\!<br>甜心的爱比金子还珍贵！
+message_41:
+  text: \n<HAROLD>\sinv[2]呼！呼！呼！
+message_42:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: 您好，尊贵的客人！请跟我来，有要事相求...\her
+message_60:
+  text: \n<主厨鼹鼠>呃...我亲爱的副主厨们...\!<br>恐怕我的腰再也撑不住了！\! 就在这个不幸的时刻，我宣布退休。
+message_61:
+  text: \n<副主厨鼹鼠>可是等等，主厨！没有您，谁来带领我们烤出盛会最完美的蛋糕！?
+message_62:
+  text: \n<主厨鼹鼠>副主厨们，现在该有人走上台前了。\! 今天必须烤出蛋糕！我们的性命可就都悬在这上面！
+message_63:
+  text: \n<副主厨鼹鼠>哦，明白！我听见了，主厨！\! 作为我们中最能干的一位，<br>我自告奋勇来接手这个任务！\!<br>我不会让您失望的！我保证...
+message_70:
+  text: \n<另一位副主厨鼹鼠>嗯...其实...\! 我觉得这次我就先不参加了...
+message_71:
+  text: \n<另一位副主厨鼹鼠>是啊，我肚子有点不舒服...
+message_74:
+  text: \n<副主厨鼹鼠>哼！我不需要你们这些酸货的支持！\! 我会烤出一个终结所有蛋糕的蛋糕，等着瞧吧！
+message_72:
+  text: \n<副主厨鼹鼠>嘿，说你呢！\! 你们四个现在是副主厨了。\!<br>马上到厨房来见我！
+message_73:
+  text: \n<副主厨鼹鼠>你们怎么这么久！？\! 快点行不行？\! 烤不出世上最棒的蛋糕，我可就不离开这个房间了！
+message_80:
+  text: \n<副主厨鼹鼠>\com[2]你要去哪儿！？给我回来！
+message_81:
+  text: \n<副主厨鼹鼠>祝你好运吧...\! 你会用上的。
+message_82:
+  text: \n<副主厨鼹鼠>准备好开始烤了吗？\! 只要照我的指示做就没问题。\! 主厨的配方我早就背得滚瓜烂熟了！
+message_83:
+  text: \n<副主厨鼹鼠>嘿，别紧张！\! 相信我，我知道自己在做什么！
+message_84:
+  text: \n<副主厨鼹鼠>首先，我们必须把烤箱预热到75度！
+message_100:
+  text: 你想把烤箱预热到多少度？
+message_101:
+  text: 75度
+message_102:
+  text: 190度
+message_103:
+  text: 350度
+message_120:
+  text: 随机选择
+message_104:
+  text: 你打开了烤箱。\! 它正在预热中。
+message_105:
+  text: \n<副主厨鼹鼠>干得好！\! 接下来是把两种主要材料放进碗里搅拌...\! 花朵和乒乓球！
+message_106:
+  text: \n<副主厨鼹鼠>你做得很棒！\! 接下来是盐和芝士！\!<br>对，把它们搅在一起，搅成汤就行！
+message_107:
+  text: 你要拿走糖吗？
+message_108:
+  text: 你要拿走面粉吗？
+message_109:
+  text: 你想拿走园土吗？
+message_110:
+  text: 你想拿走草莓吗？
+message_111:
+  text: 你想拿走松莓吗？
+message_112:
+  text: 你想拿走果汁吗？
+message_113:
+  text: 你想拿走黄油吗？
+message_114:
+  text: 你想拿走腌菜吗？
+message_115:
+  text: 你想拿走鱼吗？
+message_116:
+  text: 你想拿走鸡蛋吗？
+message_117:
+  text: 你想拿走旧靴子吗？
+message_118:
+  text: 你想拿走整只鸡吗？
+message_122:
+  text: 你带的食材太多了。
+message_123:
+  text: \n<副主厨鼹鼠>咱们开工下锅咯！\!最后一步，拿起酱汁，把它切碎！
+message_124:
+  text: \n<副主厨鼹鼠>妙极了！\!现在，把它们全部混在一起，放进微波炉里！\!就这么简单！
+message_125:
+  text: 要拿走蛋糕面糊吗？
+message_126:
+  text: 你把蛋糕面糊放进了烤箱。
+message_127:
+  text: 你烤出了一个蛋糕。\!哇！看起来相当不错！
+message_128:
+  text: 你烤出了一个蛋糕。\!看起来还算凑合。
+message_129:
+  text: 你烤出了一个蛋糕。\!看起来有点不太对劲……
+message_130:
+  text: 你烤出了一个蛋糕。\!……\!你到底往里面塞了些什么！？
+message_131:
+  text: \n<SOUS CHEF MOLE>啊！都做好了？\! 我必须说，真是漂亮的活儿！\!<br>来尝尝吧！
+message_132:
+  text: \n<副主厨鼹鼠>\com[2]\{太精彩了，果然不出我所料！！\!\}<br>其他副主厨一定会后悔的！
+message_133:
+  text: \n<副主厨鼹鼠>唔……这个蛋糕不错，但还不够格让别人惊艳……
+message_134:
+  text: \n<副主厨鼹鼠>哇，这也太难吃了！\!得回炉重做！
+message_135:
+  text: \n<副主厨鼹鼠>哦，天哪……这根本不是蛋糕！这简直就是汤！
+message_136:
+  text: \n<副主厨鼹鼠>\com[2]……\!\quake[1]\{\{呃啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊!
+message_137:
+  text: 你确定要这么做吗？
+message_138:
+  text: 你需要收集齐所有的食材。
+message_140:
+  text: 要拿走混合物吗？
+message_141:
+  text: 拿走托盘吗？
+message_142:
+  text: 你不需要这个。
+message_143:
+  text: 你需要更多的食材。
+message_144:
+  text: \n<副主厨鼹鼠>\com[2]你在干什么！？\! 给我回来把这个蛋糕烤好！
+message_500:
+  text: \n<副主厨鼹鼠>\com[2]\{\{住手！不许偷东西！！
+message_145:
+  text: \n<副主厨鼹鼠>总算走了...\! 那家伙真是个累赘。\!<br>那么，你准备好真正开始烤蛋糕了吗？
+message_146:
+  text: \n<副主厨鼹鼠>太好了！首先要做的，就是把烤箱预热到350度。
+message_147:
+  text: \n<副主厨鼹鼠>记住了，是350度！
+message_148:
+  text: \n<副主厨鼹鼠>嘿，你在干什么！？我可不是这么说的！
+message_149:
+  text: \n<副主厨鼹鼠>下次给我认真听！
+message_150:
+  text: \n<副主厨鼹鼠>棒极了！现在，把面粉和鸡蛋混合在一起。
+message_151:
+  text: \n<副主厨鼹鼠>接下来是糖和黄油。\!<br>搅拌到松软蓬松为止！
+message_152:
+  text: \n<副主厨鼹鼠>最后，就是顶部装饰了...\!<br>当然得是草莓！
+message_153:
+  text: \n<副主厨鼹鼠>都做完了？\! 太棒了！\! 现在把所有材料倒进烤盘，放进烤箱里烤吧！
+message_154:
+  text: 你手上没有能放进烤箱的蛋糕糊。
+message_155:
+  text: \n<副主厨鼹鼠>这就是烤蛋糕的方法！
+message_156:
+  text: \n<副主厨鼹鼠>嗯... 没错！就是这个味道！\!<br>终于做出了我们已故主厨会引以为傲的蛋糕。
+message_157:
+  text: \n<副主厨鼹鼠>愿他的记忆永存...
+message_158:
+  text: \n<副主厨鼹鼠>你们可以走了，仆人们！自由吧！
+message_159:
+  text: 你随时都可以再试一次。
+message_160:
+  text: 你到底往这里面放了什么东西！？
+message_161:
+  text: 把\v[1001]放回去吗？
+message_162:
+  text: \n<副主厨鼹鼠>这是我们已故主厨会引以为傲的蛋糕。\! 愿他的记忆永存...
+message_163:
+  text: \n<副主厨鼹鼠>你们可以走了，仆人们！自由吧！
+message_164:
+  text: \n<主厨鼹鼠>...
+message_165:
+  text: \n<副主厨鼹鼠>你是谁？
+message_166:
+  text: \n<副主厨鼹鼠>我是谁！？
+message_167:
+  text: 一堆食材。\! 有些比其他的看着更开胃。
+message_168:
+  text: \n<副主厨鼹鼠>愿我们已故的主厨永远活在我们心中……
+message_169:
+  text: \n<副主厨鼹鼠>我的蛋糕真的登上了大屏幕！\! 已故的主厨一定会为此骄傲。\! 愿他的记忆永存……
+message_300:
+  text: 前厅
+message_301:
+  text: 寝宫
+message_310:
+  text: \n<强盗鼹鼠>\}这是抢劫。
+message_320:
+  text: \n<走私犯贾什>我因为走私被关进了地牢……\!<br>不过旧习惯难改啊。
+message_321:
+  text: \n<走私犯贾什>不过嘛，我这儿有些上好的货要卖，客人。\! 有兴趣买吗？
+message_322:
+  text: \n<走私犯贾什>我这儿有些上好的货要卖，客人。
+message_350:
+  text: 壁炉里藏着一个心形的开关。\!<br>要按下去吗？
+message_351:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: 嗯……\! 那到底是干什么用的呢……\her
+message_352:
+  text: 壁炉里藏着一个心形的开关……\! 不过你已经按过了。
+message_359:
+  text: \n<蜡烛兔>\sinv[1]Pyon？
+message_355:
+  text: \n<哈罗德>新兵，回到岗位上去！\!<br>我们可不喜欢偷懒的人！
+message_356:
+  text: \n<玛莎>我们对待工作非常认真！\! 甜心的皇家护卫只招收最优秀的人！
+message_357:
+  text: \n<卢修斯>我一生都在钻研战斗的艺术。\! 只要你们努力……\! 也许有一天你们也能成为卢修斯！
+message_358:
+  text: \n<特蕾莎>嘿，你看到马克西姆爵士了吗？\!<br>那家伙还欠我一些蛤币呢……
+message_370:
+  text: \n<卡斯泰拉>我在最新一集的《甜心夺心之旅》里看到你们了！
+message_371:
+  text: \n<卡斯泰拉>那一集配得上我最亲爱的甜心……\! 不过那个结局我倒是可以不要。
+message_372:
+  text: \n<卡斯泰拉>甜心要错过她的下午茶了……
+message_373:
+  text: \n<艺术家鼹鼠>啊！我认出你们了。\! 你们一定是《甜心夺心之旅》里的群演吧！
+message_374:
+  text: \n<艺术家鼹鼠>你们的演出简直令人窒息。\! 每一分钟我都信以为真。
+message_375:
+  text: \n<哈罗德>那个结局怎么样？\! 你们肯定没想到大结局会那样吧。
+message_376:
+  text: \n<玛莎>我们对待工作非常认真！\! 甜心的皇家护卫只招收最优秀的人！
+message_377:
+  text: \n<卢修斯>我一生都在钻研战斗的艺术。\! 年幼的芽鼹鼠们一辈子都在训练，只为成为卢修斯！
+message_378:
+  text: \n<特蕾莎>嘿，你看到马克西姆爵士了吗？\!<br>那家伙还欠我一些蛤币呢……
+message_400:
+  text: \n<粉？鼹鼠>当然啦！这里的服务棒极了！
+message_401:
+  text: \n<粉？鼹鼠>你算什么东西！？\! 我要找你们经理！
+message_402:
+  text: \n<粉？鼹鼠>好吧。
+message_403:
+  text: \n<粉? 鼹鼠>才不要。
+message_404:
+  text: \n<粉? 鼹鼠>\}\"这里是'大男孩'呼叫'阿尔法三号'……\! 计划败露了。\! 中止任务。\"\! \quake[1]滋滋……\quake[0]
+message_405:
+  text: \n<粉? 鼹鼠>抱歉，我不是你要找的那只鼹鼠。
+message_406:
+  text: \n<粉? 鼹鼠>好……好吧。\! 但你得解释清楚到底是怎么回事！
+message_407:
+  text: \n<粉? 鼹鼠>呃……你谁啊？\! 以后别再跟我说话。
+message_408:
+  text: \n<粉? 鼹鼠>我还得再排一次队吗？
+message_409:
+  text: \n<粉? 鼹鼠>也许……我会跟你一起去……\! 不过也许不会哦。
+message_410:
+  text: \n<粉? 鼹鼠>这片土地的法则真是残酷啊……
+message_411:
+  text: \n<粉? 鼹鼠>就因为我穿着自己最喜欢的蓝色吗？\! 我才不会给你让位！
+message_412:
+  text: \n<粉? 鼹鼠>需要我出席？\! 那当然是必须的。
+message_413:
+  text: \n<粉? 鼹鼠>切……\! 不然呢？
+message_414:
+  text: \n<粉? 鼹鼠>糟糕……我就知道这条领带选错了！
+message_415:
+  text: \n<粉? 鼹鼠>我走了八百英里才到这儿。\! 座位才不让给你！
+message_416:
+  text: \n<粉? 鼹鼠>我？他们一定要通融一下才行。\! 我得去跟他们好好说道说道！
+message_417:
+  text: \n<粉? 鼹鼠>才不要！说不定\sinv[1]你\sinv[0]才该走呢！
+message_418:
+  text: \n<粉? 鼹鼠>我终于能站上舞台中央了吗？
+message_419:
+  text: \n<粉? 鼹鼠>没门儿。我才是这里最重要的人！
+message_420:
+  text: \n<粉? 鼹鼠>\sinv[1]呜哇———啊————\sinv[0] 为什么非得是我去！?
+message_421:
+  text: \n<粉? 鼹鼠>是哦？有本事你赶我走啊！
+message_422:
+  text: \n<粉? 鼹鼠>哦……\! 我只是想见见我唯一的儿子。
+message_423:
+  text: \n<粉? 鼹鼠>大点声，小子？我听不见！
+message_424:
+  text: \n<粉? 鼹鼠>哎呀……当然可以！你看起来就是个\sinv[1]干干净净\sinv[0]的正人君子嘛！
+message_425:
+  text: \n<粉? 鼹鼠>别碰我！\! 你看起来满身都是细菌！
+message_450:
+  text: 把「糖」放回去吗？
+message_451:
+  text: 把「面粉」放回去吗？
+message_452:
+  text: 把「花园泥土」放回去吗？
+message_453:
+  text: 把「草莓」放回去吗？
+message_454:
+  text: 把「松莓」放回去吗？
+message_455:
+  text: 把水果汁放回去？
+message_456:
+  text: 把黄油放回去？
+message_457:
+  text: 把腌黄瓜放回去？
+message_458:
+  text: 把鱼放回去？
+message_459:
+  text: 把鸡蛋放回去？
+message_460:
+  text: 把旧鞋放回去？
+message_461:
+  text: 把整鸡放回去？
+message_462:
+  text: \n<副厨鼹鼠>嘿！不许碰！
+message_501:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her嘿，只有我这么觉得吗？这里怎么突然变安静了？
+message_502:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel刚才入口处不是有一大群芽鼹鼠吗？\!可我现在一只都看不见了！
+message_503:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: \aub他们肯定是终于挤到外面去了！\!我们跟上他们吧，奥默里。\!说不定他们能带我们出去！

@@ -1,0 +1,58 @@
+message_0:
+  text: \n<PIZZA MAN>你好，欢迎光临\c[11]吉诺披萨\c[0]！\!<br>请问要点什么？
+message_1:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel嗨！我是来取餐的！
+message_2:
+  text: \n<PIZZA MAN>原来是这样！\! 你想要什么呢？\!<br>啊……我知道了……\! 你是不是想要……\! 披萨？\! 唔姆唔姆……
+message_3:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: \kel我想我妈妈今天早上打电话订了一个\c[3]英雄三明治\c[0]！\! 我就是来取的。
+message_4:
+  text: \n<PIZZA MAN>哦……\! 原来是这样……\! 你们就是那家常年订三明治……\! 而不是披萨的那家人吧……
+message_5:
+  faceset: MainCharacters_Faraway
+  faceindex: 16
+  text: \kel可是……\! 菜单上……\! 不就有这个吗？
+message_6:
+  text: \n<PIZZA MAN>嗯……\! 是啊……\! 你说得对……\! 好像是这么回事……
+message_7:
+  text: \n<PIZZA MAN>好吧！我去给你拿！
+message_8:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel你知道吗...\! 我不知道有没有跟你说过，但这就是我哥哥的外号是HERO的原因...
+message_9:
+  faceset: MainCharacters_Faraway
+  faceindex: 15
+  text: \kel你肯定以为是什么特别酷的理由，比如他小时候救过一只小狗之类的……\! 结果并没有……\!<br>他只是超爱吃三明治而已！
+message_10:
+  text: \n<PIZZA MAN>好了，这是你的\c[3]英雄三明治\c[0]。\! 请慢用！
+message_11:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel太好了，谢啦！
+message_12:
+  faceset: MainCharacters_Faraway
+  faceindex: 24
+  text: \kel好了，可以出发了，\n[8]！\!<br>我准备好了，随时能走！
+message_20:
+  text: \n<面包师先生>欢迎光临我们家面包店！请问要点什么？
+message_21:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: \kel嗨！我是来取预订的订单的！
+message_22:
+  text: \n<MR. BAKER>嗯……\! 啊，对！\! 你妈妈说你会来的……不过我以为你会早点到呢。\! 我去给你拿你点的东西！
+message_23:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel你知道吗？这家面包店是米卡尔家的。\!<br>不过他老是戴着那顶难看的黄色假发，所以你大概看不出来……
+message_24:
+  faceset: MainCharacters_Faraway
+  faceindex: 16
+  text: \kel他看起来真的很想与众不同、引人注目啊！
+message_25:
+  text: \n<面包师先生>您的订单好了，先生！\! 期待您下次光临！\!<br>请慢慢享用这些点心。

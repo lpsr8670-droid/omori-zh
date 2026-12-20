@@ -1,0 +1,204 @@
+message_0:
+  text: \n<GOOSEY>哎呀，你是希罗吧？\! 你还记得我吗？\! 不久前，你把我的孩子从深深的峡谷里救了上来！
+message_1:
+  text: \n<GOOSEY>现在我总算能报答你了。
+message_2:
+  text: GOOSEY从翅膀底下掏出100枚蛤币给了你。
+message_100:
+  text: \n<GOOSEY>去吧，希罗！\!<br>成为你命中注定的圣人吧！
+message_3:
+  text: \n<MOUNTAIN>啊。\! 希罗，好久不见了。\! 自从你独自一人扑灭那场大火之后，我就再没见过你了。
+message_4:
+  text: \n<MOUNTAIN>能再次沐浴在你的面前，真是我的荣幸。\! 请收下这份微薄的供品。
+message_5:
+  text: MOUNTAIN张开嘴，把一株\c[13]四叶草\c[0]吐到了你手里。
+message_101:
+  text: \n<MOUNTAIN>去吧，希罗！\!<br>成为你命中注定的守护者吧！
+message_6:
+  text: \n<热狗达人>天呐……\!天呐\!\!我简直不敢相信自己的眼睛\!<br>真的是你啊，希罗！
+message_7:
+  text: \n<HOT DIGGITY DOG>我一直想谢谢你为收容所做的那些志愿工作。\! 这个给你！
+message_8:
+  text: HOT DIGGITY DOG不知怎么地给了你一个\c[3]热狗\c[0]。
+message_102:
+  text: \n<HOT DIGGITY DOG>去吧，希罗！\!<br>成为你命中注定的照料者吧！
+message_9:
+  text: \n<SMOL>我的天哪，希罗！\! 能再次见到你真是太高兴了！
+message_10:
+  text: \n<SMOL>你把我的族群从灭绝的边缘上救了回来，这可是天大的功劳！\! 请收下这份礼物，聊表谢意。
+message_11:
+  text: SMOL给了你一个\c[13]友情手环\c[0]。
+message_103:
+  text: \n<SMOL>出发吧，希罗！\!<br>成为你注定要成为的守护者吧！
+message_12:
+  text: \n<孤单鼹鼠>\Com[2]\{嘿，好大的胆-
+message_13:
+  text: \n<孤单鼹鼠>等等，希罗！？\! 真的是你吗！？\! 自从大围城之后你把我背到安全的地方，我们就再也没见过了！<br><br>感觉像是很久以前的事……\! 但看到你这么强大，也激励着我变得强大！
+message_14:
+  text: \n<孤单鼹鼠>收下这个礼物吧。\! 这是你应得的。
+message_75:
+  text: 孤单鼹鼠把一个\c[3]甜甜圈\c[0]吐进了你手里。
+message_104:
+  text: \n<孤单鼹鼠>出发吧，希罗！\!<br>成为你注定要成为的解放者吧！
+message_15:
+  text: \n<BATZY>哦，嗨，希罗！\! 我差点没认出你来。<br>这个洞窟里实在是太黑了。
+message_16:
+  text: \n<BATZY>我一直想谢谢你，之前你满足了我的请求，护送我穿过危险的地形。\! 给！收下这个！
+message_17:
+  text: BATZY给了你一瓶\c[3]屁桃汽水\c[0]。
+message_105:
+  text: \n<BATZY>出发吧，希罗！\!<br>成为你注定要成为的传递者吧！
+message_18:
+  text: \n<箱子鼹鼠>希罗……你回来了！\! 自从你让我明白了圣诞节的意义，我就变成了一只不一样的鼹鼠。\!<br>我的新生都要感谢你。
+message_19:
+  text: \n<箱子鼹鼠>这是我最珍贵的东西之一，但你可以拿走它。
+message_20:
+  text: 箱子鼹鼠给了你一个\c[3]刨冰\c[0]。
+message_106:
+  text: \n<BOX MOLE>前进吧，希罗！\!<br>成为你注定要成为的引路人吧！
+message_21:
+  text: \n<BONES>啊……伟大的希罗。\! 你又一次回来了。\! 自多年前你打败魔王之后，我就再也没见过你了。
+message_22:
+  text: \n<BONES>我有一份一直为你留着的奖励。\! 伸手进我的右眼，你就能拿到它。
+message_23:
+  text: 你伸手进骨头的右眼，找到了300个蛤币。
+message_107:
+  text: \n<BONES>前进吧，希罗。\!<br>成为你注定要成为的英雄吧。
+message_24:
+  text: \n<BONES>啊……伟大的希罗。\! 你又一次回来了。\! 自不久前你打败魔王的转世之后，我就再也没见过你了。
+message_25:
+  text: \n<BONES>我有一份一直为你留着的奖励。\! 伸手进我的左眼，你就能拿到它。
+message_26:
+  text: 你伸手进骨头的左眼，找到了301个蛤币。
+message_108:
+  text: \n<BONES>前进吧，希罗。\!<br>成为你注定要成为的英雄吧。
+message_27:
+  text: \n<TIFFANY DARLING>哎呀！是你啊，希罗！\! 你帮了我一个大忙。\!<br>自从你把恶灵赶出我家之后，我的人生彻底变了样！
+message_28:
+  text: \n<TIFFANY DARLING>我永远欠你这份人情。\! 收下这个礼物吧。\! 应该够你用一阵子了！
+message_29:
+  text: 蒂芙尼·达令给了你一个\c[3]芒果奶昔\c[0]。
+message_109:
+  text: \n<TIFFANY DARLING>前进吧，希罗！\!<br>成为你注定要成为的天使吧！
+message_30:
+  text: \n<MINA>哦，是你啊，希罗！\! 自从你帮我收集材料，让我能无限供应芝士蛋糕，已经过去好久了。
+message_31:
+  text: \n<MINA>不过芝士蛋糕全都归我。\! 但这个可以给你！
+message_32:
+  text: 米娜给了你一个\c[3]华夫饼\c[0]。
+message_110:
+  text: \n<MINA>前进吧，希罗！\!<br>成为你注定要成为的采集者吧！
+message_33:
+  text: \n<RICOLI RAVIOLI>我的老伙计，希罗！\! 自从你帮我发现美食的乐趣，已经过去多少年了？\! 你帮我找到了梦想，我这条命都欠你的！
+message_34:
+  text: \n<RICOLI RAVIOLI>拿着吧，别客气！\! 这是我最爱的食物，绝对够和大家一起分享了！
+message_35:
+  text: 里科利·拉维奥利给了你一个\c[3]大奶酪轮\c[0]。
+message_111:
+  text: \n<RICOLI RAVIOLI>前进吧，希罗！\!<br>成为你注定要成为的导师吧！
+message_36:
+  text: \n<BASKET CASE>天哪……真的是你吗，希罗？\! 你帮我报完了所有的税，把我从一团糟的日子里拉了出来。\! 我真不知道靠自己该怎么办。
+message_37:
+  text: \n<BASKET CASE>你真是救了我一命！\! 收下这个礼物吧。\! 这是我欠你的！
+message_38:
+  text: 可怜虫给了你\c[13]书呆子眼镜\c[0]。
+message_112:
+  text: \n<BASKET CASE>前进吧，希罗！\!<br>成为你注定要成为的会计师吧！
+message_39:
+  text: \n<SILKER>哦，是你啊，希罗。\! 有你在，工作总是变得好忍受多了。
+message_40:
+  text: \n<SILKER>我总会想起那次我临时出状况，你替我上了班。\! 你也该得到一点好待遇。\! 拿着吧！
+message_41:
+  text: 西尔克打开钱包，给了你500个蛤币。
+message_42:
+  text: \n<SILKER>哦，糟糕...\!抱歉，是我搞错了。\!我得先把税钱交上才行。
+message_76:
+  text: SILKER拿回了500蛤币。
+message_77:
+  text: SILKER给了你440蛤币。
+message_78:
+  text: \n<SILKER>真的很感谢你为我做的一切，希罗。\!<br>去做你注定要成为的朋友吧！
+message_83:
+  text: \n<KRISPY>哟，希罗！再次谢谢你帮我把欠大块头的债全清了。
+message_43:
+  text: \n<KRISPY>我不想知道你到底对他说了什么才办成的...\!但我知道你这次真是帮了我大忙。
+message_44:
+  text: \n<KRISPY>拿着吧，就当是谢礼...也别觉得不好意思。\!<br>我们总得找时间庆祝一下！
+message_79:
+  text: KRISPY给了你\c[5]彩纸\c[0]。
+message_113:
+  text: \n<KRISPY>去吧，希罗！\!<br>去做你注定要成为的慈善家吧！
+message_45:
+  text: \n<WOLF>嘿，等一下...\!你就是那个救了我婚姻的男孩吧！\!叫希罗对吧？\!我一直没机会好好谢谢你。
+message_46:
+  text: \n<WOLF>最近手头有点紧，但这是我唯一能拿出来的了。\!<br>希望你不介意，伙计。\!这是你应得的。
+message_47:
+  text: WOLF从口袋里掏出143蛤币给了你。
+message_114:
+  text: \n<WOLF>去吧，希罗！\!<br>去做你注定要成为的和平使者吧！
+message_48:
+  text: \n<SHAMBOO>啊...\!你就是那个让我为自己的行为负责的男孩。\!自从和你那次对峙之后，我已经改过自新了...也许变得更好了。
+message_49:
+  text: \n<SHAMBOO>东西不多，但请收下...\!请务必接受。
+message_50:
+  text: SHAMBOO掀起帽子，给了你\c[5]炸药\c[0]。
+message_115:
+  text: \n<SHAMBOO>去吧，希罗...\!<br>去做你注定要成为的领跑者吧...
+message_51:
+  text: \n<TOUCHDOWN>等一下！你是希罗吧？\!我记得你！\!当初我还是个新兵的时候，是你的训练让我觉醒了自己真正的潜力。
+message_52:
+  text: \n<TOUCHDOWN>我现在身上没带多少钱，但我也不喜欢欠人情。\!拿着吧，咱们就算扯平了。
+message_53:
+  text: TOUCHDOWN给了你\c[3]西瓜汁\c[0]。
+message_116:
+  text: \n<TOUCHDOWN>去吧，希罗！\!<br>去做你注定要成为的榜样吧！
+message_54:
+  text: \n<HOAGIE>哟，希罗。\!我知道你绝不会自己提起这事，但是...\!我和鲁本真的欠你一条命。
+message_55:
+  text: \n<HOAGIE>你说要把自己的器官捐出来救鲁本的命...\!我真没以为你会真的这么做。
+message_56:
+  text: \n<HOAGIE>你是独一无二的，我希望你明白这一点，希罗。\!东西不多，但请收下。
+message_80:
+  text: HOAGIE从衬衫里掏出5000蛤币给了你。
+message_81:
+  text: \n<HOAGIE>祝你好运，希罗。\!<br>去做你注定要成为的捐赠者吧！
+message_57:
+  text: \n<CITY SLICKER>哎呀！\!真没想到这么快又见到你了，希罗！
+message_58:
+  text: \n<CITY SLICKER>多亏你帮我术后康复，我刚从医院出来。\!这是我偷出来的，别告诉任何人！\!这是给你的！
+message_59:
+  text: 都市达人从夹克口袋里摸索一番，给了你\c[3]牛奶\c[0]。
+message_117:
+  text: \n<都市达人>前进吧，希罗！\!<br>成为你命中注定的后盾！
+message_60:
+  text: \n<环球飞人>哟，哟，哟！\!这不是希罗嘛！\!自从你找回我那辆被偷的自行车后，我一直想着要报答你！
+message_61:
+  text: \n<环球飞人>你真是个酷家伙，希罗。\!说真的，酷到不行。\!这份礼物送给像你这样的酷人。
+message_62:
+  text: 环球飞人从头发里掏出东西，给了你<br>\c[13]潮流墨镜\c[0]。
+message_118:
+  text: \n<环球飞人>前进吧，希罗！\!<br>成为你命中注定的正义！
+message_63:
+  text: \n<碎颅者>怎么，希罗！你是来跟这帮兄弟打招呼的吧？\!自从我教你识字之后，我看这个世界的眼光都完全不同了。
+message_64:
+  text: \n<碎颅者>这就是你当初教我认字用的那本书。\!我已经翻过超多次了，还给你吧。
+message_65:
+  text: 碎颅者从口袋里摸索一番，给了你一本<br>\c[5]诗集\c[0]。
+message_82:
+  text: \n<碎颅者>教育...\!那才是无可取代的东西啊，老兄。
+message_66:
+  text: \n<板砖>咋样啊，希罗？\!自从我帮你救了我家的餐厅，我每天都想着你。
+message_67:
+  text: \n<板砖>拿着吧，兄弟。\!这是我家的招牌菜... 你一定要尝尝！
+message_68:
+  text: 板砖解开他的头巾，给了你一只<br>\c[3]整鸡\c[0]。
+message_119:
+  text: \n<板砖>前进吧，希罗！\!<br>成为你命中注定的祝福！
+message_69:
+  text: \n<海牛>希罗！\!我想想，自从你救了农场之后我们就没见过面了吧！
+message_70:
+  text: \n<海牛>我一直没能好好谢谢你，这事一直压在我心里... \!现在终于有机会报答你了。\!拿着吧，伙伴。
+message_71:
+  text: 海牛不知用什么办法给了你一份\c[3]套餐\c[0]。
+message_120:
+  text: \n<SEACOW>前进吧，希罗！\!<br>成为你命中注定的萨拉米香肠吧！

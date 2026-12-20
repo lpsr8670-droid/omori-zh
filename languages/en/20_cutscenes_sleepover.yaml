@@ -1,0 +1,228 @@
+message_0:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 7
+  text: 哇……\! 我突然意识到了。\kel
+message_1:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 11
+  text: 好久没进你家了……<br>明明我们就住在隔壁。\! 时间过得真快，对吧？\kel
+message_2:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 30
+  text: 是啊，过得真快……\her
+message_3:
+  faceset: MainCharacter_Basil
+  faceindex: 13
+  text: 我们进去吧。\! 你先请，\n[8]！\her
+message_10:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 12
+  text: 哇！东西都搬空了啊，\n[8]！\! <br>现在什么都没有了，感觉你家变大多了。\kel
+message_11:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 28
+  text: 这里以前放着沙发，我们就在这儿看电视。\! <br>每个周末我们都会聚过来，一大早就一起看动画片。\her
+message_12:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 8
+  text: 是啊，这就是上次我把\c[3]橙汁\c[0]洒了留下的污渍！\! 玛丽当时气坏了……\kel
+message_13:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 31
+  text: 那是因为她的猫踩到了，然后走遍了整个屋子！\her
+message_14:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 10
+  text: 嘿嘿……\! 哦对，是吧？\kel
+message_15:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 7
+  text: 啊，真是的...\!<br>天太黑了，看来去不了树屋了。\kel
+message_16:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 28
+  text: 没关系。\! 我们明天再来吧。\her
+message_17:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 8
+  text: \Com[2]\{等等，我有个主意！！\!<br>\}要不我们今晚就在你家过夜吧？\kel
+message_18:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 11
+  text: 这大概是我们最后一次进这栋房子了吧？\kel
+message_19:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 8
+  text: 那下次能和\n[8]一起过夜会是什么时候呢？\kel
+message_20:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 29
+  text: 我很想去，可是……\! 妈妈不会太高兴的。 \her
+message_21:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 8
+  text: 她没关系的！\! 反正我早就受够了半夜被萨莉的哭声吵醒。\! 你不是要跟妈妈洗<br>一个星期的碗吗？你该好好放松一下！ \kel
+message_22:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 31
+  text: 这个……\! 也是哦。\! 应该没问题。\! <br>我们就住在隔壁，走几步就回家了！ \her
+message_23:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 8
+  text: 你要去哪儿，\n[8]？\!<br>把客人丢在一边不管，这样很没礼貌哦？\kel
+message_24:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 8
+  text: 我们去看看希罗在钢琴房里干什么吧！\kel
+message_25:
+  text: 你不想在夜里独自出门。
+message_40:
+  faceset: MainCharacter_Basil
+  faceindex: 15
+  text: 啊，我记得这条走廊！\!<br>壁橱在左边……\!<br>钢琴房在右边。  \her
+message_41:
+  faceset: MainCharacter_Basil
+  faceindex: 13
+  text: 不知道那架钢琴还在不在。\! 我先去看看吧！ \her
+message_42:
+  text: 希罗离开了队伍。
+message_60:
+  faceset: MainCharacter_Basil
+  faceindex: 15
+  text: 别太取笑我。\! 我好久没练过了。\her
+message_61:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 14
+  text: 显摆狂……\kel
+message_62:
+  faceset: MainCharacter_Basil
+  faceindex: 14
+  text: 哈哈，看来我宝刀未老。\her
+message_63:
+  faceset: MainCharacter_Basil
+  faceindex: 13
+  text: 嘿，\n[8]。说起来！你还在拉小提琴吗？\her
+message_64:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 29
+  text: 哦……\! 不在这儿。\! 看来你已经把它收起来了。\her
+message_65:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 28
+  text: 有首你以前和玛丽一起拉的曲子……\!<br>有时候我脑子里还会响起它，可我就是<br>想不起它叫什么名字了。\her
+message_66:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 30
+  text: 你们两个会一遍又一遍地拉。\!<br>有时候在我们家里都能听到！\!<br>那曲子叫什么呢？\her
+message_67:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 13
+  text: \sinv[1]哈……\! 哇，突然之间我好困啊。\! <br>要不我们今天早点睡吧。\kel\sinv[0]
+message_68:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 28
+  text: 这主意不错。反正我明天还得早起晨跑呢！\her
+message_69:
+  faceset: MainCharacter_Basil
+  faceindex: 13
+  text: 那我们睡哪儿呢，\n[8]？\! 就在你房间里吧？\! 我记得你以前很讨厌一个人睡。\her
+message_70:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 8
+  text: 是啊，听起来好有趣！\!<br>万一有危险我们就睡地板上！<br>快去拿几条毯子吧！\kel
+message_71:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 31
+  text: 等等，凯尔！等等我！\her
+message_90:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 8
+  text: 嘿，\n[8]！我们搭了个床铺堡垒！\!<br>希望你不会介意。\kel
+message_91:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 31
+  text: 这全是凯尔的主意。跟我一点关系都没有。\her
+message_92:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 11
+  text: 对了，希罗…… \n[8] 和我给你准备了礼物！\kel
+message_110:
+  text: 凯尔把 \c[4]希罗的礼物\c[0] 给了希罗！
+message_93:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 13
+  text: 是《派派爸爸的老街区薯片食谱》！\! <br>你还记得这个吗？\kel
+message_94:
+  faceset: MainCharacter_Basil
+  faceindex: 13
+  text: 我当然记得！<br>\!唉，我记得我小时候还想当厨师呢……\!<br>现在想想真傻。\her
+message_95:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 8
+  text: 嘿，你做得挺好的啊！ \!<br>你还是可以当厨师的，希罗！\kel
+message_96:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 30
+  text: 啊……\! 没事。\! 我现在没时间搞那个了。 \her
+message_97:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 12
+  text: 可是……\! 你真的很喜欢做饭，对吧？\!<br>而且人总要吃饭的，不是吗？\! 所以说……\! 那有什么关系呢？\kel
+message_98:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 31
+  text: 哈哈……\! 我觉得事情不是这样的，凯-\her
+message_99:
+  text: ……\| ……\| ……\|<br>\SINV[1]呼噜……\| 呼噜……\| 呼噜……\kel
+message_100:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 31
+  text: ……\her
+message_101:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 30
+  text: 他睡觉可真快……\! 大概一直都这样吧。\her
+message_102:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 28
+  text: 谢谢你让我们在这儿借宿，\n[8]。\her
+message_103:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 29
+  text: 在这空荡荡的房子里，一定很难熬吧……<BR>尤其是没有玛丽的日子。\her
+message_104:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 15
+  text: 很抱歉，我没能多陪陪你……\her
+message_105:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 28
+  text: 现在一切都变得好不一样了……\!<br>但你好像还是老样子。\her
+message_106:
+  faceset: MainCharacter_Basil
+  faceindex: 13
+  text: 说实话，还挺让人安心的！哈哈！\her
+message_107:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 30
+  text: 唉……\! 真高兴又见到你了。\! <br>真希望奥布里和贝瑟尔也能在这儿。 \her
+message_108:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 31
+  text: 总、总之！\! 抱歉说了这么多。\! 时间不早了。 <br>我也差不多该去睡了。\her
+message_109:
+  faceset: MainCharacter_Basil
+  faceindex: 13
+  text: 晚安，\n[8]！我们明早再聊。\her
+message_130:
+  text: 你觉得想洗个澡。
+message_131:
+  text: 你感觉到有什么东西把你往下拽……
+message_150:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 30
+  text: \her真高兴一直有人在照顾玛丽的钢琴。\! 上面几乎没有一点灰尘。
+message_151:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 9
+  text: \kel希罗怎么还记得怎么弹琴啊？\! 我现在连乐谱都快看不懂了……

@@ -1,0 +1,256 @@
+message_0:
+  text: \n<粉胡子>这地方根本不像这帮人说的那么回事。\! \Com[2]我要拿回我的蛤币，听见了没！？
+message_1:
+  text: \n<FISHBOY>抓鱼养鱼是我的一个爱好。\!<br>既能打发时间，还挺有成就感。
+message_3:
+  text: \n<螃蟹戈伊尔>别看我！我长得丑！
+message_4:
+  text: \n<热狗男>\SINV[1]\c[3]热狗\c[0]……\!快来买\c[3]热狗\c[0]啊……\SINV[0]
+message_5:
+  text: \$\n<热狗摊贩>你想买根\c[3]热狗\c[0]吗？只要100蛤币...\!<br>来吧...很好吃的。\$
+message_6:
+  text: 你得到了一根\c[3]热狗\c[0]。
+message_7:
+  text: \n<热狗摊贩>好吧...\!但它们真的很好吃。
+message_36:
+  text: \n<热狗摊贩>你的蛤币不够买这个...
+message_8:
+  text: \n<小羊>我们决定来这里度蜜月，因为他们提供免费房间和豪华度假体验！
+message_9:
+  text: \n<小羊>\Com[2]豪华个屁！\!这地方破得没边了。\!<br>我都能看见墙上的漆在往下掉！
+message_10:
+  text: \n<狼>说实话，我一点都不嫌弃这里。\!<br>毕竟是免费的，其实还挺不错...\!尽管外面的儿童泳池闹鬼。
+message_11:
+  text: \n<莎蒂>你好，我是莎蒂...\!我和我的姐妹们一起开了这家咖啡馆...\!但最近生意不好，我的很多姐妹都跑去\c[11]终极度假村\c[0]工作了。
+message_12:
+  text: \n<莎蒂>现在只剩我和我妹妹埃莉诺了...
+message_13:
+  text: \n<莎蒂>\sinv[1]唉...\sinv[0]\!真希望她们能回来。\!<br>只要能再听到她们唱歌，我什么都愿意做！
+message_14:
+  text: \n<朱莉娅>我来这儿工作是因为他们开的工资不错，可我连第一份工资都还没拿到！
+message_15:
+  text: \n<露西>\}我好想念\c[11]芥末潜艇堡\c[0]里的姐妹们...
+message_16:
+  text: \n<帕姆>抱歉，我不能向未成年人出售\c[3]果汁\c[0]。
+message_17:
+  text: \n<丽塔>我和我的姐妹们在这边东边的高速公路上开了一家小咖啡馆。\!你应该去看看。\!食物很好吃！
+message_18:
+  text: \n<鲨鱼酸黄瓜>你想了解一点关于鲨鱼和/或酸黄瓜的知识吗？\!<br>只要给我一份\c[3]套餐\c[0]，我就把知道的都告诉你！
+message_19:
+  text: \n<鲨鱼酸黄瓜>嘿，太感谢了！\!<br>你想了解鲨鱼和/或酸黄瓜的知识吗？
+message_20:
+  text: 鲨鱼
+message_21:
+  text: 酸黄瓜
+message_22:
+  text: \n<鲨鱼酸黄瓜>太好了！\!我知道的是这些...
+message_23:
+  text: \n<鲨鱼酸黄瓜>鲨鱼只能往前游。<br>\!是不是很励志？\!我觉得是...
+message_100:
+  text: \n<鲨鱼酸黄瓜>鲨鱼有好几层牙齿...\!这大概它们在吃酸黄瓜时很有用吧！
+message_101:
+  text: \n<鲨鱼酸黄瓜>鲨鱼没有骨头！\!我们其实是用人类的耳朵和鼻子做的。
+message_102:
+  text: \n<鲨鱼酸黄瓜>和大众的想法相反，大多数鲨鱼并不喜欢吃人...\!除了虎鲨...\!那家伙什么都吃...
+message_24:
+  text: \n<鲨鱼酸黄瓜>11月14日是全国酸黄瓜日。<br>\!记得吃掉你今年的那根酸黄瓜！
+message_104:
+  text: \n<鲨鱼酸黄瓜>酸黄瓜太多了？\!你可以把它们埋进土里，以后再回来挖！\!只要记得埋在哪儿就行...
+message_105:
+  text: \n<鲨鱼酸黄瓜>在某些文化里，酸黄瓜被用来求偶。\!关于这个我就说这么多！
+message_106:
+  text: \n<鲨鱼酸黄瓜>觉得自己可能得了坏血病？\!那你就该早点吃根酸黄瓜！
+message_25:
+  text: \n<海牛>呃...\!哞？
+message_26:
+  text: \n<鳄鱼哥>我给每个人都买了披萨！
+message_27:
+  text: \n<GATOR GUY>呼…… \!呼…… \!我的腰好痛…… \!我这把年纪干不动了。
+message_28:
+  text: \n<鳄鱼先生>我们的股票在下跌…… \!我是说，在飞涨，涨得吓人！
+message_29:
+  text: \n<鳄鱼先生>\}不了... \!你是认真的吗？... \!别再来了... \!<br>别担心... \! 这不会有什么问题的...
+message_30:
+  text: \n<鳄鱼哥>哟，长得挺俊的嘛...
+message_31:
+  text: \n<鳄鱼哥>\}嗯嗯... \!是啊... \!没错... \!谁啊？... \!没问题。
+message_32:
+  text: \n<鳄鱼先生>\}是的，长官... \!是的，长官... \!是的，长官... \!是的，长官... \!收到... \!明白...
+message_33:
+  text: \n<LAMB>我们本来想去\c[11]最后乐园\c[0]度蜜月的……<br>结果没去成，就坐火车来了\c[11]橙色绿洲\c[0]！
+message_34:
+  text: \n<LAMB>我也不知道自己在期待什么...\!这个嘛...\!<br>挺橙的。
+message_35:
+  text: \n<WOLF>呼... 呼... \! 好热啊。\! 这附近到底有没有旅馆啊？
+message_80:
+  text: \n<SADIE>嗨，我是SADIE！\!我和姐妹们一起开了这家咖啡馆！
+message_81:
+  text: \n<SADIE>ELEANOR负责收银，想买美味的\c[3]超值套餐\c[0]就找她吧！
+message_82:
+  text: \n<SADIE>还有，唱歌的就是我姐妹们！\!<br>她们的声音好不好听？
+message_85:
+  text: \n<JULIA>我离开了\c[11]终极度假村\c[0]，回到这里了！\!可别跟我姐妹说我想念她们！\! \SINV[1]嘻嘻嘻！\SINV[0]
+message_90:
+  text: \n<LUCY>\}你好...很高兴能回来...\! 希望你喜欢这里！
+message_95:
+  text: \n<PAM>我离开了\c[11]最后乐园\c[0]，因为我想莎蒂和埃莉诺了...\!不过看起来其他人比我先走了。
+message_96:
+  text: \n<PAM>我知道我现在该操心的是蛤币，可是……\!<br>只要大家又能聚在一起，我就很开心了。\!我们总能挺过去的！
+message_60:
+  text: \n\G鳄鱼先生\SINV[1]蹦！ \!\}接着\{蹦！ \!\}接着\{蹦！ \!\}接着\{蹦\SINV[0]
+message_61:
+  text: \n<鳄鱼男>\}嗯哼...\! 三份...\! 嗯哼...\! 嗯哼...\! 我不太清楚...\! 我可以去问问...\!<br>好吧，所以你现在要四份了...
+message_62:
+  text: \n<GATOR GUY>老大最近不太有精神了……\!<br>不知道是不是出什么事了……
+message_63:
+  text: \n<鳄鱼哥>\Com[2]你好，希罗老板！\! \Com[2]祝你今天愉快，老板！
+message_64:
+  text: \n<鳄鱼哥>希罗当上新老板才这么短时间，我们的总收入就成倍暴涨！
+message_65:
+  text: \n<鳄鱼先生>照这样下去...\! 说不定哪天我们就能实现现金流为正了！
+message_66:
+  text: \n<鳄鱼哥>多亏了希罗非凡的领导，我们的商业模式比以往都更高效！\!我们正在一路冲上巅峰，耶！
+message_67:
+  text: \n<鳄鱼先生>老板，走累了吗？\!<br>要我背你走吗？
+message_68:
+  text: \n<鳄鱼哥>\}所以你是说...\!嗯哼...\!不，你没抓到重点...\!但从财政上来讲这不可能...\!我说的是财政上，不是体力上！
+message_69:
+  text: \n<鳄鱼哥>怎么样啊，老板？\! 想要一条免费的\c[5]橡皮筋\c[0]吗？\!<br>别客气。\! 我请客！
+message_70:
+  text: \n<鳄鱼哥>嘿，你还想要一根\c[5]橡皮筋\c[0]吧？\!<br>拿着吧！\!为你做任何事，老板。
+message_71:
+  text: \n<鳄鱼男>你和你的朋友们真的很喜欢\c[5]橡皮筋\c[0]啊……\!<br>不过这也不算什么毛病。\! 我这里有全世界所有的\c[5]橡皮筋\c[0]！
+message_72:
+  text: \n<鳄鱼男>我懂那种眼神！\! 那就是想要再来一根\c[5]橡皮筋\c[0]的眼神！\! 拿去，老板！\! 你为我们做了那么多，这是我该做的！
+message_73:
+  text: \n<鳄鱼男>嘿，老板！\! 我给你的\c[5]橡皮筋\c[0]还合心意吗？\!<br>挺不赖的吧？\! 你要是还想要，我能再弄点……
+message_74:
+  text: \n<鳄鱼男>给，老板！\! 再拿一根\c[5]橡皮筋\c[0]！\!<br>尽管享用吧！
+message_75:
+  text: 你得到了\c[5]橡皮筋\c[0]！
+message_120:
+  text: 你想听听这只音乐蛤吗？
+message_121:
+  text: 要合上这只音乐蛤吗？
+message_125:
+  text: \n<都市型男>尊重你的社区！
+message_126:
+  text: \n<时尚达人>爱自己！
+message_127:
+  text: \n<碎颅猛男>善待他人！
+message_128:
+  text: \n<砖头>我有为慈善捐款！
+message_130:
+  text: \n<青蛙>\}\quake[1]呱……\quake[0]\!（在等什么事情发生吗？）
+message_150:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel你真帅啊，奥默里！
+message_151:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: \aub好一个肌肉猛男！
+message_152:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her奥默里，你有在健身吗？
+message_153:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel\sinv[1]哦……奥布里……你真是让人着迷……
+message_154:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: \her先生，需要点什么吗？\! 一杯\c[3]果汁\c[0]？\! 一次背部\c[1]按摩\c[0]？\! 还是来点面包丁？
+message_155:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: \aub哇！\! 我都快习惯这种待遇了！
+message_156:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: \kel我就是未来的凯尔！\! 我的肌肉会发达到我几乎走不了路！
+message_158:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel摆个造型！嘿哈！\! 我要迷倒所有女孩。你就等着瞧吧。
+message_159:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: \aub就你这样？没戏啦。
+message_160:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 49
+  text: 女士们，冷静一下……\! 我一个就够分了。\her
+message_161:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub\sinv[1]噫————好恶心！\sinv[0] 别闹了，希罗。\! 不然我就去告诉玛丽了！
+message_162:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: \her对…对不起。
+message_170:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel\{\com[2]\{喂？这里是凯尔！
+message_171:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 25
+  text: \kel\{\com[2]\{我的客房服务到哪去了？
+message_172:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 33
+  text: \kel\{\com[2]\{已经过了45分钟了！
+message_174:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 28
+  text: \kel\}……\! 是的……\! 嗯哼……\! 嗯哼……\! 哦，那个是……\! 我…我搞错了。\! 非…非常抱歉。\! 再见。
+message_175:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 26
+  text: \kel……
+message_176:
+  text: \n<芽鼹鼠>你好，你是哪位？
+message_177:
+  text: \n<芽鼹鼠>抱歉，你打错电话了。
+message_178:
+  text: \n<芽鼹鼠>\com[2]你觉得这很好玩吗，小鬼！？
+message_179:
+  text: \n<芽鼹鼠>我妈早就提醒过我，小心你这种人！
+message_180:
+  text: \n<鼻子>\}摸鼻子！\! \quake[1]嗡嗡嗡……
+message_200:
+  text: 日安，老板。您的头发真帅！\n<鳄鱼哥>
+message_201:
+  text: 嘿，老板。这身西装真帅！\n<鳄鱼哥>
+message_220:
+  text: \n<鳄鱼哥>往前走走，往前走走……这里没什么好看的。
+message_221:
+  text: \n<鳄鱼哥>每天都有新的坑洞……\! 希望这些能算加班费。
+message_233:
+  text: \n<鳄鱼哥>我一直在补这些坑……\! 可它们老是又冒出来！
+message_222:
+  text: \n<鳄鱼哥>最近怎么样，老板？\! 可别太拼命了。
+message_223:
+  text: \n<鳄鱼哥>老板还特意跑这么远来视察？\! 真是好领导啊。
+message_234:
+  text: \n<鳄鱼哥>怎么样，老板？\! 谢谢你接手生意什么的。\! 听说你在那边干得超棒！
+message_224:
+  text: \n<鳄鱼哥>那个……我上来的路上碰到了我妈，她一直念叨个没完……\! 她说在室内戴墨镜对眼睛不好。
+message_225:
+  text: \n<鳄鱼哥>这副墨镜我总不能想摘就摘。\! 它们就像我身体的一部分！
+message_226:
+  text: \n<鳄鱼哥>唉……我妈又来了？\! 她肯定是空巢期太难受了。
+message_227:
+  text: \n<鳄鱼哥>什么？我妈来了？\! 我等下得去打个招呼！
+message_228:
+  text: \n<鳄鱼哥>耶！我妈来了！
+message_229:
+  text: \n<鳄鱼哥>呃……\! 我妈。
+message_230:
+  text: \n<鳄鱼哥>在室内戴墨镜很酷。
+message_231:
+  text: \n<鳄鱼哥>施工还没结束，游客就已经来了。\! 都不知道这算好事还是坏事……
+message_232:
+  text: \n<鳄鱼哥>修东西很有趣！

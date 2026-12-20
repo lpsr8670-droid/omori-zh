@@ -1,0 +1,16 @@
+message_0:
+  text: \n<JELLY>PALMIE小姐一直在照顾我们...
+message_1:
+  text: \n<JELLY>\sinv[1]她一直都那么温柔、那么关心我们...\! <br>我真想送她一份超级特别的礼物...
+message_2:
+  text: \n<JELLY>哇！\! 那是\c[4]感谢化石\c[0]吗？\! <br>我以前从来没见过这种东西！\! <br>那送给PALMIE小姐当礼物再完美不过了...
+message_3:
+  text: 要把\c[4]感谢化石\c[0]交给JELLY吗？
+message_4:
+  text: \n<JELLY>这是给我的吗？\! 哇... 谢谢你！\!<br>这是我刚才在壁炉里找到的！\! 也许你能用得上！
+message_5:
+  text: 你获得了\c[4]刨冰券\c[0]！
+message_6:
+  text: \n<JELLY>呵呵...\! 我把这块\c[4]感谢化石\c[0]送给PALMIE小姐时，她一定会很惊喜！
+message_7:
+  text: \n<PEANUT>嗯嗯！

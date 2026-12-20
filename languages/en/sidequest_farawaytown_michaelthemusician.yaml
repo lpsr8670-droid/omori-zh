@@ -1,0 +1,34 @@
+message_1:
+  text: \n<GUITAR GUY>嘿！我是 MICHAEL，一位即将出发的旅行音乐家！\! <br>我在 \c[11]镇广场\c[0] 弹了多年吉他，但我觉得我终于准备好继续前进了！
+message_24:
+  text: \n<GUITAR GUY>嘿，又是你们。\! 我还在努力赚够钱搬去城市，好成为大明星。
+message_2:
+  text: \n<GUITAR GUY>你们愿意帮我实现目标吗？\! 任何帮助都行！
+message_4:
+  text: 你要给多少钱？\$
+message_5:
+  text: \n<GUITAR GUY>谢谢你！\! 回报你，我会为你弹一首原创歌曲！
+message_6:
+  text: \n<GUITAR GUY>我终于要去追逐我的梦想了，<br>但这也意味着要离开我的家人……
+message_7:
+  text: \n<GUITAR GUY>我爸爸从来都不赞成我当音乐家，但我的小妹妹 JOY 一直坚持让我去闯。<br><br>她总是说“爸爸迟早会接受的”之类的话……
+message_8:
+  text: \n<GUITAR GUY>哈哈……\! 看我……\! 竟然听我小妹妹的建议。\! <br>难道我不是应该是那个给她建议的人吗？
+message_9:
+  text: 这是 GUITAR GUY 的捐款箱。
+message_10:
+  text: \n<GUITAR GUY>哇！\! 谢谢你的一切！
+message_11:
+  text: \n<GUITAR GUY>有了最后这笔捐款，看来我终于能离开这个镇子了！\! 我好像没什么要收拾的，大概很快就要走了……
+message_12:
+  text: \n<吉他手>我应该去跟大家道别才行……\! 可是……\! 我都不知道该怎么跟我爸开口……
+message_13:
+  text: \n<GUITAR GUY>我大概会先告诉我的小妹妹 JOY。
+message_20:
+  text: 你向 GUITAR GUY 捐款了 $\v[604].00。
+message_21:
+  text: \n<GUITAR GUY>嗯……\! 看来我还差得远，才能凑够离开镇子的钱……
+message_22:
+  text: \n<GUITAR GUY>好！\! 我离买到离开这里的车票越来越近了！
+message_23:
+  text: \n<GUITAR GUY>快到了……\! 再多一点，我就能去城市了！

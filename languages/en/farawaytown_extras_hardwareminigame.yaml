@@ -1,0 +1,58 @@
+message_19:
+  text: 你看到一张“招聘”海报，是一份短期帮忙分类五金件的活儿。
+message_20:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel哦！你要接下这份工作，\n[8]？\! 那样的话，我晚点再回来找你。\! 好好干哦？
+message_0:
+  text: \n<FIX-IT GUY>哟，小鬼！我看见你一直盯着那张招聘海报呢！\!<br>想不想做份轻松的活儿？
+message_1:
+  text: \n<FIX-IT GUY>太好了，小鬼！\! 我来教你怎么上手。
+message_2:
+  text: \n<FIX-IT GUY>好吧，那也行。<br>\!要是哪天想赚点外快，跟我说一声就行。
+message_3:
+  text: 电钻
+message_4:
+  text: 胶带
+message_5:
+  text: 铲子
+message_6:
+  text: 锯子
+message_7:
+  text: 锤子
+message_8:
+  text: 扳手
+message_9:
+  text: 要把\v[815]放在这里吗？
+message_10:
+  text: 你想替换掉什么？
+message_11:
+  text: 你把\v[813]放在了原来\v[815]的位置。
+message_12:
+  text: 你手里拿着一个\v[815]。
+message_13:
+  text: 你把\v[815]放在了这里。
+message_14:
+  text: 你想捡起什么？
+message_15:
+  text: 你拿起了\v[815]。
+message_16:
+  text: \n<FIX-IT GUY>嘿！你想去哪儿啊？
+message_17:
+  text: \n<修理工>我们不是说好的吗！\! 把货架摆好就付你钱！
+message_18:
+  text: 所有东西终于都各归其位了。
+message_23:
+  text: \n<修理工>好了，小鬼。\! 好好看看你身后那些货架，你应该会发现所有东西都乱成一团了！
+message_24:
+  text: \n<修理工>明明货架上头就挂着标牌，东西该放哪一目了然，可现在的人就是不当回事……\! 唉……\! 我真讨厌干零售这一行……
+message_21:
+  text: \n<修理工>总之，货架上方的标牌写着该陈列什么商品。\! 你的活儿就是把所有东西放回原位，明白了吗？\! 就靠你了，小鬼。
+message_22:
+  text: \n<修理工>\sinv[1]呼噜……\| 呼噜……\!\sinv[0] 咦？什么？你终于弄完了？\!<br>干得漂亮，小鬼！\! 这是30美元！\!<br>可别一下子全花光了！
+message_40:
+  faceset: MainCharacters_Faraway
+  faceindex: 24
+  text: \Kel嘿，\n[8]！你干得咋样？\! 你干活的时候，<br>我去公园打了一会儿篮球！\!<br>哇，真是太爽了……\! 那么……\! 你准备好了咱们就出发！
+message_30:
+  text: \n<修理工>嗯……\! 我看看……\! 呃……对！快搞定了！\! 保持住这个状态！

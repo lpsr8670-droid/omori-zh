@@ -1,0 +1,50 @@
+message_1:
+  text: \n<SMALL GIRL>哦、哦，你好，家教先生...
+message_2:
+  text: \n<SMALL GIRL>嗯……\!对不起……\!这样说好像有点自私，但是...
+message_3:
+  text: \n<SMALL GIRL>是这样的，我爸爸今天不在家，他出去办事了。\!我整个夏天都在房间里学习，我只想有一天能去公园玩。
+message_4:
+  text: \n<SMALL GIRL>你能帮我把今天的作业写完吗？这样他就不会发现了。\!我保证天黑前就回家，所以请别告诉我爸爸！
+message_5:
+  text: \n<SMALL GIRL>啊……\!我就知道-
+message_6:
+  text: \n<SMALL GIRL>等、等等...\!你是说你真的会让我去？\!<br>哦，谢谢你，家教先生！你真是太好了！
+message_8:
+  text: \n<SMALL GIRL>耶！我真的可以去公园了！\!不知道先玩什么好...\!我知道了！\!我要去玩沙坑！\!<br>\sinv[1]嘿嘿...我都等不及了！
+message_9:
+  text: \n<小女孩>再次谢谢你，先生！\! 我要去玩啦！
+message_10:
+  text: \n<小女孩>啊……\! 我就知道……\! 没关系啦！\!<br>反正我本来也该更用功一点……
+message_1000:
+  text: \n<小女孩>又要念一整天的书……\!<br>唉……不知道我哥哥现在在做什么呢……
+message_11:
+  text: JOY的语言练习卷。\! 要做完吗？
+message_12:
+  text: 在句子 “This glass of lemonade is __freshing” 里，<br>哪个前缀才是对的？
+message_13:
+  text: A) 这个
+message_14:
+  text: B) 未
+message_15:
+  text: C) 重新
+message_16:
+  text: 单词‘weight'的正确缩写是什么？
+message_17:
+  text: A) 体重。
+message_18:
+  text: B）啥。
+message_19:
+  text: C) W.
+message_20:
+  text: 哪个单词的意思是‘用手和膝盖向前爬'？
+message_21:
+  text: A) 匍匐前进
+message_22:
+  text: B) 蹭地爬行
+message_23:
+  text: C) 走路
+message_24:
+  text: 你完成了JOY的语言练习卷。
+message_25:
+  text: 你应该先做完练习卷再离开。

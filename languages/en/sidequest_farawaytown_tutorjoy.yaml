@@ -1,0 +1,80 @@
+message_0:
+  text: 墙上贴着一张招聘启事。\! 要看看吗？
+message_1:
+  text: \"急招家教！为我的女儿 JOY<br>找一位本地的语言家教！一天 $20.00！\! 请把这张传单带到我家来，简单面试一下！”
+message_2:
+  text: 要把墙上的\c[4]蓝色传单\c[0]取下来吗？
+message_3:
+  text: 背面画着去那栋房子的地图。
+message_4:
+  text: \n<浓眉>你好呀！\! 有什么事吗？
+message_100:
+  text: 你把\c[4]蓝色传单\c[0]交给了浓眉。
+message_101:
+  text: \n<浓眉>啊，你们就是 JOY 的新家教吧！
+message_5:
+  text: \n<浓眉>嗯……\! 面试太麻烦了！\! <br>你应该懂二年级的语文吧？
+message_7:
+  text: \n<浓眉毛>快点进来吧！\! 我女儿乔伊正在房间里等你呢！
+message_8:
+  text: \n<小女孩>你、你好……我是乔伊。很高兴认识你！\!<br>你们就是我的新家庭教师吧！\! 我们现在就开始吗？
+message_9:
+  text: \n<小女孩>这就是我卡住的那张练习卷……
+message_10:
+  text: \n<小女孩>这道题有点难住我了……
+message_11:
+  text: 我的铅笔在桌子__。
+message_12:
+  text: A) 里面
+message_13:
+  text: B) 旁边
+message_14:
+  text: C) 上面
+message_15:
+  text: \n<小女孩>那这道题呢？
+message_16:
+  text: 在“静静地读你的书”这个短语里，“静静地”是哪一种词？
+message_17:
+  text: A) 形容词
+message_18:
+  text: B) 副词
+message_19:
+  text: C) 介词
+message_20:
+  text: \n<小女孩>这题是最难的……
+message_21:
+  text: 下面哪个句子的写法是正确的？
+message_22:
+  text: A) “茄子煮熟了会更好吃。”
+message_23:
+  text: B) “它绝对比豆腐更好吃。”
+message_24:
+  text: C) “我觉得茄子是更好吃的软蔬菜。”
+message_25:
+  text: \n<小女孩>哦，好吧！\!我明白了...
+message_26:
+  text: \n<小女孩>等等...\!我以为正确答案是"A"吧？
+message_27:
+  text: \n<小女孩>嗯...\!可是...\!正确答案不是"B"吗？
+message_28:
+  text: \n<SMALL GIRL>嗯……\! 等等……\! 正确答案不是“C”吗？
+message_29:
+  text: \n<SMALL GIRL>哦，我明白了！\! 你一定是在考我吧……
+message_30:
+  text: \n<SMALL GIRL>对不起，我以前从来没请过家教，不知道该怎么弄！
+message_31:
+  text: \n<SMALL GIRL>谢谢！\! 我好像有点懂了……\! 呵呵……
+message_32:
+  text: \n<THICK EYEBROWS>你好！你好！\! 乔伊！你最近怎么样？\! <br>这些家教对你有没有一点帮助呢？
+message_33:
+  text: \n<THICK EYEBROWS>啊！\! 看来你已经做完练习卷了……
+message_34:
+  text: \n<THICK EYEBROWS>干得太棒了！\! 你干脆去当全职家教吧！\! <br>这是你的报酬！
+message_35:
+  text: \n<浓眉>请明天再来吧！
+message_36:
+  text: \n<浓眉>你好！你是为了辅导海报来的吗？\! 不是？哦……
+message_37:
+  text: \n<浓眉>JOY 现在应该在她房间里。\! 谢谢你的帮忙！
+message_1000:
+  text: 呃……\! 注意言辞……

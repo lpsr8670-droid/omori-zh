@@ -1,0 +1,214 @@
+message_0:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 那么……\!你现在想去哪儿，\n[8]？\kel
+message_1:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: 看来郊区附近真没什么好玩的，是吧？\kel
+message_2:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 哦，去\c[11]远方公园\c[0]怎么样？\!对，就去公园！\kel
+message_3:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: 我们过来的时候正好路过那里。\kel
+message_4:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 听起来很有趣，对吧？\kel
+message_20:
+  text: 等等，别走！\!求你了！\who
+message_21:
+  text: 抱歉，老兄。我帮不了你。你自己解决吧！\who
+message_22:
+  faceset: MainCharacters_Faraway
+  faceindex: 18
+  text: 糟糕……\!那边好像有人在吵闹。\kel
+message_23:
+  faceset: MainCharacters_Faraway
+  faceindex: 18
+  text: 去看看吧。\kel
+message_24:
+  text: 这不关我的事。\!<br>你要是有跟她过不去的地方，就自己去找她说，你这怪人！\who
+message_25:
+  text: 我求求你了。\!就帮我把东西要回来吧。\who
+message_26:
+  text: 她根本不肯听我的……\who
+message_27:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 等等……\!那是……？\kel
+message_28:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: 那是贝瑟尔！\!别欺负他了，恶霸！\kel
+message_29:
+  text: 什么？\!谁在那儿？\who
+message_30:
+  text: 哦，只是凯尔啊……\!真是的，碎碎念……\who
+message_31:
+  text: 你干嘛多管闲事？\who
+message_32:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: 那你怎么不去烦别人呢，金？\kel
+message_33:
+  text: 切。\! 哟，你还挺趾高气扬的是吧？\kim
+message_34:
+  text: 这地方还轮不到你定规矩！\kim
+message_35:
+  text: \Com[2]\{那边在搞什么名堂！？\who
+message_36:
+  text: 哦，嗨，奥布里……\!<br>这个书呆子凯尔才出现就想<br>对我发号施令！\! 得让他见识见识！\kim
+message_37:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: 凯尔……\! 你想干什么？\aub
+message_38:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: 别再纠缠贝瑟尔了！\! 你怎么能这样！？\!<br>我们以前都是朋友啊，你不记得了吗？\!<br>你跟她说，\n[8]！\kel
+message_39:
+  faceset: MainCharacters_Faraway
+  faceindex: 3
+  text: ……\! \n[8]在这儿？\aub
+message_40:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: 哇，真的是你啊。\!<br>好久不见了，不过你真是一点都没变。\aub
+message_41:
+  faceset: MainCharacters_Faraway
+  faceindex: 10
+  text: 你离家出走了多久了？\!<br>三年……？\! 也许四年？\!<br>躲在自己的小泡泡里，一定很舒服吧。\aub
+message_42:
+  faceset: MainCharacters_Faraway
+  faceindex: 21
+  text: 注意点，奥布里！\!<br>你不知道他都经历了什么。\kel
+message_43:
+  faceset: MainCharacters_Faraway
+  faceindex: 2
+  text: 哼……\! 随便吧。\aub
+message_44:
+  faceset: MainCharacter_Basil
+  faceindex: 34
+  text: 奥布里！\! 求你了……\! 听我说……\bas
+message_45:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: 喂，别这样！\kel
+message_46:
+  faceset: MainCharacters_Faraway
+  faceindex: 3
+  text: 别管了，凯尔。这不关你的事。\aub
+message_47:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: 你到底怎么回事，奥布里！？\kel
+message_48:
+  faceset: MainCharacters_Faraway
+  faceindex: 21
+  text: 呃…… \n[8]！\! 拜托了！我们得做点什么！\kel
+message_49:
+  faceset: MainCharacters_Faraway
+  faceindex: 10
+  text: 哈哈……\! 你们真的要打架吗？\aub
+message_50:
+  faceset: MainCharacters_Faraway
+  faceindex: 11
+  text: 是啊，为什么不呢？\!<br>你们两个一起上对付我！怎么样？\!<br>\Com[2]放马过来吧！\! 我把你们俩一起摆平！\aub
+message_70:
+  text: 哦，糟了……\! 奥布里，你还好吗？\!<br>你……你受伤了……\kim
+message_71:
+  faceset: MainCharacters_Faraway
+  faceindex: 6
+  text: 我-我没事……\aub
+message_72:
+  text: 不，你有事！你在流血！\!<br>快点，我们得把你带离这里！\kim
+message_73:
+  faceset: MainCharacters_Faraway
+  faceindex: 6
+  text: 呃……\! 这笔账我记下了……\aub
+message_74:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: 哇，刚才那下可就真见血了。\!<br>幸好你带着刀，不然我们就- \kel
+message_75:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: \Com[2]等-等一下！\! 把那个给我！\kel
+message_76:
+  text: 凯尔把你的\c[13]牛排刀\c[0]拿走了。
+message_77:
+  faceset: MainCharacters_Faraway
+  faceindex: 22
+  text: 你不该随身带着这种东西，\n[8]……\! 太危险了！\kel
+message_78:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: 唉……\! 自你上次见她以来，奥布里真的变了好多。\!<br>她和她的新朋友净是惹麻烦。\kel
+message_79:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: 可怜的贝瑟尔……\kel
+message_80:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: 我们去检查一下他有没有事吧。\kel
+message_100:
+  faceset: MainCharacters_Faraway
+  faceindex: 18
+  text: 嘿，贝瑟尔。你还好吗？\kel
+message_101:
+  faceset: MainCharacter_Basil
+  faceindex: 32
+  text: 啊……\!我没事……\!谢谢你……\!凯尔……\bas
+message_102:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 不知道你有没有发现，\n[8]也来了！\!<br>跟它打个招呼吧，\n[8]！\kel
+message_103:
+  faceset: MainCharacter_Basil
+  faceindex: 33
+  text: 哦……\!嗨，\n[8]。\!好久不见了呢，对吧？\!<br>哈哈……\bas
+message_104:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \{\sinv[1]哇呼！\!这次重逢太开心啦！！\kel\}
+message_105:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 那么，你今天想和我们一起出去玩吗？\kel
+message_106:
+  faceset: MainCharacter_Basil
+  faceindex: 32
+  text: 哦、哦……\!对不起……\!我很想去，可是……\!<br>我……\!我还是先回家比较好。\bas
+message_107:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 咦？真的吗？你确定吗？\kel
+message_108:
+  faceset: MainCharacter_Basil
+  faceindex: 34
+  text: 我的，嗯……\!我奶奶最近身体一直不太舒服。\bas
+message_109:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: 哦，听到这个消息我很难过。\kel
+message_110:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: 至少让我们送你回家嘛。\!<br>好久都没大家一起玩了！\kel
+message_111:
+  faceset: MainCharacter_Basil
+  faceindex: 33
+  text: 哦、哦……\!那、那好吧……\!谢谢你们。\bas
+message_112:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: 贝瑟尔的家到了！\!就是那个绿屋顶的房子！\kel
+message_123:
+  faceset: MainCharacter_Basil
+  faceindex: 32
+  text: 那个……\!你们不是说要送我回家的吗？\bas

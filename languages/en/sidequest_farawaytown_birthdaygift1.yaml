@@ -1,0 +1,46 @@
+message_0:
+  text: \n<满是皱纹的额头>\sinv[1]嗯……\! 嗯嗯……\! 嗯嗯嗯————……
+message_1:
+  text: \n<皱眉额头>该死！\! 我完全不知道我在看什么！
+message_2:
+  text: \n<皱眉额头>嘿，你！\! 你还年轻，对吧？\! 一个年轻人能帮帮像我这样的老家伙吗？
+message_3:
+  text: \n<WRINKLY FOREHEAD>我儿子杰西明天就满10岁了，我真想送他一样他真心喜欢的东西。
+message_4:
+  text: \n<WRINKLY FOREHEAD>能帮我在店里转转，替我挑一样东西吗？
+message_5:
+  text: 一款叫\c[4]《超级无敌芽鼹鼠吞噬者——鼹鼠的复仇III》\c[0]的新游戏。
+message_6:
+  text: 它的分级是M级（成人级）。\! 要买吗？
+message_7:
+  text: \n<WRINKLY FOREHEAD>所以说……\! 现在的小孩子就爱玩这种东西？
+message_8:
+  text: \n<满脸皱纹的额头>\c[4]超级无敌芽鼹鼠终结者 - 鼹鼠复仇记 III\c[0]？\! 我实在不懂这有什么吸引力，不过随你吧！
+message_17:
+  text: \n<满脸皱纹的额头>这是我刚才扫地时找到的好东西……\! <br>就送给你吧！
+message_18:
+  text: 你获得了\c[4]贝壳\c[0]。
+message_9:
+  text: \n<满脸皱纹的额头>\quake[1]哎呀\!\quake[0] 这游戏的标价是……\! 唉哟……\! 我的钱包啊……
+message_10:
+  text: \n<满脸皱纹的额头>唉……\! 好吧……\! 只要我儿子喜欢，这钱就花得值！
+message_11:
+  text: \n<满脸皱纹的额头>嘿！谢谢你的帮忙，伙计。
+message_12:
+  text: \n<满脸皱纹的额头>你知道吗……\! 这种事我真该请个顾问来帮忙。
+message_13:
+  text: \n<皱眉额头>我儿子不喜欢跟我谈他的爱好，但我总得跟上这些新奇玩意儿！
+message_14:
+  text: \n<皱眉额头>我住在这条街南边的一栋小房子里！\! <br>就是那栋棕色屋顶的房子。
+message_15:
+  text: \n<WRINKLY FOREHEAD>有空的话，欢迎常来玩呀！
+message_16:
+  text: \n<满脸皱纹>嘿，大伙儿！
+message_19:
+  text: \n<满是皱纹的额头>看起来很整齐，对吧？
+message_30:
+  text: \n<SHOPKEEP>啊……\! \c[4]超级终极芽鼹鼠吃豆人\c[0] <br>\c[4]鼹鼠的复仇 III\c[0]……\! 好选择！\! 给你！
+message_31:
+  text: \n<SHOPKEEP>等等，你不能不付钱就拿着游戏走人！
+message_32:
+  text: \n<WRINKLY FOREHEAD>嘿！你们是刚才那些孩子！\! 我儿子在楼上房间，但他不太喜欢陌生人……

@@ -1,0 +1,326 @@
+message_0:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas奥默里！
+message_1:
+  faceset: MainCharacter_Basil
+  faceindex: 0
+  text: \bas……
+message_2:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas真的是……\!真的是你啊！\!<br>太好了，你终于来了……我好安心。
+message_3:
+  faceset: MainCharacter_Basil
+  faceindex: 4
+  text: \bas我很努力地想找到出去的路，可是……\!这里实在太大了。\!<br>我一直迷路，迷了一次又一次……所以过了一阵子……<br>我就放弃了……
+message_4:
+  faceset: MainCharacter_Basil
+  faceindex: 4
+  text: \bas对不起……\!也许我该再努力一点的……
+message_5:
+  faceset: MainCharacter_Basil
+  faceindex: 0
+  text: \bas待在这里的这段时间，我一直翻着我的\c[4]相册\c[0]来陪自己……
+message_6:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas每次我感到害怕的时候，我就会看看我们在一起的开心回忆，这样就能平静下来……
+message_7:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas我就知道你会来救我的，奥默里！<br>毕竟你是我最好的朋友嘛！
+message_8:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas既然你来了，我们一定能出去的！\!
+message_9:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas这里好像有点危险，不过……我相信你……
+message_10:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas带路吧，奥默里！
+message_20:
+  faceset: MainCharacter_Basil
+  faceindex: 6
+  text: \bas嘿，奥默里……\!我一直在想……\!<br>你知道我是怎么到这里来的吗？
+message_21:
+  faceset: MainCharacter_Basil
+  faceindex: 6
+  text: \bas我一直在回想，可是记忆有点模糊……\!<br>我记得……\!我当时在看一张照片……\!<br>一张\quake[1]\fn<OMORI_GAME>破损小提琴的照片……
+message_22:
+  faceset: MainCharacter_Basil
+  faceindex: 4
+  text: \bas还是说……\!嗯……\!也许是我自己想象出来的？\!我也不确定……
+message_23:
+  faceset: MainCharacter_Basil
+  faceindex: 6
+  text: \bas啊……\!还有别的事情，不过……
+message_24:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas唔……\!那……\!那大概没什么。\!<br>我们快点离开这里吧！
+message_29:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas嘿，奥默里……
+message_30:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas我觉得不安全，就躲在这里了，不过很高兴找到我的是你。
+message_31:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas大家怎么样了？\!<br>希望大家没有太为我担心……\!<br>我迫不及待想再见到大家了！
+message_40:
+  faceset: MainCharacter_Basil
+  faceindex: 6
+  text: \bas嘿、嘿……\!奥默里……\!我想了一下……\!我觉得有件事该告诉你……\!<br>你能听我说一下吗？
+message_41:
+  faceset: MainCharacter_Basil
+  faceindex: 3
+  text: \bas奥默里……？
+message_50:
+  faceset: MainCharacter_Basil
+  faceindex: 0
+  text: \bas你还好吗，奥默里？\!你有点怪怪的……
+message_51:
+  faceset: MainCharacter_Basil
+  faceindex: 4
+  text: \bas我不在的时候发生什么事了吗？
+message_60:
+  faceset: MainCharacter_Basil
+  faceindex: 4
+  text: \bas嘿……\!真不好意思提起这件事，但是……\!<Br>有件事一直让我很在意……
+message_61:
+  faceset: MainCharacter_Basil
+  faceindex: 3
+  text: \bas就是……\!嗯……\!关于玛丽的事……\!<br>你是不是知道我在说什么？
+message_62:
+  faceset: MainCharacter_Basil
+  faceindex: 4
+  text: \bas呀啊！\!这里有好多虫子……\!我不喜欢这个地方……
+message_63:
+  faceset: MainCharacter_Basil
+  faceindex: 3
+  text: \bas好痛！\!这些虫子真的好疼……\!它们好像在咬我！\!呀啊！我赶不走它们！
+message_64:
+  faceset: MainCharacter_Basil
+  faceindex: 3
+  text: \bas它们太多了！它们在啃我！奥默里！救救我！！
+message_70:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas嘿，奥默里……\!你……\!你迷路了吗？<br>迷路也没关系的。我不会取笑你，我保证！
+message_80:
+  faceset: MainCharacter_Basil
+  faceindex: 3
+  text: \bas等-等等……\!我……\!对不起，奥默里。\!<br>我今天状态不太对……
+message_81:
+  faceset: MainCharacter_Basil
+  faceindex: 3
+  text: \bas有些不对劲……\!<br>有件事我必须告诉你……\!<br>求你了……\!奥默里……\!你愿意听我说吗？
+message_90:
+  faceset: MainCharacter_Basil
+  faceindex: 4
+  text: \bas奥默里……\|\^ 我一点都不喜欢这个地方……\|\^<br>这里感觉不太安全。\|\^
+message_91:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas不过……\|\^ 至少我们还有彼此。\|\^ 哈哈……\|\^
+message_92:
+  faceset: MainCharacter_Basil
+  faceindex: 4
+  text: \bas其实……\|\^ 有件事一直让我很在意……\|\^<br>你愿意听听看吗？\|\^
+message_100:
+  faceset: MainCharacter_Basil
+  faceindex: 0
+  text: \bas电梯？\!不知道会通向哪里呢。\!说不定能带我们回家！
+message_101:
+  faceset: MainCharacter_Basil
+  faceindex: 6
+  text: \bas其-其实……\!趁我们在这儿。\!<br>我能跟你说件事吗？\!奥默里？
+message_102:
+  text: 你想去哪里？
+message_103:
+  text: 异世界
+message_104:
+  text: 辽阔森林
+message_105:
+  text: 芽鼹鼠村
+message_106:
+  text: 深井
+message_111:
+  text: 黑色空间
+message_107:
+  faceset: MainCharacter_Basil
+  faceindex: 4
+  text: \bas等一下，奥默里。\!我……我好像卡住了。
+message_108:
+  faceset: MainCharacter_Basil
+  faceindex: 4
+  text: \bas你能帮我一把吗？
+message_109:
+  text: \bas嗯……\| 呃……\| 呜啊……\| 奥……默里……
+message_110:
+  faceset: MainCharacter_Basil
+  faceindex: 4
+  text: \bas嘿，奥默里……\!这地方看起来不太安全……\!<br>我们也许该找找别的路出去……
+message_120:
+  faceset: MainCharacter_Basil
+  faceindex: 6
+  text: \bas嘿，奥默里……\!<br>有件事我一直想告诉你……\!<br>我脑子里总会出现一些画面……
+message_121:
+  faceset: MainCharacter_Basil
+  faceindex: 4
+  text: \bas是我和你……\!还有……\!我们在……\!<br>我们并肩站在一起……
+message_122:
+  faceset: MainCharacter_Basil
+  faceindex: 3
+  text: \bas……\!还有玛丽……\!玛丽也在那儿……\!可是……
+message_123:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas希罗！是你啊！\!你怎么会在这儿？
+message_124:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas看，奥默里！希罗在这儿！\!我们跟着他吧！
+message_125:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas凯尔！\!奥布里！\!真高兴见到你们！！
+message_126:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas你们过得怎么样？\!想我了吗？嘿嘿……
+message_127:
+  faceset: MainCharacter_Basil
+  faceindex: 3
+  text: \bas等-等等……\!你们……\!你们在干什么？
+message_128:
+  faceset: MainCharacter_Basil
+  faceindex: 3
+  text: \bas奥默里——
+message_134:
+  text: 手指。
+message_130:
+  faceset: MainCharacter_Basil
+  faceindex: 4
+  text: \bas唔……奥默里……\! 你好像有点冷淡呢……\!<br>是我做错了什么吗？
+message_131:
+  faceset: MainCharacter_Basil
+  faceindex: 3
+  text: \bas\{\Com[2]啊啊啊！ \Com[2]这是怎么回事！？
+message_132:
+  faceset: MainCharacter_Basil
+  faceindex: 3
+  text: \bas\Com[2]\{奥默里！！\! 救救我！！！
+message_133:
+  faceset: MainCharacter_Basil
+  faceindex: 3
+  text: \bas\Com[2]\{求求你！！！！
+message_140:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas喂，那边是出口吗？\! 这也太快了……哈哈……\!
+message_141:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas奥默里，我真高兴你是我的朋友。\!<br>你好像总是知道该怎么处理好一切……\!<br>我真的很佩服你。
+message_142:
+  faceset: MainCharacter_Basil
+  faceindex: 6
+  text: \bas唔……奥默里……\! 其实……\! 抱歉……\!<br>在走之前，有件事……\! 呃……
+message_143:
+  faceset: MainCharacter_Basil
+  faceindex: 6
+  text: \bas有件事我必须告诉你……
+message_144:
+  faceset: MainCharacter_Basil
+  faceindex: 4
+  text: \bas是关于……\! 是关于玛丽的事……
+message_145:
+  faceset: MainCharacter_Basil
+  faceindex: 3
+  text: \bas\Com[2]什、什么？\! 怎么回事！？\! \Com[2]出口消失了！
+message_146:
+  faceset: MainCharacter_Basil
+  faceindex: 4
+  text: \bas不好了……\! 奥默里……\!<br>我们现在该怎么办？
+message_147:
+  faceset: MainCharacter_Basil
+  faceindex: 4
+  text: \bas奥……奥默里…… ！
+message_148:
+  faceset: MainCharacter_Basil
+  faceindex: 4
+  text: \bas奥……奥默里，救救我！
+message_150:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas看！是出口！\! 我们终于出去了，奥默里！
+message_151:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas快点，走吧！大家都在等我们呢！
+message_160:
+  text: 猫
+message_161:
+  text: 烤焦
+message_162:
+  text: 玩具
+message_163:
+  text: 游戏
+message_164:
+  text: 电视
+message_165:
+  text: 书
+message_166:
+  text: 约会
+message_167:
+  text: 吐司？
+message_168:
+  text: 乐趣
+message_169:
+  text: 卡片
+message_170:
+  text: 沉重
+message_171:
+  text: 烹饪
+message_172:
+  text: 夏天
+message_173:
+  text: 朋友
+message_174:
+  text: 消失了
+message_175:
+  text: 饼干
+message_176:
+  text: 凯尔
+message_177:
+  text: 布鲁克
+message_180:
+  text: \n<玛丽?>拓展你的心灵，奥默里！
+message_181:
+  text: \n<玛丽?>拓展！
+message_182:
+  text: \n<玛丽?>拓展你的心灵！
+message_183:
+  text: \n<玛丽?>拓展吧，奥默里！
+message_184:
+  text: \n<玛丽?>\fn<OMORI_GAME>拓展……
+message_185:
+  text: \n<玛丽?>\}\}\fn<OMORI_GAME>拓展……
+message_186:
+  text: \n<蓝发女孩>别跟我说话。
+message_187:
+  text: \n<蓝云>跟着云走！
+message_188:
+  text: 颠倒过来。
+message_189:
+  text: \n<SKELE>跳舞吧，皮小子！
+message_190:
+  text: 你美美地睡了个好觉。

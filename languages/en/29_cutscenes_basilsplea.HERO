@@ -1,0 +1,290 @@
+message_0:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 17
+  text: 啊……\! \n[8]……\! 只有你一个人来了啊……\bas
+message_1:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 17
+  text: 我很高兴你来了。\bas
+message_2:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 17
+  text: 真的……\! 真的很高兴见到你。\bas
+message_3:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 20
+  text: 看看我们周围。\! 你现在能看到它了，对吧？\bas
+message_4:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 20
+  text: 那个东西……\! 就在你身后。\bas
+message_5:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 20
+  text: 那天它找上了你……\! 玛丽死的那天。\bas
+message_6:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 19
+  text: 当玛丽……\! 当玛丽摔下去的时候……\bas
+message_7:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 17
+  text: 你……\! 你不是会做那种事的人。\bas
+message_8:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 17
+  text: 是你身后的那个东西做的……对吧？\bas
+message_9:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 17
+  text: 你是个好人，\n[8]。\! 我知道你是个好人！\bas
+message_10:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 20
+  text: 好人是不会做那种事的……\bas
+message_11:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 17
+  text: 过了这么久……\! 你终于回来找我了。\bas
+message_12:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 16
+  text: 可是……\! 明天……\! 你就要离开了。\bas
+message_13:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 25
+  text: \Com[2]\{\fn<OMORI_GAME>\quake[1]你…你怎么能这么做！？！\bas
+message_14:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 24
+  text: \Com[2]\fn<OMORI_GAME>你好过分，\n[8]。\! \Com[2]太过分了！\bas
+message_15:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 21
+  text: 啊……\! 现在它把我们包围了。\bas
+message_16:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 20
+  text: 你能看到它吗，\n[8]？\!<br>已经没有出路了，不是吗？\bas
+message_17:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 21
+  text: 你要去哪里！？\! <br>\Com[2]别想抛下我！\bas
+message_18:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 25
+  text: \fn<OMORI_GAME>\Com[2]别、别说了！ \Com[2]别说了！ \Com[2]别说了！ \Com[2]别说了！ \Com[2]别说了！ \Com[2]别说了！ \Com[2]别说了！\bas
+message_19:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 24
+  text: \fn<OMORI_GAME>我不想……我不想……\! 一个人……\! 不要再这样了……\! <br>你……不可以……再抛下我……\bas
+message_20:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 17
+  text: \bas不是的……\! 你不会抛下我的。\! 你不会那样的，\n[8]！
+message_21:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 19
+  text: \bas又是你身后的那个东西，对吧？
+message_22:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 21
+  text: \bas啊！它在那儿！\! 你看到了吗？
+message_23:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 25
+  text: \bas\fn<OMORI_GAME>\Com[2]离远点！\! \Com[2]别靠近\n[8]！
+message_24:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 16
+  text: \bas……
+message_25:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 17
+  text: 不管怎么样我都会保护你的，\n[8]。<br>交给我吧！\bas
+message_26:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 19
+  text: 当那个东西害死玛丽的时候……\!<br>当那个东西毁掉我所有照片的时候……\!\bas
+message_27:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 20
+  text: 我什么都没有说……\!<br>我不想让别人觉得是你做的，\n[8]。\bas
+message_28:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 25
+  text: \n[8]……\! \n[8]不会……做那种事的。\bas
+message_29:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 16
+  text: \bas……
+message_30:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 17
+  text: \bas别担心，\n[8]……\! 我会再救你一次。
+message_31:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 25
+  text: \bas你身后的那个东西……\! 我要彻底把它除掉。
+message_32:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 17
+  text: \n[8]……\! 别害怕。\bas
+message_33:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 19
+  text: 我也很害怕，但是……\! 这样才是最好的。\bas
+message_35:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 17
+  text: 一切都会好起来的……\bas
+message_36:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 24
+  text: \fn<OMORI_GAME>一切……\bas
+message_37:
+  faceset: MainCharacter_Basil_Dark
+  faceindex: 25
+  text: \fn<OMORI_GAME>……都会……好起来的……\bas
+message_50:
+  faceset: MainCharacter_Basil
+  faceindex: 31
+  text: \bas你好，\n[8]。
+message_51:
+  faceset: MainCharacter_Basil
+  faceindex: 30
+  text: \bas你找到回家的路了。
+message_52:
+  faceset: MainCharacter_Basil
+  faceindex: 28
+  text: \bas我不知道有没有好好跟你说过这句话，但是……\! 对不起，给你添了那么多麻烦。
+message_53:
+  faceset: MainCharacter_Basil
+  faceindex: 17
+  text: \bas把\c[4]相册\c[0]给你的时候……\!<br>我是真的想让你收下它。
+message_54:
+  faceset: MainCharacter_Basil
+  faceindex: 16
+  text: \bas可是不知道为什么……\! 每次我想帮忙的时候……\!<br>最后总是变成给你添麻烦。
+message_55:
+  faceset: MainCharacter_Basil
+  faceindex: 27
+  text: \bas就连那时候也是……
+message_56:
+  faceset: MainCharacter_Basil
+  faceindex: 26
+  text: \bas……
+message_57:
+  faceset: MainCharacter_Basil
+  faceindex: 16
+  text: \bas我们感受到的这些痛苦……\! 还有心里的愧疚……
+message_58:
+  faceset: MainCharacter_Basil
+  faceindex: 17
+  text: \bas就算你试着把所有情绪都憋在心里……\! 也总会以某种方式流露出来。
+message_59:
+  faceset: MainCharacter_Basil
+  faceindex: 28
+  text: \bas我想说，一切都会好起来的。\!<br>我们别无选择，只能继续走下去。
+message_60:
+  faceset: MainCharacter_Basil
+  faceindex: 31
+  text: \bas但是...\! 这要由你自己决定。
+message_61:
+  faceset: MainCharacter_Basil
+  faceindex: 30
+  text: \bas奥布里、凯尔和希罗是好朋友。\!<br>你要相信他们会原谅我们的。
+message_62:
+  faceset: MainCharacter_Basil
+  faceindex: 16
+  text: \bas要真正相信这一点很难...\! 但是...
+message_63:
+  faceset: MainCharacter_Basil
+  faceindex: 30
+  text: \bas相册里的照片...\! 它们不只是照片。\!<br>它们是真实的回忆。
+message_71:
+  faceset: MainCharacter_Basil
+  faceindex: 29
+  text: \bas我们的回忆！\! 那是我们友谊的证明！
+message_64:
+  faceset: MainCharacter_Basil
+  faceindex: 30
+  text: \bas把那些照片紧紧抱在怀里...\!<br>记住你想要守护的东西。
+message_65:
+  faceset: MainCharacter_Basil
+  faceindex: 31
+  text: \bas哈哈...\! 对不起...\! 看来又给你添麻烦了。
+message_67:
+  faceset: MainCharacter_Basil
+  faceindex: 28
+  text: \bas通往你未来的路很快就会敞开，但最终怎么做，只有你能决定。
+message_68:
+  faceset: MainCharacter_Basil
+  faceindex: 30
+  text: \bas虽然帮不上什么忙，但是...\! 我会为你加油的。
+message_69:
+  faceset: MainCharacter_Basil
+  faceindex: 31
+  text: \bas\n[8]...
+message_70:
+  faceset: MainCharacter_Basil
+  faceindex: 31
+  text: \bas我们一起创造新的回忆吧，好吗？
+message_80:
+  text: \n[8]...\! 时间快到了。\mar
+message_81:
+  text: 这几天你经历了很多。\!<br>你一定很累吧...\mar
+message_82:
+  text: 我们都会犯错...\!<br>而这件事，你已经逃避了很久了。\mar
+message_83:
+  text: 有时候承认错误很难，<br>但你会原谅自己的，对吧？\mar
+message_90:
+  text: 你能做到的，\n[8]。\!<br>你已经为此付出了很多努力...\!<br>现在只剩最后一件事了。 \mar
+message_91:
+  text: 要相信我永远都会守护着你，好吗？\!<br>只要你还记得我，我就一直在这里...\mar
+message_140:
+  text: 嗨，亲爱的！我们都收拾好，准备出发了！\!<br>我们会在楼下的车里等你。<br>准备好了就出来吧！\n<MOM>
+message_150:
+  text: 要看看贝瑟尔的房间吗？
+message_161:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 46
+  text: 求你了... \n[8]。\! 你不该看到这些的。\her
+message_163:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 46
+  text: 你今天要搬走了...\!<br>要开始全新的生活了。\her
+message_164:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 46
+  text: 这里的一切交给我们吧。\her
+message_165:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 46
+  text: 你先走吧...\!<br>\fn<OMORI_GAME>我们会没事的。\! 我想...\her
+message_151:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 46
+  text: 你先走吧...\! 我们会没事的。\! 我想...\her
+message_166:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 44
+  text: 为什么，贝瑟尔...\! 你为什么要这么做？\kel
+message_171:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 45
+  text: \n[8]...\! 为什么这种事总是发生在我们身上？\kel
+message_167:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 47
+  text: 对不起，贝瑟尔。\! 请原谅我...\aub
+message_168:
+  text: 你得去你的新家了。
+message_169:
+  text: 妈妈的车正在等你。
+message_190:
+  text: \n<POLLY>为什么……\! 为什么我这么没用？
+message_170:
+  text: 要打开贝瑟尔的门吗？
+message_180:
+  text: 下面好远……\| 你要跳下去吗？

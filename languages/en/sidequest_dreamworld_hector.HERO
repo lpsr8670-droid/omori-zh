@@ -1,0 +1,60 @@
+message_0:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 20
+  text: \kel等、等一下……大家先别走！\! ……\! 糟糕……\!<br>他跑哪儿去了\!？我明明刚刚才见到他的！
+message_1:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her谁啊？
+message_2:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 29
+  text: \kel\c[13]赫克托\c[0]，我的宠物石头！\!我发誓我刚才明明还在口袋里。
+message_3:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 33
+  text: \kel\sinv[1]\Com[2]不~~~\{~~~~\{~~~~~~\{~~~~~~!!!
+message_4:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 33
+  text: \kel\{\Com[2]\sinv[1]\c[13]赫克托~~~\{~~~~~~~\{~~~~~~~~~\c[0]!!!
+message_5:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 21
+  text: \kel肯定是我不注意的时候，他从口袋里<br>掉出去了……
+message_6:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 23
+  text: \kel对不起，\c[13]HECTOR\c[0]……我早该小心一点的……
+message_7:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: \aub有什么大不了的？不就是一块石头嘛？
+message_8:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: \kel不许你这么说！\!<br>他不只是一块石头……
+message_9:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: \kel\Com[2]\{他可是我们的家人啊！！！
+message_10:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: \her别担心！他很快就会出现的，凯尔。
+message_11:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: \her\}大概吧……
+message_12:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 22
+  text: \kel我真希望是这样……
+message_13:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 23
+  text: \kel等一下，\c[13]赫克托\c[0]！\!<br>我一定会找到你的...\! 我保证！
+message_15:
+  text: \n<希瑟>我们永远为你骄傲，儿子。
+message_16:
+  text: \n<小希瑟>去追寻你的梦想吧，兄弟！

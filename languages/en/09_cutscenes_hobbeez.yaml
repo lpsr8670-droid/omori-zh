@@ -1,0 +1,154 @@
+message_0:
+  text: \who\Sinv[1]喂~~~~\!喂~~~~~~？\!<br>\n[8]？\!有人在吗？\who\sinv[0]
+message_1:
+  text: 你还记得我吗？\!我是你的老朋友，凯尔！\who
+message_2:
+  text: 那个，我……\!呃……\!我看到你家前面挂着“出售”的牌子……\!然后我……\!呃……\!听我妈说你很快就要搬走了。\kel
+message_3:
+  text: 我在想……\!你走之前要不要再和我出去玩一次……什么的……\!就当是为了以前的情分嘛，你懂的？\kel
+message_4:
+  text: …… ……\! <br>\sinv[1]喂~~~~~~？\! \n[8]？\!有人在吗？\kel
+message_5:
+  text: 你确定吗？\!<br>这个决定可不能反悔哦。
+message_6:
+  text: 你真的确定吗？
+message_11:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \Com[2]哇哦，你真的出来了！\kel
+message_12:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: 呃……\!我、我是说……\kel
+message_13:
+  faceset: MainCharacters_Faraway
+  faceindex: 18
+  text: 好吧，我就跟你实话实说了，\n[8]。\! <br>我真没想到你今天会出来，所以其实我一点计划都没有。\kel
+message_14:
+  faceset: MainCharacters_Faraway
+  faceindex: 18
+  text: '...\kel'
+message_15:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: 嘿，我知道了！我们去\c[11]霍比模型店\c[0]吧！\!<br>就是\c[11]远方广场\c[0]里的那家兴趣用品店。\kel
+message_16:
+  faceset: MainCharacters_Faraway
+  faceindex: 24
+  text: 你还记得路吧？\!<br>我们小时候经常去那儿。\kel
+message_17:
+  faceset: MainCharacters_Faraway
+  faceindex: 13
+  text: 那还等什么？\kel
+message_18:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \Com[2]\{走吧！！\}\kel
+message_19:
+  text: 哦……\!好吧，那就……我明白了。\!<br>……\!唉，我想我也算是努力过了……\kel
+message_30:
+  text: \{\{\Com[2]让开点，书呆子们！！\who
+message_31:
+  faceset: MainCharacters_Faraway
+  faceindex: 21
+  text: 呃，是……他们。\!<br>希望我们别再撞上那群人了。\kel
+message_32:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: 那群人只会惹麻烦，<br>我今天想过得顺心一点！\kel
+message_50:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 那么……\!我们到\c[11]霍比模型店\c[0]了！\kel
+message_51:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: 你应该有一阵子没来过这儿了……\!不过这里其实没变多少！\kel
+message_52:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: 全是些老东西……\! <br>《太空男孩船长》游戏、甜心的电影、还有几块\c[13]宠物岩石\c[0]……\!不过现在都成复古货了！\kel
+message_53:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 其实……\!既然来了，我大概该给希罗买份礼物。\!他现在在上大学，不过明天应该就会回来。\kel
+message_54:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: 他在学当医生，那我是不是该给他买……\!<br>一点药？\kel
+message_55:
+  faceset: MainCharacters_Faraway
+  faceindex: 18
+  text: 不行，这主意糟透了。\kel
+message_56:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: 你也来帮我挑挑礼物吧，\n[8]。\!<br>我们四处看看都有什么好东西！\kel
+message_57:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \{\Com[2]等等，先别急，\n[8]！！\}\kel
+message_58:
+  faceset: MainCharacters_Faraway
+  faceindex: 15
+  text: 我知道你有阵子没来我家玩了，不过现在可能不太方便，呵呵……\!\kel
+message_70:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 这……\! 太好了！\! 这太完美了！\!<br>帕帕奇普的“传家宝食谱”烹饪书！\kel
+message_71:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 哇，这名字真长。\kel
+message_72:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: 我们小时候希罗有一本，<br>但被我们的狗赫克托给咬烂了。\kel
+message_73:
+  faceset: MainCharacters_Faraway
+  faceindex: 13
+  text: 他看到这本书一定会超开心的……\kel
+message_74:
+  faceset: MainCharacters_Faraway
+  faceindex: 18
+  text: 不过在那之前……\!<br>我们得先问最重要的问题！\!<br>这个……\!多少钱？\kel
+message_75:
+  faceset: MainCharacters_Faraway
+  faceindex: 18
+  text: '... \kel'
+message_76:
+  faceset: MainCharacters_Faraway
+  faceindex: 22
+  text: \Com[2]20.00美元！？\!这是敲诈吧！\kel
+message_77:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 糟糕！我把钱包落在家里了……\!<br>呃……\!能先借我点钱吗，\n[8]？\!<br>我保证会还你的。\kel
+message_78:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 谢啦，朋友！我就知道你能帮我！\kel
+message_79:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 嘿，店主！我们想买下这本食谱！\kel
+message_80:
+  text: 凯尔！最近怎么样啊，伙计？\!<br>有一阵子没来光顾了吧？\n<SHOPKEEP>
+message_81:
+  text: 啊，那可是《奇普老爹的祖传薯片食谱》！\!<br>看来你很有品味嘛！\n<SHOPKEEP>
+message_82:
+  faceset: MainCharacters_Faraway
+  faceindex: 13
+  text: 是啊，我哥哥以前总是照着上面的食谱做！\!<br>他做的曲奇是我最喜欢的。\kel
+message_83:
+  text: 很少能见到奇普老爹的粉丝呢。\!<br>一共20.00美元，谢谢！\n<SHOPKEEP>
+message_84:
+  text: 谢谢你们，真是好心！\!请慢用！\n<SHOPKEEP>
+message_85:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 太感谢了，\n[8]！我想希罗一定会喜欢这个的！\kel
+message_100:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kelM级，成人向是吧？\!这对希罗来说太暴力了！\!他肯定欣赏不来这种东西。

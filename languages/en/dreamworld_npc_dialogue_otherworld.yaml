@@ -1,0 +1,232 @@
+message_0:
+  text: \n<殖民地鼹鼠>以前有很多芽鼹鼠住在这里……\!但很多都搬走了，去大森林里的某个地方和更大的群落融合了。
+message_1:
+  text: \n<COLONY MOLE>那一步挺冒险的，所以我们有些人留了下来...
+message_2:
+  text: \n<群落鼹鼠>我哥哥跟着其他芽鼹鼠一起走了……\!<br>你说他还记得我吗？
+message_3:
+  text: \n<COLONY MOLE>你好，旅人。欢迎来到我的家！ \!<br>虽然简陋又狭小，但它是我的家。
+message_4:
+  text: \n<COLONY MOLE>我们芽鼹鼠可是非常聪明的生物！
+message_5:
+  text: \n<诡异的猫>喵... \!\SINV[2]喵？\SINV[0] \!\SINV[1]喵...\SINV[0]\! \QUAKE[1]喵呜呜呜呜呜呜呜呜......\QUAKE[0]
+message_6:
+  text: \n<FERRIS>这里原本是一处未受污染的野生动物保护区，可最近旅游业突然火爆，垃圾也开始越堆越多了...
+message_7:
+  text: \n<FERRIS>请大家把垃圾带走！又不是什么难事！
+message_8:
+  text: \n<LARAMIE>有一伙太空海盗在这儿驻扎了好长一段时间...
+message_9:
+  text: \n<LARAMIE>听说那位船长突然决定不再旅行了，于是船上一半的人抢走了他的船跑路了！
+message_10:
+  text: \n<LONE MOLE>\Com[2]\{喂，你嚷嚷什么呢！？！？\}
+message_11:
+  text: \n<LONE MOLE>我好不容易才远离人群隐居到这里，结果你一来就把一切都毁了！
+message_12:
+  text: \n<LONE MOLE>\Com[2]\{你最好马上把这事解决掉！！\}
+message_13:
+  text: 你帮芽鼹鼠把所有交通锥重新摆好了。
+message_14:
+  text: \n<PO>夜里仰望星空时，世上其他一切都显得那么渺小。
+message_15:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel哇，小姐姐。你真的好高啊...
+message_16:
+  text: \n<PO>谢谢你，孩子！\! 虽然大多数时候挺麻烦的，但至少我能把星星看得更清楚。
+message_17:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel什么!? 高个子才没有麻烦呢\!<br>个子高，什么都更好。
+message_18:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel总有一天，我也要长得像你这么高！
+message_19:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: \aub是是是，\n[3]。你就继续做梦吧...
+message_20:
+  text: 要打开音响吗？
+message_21:
+  text: \n<健身金曲>\Com[2]\SINV[2]\{!!!!!!!!!\{!!!!!\{!!!!!!!!!!\}!!!!!\}!!!!!!!!!\}\SINV[0]
+message_22:
+  text: 要关掉音响吗？
+message_23:
+  text: \n<劲爆金曲>...
+message_24:
+  text: \smo我是SMOL，世界上最小的半人马。\!<br>看看我拿的这些奖！
+message_25:
+  text: 房子里到处散落着许多木棍。
+message_26:
+  text: 一座马形状的奖杯。\!<br>\"最像马奖 - 第二名\"。
+message_27:
+  text: 一张证书。\!<br>\"微型半人马 - 第一名\"。
+message_28:
+  text: 一座长奖杯。\!<br>\"最小半人马 - 第一名\"。
+message_29:
+  text: 一座短奖杯。\!<br>\"最袖珍半人马 - 第一名\"。
+message_31:
+  text: \pes你好！我是佩西，你应该也发现了……\!<br>\Com[2]\{我爱甜心！\}
+message_32:
+  text: \pes她出过的周边我全都有……\!<br>甜心的海报、手办、贴纸、T恤、她的全部专辑，还有你能想到的一切东西！
+message_33:
+  text: \pes我敢保证，全世界都找不到比我收得更全的了！
+message_34:
+  text: \pes只叫我超级粉丝太保守了……\!<br>我是\QUAKE[1]终极\QUAKE[0]粉丝。
+message_35:
+  text: \pes我跟你说说我差点见到甜心的那次！\!<br>我们刚好在同一家餐厅吃饭……\!<br>我想这就是命运吧。
+message_36:
+  text: \pes我们连点的东西都一样呢\! 才不是我看她点了什么然后照抄的呢。
+message_37:
+  text: \pes我甚至想帮她付账，但前一天我刚买了新出的甜心等身立像，实在没钱了……
+message_38:
+  text: \pes不过看来没付成也是好事，因为那个女生根本就是个普通人，只是穿了件有点像甜心服装的衣服罢了！
+message_39:
+  text: \pes我一开始就看得出来。\! 只有冒牌粉丝才会把普通人认成甜心！
+message_40:
+  text: \pes喂，小心点！\! 那是我亲手种的粉星花……\! 当然，是甜心最喜欢的花！
+message_41:
+  text: \pes如果不种在受控区域里，它会像野火一样蔓延，根本没法阻止，因为它几乎能在任何表面上生长。
+message_42:
+  text: 第一眼看上去，这人还挺讨人厌的……\!<br>不过这只是座雕像而已。
+message_43:
+  text: \n<蛇>\SINV[1]嘶嘶嘶嘶嘶嘶嘶！\SINV[0]\!（好刺激啊！）
+message_44:
+  text: \n<斯内莉>哎呀，天哪！ \!我挡你路了吗？\!<br>真是对不起。\! 我让开一下。
+message_45:
+  text: \n<斯内莉>哎呀，糟糕！\! 我好像挡你路了。\!<br>天哪，真是对不起。\! 我让开一下。
+message_50:
+  text: \n<蔬菜小孩>我们在冒险呢！
+message_51:
+  text: \n<蔬菜小孩>我们是冒险家！
+message_52:
+  text: \n<蔬菜小孩>我们要去探索啦！
+message_53:
+  text: \n<蔬菜小孩>我们是探索者！
+message_54:
+  text: \n<太空海盗艾斯>太空舰长-\! 啊不，我是说，太空男友从……\! \QUAKE[1]她……\QUAKE[0] \!不再来了之后就没下过床...
+message_55:
+  text: \n<太空海盗艾斯>你们刚才那举动真的很勇敢。\! 我可不敢那样挑战舰长…… \!你们绝对能当超棒的太空海盗。
+message_56:
+  text: \n<太空海盗老兄>\SINV[1]Zzzzzzzzz……\SINV[0]
+message_57:
+  text: \n<太空海盗兄弟>太空男友……\!<br>我们能为你做点什么，兄弟？<br>\!你为什么还赖在床上不起来？
+message_58:
+  text: \n<太空海盗兄弟>兄弟……\!这些\c[3]刨冰\c[0]……\!真的太好吃了。
+message_59:
+  text: \n<太空海盗伙计>伙计……\!真倒霉，你偏偏挑这种时候来……
+message_60:
+  text: \n<太空海盗伙计>船长回来了真是太好了！\!没错，伙计！
+message_61:
+  text: \n<太空海盗头目>呱！\!自从太空B舰长——啊不，太空男友接管了太空海盗之后，这里就无聊透了……
+message_62:
+  text: \n<太空海盗头目>我是说……\!看看太空男友把老船长的船折腾成什么样了！\!粉胡子船长绝对不会赞成这种事的！
+message_64:
+  text: \n<太空海盗首领>呱！\!太空小子船长恢复正常了！？\!<br>我得马上把这个消息告诉粉红胡子船长！
+message_65:
+  text: \n<太空海盗老哥>嗬，老哥！\!太空男友曾把他心爱的星球冥王星放在这儿……可是它不见了！
+message_66:
+  text: \n<太空海盗老哥>老哥……真不敢相信船长请我们吃了\c[3]刨冰\c[0]……\!抽抽鼻子……\!我现在好感动。
+message_67:
+  text: \n<太空海盗小哥>嗬，小哥！\!我们现在给太空男友干活。\!我好怀念从前当海盗的好日子！
+message_68:
+  text: \n<太空海盗小哥>嗬，小哥！\!来和我们一起吃\c[3]刨冰\c[0]吗？
+message_69:
+  text: \n<太空海盗头目>这么说，浪子回头了……\!哼！\!咱们就看看这劲头能撑多久……
+message_80:
+  text: \n<太空海盗船员>最近我听到的全是其他船员抱怨无聊。\!难道只有我有点喜欢打扫这里吗？
+message_81:
+  text: \n<太空海盗船员>太空男孩船长恢复以前的样子了？\!真是天大的好消息啊，伙计！\!等船员们再次出发航行时，我就留下来守家。\!总得有人留下吧，对吧？
+message_82:
+  text: \n<太空海盗死党>现在日子有点难熬，但不管别人怎么说，老兄……\!我相信船长！
+message_83:
+  text: \n<太空海盗死党>我的\c[3]刨冰\c[0]一点味道都没有！
+message_88:
+  text: \n<拉拉米>我听说太空海盗们又要出发旅行了！ <br>真为他们高兴！\!嗯……\!我好奇……\!他们到底为什么当海盗呢？\!他们真的会偷东西吗？
+message_89:
+  text: \n<电视女孩>真是的……\! 最近一直在播重播……\!<br>到底什么时候才会放点新东西啊？
+message_90:
+  text: \n<太空海盗伙计>\SINV[1]冥王星……\!快出来吧，快出来吧，不管你在哪儿！\SINV[0]
+message_91:
+  text: \n<太空海盗老哥>太空男孩船长和一些海盗急匆匆地跑去什么地方了……
+message_92:
+  text: \n<太空海盗>但是我和我兄弟决定去找太空小子队长的失落的行星——冥王星……\!<br>嗯……\! 他会在哪儿呢？
+message_93:
+  text: \n<太空海盗船员>你来得真不巧啊，伙计！大家刚坐上太空男孩船长的新船出发了！\!我很高兴地宣布，太空男孩船长和太空海盗们全面回归了！
+message_94:
+  text: \n<太空海盗船员>希望大家玩得尽兴！
+message_95:
+  text: \n<太空海盗死党>船长让我留下来看管他的旧船。\!他给我下命令的时候真是帅呆了！
+message_100:
+  text: \n<拉拉米>我听说太空海盗的船长从\c[11]异世界\c[0]消失得无影无踪……
+message_101:
+  text: \n<LARAMIE>太空海盗们肯定又在慌了！\! 他们那儿总是有新鲜事，对吧？
+message_102:
+  text: \n<LONE MOLE>我孤身一人！\! 我太喜欢这里了！
+message_105:
+  text: \n<SPACE PIRATE BRO>在甜心离开之后，太空小子船—啊不，我是说……\! 太空老公跑掉了，然后就不见了……
+message_106:
+  text: \n<SPACE PIRATE BRO>我们派了搜救队出去找他，可到处都没有他的影子！\! 他到底能去哪儿呢？
+message_107:
+  text: \n<SPACE PIRATE BUDDY>\SINV[1]哦，普鲁托……\! 普鲁托……\! 你在哪里呀？\!\SINV[0]<br>唉……\! 这地方太大了。\!<br>我们到底要怎么找到他啊？
+message_108:
+  text: \n<SPACE PIRATE CHIEF>汪！\! 这地方糟透了！
+message_109:
+  text: \n<SPACE PIRATE DUDE>唉……\! 我有点想老船员们了，老兄……
+message_110:
+  text: \n<SPACE PIRATE GUY>呼……\! 呼……\! 船长……\! 我的老兄啊……\!<br>就算发生了那么多事……\! 我依然相信你！
+message_111:
+  text: \n<SPACE PIRATE MATE>啊吼，伙计！\! 我很高兴地宣布，太空小子船长和太空海盗们全员归队啦！\! 希望大家玩得尽兴！
+message_130:
+  text: \n<LARAMIE>我听说太空小子船长的爸爸粉红胡子，在听说太空小子失踪之后就回来了！\!<br>哦，这剧情！\! 还能再劲爆一点吗？
+message_140:
+  text: \n<SPACE PIRATE ACE>耶！\! 船长回来了……\! 又回来了……\! 但这次能待多久呢？
+message_141:
+  text: \n<SPACE PIRATE AMIGO>如果你能挺过感受痛苦……\! 你就能挺过治愈痛苦。
+message_142:
+  text: \n<SPACE PIRATE BUDDY>嘿，伙计……\!<br>我觉得普鲁托不会在这种地方。
+message_143:
+  text: \n<SPACE PIRATE DUDE>我觉得我们迷路了，老兄……\!<br>我们离家一定很远了。
+message_144:
+  text: \n<SPACE PIRATE BRO>抽鼻子……\! 我就知道船长会回来的……\! 欢迎回家，船长。
+message_145:
+  text: \n<SPACE PIRATE ACE>抽鼻子……\! 船长又逃跑了……\! 又一次……
+message_160:
+  text: 这是一封瓶中信！
+message_161:
+  text: 上面写着……<br>“请填空。”
+message_162:
+  text: 当月亮如大披萨饼般映入你眼帘，<br>那就是________。
+message_163:
+  text: 你想怎么回答？
+message_164:
+  text: 你写下自己的答案，把瓶子扔进了湖里。
+message_165:
+  text: 奥默里
+message_166:
+  text: 奥布里
+message_167:
+  text: 凯尔
+message_168:
+  text: 希罗
+message_170:
+  text: 太空海盗们正在大声喊着“啊吼”。
+message_200:
+  text: \n<CONSTRUCTION MOLE>在甜心播完她的最后一集之后，有些芽鼹鼠开始搬回殖民地了。
+message_201:
+  text: \n<CONSTRUCTION MOLE>这可是黄金地段！
+message_202:
+  text: \n<新殖民地鼹鼠>第二次大迁徙中损失惨重...\!但为了进步，必须有牺牲！
+message_203:
+  text: \n<新殖民地鼹鼠>这里比\c[11]芽鼹鼠村\c[0]宽敞多了。\!甚至可能\sinv[1]太\sinv[0]宽敞了。
+message_204:
+  text: \n<大莫利欧>愿神保佑你。
+message_205:
+  text: \n<新殖民地鼹鼠>我不知道该不该合租...\!<br>希望对方会帮我洗碗。
+message_206:
+  text: \n<建筑鼹鼠>为了更光明的未来而建设...\!这就是芽鼹鼠的精神！
+message_207:
+  text: \n<新殖民地鼹鼠>我不知道该不该合租...\!<br>希望对方会帮我叠衣服。
+message_208:
+  text: \n<新殖民地鼹鼠>我不知道该不该合租...\!<br>希望对方会帮我买菜。

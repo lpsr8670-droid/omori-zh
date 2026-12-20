@@ -1,0 +1,108 @@
+message_0:
+  text: \may真是的！\! 我那不成器的儿子到底跑哪儿去了？
+message_1:
+  text: \may昨晚我让他分析了我最新发明\c[4]B.E.D.\c[0]的效果，我迫不及待想听听结果了！
+message_2:
+  text: \may我希望他没在做我想的那种事吧...
+message_3:
+  text: 一只芽鼹鼠正睡在\c[4]B.E.D.\c[0]上。\!<br>要是你有什么能叫醒他的东西就好了...
+message_10:
+  text: \n<SPORT MOLE>呼...呼，呼...
+message_11:
+  text: \n<SPORT MOLE>练了这么多，我好饿啊！\!<br>我现在真的好想吃\c[3]豆腐\c[0]...
+message_12:
+  text: 把一块\c[3]豆腐\c[0]交给浑身是汗的运动鼹鼠？
+message_13:
+  text: \n<运动鼹鼠>哇，谢谢你给我\c[3]豆腐\c[0]！我正需要这个呢。\!<br>作为回报，这是我最珍贵的宝贝。<br>请好好保管它！
+message_20:
+  text: \who\}嘘……嘿，小家伙们！\! 我忍不住听到了一些事……\! 那个叫PESSI的家伙掉了个很贵重的东西，对吧？\! 某种……很珍贵的东西？\! <br>我或许能帮上你们的忙……
+message_21:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub唔，这家伙看起来相当可疑……\!<br>说吧，有什么猫腻，\! \com[2]可疑鼹鼠！?
+message_22:
+  text: \n<可疑鼹鼠>\}咳、咳咳！\! 你们可能已经知道了，\! 我们芽鼹鼠是非常聪明、能力出众的生物。
+message_23:
+  text: \n<可疑鼹鼠>\}我们中最聪明的市长，正在制造一台装置，能让芽鼹鼠们把工作完成得比以往任何时候都更高效。
+message_24:
+  text: \n<可疑鼹鼠>\}一台传说中的传奇装置，一旦完成，将彻底革新现代世界！\! 他把它叫做……\! \c[4]B.E.D.\c[0]！
+message_25:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: \aub\c[4]B.E.D.\c[0]？\! 你要那个干什么？
+message_26:
+  text: \n<可疑鼹鼠>\}\Com[2]嘿，不许问！\! 先给我弄来一台 \c[4]B.E.D.\c[0]，之后我们再谈。
+message_27:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: \kel一个\c[4]B.E.D.\c[0]，对吧？\!这听起来很简单嘛！
+message_28:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub等等，凯尔！我不太确定……\!他看起来实在太……\!不可靠了……
+message_29:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her也许我们干脆给他一个\c[4]B.E.D.\c[0]，看看会发生什么。
+message_30:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 8
+  text: \aub如果你这么想的话，希罗……\!<br>但他给我的感觉就是很不对劲……
+message_40:
+  text: \sle\Com[2]啊啊啊啊\{啊啊啊啊\{啊啊啊啊啊！！
+message_41:
+  text: \sle你是谁！？
+message_42:
+  text: \sle\Com[2]糟糕，我迟到了！\!难道说，我……\!不……
+message_43:
+  text: \sle我一定是睡过头了！\! ...\!<br>可是...\! 芽鼹鼠是不会睡过头的！
+message_44:
+  text: \sle这张\c[4]B.E.D.\c[0]...\! 它...\! \quake[1]好强大。\quake[0]\! 甚至\. \quake[1]强大过头了。\quake[0]
+message_45:
+  text: \sle我得把这件事告诉爸爸！
+message_50:
+  text: \sle\Com[2]爸爸！爸爸！我在这里！
+message_51:
+  text: \may老天啊，儿子！你跑到哪儿去了？
+message_52:
+  text: \sle我...\! 恐怕我有个可怕的消息...
+message_53:
+  text: \may怎么了，儿子？\! 你知道的，什么事都可以告诉我！
+message_54:
+  text: \sle昨晚，我在测试\c[4]B.E.D.\c[0]的时候...\!<br>我...\!我...\!我...\!我\quake[1]睡过头了...\quake[0]
+message_55:
+  text: \may不，这不可能！\! 如果你说的是真的，那么……
+message_56:
+  text: \may我所有的研究...\! 这项发明...\! 这个 \c[4]B.E.D.\c[0]...\!<br>它已经...\! \quake[1]过于强大。\quake[0]
+message_57:
+  text: \may你看，我的假设是 \c[4]B.E.D.\c[0] 能让芽鼹鼠们睡个好觉，这样一整天都能干劲十足，但是……
+message_58:
+  text: \may如果同样的发明反而让芽鼹鼠们干不动活了，那还有什么用？
+message_59:
+  text: \may这张\c[4]B.E.D.\c[0]潜力无穷，但现在的风险实在太高了！
+message_60:
+  text: \may\Com[2]老天啊，我到底干了什么？！
+message_61:
+  text: \may我不能把这么危险的技术放到这个世界上，不然我们这个小村庄可能就再也醒不过来了！
+message_62:
+  text: \may\Com[2]喂，说你呢！\!小孩！\!把这个\c[4]B.E.D.\c[0]给我们拿走。\!<br>我们不需要这种力量！
+message_63:
+  text: \may现在快走吧，别把你今天在这儿看到的事说出去！
+message_64:
+  text: \n<运动芽鼹鼠>哦，那好吧。\!<br>要是你哪天想施舍点\c[3]豆腐\c[0]，我很乐意尝尝……
+message_65:
+  text: 你获得了\c[4]B.E.D.\c[0]！
+message_66:
+  text: \n<可疑芽鼹鼠>\}\Com[2]我、我眼花了吗？
+message_67:
+  text: \n<可疑芽鼹鼠>\}我不敢相信……\!这是……\c[4]B.E.D.\c[0]！\!货真价实、如假包换的\c[4]B.E.D.\c[0]！\!<br>我现在就要用！
+message_68:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub喂，你在干什么？\!<br>我们帮了你，所以你也该帮我们！
+message_69:
+  text: \n<可疑的鼹鼠>\}\Com[2]哇，哇，哇！\}\!<br>这么凶干嘛？\!<br>别看这样，我可是只言出必行的鼹鼠。
+message_70:
+  text: 要对瞌睡鼹鼠使用\c[4]大喇叭\c[0]吗？
+message_71:
+  text: \sle可是……\!我喜欢那个\c[4]B.E.D.\c[0]……

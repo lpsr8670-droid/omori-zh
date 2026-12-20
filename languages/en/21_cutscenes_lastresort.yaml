@@ -1,0 +1,632 @@
+message_201:
+  text: B1
+message_202:
+  text: 1F
+message_203:
+  text: 2F
+message_204:
+  text: 3F
+message_205:
+  text: 4F
+message_206:
+  text: 5F
+message_207:
+  text: 贾瑟姆先生的办公室
+message_208:
+  text: 礼宾台
+message_209:
+  text: 希罗的办公室
+message_0:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: 嘿，奥默里！可算找到你了！\! 你跑哪儿去了啊，伙计？\kel
+message_1:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 20
+  text: 你不在的时候……\! 大家……\kel
+message_2:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: 被骗着签了合同！\!<br>所以……\! 我们现在都有工作了！\kel
+message_3:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 23
+  text: 抽抽鼻子……\! 我们长得太快了……\kel
+message_4:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: 我的工作就是给客人指\c[11]最后乐园\c[0]的方向。\!<br>我就在那儿上班！\kel
+message_11:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: 离这儿挺近的，嗯，算是吧。\kel
+message_12:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 27
+  text: 好吧……也可能不近……\kel
+message_13:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: 来吧，我带你去！\! 就在河对岸。\kel
+message_19:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 26
+  text: \sinv[1]呃……呃……呃……\sinv[0]\! 好像比我以为的要远一点。\! 真不好意思啊，伙计。\kel
+message_14:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel真的，快到了。\! 就一趟出租车的距离！
+message_18:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 27
+  text: 对了，先提醒你一下……\! 尽量躲开鳄鱼保镖。\! 我感觉他们不太喜欢我。\kel
+message_15:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: 别怕，奥默里。\! 有我在呢！\kel
+message_5:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: 就是那里！\kel
+message_17:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: 看，奥默里。就在前面！\kel
+message_16:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 28
+  text: 你知道的……\! 来的路上我想了很多。\! 在\c[11]最后的度假村\c[0]工作虽然挺不错的……\kel
+message_6:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 27
+  text: 但我得说……\! 这份工作可没那么美好。\kel
+message_7:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: 那我们干脆让大家全辞职，赶紧离开这儿算了？\kel
+message_8:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 27
+  text: 希罗最近为了工作到处跑……\! 但我敢肯定奥布里就在\c[11]最后的度假村\c[0]的五楼上班。<br>我们应该先去找她。\kel
+message_9:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 23
+  text: 奥默里……\! 抛下奥布里是一回事……\! 但希罗？\! 你怎么能这样？\kel
+message_10:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: 嘿！\aub
+message_20:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 27
+  text: 奥默里……\! 现在大概不是好时候……\!<br>但我真的、真的很想去厕所……\kel
+message_21:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 26
+  text: 就像我经常说的……\!<br>憋不住就得去！\kel
+message_22:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 26
+  text: 等一下，奥默里。只要一会儿就好。\kel
+message_23:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \sinv[1]啊……舒服多了……\kel
+message_24:
+  text: 你注意到凯尔没有洗手。
+message_25:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 33
+  text: \sinv[1]可是我现在就要去厕所啊！\kel
+message_26:
+  text: 你让凯尔洗了手。
+message_40:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub\sinv[1]\com[540]喂？\!\sinv[0] \com[540]请稍候。\! \sinv[1]\com[540]喂？\!\sinv[0] \com[540]请稍候。\! \sinv[1]\com[540]喂？\!\sinv[0] \com[540]请稍候。
+message_41:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: \{奥布里！！\!\}<br>我们是来救你出去的！\kel
+message_42:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: 烦死了，凯尔。走开！看不出来我很忙吗？\aub
+message_43:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: 清醒一点，奥布里！这不是真正的你！\kel
+message_44:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: 你知道今天有三个人取消了会议吗？\!<br>\{三个人！！\aub
+message_70:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 我还得重新给他们排时间，可我根本不知道该怎么把这些塞进这一堆没用的活动里……\!<br>更别提今晚还有一场募捐活动！\aub
+message_71:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: 而最离谱的是……居然是个\c[3]豆腐\c[0]募捐活动！\aub
+message_45:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: 哪个脑子正常的人会花蛤币买\c[3]豆腐\c[0]啊？\! <br>我跟老板说了好多次，他就是不听！\! 这简直是场噩梦！\aub
+message_46:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: 好吧……奥布里，你需要深呼吸一下。\kel
+message_47:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 9
+  text: 我有在呼吸，凯尔。\! 我呼吸得好好的！\aub
+message_48:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 26
+  text: 深呼吸，奥布里，深呼吸……\kel
+message_49:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 26
+  text: \sinv[1]呼……\! 吸……\! 呼……\! 吸……\!\sinv[0] 你不是秘书……\! \sinv[1]呼……\! 吸……\!\sinv[0] 贝瑟尔不见了，我们得找到他……\! \sinv[1]呼……\! 吸……\! 呼……\! 吸……\kel
+message_50:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 9
+  text: \sinv[1]呼……\! 吸……\! 呼……\! 吸……\sinv[0]\aub
+message_51:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 2
+  text: 哦，是奥默里！是你吗？\aub
+message_52:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: 你一定是来救我的！\! 呵呵……我好开心！\aub
+message_53:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: 等、等一下，那我呢！？\kel
+message_54:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: 奥默里，你得带我离开这里！\aub
+message_55:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: 我们可以直接走掉的，奥布里。\kel
+message_56:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: 出口就在那边！\kel
+message_57:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 没那么简单，凯尔……\! 我们签过合同的，还记得吗？\aub
+message_58:
+  text: \}\Com[2]奥布里……\! 奥布里！\! 你跑哪儿去了？\!<br>过去这10秒钟我一直在找你……\!<br>改期的事进展得怎么样？\who
+message_59:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 6
+  text: \com[540]抱、抱歉，贾姆森先生……有点突发状况。\aub
+message_60:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 16
+  text: \sinv[1]\{\{嗨，贾姆森先生！！\kel
+message_61:
+  text: \}真该死！又是你，凯尔？\! 我以为已经把你送到很远很远的地方了！\!<br>我不是说过不许离开岗位吗？\jaw
+message_62:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: 呃，我不远千里跑回来就是想亲自告诉你……<br>我辞职了！\! 而且我还要带上奥布里一起走！\kel
+message_63:
+  text: \}一点都不好笑。\! 我的办公室，凯尔。\! 马上。\jaw
+message_64:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \com[540]我马上让他进来。\aub
+message_65:
+  text: \}你也一样，奥布里。\!<br><br>……\! \quake[1]嘟——。\jaw
+message_66:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: ……\aub
+message_67:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: 真该死，凯尔！你要害我被开除了！\aub
+message_68:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: 我知道！是不是很棒！？\kel
+message_69:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 8
+  text: 唉……\! 走吧，我们走。\!<br>贾姆森先生的办公室就在这个电梯上去。\aub
+message_72:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 天哪……就是啊！\! <br>我怎么会忘了呢？\! 我们得去找贝瑟尔！\aub
+message_80:
+  text: 啊……你终于来了。\jaw
+message_81:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: 嗨，贾姆森先生……\aub
+message_82:
+  text: 咳咳……\! 好了，孩子们，让我给你们说清楚。\jaw
+message_83:
+  text: 正如合同上这里所写的：\! 你们已经同意为我工作，无论好坏，没有报酬，直到生命的尽头。\jaw
+message_84:
+  text: 那么，合同就是承诺……<br>\!你们不会违背承诺的，对吧？\jaw
+message_85:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: 该死，他说得对！我们不能违背承诺！\! <br>我们该怎么办，奥布里？\kel
+message_86:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 贾姆森先生……\! 我们确实对你许下过承诺……\!<br>但我们也彼此约定，要一起找到我们的朋友贝瑟尔！\aub
+message_87:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: 呃……对，就是这样！\! <br>那就意味着你必须放我们走！\kel
+message_88:
+  text: 嗯……我想这一点我倒是可以尊重。\! 说到就得做到。\! 奥布里，我放你走……\! 但你得把凯尔一起带走。\jaw
+message_89:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 2
+  text: 真的吗？\! 哇！谢谢你，鲨鱼先生。<br>你真是太好了。\aub
+message_90:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \{\{\sinv[1]太棒了！！冲啊！！！\kel
+message_91:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 16
+  text: 等等……\! 我好像忘了什么……\kel
+message_92:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: 哦对！能把我哥哥希罗也一起带上吗？\kel
+message_93:
+  text: ……\jaw
+message_94:
+  text: 呵……\! 你真是个有趣的小孩，凯尔。\jaw
+message_95:
+  text: 你是想让我把希罗给你！？\jaw
+message_137:
+  text: \Com[2]\{\quake[1]这可真够讽刺的！！\! 讽刺，我跟你说！！！\jaw
+message_96:
+  text: 说实话，希罗是我这辈子雇过的最好的员工。\jaw
+message_97:
+  text: 有他在场，我的工作效率直接提升700%！\! <br>放走这样的员工我才是傻子。\jaw
+message_98:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 36
+  text: 嘿，鲨鱼先生！你要求的\c[3]豆腐\c[0]义卖会我已经布置好了！\her
+message_99:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: 桌子摆好了，房间装饰好了，厕所也打扫干净了，而且我敢说，食物味道棒极了！\her
+message_134:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 38
+  text: 我还擦了你的窗户，拖了地板，喂了你的宠物，整理了你的墨镜收藏，还叠了你的衣服……\her
+message_100:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: 哦！\! 还有你的咖啡。\! 想着你应该会喜欢。\her
+message_101:
+  text: \{看见了吧，孩子们！？\jaw
+message_135:
+  text: 干得漂亮，希罗！\! 真是太棒了！\! <br>说不定哪天我会考虑付你点报酬呢……\jaw
+message_136:
+  text: \jaw\Com[2]\Sinv[2]\{\{哈\{哈\{哈!!\Sinv[0]
+message_102:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: 真-真的吗？\! 那真是我的荣幸，先生！\her
+message_103:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 38
+  text: 哦，嘿，你们好！你们来这儿干什么？<br>\!你们也想找工作吗，奥默里？\her
+message_104:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 27
+  text: …… \kel
+message_105:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: ……\aub
+message_106:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 27
+  text: 希罗……\! 你怎么变成这样了？\kel
+message_107:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: 别告诉我……连你都忘了贝瑟尔。\aub
+message_108:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: 哎呀，瞧我这记性！我们得去找贝瑟尔！\! <br>这么重要的事我怎么会忘呢？\her
+message_109:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: 我们还愣着干什么！？我们得马上就走！\her
+message_110:
+  text: 别急嘛，希罗。可别太快下结论！\!<br>你还有活没干完呢。\jaw
+message_111:
+  text: 你今晚得把义卖会的所有贵宾都迎进来！\jaw
+message_112:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 43
+  text: 下巴先生……\!对不起，但是……\!<br>恕我直言，\c[3]豆腐\c[0]的筹款活动可以等一等！\her
+message_113:
+  text: 哼……\!我很受伤啊，希罗。\!<br>你不会忘了我们的合同吧？\jaw
+message_114:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: 这个……我……\her
+message_115:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 9
+  text: 可恶……管他什么合同了！\!贝瑟尔需要我们！ <br>我们得走了，希罗！\aub
+message_116:
+  text: 别听她的，希罗！你干嘛要听！？\! <br>你跟她连合同都没签啊！\jaw
+message_117:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 43
+  text: 我听奥布里的话可不是因为什么合同……\! <br>我听她的话，是因为她是我的朋友！\her
+message_118:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 44
+  text: 对不起，下巴先生……\!<br>我的朋友比一张破纸重要多了。\her
+message_119:
+  text: \quake[1]破……\!一张……\!纸？\quake[0]\jaw
+message_120:
+  text: 你太无礼了，小子。\!我把你收进来……一个毫无经验的小鬼……然后把你培养成了终极员工！\jaw
+message_121:
+  text: 没有我，你什么都不是！\jaw
+message_122:
+  text: 违约的下场是……\quake[1]\!<br>\{去死！！\jaw
+message_123:
+  text: 我要让你学会尊重你的上级！\jaw
+message_124:
+  text: 够了！\!<br>都退下吧。这样下去解决不了任何问题。\jaw
+message_125:
+  text: 哼……\!我不得不承认……\!你们几个还挺强的。\! <br>但这现在已经没意义了。\jaw
+message_126:
+  text: 希罗并不是我手下唯一的终极员工。\! <br>我还……\!有另外一位。\jaw
+message_127:
+  text: 出来吧……\!普鲁托。\jaw
+message_128:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: \{普鲁托！是我啊，凯尔！！\!\}<br>你不认识我们了吗？我们是你的朋友啊！\kel
+message_129:
+  text: ……\!对不起，凯尔。\plu
+message_130:
+  text: 这不是针对你。\! <br>只是工作需要。\plu
+message_131:
+  text: 让我们看看你的本事……<br>\!对抗一颗前行星的力量。\!<br>普鲁托！\!让他们见识你真正的力量吧！\jaw
+message_132:
+  text: 遵命，老板。\plu
+message_133:
+  text: 很抱歉，各位……\!<br>你们的路就走到这里了。\plu
+message_150:
+  text: 呼……呼……\!你们真的都变强了。\! <br>呼……\!我真的很……为你们骄傲。\plu
+message_151:
+  text: 但是……\!即便如此……我有工作要做。<br>而且我打算把它完成。\plu
+message_152:
+  text: 做好准备吧，孩子们……\!<br>\{这就是力量的定义！！！\plu
+message_173:
+  text: \quake[1]当……\!\quake[1]我……\!\quake[1]秀出肌肉时……\!\plu
+message_153:
+  text: \Com[2]\quake[1]\{\{我感觉\{状态\{最佳！！！\plu
+message_154:
+  text: 好了，好了……都住手，住手！\jaw
+message_155:
+  text: 唉...\! 冷静点，PLUTO。<br>\!今天我已经在失去一位顶尖员工了。\!<br>我不想失去两个！\jaw
+message_156:
+  text: 可是老板，我能打败他们！<br>再给我一点时间吧。\plu
+message_157:
+  text: 别担心了，PLUTO。<br>我今天不想再拿任何资产去冒险了。\jaw
+message_158:
+  text: 赶紧给我滚出去！<br>\!反正你们这群人只会给我添麻烦！\jaw
+message_159:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: 谢-谢谢老板。\! 你不会后悔的...\her
+message_160:
+  text: 哼...\! 是啊，是啊。\jaw
+message_161:
+  text: '...\jaw'
+message_162:
+  text: 看来我真的没办法让你留下了，是吧？\! <br>真可惜。\! 你本可以在这里发挥出真正的实力。\jaw
+message_163:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 43
+  text: 大牙先生...\! 在走之前...\!<br>我只是想说... \her
+message_164:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 43
+  text: 就算你绑架了我所有的朋友，还骗我们签了那份含义不明的合同...\! 我有时候还是觉得你人挺好的。\her
+message_165:
+  text: 希罗...\! 这也许会让你很意外，但是...\!<br>我一直把你当作我从未拥有过的儿子。\!<br>我知道你出去后一定能干出一番大事业。\jaw
+message_166:
+  text: \{\quake[1]现在，快给我滚！！\!\}<br>你没看到我很忙吗！？\jaw
+message_167:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 36
+  text: 再次谢谢你，大牙先生...\her
+message_168:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: 好了，大家！\! 既然我们又聚在一起了，就继续寻找贝瑟尔吧！ \her
+message_169:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 36
+  text: 这条路虽然很漫长，但我坚信我们一定能找到他...\! 只要我们不放弃！ \her
+message_170:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: 没错，希罗！我们快到终点了...\!<br>我能感觉到！\kel
+message_171:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: 等我们啊，贝瑟尔！我们马上就会找到你的。\aub
+message_172:
+  text: 这才是我喜欢看到的干劲...\!<br>去吧，你们这群疯狂的小鬼。\jaw
+message_180:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: 希罗，你回来了！\mar
+message_181:
+  faceset: MainCharacter_Mari
+  faceindex: 5
+  text: 你最近工作太忙了，都没时间陪我了！\mar
+message_182:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: 你在说什么呀，玛丽？\! 我每天都见到你啊！\her
+message_183:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: 呵呵...\! 我知道...\! 我开玩笑的啦。\mar
+message_184:
+  faceset: MainCharacter_Mari
+  faceindex: 5
+  text: 你真该学学怎么开得起玩笑，先生！\mar
+message_185:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 48
+  text: 啊！\! 对不起... 玛丽。\! 我...\! 我会尽力的！\her
+message_186:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: '...\! 哦，希罗...\! 算了... 没关系。\mar'
+message_187:
+  faceset: MainCharacter_Mari
+  faceindex: 7
+  text: 呵呵呵...\mar
+message_200:
+  text: 浓雾笼罩了整片森林。
+message_210:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 27
+  text: 可恶。\! 桥断了。\kel
+message_211:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 16
+  text: ……不过，要是能助跑的话，我觉得我肯定能跳过去！\kel
+message_212:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: 也许\you\能，那我们呢？\aub
+message_213:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 15
+  text: 你不会是害怕跳这么一下吧？\kel
+message_214:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 36
+  text: 别急别急，没必要这样。\! 这里不是建筑工地吗？\! 我们四处找找，肯定能找到能帮我们过去的东西。\her
+message_220:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 36
+  text: \her没错，就是这样，凯尔！\! 我们是在找贝瑟尔。
+message_221:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel嗯……\! 你说贝瑟尔会不会躲在\c[11]度假村\c[0]的什么地方？
+message_222:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub不可能！<br>贝瑟尔才不会来这种地方呢！<br><br>他看起来像是会喜欢这种东西的人吗！？
+message_223:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 28
+  text: \kel我不知道……他是吗？\! 不然我们到处问问，看有没有人见过他？
+message_224:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her好主意，凯尔！\! 不过……我们好像离家挺远的。\! 这里的人应该都不知道他长什么样。
+message_225:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: \aub哦，哦！我有个主意！我们不如都画一张他的画像吧！\! 也许大家看了画就能认出他来！
+message_226:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: \her你们今天点子真多！\!<br>那就这么办吧！
+message_227:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: \kel太好了，我先来！
+message_228:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub呃……\!那是什么！？\!这跟贝瑟尔一点都不像！\!<br>贝瑟尔的头发应该是这样的。
+message_229:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub嗯……\! 不对，等等……\! 这个看起来也不太对。
+message_230:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: \kel喂！你对我的杰作做什么！？\!<br>还有，贝瑟尔什么时候有这么大的鼻子了！？
+message_231:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 36
+  text: \her好了……我们来看看画得怎么样。
+message_232:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: \her……\! 天呐……\! 贝瑟尔真的长这样吗？
+message_233:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 48
+  text: \her呃……\! 我没眼看……
+message_234:
+  text: 希罗把\c[4]糟糕的画\c[0]放进了你的口袋。
+message_235:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 5
+  text: \aub唉……\! 好吧，情况不太乐观。
+message_236:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her别这么垂头丧气的，奥布里。\!<br>我们可以自己去找贝瑟尔啊！
+message_237:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel就是，没关系的！\! 还有很多地方我们没找过呢。
+message_238:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her嗯……\! 我们先去\c[11]深井\c[0]那边找找吧？\! 坐出租车很容易就能到。\! \c[11]度假村\c[0]门口总有一辆！
+message_300:
+  text: 你得到了一张\c[4]超酷的钥匙卡\c[0]。
+message_301:
+  text: 电话多得数不清！
+message_302:
+  text: 献给格外难熬的夜晚……
+message_303:
+  text: ' unpaid 的账单和律师费。'
+message_305:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel酷！我们找到了\c[4]超酷的钥匙卡\c[0]！
+message_306:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel我们现在应该能坐电梯去5楼了。\! 去找奥布里吧！
+message_310:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: \her哦，对！差点忘了...\! 奥默里，给你！\! 这是鲨鱼先生给我的，说有了它我在\c[11]最后的度假胜地\c[0]就能跑得更快。
+message_311:
+  text: 希罗给了你一张\c[4]贵宾钥匙卡\c[0]！\! 哇...
+message_312:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her好了...\! 现在所有电梯都会快很多。\! 不过要先提醒一下...\! 有时候会颠得很厉害！

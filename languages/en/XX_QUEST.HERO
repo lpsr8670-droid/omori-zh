@@ -1,0 +1,432 @@
+message_0:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar嗨，奥默里！还是一副愁眉苦脸的样子呀。\!<br>你应该多笑一笑才对嘛！我一直都很喜欢你的笑容。
+message_1:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar哎呀，你好呀，奥布里！今天也很可爱呢。<br>\!你的头发总是打理得这么好。
+message_2:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar哟，凯尔，怎么样！你好像长高了一点点呢。\! 说不定哪天你还会比希罗还高哦，呵呵……
+message_3:
+  faceset: MainCharacter_Mari
+  faceindex: 7
+  text: \mar你好呀，帅哥！\. 还是说你喜欢……\!<br>过得怎么样呀，帅哥？
+message_10:
+  faceset: MainCharacter_Mari
+  faceindex: 1
+  text: \mar那么……有什么需要我帮忙的吗？<br>报酬只要你的爱就好！
+message_15:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar希望能帮上一点点忙。<br>如果需要我，我一直都在这儿。
+message_20:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar再见了，稻草人先生……祝你冒险愉快！\.\^
+message_26:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar咦，你找到奥布里的\c[13]毛绒玩具\c[0]了！\. 凯尔当时应该不太高兴吧。\.\^
+message_30:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar你们不是要去贝瑟尔家吗？\. 我就不去了，你们去玩吧！\.\^
+message_31:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar快去找大家玩得开心吧！\. 你知道去哪儿找我的。\.\^
+message_40:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar糟糕！看起来太空男孩的混音带不小心被扔掉了。\. 会不会在\c[11]垃圾场\c[0]的某个地方呢？\.\^
+message_41:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar太好了！你终于拿到了\c[4]特殊混音带\c[0]。\. 现在只要把它还给太空男孩就行了！\.\^
+message_42:
+  faceset: MainCharacter_Mari
+  faceindex: 1
+  text: \mar呼……刚才真是有点乱……不过至少最后都平安无事。\. 希望现在太空男孩队长能找回一些平静。\.\^
+message_43:
+  faceset: MainCharacter_Mari
+  faceindex: 5
+  text: \mar快，奥默里！罗莎拿走了\c[4]特殊混音带\c[0]！\. 不能让她跑掉！\^
+message_45:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar看来你们捡到了\c[4]演出门票\c[0]，是一部很有看头的新剧。\. 要是有时间，大家都去看看吧！\.\^
+message_50:
+  faceset: MainCharacter_Mari
+  faceindex: 5
+  text: \mar\c[11]甜心城堡\c[0]看起来好像逃不出去，但别放弃希望。\. 这里一定有什么出口！\.\^
+message_55:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar芽鼹鼠们好像在准备什么大活动……\. 甜心现在又在计划什么呢？\.\^
+message_60:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar看起来你已经从甜心的魔爪中逃出来了...\.不过也只是勉强逃出来而已。希望你这辈子都别再碰上她。\.\^
+message_75:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar真高兴看到你和凯尔重逢了！<br>\.奥布里和希罗应该也在这一带。<br><br>凯尔，你说过我们能在五楼找到奥布里，对吧？\. 你们应该先从那里找起！\.\^
+message_80:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar耶！真高兴看到大家都重新聚在一起！\.\^
+message_85:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar哎呀……凯尔的宠物石头\c[13]赫克托\c[0]从他口袋里掉出来了。\. 对不起，凯尔。我不确定它在哪，但别放弃！\.\^
+message_86:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar赫克托现在可能有家人了，但\c[13]小赫克托\c[0]看起来很开心能来到这里。\. 这次别再弄丢了，凯尔。\.\^
+message_90:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar哎呀……黛西想用\c[4]花朵拼图\c[0]引起暗恋对象的注意。\. 好可爱！\. 我好像刚才看到米卡尔扔了一个。\. 也许你们能在哪里找到它！\^
+message_95:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar嘿，你们拿到\c[4]花朵拼图\c[0]了！\. 黛西不是在找一个送给暗恋对象的吗？\. 是谁已经很明显了。\. \}<br>咳咳……是内布啦……嘿嘿……\.\^
+message_96:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar耶！黛西现在有\c[4]花朵拼图\c[0]可以送给内布了，但她真的会送出去吗？\. 敬请期待下集揭晓！\.\^
+message_100:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar稻草人先生的朋友们散落在\c[11]蒲苇田\c[0]各处。\. 你们该把他们重新聚在一起。他看起来有点孤单……\.\^
+message_105:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar电视女孩请你从一张\c[4]奇怪清单\c[0]上收集些奇怪的东西。\. 真是奇怪呀！\.\^
+message_110:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar嘿！看来电视女孩\c[4]奇怪清单\c[0]上要的东西你都集齐了。\. 你应该把它们拿给她。\. 我相信她一定会做出了不起的东西……\. 而且很怪。\.\^
+message_111:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar电视女孩其实一直只是想修好她的咖啡机。\. 你拿到免费的\c[3]咖啡\c[0]了吗？\.\^
+message_115:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar原来可疑鼹鼠在找\c[4]B.E.D.\c[0]啊？\. 市长鼹鼠最清楚不过了！\. 他和儿子在学校下面的地下室里做实验。\.\^
+message_120:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar市长鼹鼠好像一直在担心他的儿子……\. 如果我们先找到他儿子，也许他会帮我们。\.\^
+message_125:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar在一连串奇妙的巧合之下，你获得了\c[4]B.E.D.\c[0]！<br>\.不过，把它交给可疑芽鼠真的没问题吗？\.\^
+message_126:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar嗯，可疑鼹鼠现在拿到了\c[4]B.E.D.\c[0]……\. 真想知道他打算拿它做什么坏事。\.\^
+message_130:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar浑身冒汗的运动芽鼠正在找\c[3]豆腐\c[0]...\. 你身上应该已经有\c[3]豆腐\c[0]了吧？\. 到处都有啊！\.\^
+message_131:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar我不知道运动芽鼠练得这么辛苦，\c[3]豆腐\c[0]里的营养够不够...\. 难怪他这么累。\.\^
+message_140:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \marDEMI把他的书都看腻了，正在找更刺激的东西来读...\. 也许你能在哪个图书馆里找到一本。\.\^
+message_146:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar嘿！你手上那本\c[4]有趣的书\c[0]看起来相当有意思。\. 我敢打赌，DEMI一定想读这种书！\.\^
+message_145:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \marDEMI拿到你给他的那本书之后就要忙坏了...\. 那本书实在是太有趣了。\.\^
+message_150:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar甜心那档子闹剧之后，太空海盗的船长好像又失踪了...\. 也许那些\c[4]电池\c[0]能用某种方式把你带到他面前。\.\^
+message_155:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar哇！你在一座山的山顶上和太空前夫打了一架？\. 听起来...\. 真是相当戏剧化...\. 他现在应该已经回家了吧。\. 你最好去确认一下！\.\^
+message_156:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar除了甜心，太空小子船长还有很多活下去的理由...\. 我敢说，他很快就会重新翱翔宇宙！\.\^
+message_160:
+  faceset: MainCharacter_Mari
+  faceindex: 5
+  text: \mar你接下了崇高的任务：把珍贵的包裹安全送到\c[11]芽鼹鼠聚落\c[0]的兄弟芽鼠手里。\. 可不许失败啊！\.\^
+message_161:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar\c[4]关怀包裹\c[0]里居然有99块\c[3]豆腐\c[0]？\. 兄弟芽鼠最了解兄弟芽鼠了。\.\^
+message_165:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar礼帽幽灵要等到所有客人都到齐才会开始派对，所以就得靠你去召集他们了。\. 你也想看看\c[11]幽灵派对\c[0]吧？\.\^
+message_166:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar多亏了你，客人们才终于（虽然不太及时地）全部抵达了幽灵派对...\. 但至少他们到了！\. 你也去加入他们的狂欢吧？\.\^
+message_167:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar我敢说，你在\c[11]幽灵派对\c[0]上玩得超级开心。\. 你们是什么时候学会跳舞的？\.\^
+message_170:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar腕龙斯科特没法挠到身上某个地方的痒...\. 我想...\. 就只能...\. 靠你了...\.\^
+message_171:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar挠到痒处了！\. SCOTT最好心存感激。\. 可不是谁都愿意帮他挠的。\.\^
+message_175:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \marVAN把BERLY的\c[4]丢失的球\c[0]扔到了\c[11]广袤森林\c[0]深处的某个地方。\. 应该没掉到太远。\.\^
+message_180:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar不错！你把BERLY的\c[4]丢失的球\c[0]找回来了。\. 听说她还想送你东西表示感谢。\. <br>对她来说可真稀奇！\.\^
+message_181:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar哇！BERLY给了你一张\c[4]屁股证书\c[0]？\. 我敢打赌，她为了这个想了一整晚。\.\^
+message_185:
+  faceset: MainCharacter_Mari
+  faceindex: 1
+  text: \mar这么久以来，橙子乔从来没有停止过寻找他失散多年的兄弟。\. 他的决心真让人感动...\. 谁知道呢？\. 也许他兄弟离我们想的更近...\.\^
+message_186:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar\sinv[1]希望与活力！希望与活力！\sinv[0]\.跟我一起念，奥默里！\. \sinv[1]希望与活力！希望与活力！\sinv[0]\.\^
+message_190:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar坎莉弄丢了她的\c[4]泰迪熊\c[0]，到处都找不到。\.唉...\.现在谁来听她倾诉烦恼呢？\.\^
+message_195:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar嘿！你拿到的那个\c[4]泰迪熊\c[0]看起来好像是CANDLIE的。\.你应该把它还给她...\.<br>她一定很想它。\.\^
+message_196:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar坎莉找回她的\c[4]泰迪熊\c[0]一定很开心。\.现在她就不会再孤单了。\.\^
+message_200:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar不好了！小鸭仔不见了！<br>\.我相信他的父母一定非常担心他...\.\^
+message_205:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar呼...看来小鸭仔有点心不在焉呢。\.奥默里你有时候也是这样哦。\.你去确认一下小鸭仔有没有安全到家吧！\.\^
+message_206:
+  faceset: MainCharacter_Mari
+  faceindex: 1
+  text: \mar看来小鸭仔有点心不在焉呢。\.奥默里你有时候也是这样哦！\.\^
+message_210:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar玛丽娜想让你帮她找一些\c[4]老鼠肉\c[0]来做她的新身体...\.听起来有点可疑，不过她知道自己在做些什么...\.我想...\.\^
+message_215:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar你找到了玛丽娜要的\c[4]老鼠肉\c[0]！\.你最好趁它还没腐坏之前把那块\c[4]老鼠肉\c[0]交给玛丽娜...\.\^
+message_216:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar希望玛丽娜会喜欢她的全新身体。\.不过...\.她的实验大概不会喜欢吧...\.\^
+message_220:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar美杜莎想让你帮她找一些\c[4]鼻涕\c[0]来做她的新身体...\.听起来有点可疑，不过她知道自己在做些什么...\.大概吧。\.\^
+message_225:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar你找到了美杜莎要的\c[4]鼻涕\c[0]！\.你最好趁它还没到处乱流之前把那团\c[4]鼻涕\c[0]交给美杜莎...\.\^
+message_226:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar美杜莎会自己做身体啊...\.难怪她的身材那么完美。\.\^
+message_230:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar莫莉想让你帮她找一些\c[4]废铁\c[0]来做她的新身体...\.听起来有点可疑，不过她知道自己在做些什么...\.我想是吧。\.\^
+message_235:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar你找到了莫莉要的\c[4]废铁\c[0]！\.不知道她是不是真的想要这样的金属身体...\.<br>感觉会有点笨重呢。\.\^
+message_236:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar莫莉好像只做一颗头就很满足了。\.我能理解她的想法。\.现在她要操心的事肯定少多了。\.\^
+message_240:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar希望帕米会喜欢她的\c[4]感谢化石\c[0]。\.它确实是...很独特。\.\^
+message_241:
+  faceset: MainCharacter_Mari
+  faceindex: 1
+  text: \mar花生和果冻想送给帕米一份感谢礼物，谢谢他照顾他们。\.在\c[11]橙色绿洲\c[0]里，难道没有一个能买到各种稀奇东西的地方吗？\.\^
+message_245:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar风筝小子觉得\c[11]悬浮森林\c[0]里的其中一个风车坏掉了。\.不知道有没有办法修好它。\.\^
+message_246:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar风车现在好像都在转了。\.你知道凯尔常说的这句话吧。\.如果不管用...\.就朝它扔点东西！\.\^
+message_250:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar伯利说她在寻找最完美的素材，来激发她下一个惊人的壮举...\.用来创造终极武器！\.\^
+message_251:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar哇，那根\c[13]炫酷浮条\c[0]比普通\c[13]泳池浮条\c[0]酷多了！\.它现在一定强大了很多。\.\^
+message_255:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar珀西好像丢了一件重要的东西。\.<br>也许你可以去\c[11]芽鼹鼠村\c[0]重走一遍他走过的路，帮帮他。\.\^
+message_261:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar太好了！你把\c[4]珀西的东西\c[0]从罗莎那里拿回来了。\.<br>啊……原来是这样……\.是那种东西啊……\.唉，我又有什么资格评判呢……\.去还给他吧。\.\^
+message_260:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar珀西要在那条队里一直等下去了……\.要不要去告诉他活动已经结束了？\.\^
+message_265:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar湖之女神这些天看起来不太开心呢……\.也许讲几个笑话能让她高兴起来！\.记得带上\c[4]笑话书\c[0]，把笑话都记下来。\.\^
+message_266:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar我听过的大部分笑话都挺烂的……\.不过总有一个能比其他的笑话不那么烂吧。\.\^
+message_267:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar那么多笑话里，偏偏那个把她逗笑了？\.唉，我想每个人的笑点都不一样吧。\.\^
+message_270:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar贝瑟尔会在哪里呢？\.我以为他一直和你在一起，奥默里……\.你最后一次见到他是在他家，对吧？\.也许你该顺着原路找找看。\.\^
+message_271:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar贝瑟尔的家就在这条路的尽头。\.希望贝瑟尔没事……\.他一个人待着会应付不来的……\.\^
+message_272:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar贝瑟尔会在哪里呢？\.他会不会在\c[11]广阔森林\c[0]的什么地方？\.贝瑟尔不会就这样自己跑掉的……\.也许他出什么事了……\.\^
+message_273:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar看来\c[11]广阔森林\c[0]里并没有贝瑟尔的影子……\.真不知道他会跑到哪里去。\.\^
+message_274:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar贝瑟尔会一路跑到这里来吗？我看这里也没什么异常的。\.只有树、风车和风而已。\.\^
+message_275:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar你说贝瑟尔会不会不小心闯到这里来了？\.如果他看见我，肯定会打招呼的。\.我一定会给他好多好多焦糖苹果，就算他不喜欢吃甜的！\.\^
+message_276:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar贝瑟尔应该不在这附近，不过我觉得他会喜欢这里的。\.蔬菜小孩们也都会喜欢他的。<br>光是想想……\.贝瑟尔给蔬菜小孩们讲故事……\.太可爱了！\.\^
+message_277:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar贝瑟尔会不会顺着梯子一路爬到了\c[11]异世界\c[0]？\. 你可以到处打听打听，看有没有人见过他。\.<br>就在这儿正北边的太空海盗也许是个不错的起点。\.\^
+message_278:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar我没在这附近见过贝瑟尔，不过我觉得贝瑟尔不会自己跑到这里来的。\.他真的很怕冷……\.\^
+message_279:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar从这里可以把整个\c[11]垃圾场\c[0]尽收眼底……\.但我没看到贝瑟尔。<br><br>不过很奇怪……\.我刚才明明看到贝瑟尔在营地附近……\.也可能是我看错了吧。\.\^
+message_280:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar从这里可以把整个\c[11]垃圾场\c[0]尽收眼底……\.但我没看到贝瑟尔。<br><br>不过很奇怪……\.我刚才明明看到贝瑟尔在营地附近……\.也可能是我看错了吧。\.\^
+message_281:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar我一直在想...\. 也许贝瑟尔有急事，得匆匆赶去某个重要的地方...\. 可是他会去哪儿呢？为什么不告诉我们呢？\.<br>我只希望他没有遇到什么麻烦...而且他现在在安全的地方。\.\^
+message_282:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar\sinv[1]唉……\sinv[0]\. 我到处都找遍了，可这一带好像也没有贝瑟尔的踪影……\. 我们不能放弃……\. 贝瑟尔需要我们！\.\^
+message_283:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar嘿！你找到的\c[4]演出门票\c[0]好像能在这里用哦。\.不过，先去arts里找找贝瑟尔也许会更有帮助。<br><br>你觉得芽鼹鼠们会知道吗？\.反正问问也不吃亏嘛！\.\^
+message_284:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar万一贝瑟尔得罪了甜心，被她关起来怎么办？\. 这个地方好大啊……\. 一定有什么答案藏在某处！\.\^
+message_285:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar万一贝瑟尔惹恼了甜心，被她关起来怎么办？\. 这个地方好大啊……\. 一定有什么答案藏在某处！\.\^
+message_286:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar嗯……贝瑟尔不见了，是吧？\. 他会在这附近吗？\. 你比我们更了解他，奥默里！\.\^
+message_287:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar唉……\. 看起来贝瑟尔也不在甜心的城堡里。\. 那他还会去哪儿呢？\.\^
+message_400:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar奥默里…\. 你…居然答应帮莉菲去杀兔子？\. 奥布里会很生气的哦。\.\^
+message_401:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar我可一点都高兴不起来...\. 不过恭喜你...\. 你现在是个兔子杀手了。\.\^
+message_402:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar这场雨好像下得有点太大了。\. 这里一定有能帮到这些蔬菜小孩的东西。\.\^
+message_403:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar\c[11]雨镇\c[0]发生的事不是你的错。\. 你只是想帮忙而已...\. 对吧？.\.\^
+message_408:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar蔬菜小孩们又舒服了。\. 希望他们长大后能成为很棒的蔬菜大人！\.\^
+message_404:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar吉姆农夫正被这些讨厌的乌贼怪搞得焦头烂额。\.帮他把那些恶心的家伙赶走吧！\.\^
+message_405:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar海牛超可爱的！\. 现在农场上的鱿鱼蜥蜴变少了，它们就有更多地方可以活动了，嘿嘿。\.\^
+message_406:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar哇！这是一张面值1000000蛤币的\c[4]巨额支票\c[0]！\. 我不知道这附近有没有银行，但我认识一个可能对蛤币感兴趣的人。\.\^
+message_407:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar汉弗莱现在吃饱了，很开心。\. 一切都恢复正常了！\. 人饿着肚子的时候总是状态不佳。\.\^
+message_420:
+  faceset: MainCharacter_Mari
+  faceindex: 7
+  text: \mar我听说操场南边有间废弃的老房子\. 我想……\. 它是不是真的空着，嘿嘿……\.\^

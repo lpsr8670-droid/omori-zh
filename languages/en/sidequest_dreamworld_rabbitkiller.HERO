@@ -1,0 +1,30 @@
+message_1:
+  text: \n<LEAFIE>你知道我最恨的东西是什么吗？\!<br>\quake[1]兔子。\quake[0]\! 没错。\! \quake[1]兔子。\quake[0]
+message_2:
+  text: \n<LEAFIE>我就是超级讨厌它们。\!<br>如果这世上只能有一个愿望，<br>我要消灭世上所有的\quake[1]兔子。\quake[0]
+message_3:
+  text: \n<LEAFIE>嘿，你看起来消灭过好几只\quake[1]兔子！\quake[0]\!<br>没错，就是这样。\! 我只要看看你，就知道你消灭了多少只\quake[1]兔子\quake[0]。
+message_4:
+  text: \n<LEAFIE>这就是我对\quake[1]兔子\quake[0]恨得有多深。
+message_5:
+  text: \n<LEAFIE>这么说吧。\! 我们做个交易。\!<br>只要你消灭至少5只\quake[1]兔子，\quake[0]再回来向我报告……\! 我就给你点好东西。
+message_6:
+  text: \n<LEAFIE>去吧，去消灭那些\quake[1]兔子！\quake[0]
+message_7:
+  text: \n<LEAFIE>\Com[2]太好了！\! 我看到你消灭了更多\quake[1]兔子。\quake[0]\!<br>那就是 \v[615] \quake[0]只兔子被消灭\quake[0]！\!<br>太感谢你了，同为恨兔之人。
+message_8:
+  text: \n<LEAFIE>那么……\! 如果你能消灭 \v[1001] 只\quake[1]兔子\quake[0]，<br>我就再给你一份奖励！
+message_9:
+  text: \n<LEAFIE>你好，同为恨兔之人！\!<br>从你的眼睛里，我能看出你已经杀了 \v[615] 只\quake[1]兔子\quake[0]。
+message_10:
+  text: \n<LEAFIE>想拿下一份奖励，你还得再消灭 \v[1001] 只\quake[1]兔子\quake[0]。\!<br>现在快出去消灭那些\quake[1]兔子吧！\quake[0]
+message_11:
+  text: 你得到了\c[13]棉花糖\c[0]。
+message_12:
+  text: 你得到了\c[13]兔耳朵\c[0]。
+message_13:
+  text: 你得到了\c[13]兔子脚\c[0]。
+message_15:
+  text: \n<LEAFIE>\Com[2]太好了！\! 我没有别的要求了，同为恨兔之人！
+message_16:
+  text: \n<LEAFIE>去吧，去消灭更多\quake[1]兔子吧！\quake[0]

@@ -1,0 +1,52 @@
+message_0:
+  text: \n<钓鱼熊>在等下一竿大的上钩呢！
+message_1:
+  text: 你凑近观察雪景球。\! 你看见一辆车陷在了雪里。\! 有几个孩子正在后车窗的雾气上涂鸦。
+message_2:
+  text: 你望向水晶球。\!你看到雪山顶上有一座小房子。\!里面看起来很暖和。
+message_3:
+  text: 你望向水晶球。\!你看到几个小孩坐着雪橇从陡峭的山坡上滑下来。\!他们看起来玩得很开心。
+message_10:
+  text: 你发现自己来到了山脚下。
+message_11:
+  text: 你发现自己回到了出发的地方。
+message_20:
+  text: 你钓上来一只芽鼹鼠！<br>\!然后又把它扔回了湖里。
+message_21:
+  text: 你钓上来一只旧靴子……<br>\!然后又把它扔回了湖里。
+message_23:
+  text: 你钓上来一只螃蟹！<br>\!然后又把它扔回了湖里。
+message_24:
+  text: 你钓上来一只章鱼！<br>\!然后又把它扔回了湖里。
+message_25:
+  text: 你钓上来一堆核废料……<br>\!然后又把它扔回了湖里。
+message_26:
+  text: 你钓上来一台自动贩卖机！
+message_27:
+  text: 你钓上来一个\"O\"。<br>\!然后又把它扔回了湖里。
+message_29:
+  text: 你钓上来一个橙子。<br>\!然后又把它扔回了湖里。
+message_30:
+  text: 你钓上来一个漂流瓶！
+message_31:
+  text: \n<漂流瓶>\"当月亮照进你的眼睛，就像一块大披萨，那就是_____。\"
+message_32:
+  text: 你钓上来一条塑料鱼……<br>\!然后又把它扔回了湖里。
+message_33:
+  text: 你钓上来一条真鱼！<br>\!然后又把它扔回了湖里。
+message_34:
+  text: 你钓上来\c[3]豆腐\c[0]！
+message_35:
+  text: 你钓上来\c[3]生命果酱\c[0]！
+message_36:
+  text: 这次没钓到什么……
+message_40:
+  text: 奥默里
+message_41:
+  text: 奥布里
+message_42:
+  text: 凯尔
+message_43:
+  text: 希罗
+message_44:
+  text: 你把瓶子扔回了湖里。

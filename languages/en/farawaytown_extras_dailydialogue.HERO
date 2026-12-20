@@ -1,0 +1,784 @@
+message_0:
+  text: 删掉这条
+message_1:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: 嗯……\! 没有人在回答……\kel
+message_2:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: 也许贝瑟尔在洗手间之类的地方吧。\kel
+message_3:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: 没关系啦。\! 我们晚点再去找他吧。\kel
+message_4:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: 快点啦，\n[8]！\! 我们得找到那本\c[4]相册\c[0]！\! 去\c[11]远方公园\c[0]找找线索吧！\kel
+message_10:
+  text: \n<ANGEL>老师去了\c[11]远方广场\c[0]的喷泉那儿。\! <br>他说他要在那儿见几个女孩，去做...\! <br>约会之类的...
+message_20:
+  text: \n<CHARLIE>...
+message_21:
+  text: \n<查理>....................................
+message_30:
+  text: \n<MAVERICK>除非你叫我「独行侠」，不然我才不告诉你奥布里在哪儿！
+message_40:
+  text: \n<ARTIST>唔...\! 这幅作品...\! 可能是我目前最好的作品！
+message_50:
+  text: \n<BEBE>我刚刚许了个愿，希望今天能遇到我的真命天子！
+message_51:
+  text: \n<BEBE>哇...\! 那个戴金色假发的男生好酷...\! 真希望我也有他那么自信。
+message_60:
+  text: \n<BEBE的妈妈>我儿子比利特别讲究环保。\! <br>他和他的朋友们总是在镇上到处捡垃圾。
+message_61:
+  text: \n<BEBE的妈妈>现在的年轻人懂得爱护地球，真让人欣慰！
+message_70:
+  text: \n<BILLY>这个区域里的所有容器都能被回收，<br>再做成新的容器，一次又一次，永不停息...\! <br>是不是很美好的理念呢？
+message_80:
+  text: \n<BRENT的妈妈>教得很好，老师...\! 明天欢迎再来！
+message_90:
+  text: \n<管理员>哎，小家伙们。\! 你们来得正好，我正在休息！
+message_91:
+  text: \n<CARETAKER>哇哈哈哈哈！！
+message_92:
+  text: \n<CARETAKER>我已经纠结了足足十分钟想吃什么，<br>但我不知道自己为什么这么纠结...\! <br>反正我在GINO's，点什么都肯定好吃！
+message_100:
+  text: \n<查理的妈妈>我女儿平时可关心我了……\! <br>不知道她跑到哪儿去了……
+message_101:
+  text: \n<查理的妈妈>她一直都很安静，不过最近交到了好多新朋友。\! <br>希望她别把我忘了...
+message_110:
+  text: 克里斯的爸爸两眼紧盯着电视。
+message_111:
+  text: \n<克里斯的爸爸>85号完全空位了！那是什么样的传球啊！？
+message_120:
+  text: \n<克里斯的妈妈>派好吃吗？\! 我正在完善我的配方，<br>为了夏末的郡集市！\! 我参赛的每一年都得奖了，<br>今年也不会例外！\! 哦呵呵！
+message_130:
+  text: \n<CURTSEY>欢迎光临！\! 希望我们的\c[3]糖果\c[0]能让你露出笑容！
+message_140:
+  text: \n<黛芙妮>新鲜的面包……
+message_141:
+  text: \n<鲍文>新鲜的面包……
+message_142:
+  text: \n<黛芙妮和鲍文>要来点新鲜面包吗？
+message_150:
+  text: \n<GINO>你好，你好！\!我叫GINO！
+message_151:
+  text: \n<GINO>不...\! 这地方不是我的...\! 不过他们每年都会送我一份免费的<br>\c[3]整张大披萨\c[0]当生日礼物，所以还挺不错的。
+message_160:
+  text: \n<HECTOR>汪！汪！汪！汪！\! 汪！汪！汪！汪！汪！汪！\! <br>(我是只好狗狗！)
+message_170:
+  text: \n<JOCK>呼……\! 呼……\! 哦，嘿\! 有什么事吗\?\! 呼……\! 凯尔，你怎么会在这儿\?\! 你是这附近的人吗\?
+message_171:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \kel哦，哇\!! 真没想到会在这儿见到你，杰伊！
+message_172:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \kel\n[8]，这是杰伊。\! 他是我们高中橄榄球队的队长！\! 没想到你也打篮球！
+message_173:
+  text: \n<JOCK>呃……\! 呼……\! 我只是来打发时间的。\! 这更像是我的一个爱好吧。\! 凯尔，你今年要参加篮球队的选拔对吧？\! 说不定你能教教我你的几招呢！
+message_174:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \kel是啊，那是当然！\!听起来挺好玩的……\!不过还是改天吧。\!我的发小\n[8]这几天就要离开镇子了，所以我们今天得一起玩一整天。\!不过我之后一定会去找你玩的！
+message_175:
+  text: \n<JOCK>没问题，我们下周再约一次。\! 老时间老地方，怎么样？
+message_176:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \kel没错！\! 听着不错！\! 到时候见！
+message_177:
+  text: \n<JOCK>呼……\! 呼……\! 呼……\! 呼……
+message_190:
+  text: \n<满脸皱纹>嘿，朋友们！\!见到你们真好。\!我就是在到处扫扫地、捡捡垃圾、擦擦台面……\!都是些日常工作。\!唉……\!要打扫的东西实在太多了……\!一个人怎么可能忙得过来嘛！
+message_200:
+  text: \n<JOY>因为我哥哥迈克尔退学去当音乐家了，所以爸爸对我特别严厉……\!他有时候会在\c[11]远方广场\c[0]弹吉他！\!他弹得超棒！
+message_210:
+  text: \n<乔伊的爸爸>干得太棒了！\!你干脆考虑全职做家教吧！\!<br>请明天再来哦！
+message_220:
+  text: \n<KAREN>有空的话一定要来我们家玩哦！\! <br>我们打算两天后办个乔迁派对。\! <br>你要是能来就太好啦！
+message_230:
+  text: \n<KATIE>这家店虽然有点小，但里面有很多老旧又稀有的收藏品！\! <br>甚至有人从城里大老远跑来这儿买东西！
+message_240:
+  text: \n<梵斯的爸爸>嘟囔，嘟囔...\! 水管又坏了...
+message_241:
+  text: \n<梵斯的爸爸>真讨厌...\! 我看还是明天再试一次吧...
+message_250:
+  text: \n<金的妈妈>咔嚓，咔嚓...\! 咔嚓，咔嚓，咔嚓...
+message_251:
+  text: \n<金的妈妈>啊，你们好呀，两个小家伙！\! 真没想到你们来得这么早！
+message_252:
+  text: \n<金的妈妈>看这儿！\! 照料这些盆栽是我的爱好。\! 它能帮我...\! 缓解压力。
+message_253:
+  text: \n<金的妈妈>弄完这些，我今晚就得开始给我家孩子金和梵斯做晚饭了。\! 他们最好别再迟到了...\! 不然...
+message_254:
+  text: \n<金的妈妈>咔嚓，咔嚓，咔嚓，咔嚓，咔嚓，咔嚓，咔嚓，咔嚓！！
+message_260:
+  text: \n<卢卡斯>汪汪，汪汪，汪汪，汪汪，汪汪！
+message_261:
+  text: \n<画家>卢卡斯！\! 别乱叫了！
+message_270:
+  text: 明西正专心致志地画着画。
+message_280:
+  text: \n<帅哥>最近生活压力有点大，不过在这儿看看人来人往，倒是能让我把事情看得更开。\! 我大概要多养成常来这个公园的 habit 了...\! 有时候想放松下来，只要停下来闻闻花香就够了！
+message_290:
+  text: 这个年轻女子一脸忧心的样子。\! 她始终低着头盯着地板。
+message_300:
+  text: \n<传教士>我正要去\c[11]教堂\c[0]，不过在布道之前先散散步是我的惯例。\! 我从小就怕上台，不过沿着风景走走，似乎总能让我平静下来！
+message_310:
+  text: \n<回收教徒>我们是回收教徒，是神圣垃圾桶的追随者！
+message_311:
+  text: \n<回收教徒>既然人人都乱扔垃圾，<br>那么所有人都必须承认：你们就是垃圾！
+message_312:
+  text: \n<回收教徒>减少、复用、再回收！
+message_320:
+  text: \n<莎拉>我和妈妈来\c[11]其他超市\c[0]买健康食品，因为她昨天把家里的零食全扔了……我觉得她是最近迷上养生了，因为爸爸最近净吃垃圾食品……为什么我们不能两样都要呢？
+message_330:
+  text: \n<莎拉的爸爸>我老婆老说我越来越胖了，可我们家住得离\c[11]吉诺披萨店\c[0]这么近，我实在忍不住啊！\! 哦...\! 嗯...\! 披萨...
+message_340:
+  text: \n<SEAN>太感谢你的帮忙了！我们俩都是这附近的人，不过最近才刚搬进一栋新房子……就在\c[11]教堂\c[0]旁边那条街上。
+message_350:
+  text: \n<塔克>你好啊，人类！\! 请叫我塔克...
+message_361:
+  faceset: MainCharacter_Basil
+  faceindex: 17
+  text: \n<贝瑟尔>哦、哦... 你好，\n[8]...
+message_362:
+  faceset: MainCharacter_Basil
+  faceindex: 17
+  text: \n<贝瑟尔>你、你为什么那样看着我？
+message_363:
+  faceset: MainCharacter_Basil
+  faceindex: 17
+  text: \n<贝瑟尔>终于又见到你了，真好... 哈哈...
+message_364:
+  faceset: MainCharacter_Basil
+  faceindex: 17
+  text: \n<贝瑟尔>\fn<OMORI_GAME>一切都会好起来的...\! 一切都会好起来的...\! 一切都会好起来的...\! 一切都会好起来的...\! 一切都会好起来的...\! 一切都会好起来的...\
+message_370:
+  text: \n<安琪>看什么看！？\! 先告诉你一声，我可是这里的常客！\! <br>开学之前我得把最新的漫画都补上！
+message_380:
+  text: \n<查理> ...
+message_390:
+  text: \n<独行客>啊！\! 这不是凯尔和\n[8]嘛！
+message_391:
+  text: \n<独行客>今天早些时候你也许让我丢了脸...\! 但现在是我报仇的时候了！
+message_392:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel你现在又想搞什么名堂，米迦勒？
+message_393:
+  text: \n<独行客>可恶...\! 你这没礼貌的家伙，我诅咒你！
+message_394:
+  text: \n<THE MAVERICK>凯尔\! 我要和你比赛跑步！！
+message_395:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel真的吗？\! 比跑步？
+message_396:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel这个嘛...\! 我跑得挺快的...
+message_397:
+  text: \n<独行客>哈！\!你现在倒是说得轻松！\!等我训练出成果你就知道了！
+message_398:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel我是认真的，米迦勒。\! 提前警告你也是应该的...\! 我很快。\! 真的、真的很快的。
+message_399:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel嘿，我想到了！\! 你要是想的话可以骑你的滑板车！
+message_400:
+  text: \n<独行客>你别小看人！
+message_401:
+  text: \n<THE MAVERICK>来吧，凯尔！\! 光会说可不行，你敢不敢做！？\! 别当胆小鬼！\! 给我来点真正的挑战！
+message_402:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel唉……\! 看来我还是得这么做啊。\! 好吧，那就来吧。
+message_403:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel抱歉了，\n[8]。\! 一下子就结束的。
+message_404:
+  text: \n<独行侠>准备好了！！
+message_405:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel预备...
+message_406:
+  text: \n<独行客和凯尔>跑！
+message_407:
+  text: \n<独行客>呼...\! 呼...\! 呼...\! 呼...\! 等等...\! 我...\! 呼...\! 我要再比一次...
+message_408:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel算了吧，米迦勒...\! 天色不早了，不是吗？
+message_409:
+  text: \n<独行客>呼...\! 呼...\! 呼...\! 呼...\! 呼...\! 呼...\! 呼...\! 呼...
+message_410:
+  text: \n<独行客>呼...\! 呼...\! 呼...\! 呼...\! 呼...\! 呼...\! 呼...\! 呼...\! 求你了...
+message_411:
+  text: \n<独行客>呼...\! 我...\! 呼...\! 想...\! 呼...\! 再...\! 比一次...\! 呼...
+message_412:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel好吧...\! 呃...\! 下次再说吧...\! 我和\n[8]先走了...\! 回头见，米迦勒..
+message_413:
+  text: \n<独行客>呼... 呼... 呼... 呼... 呼... 呼... 呼... 呼... 凯尔，你给我等着... 呼...
+message_414:
+  text: \n<独行客>这事还没完呢... 呼... 独行客还没使出全力... 呼...
+message_420:
+  text: \n<贝碧>我觉得我今天找到了命中注定的真爱...\! 希望他能注意到我...
+message_430:
+  text: \n<贝贝的妈妈>巧克力可是女孩子最好的朋友！\! 虽然……\! 钻石好像也排得挺靠前的……
+message_440:
+  text: \n<比利>这个世界的污秽...\! 真让我恶心...\! 我真希望能把它们...\! 全都擦掉。
+message_450:
+  text: \n<守墓人> 这块墓地挺安静的，不是吗？在这里完全听不到街上的喧闹。嘿... 这里只有游荡的幽灵... 当然，还有我！
+message_451:
+  text: \n<守墓人>那是什么表情？我还没死呢！
+message_452:
+  text: \n<CARETAKER>哇哈哈哈哈！！
+message_460:
+  text: \n<DAPHNE>我们全家每周都会去一次\c[11]教堂\c[0]...
+message_461:
+  text: \n<BOWEN>有时候是两次...
+message_462:
+  text: \n<DAPHNE>有时候是三次...
+message_470:
+  text: \n<POLLY>晚饭很快就好！别客气，就当在自己家一样！
+message_471:
+  text: \n<POLLY>你大概想知道我是谁吧？我其实算不得什么人物... 只是个照顾贝瑟尔祖母的护士。
+message_472:
+  text: \n<POLLY>几个月前，贝瑟尔的父母雇我当贝瑟尔的看护，因为他们经常出差。
+message_473:
+  text: \n<POLLY>他父母好像总不在家，所以我尽量多为贝瑟尔做点事，可是... 自从我住进这里，总觉得贝瑟尔在躲着我...
+message_474:
+  text: \n<POLLY>看着他相册里的照片，他简直像换了个人。不知道是不是我哪里做错了...
+message_480:
+  text: \n<布道者>嗯……\! 我通常不会赞成有人在布道时动手，但那件事看起来真的很重要……
+message_481:
+  text: \n<PREACHER>那个叫奥布里的女孩这几年每周都会来这里，但她从不跟任何人说话。\! 我有试过跟她搭话几次，但她一直叫我……\! 各种难听的绰号……
+message_482:
+  text: \n<PREACHER>她看起来非常苦恼。\! 也许她需要一个朋友。
+message_490:
+  text: \n<莎拉>哦，你好！\! 我刚才听到楼下好像有动静。\! 是不是我爸爸的婚戒又掉进水槽里了？\! 他总是这样……\! 不过他不知道我早就知道了……\! 呵呵……
+message_491:
+  text: \n<SARAH>总之，你好呀！\! 我是莎拉！很高兴认识你！
+message_492:
+  text: \n<SARAH>自从我妈开始疯狂搞健康饮食之后，我们家再也没有薯片和零食了...\!不过...\!我想...\!胡萝卜和芹菜泡在牧场沙拉酱里，味道还挺不错的...
+message_500:
+  text: \n<莎拉的爸爸>嗯……\! 嘿，你有没有看到一大袋薯片落在哪儿了？\! 我敢打包票，前几天才刚买了一大包薯片啊……
+message_510:
+  text: \n<萨拉的妈妈>我和我家人这周本来打算开始健康饮食，可是\c[11]吉诺披萨\c[0]的香味实在太诱人了...\! 唉……\! 偶尔吃一次油腻的东西应该也没关系吧……
+message_520:
+  text: \n<马弗里克家的妈妈>哎呀……\! 吸鼻子……\! 看来我们家最小的儿子又没去\c[11]教堂\c[0]……
+message_521:
+  text: \n<独行客他爸>唉……\!米卡尔……\!你到底在哪里啊\!为什么要让你妈妈这么担心？
+message_530:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: \aub...
+message_531:
+  text: 奥布里一直低着头，不敢从盘子上抬起视线。
+message_540:
+  faceset: MainCharacter_Basil
+  faceindex: 20
+  text: \basH-嘿-嘿...\! KEL...\! 嘿，\n[8]...
+message_541:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \kel嘿，贝瑟尔！\!很高兴看到你出门走动！\!昨天之后感觉好点了吗？
+message_542:
+  faceset: MainCharacter_Basil
+  faceindex: 20
+  text: \bas什么？\! 昨-昨天？\! 你-你是什么意思？
+message_543:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \kel你肚子疼得很厉害，对吧？\! 所以晚饭的时候你才跑去厕所，是这样吧？
+message_544:
+  faceset: MainCharacter_Basil
+  faceindex: 20
+  text: \bas啊...啊...\! 哦，对...
+message_545:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \kel你今天想和我们一起出去玩吗？\! \n[8] 怕是待不了多久了呢……
+message_546:
+  faceset: MainCharacter_Basil
+  faceindex: 20
+  text: \bas啊......\! 唔......\! 我不知道......
+message_547:
+  faceset: MainCharacter_Basil
+  faceindex: 20
+  text: \bas明、明天再说吧……
+message_548:
+  faceset: MainCharacter_Basil
+  faceindex: 20
+  text: \bas我觉得……\!有点不舒服。
+message_549:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \kel唉……\!那好吧。\!我们回头再来找你玩！
+message_550:
+  faceset: MainCharacter_Basil
+  faceindex: 20
+  text: \bas好、好吧……
+message_560:
+  text: \n<ANGEL>哇啊啊啊啊啊啊——！！
+message_561:
+  text: \n<ANGEL>\n[8]和凯尔！\!你们怎么会在这里！？\!难道不知道别人吃饭的时候去打扰人家很没礼貌吗！？
+message_570:
+  text: \n<CHARLIE>你、你好……
+message_580:
+  text: \n<KIM>噫——\!是个书呆子！\!咕咕噜噜……<br>离我们远点！我们今天没空理你！
+message_590:
+  text: \n<THE MAVERICK>啊……\!俺的舌头……
+message_600:
+  text: \n<VANCE>咔嚓……\!咔嚓……\!咔嚓……\!咔嚓……\!咔嚓……\!咔嚓……\!咔嚓……\!咔嚓……\!披萨……\!咔嚓……\!咔嚓……\!咔嚓……\!咔嚓……\!咔嚓……\!咔嚓……\!咔嚓……\!咔嚓……
+message_610:
+  text: \n<ARTIST>叹气...\! 卢卡斯...\! 别这样让我担心。
+message_620:
+  text: \n<BEBE>天哪……\!我暗恋的人就坐在那里……\!我该怎么办！？\!我该怎么办！？\!冷静，碧碧……\!你得淡定一点！
+message_630:
+  text: \n<BEBE'S MOM>我大女儿今晚就从大学回来了！她肯定知道现在流行什么、什么才最酷……呵呵！我都等不及想跟她好好聊聊了！
+message_640:
+  text: \n<RECYCULTIST>兄弟姐妹们，我们都必须接受一个事实：我们是垃圾。\!虽然我们是垃圾，但只要我们还能被降解，就仍有得救的可能。
+message_650:
+  text: \n<BRENT>\sinv[1]啊啊啊啊啊啊啊啊啊——！！\!这也太好玩了！
+message_660:
+  text: \n<布伦特的妈妈>我刚才说到……\!你敢相信吗……\!还有她……\!然后呢……\!嗯嗯……
+message_670:
+  text: \n<CARETAKER>最近总觉得空气里有点不对劲……\! 那些灵魂……\! 它们在哀嚎……
+message_671:
+  text: \n<CARETAKER>在我看来，他们好像是在准备欢迎派对...\! 我想附近可能有人快要来加入他们了。
+message_672:
+  text: \n<CARETAKER>嗯？\!你那是什么表情！？\!你觉得我疯了吗？
+message_673:
+  text: \n<CARETAKER>哇哈哈哈！！\!别这么快就下结论！\!你要是见过我见过的东西，你也会相信的！
+message_680:
+  text: "\\n<CHARLIE'S MOM>呵呵，又见面啦！真是要再次谢谢你昨天帮我拿药……\t你们这些小鬼让我想起了我的两个儿子！"
+message_681:
+  text: "\\n<CHARLIE'S MOM>他们俩性格很不一样，但关系非常好。大家总说他们互补……\t呵呵……\t呵呵……"
+message_682:
+  text: \n<CHARLIE'S MOM>别看我不像，我今年就满64岁啦！我这辈子生了七个孩子，不过除了大儿子和小女儿，其他人都搬出去住了。可惜大儿子从来不离开房间，所以他大概永远都不会出来了吧……
+message_690:
+  text: \n<CRIS'S DAD>呼……\!做肉饼真是个体力活啊……\!不过只要一口咬到那鲜嫩多汁的汉堡，一切都值了。\!嗯……\!我差点都能尝到那个味道了……
+message_691:
+  text: \n<CRIS'S MOM>死鬼，认真点啦！\!肉饼要糊了！
+message_692:
+  text: \n<CRIS'S DAD>哎呀糟了！\!谢啦，老婆。好险啊……
+message_693:
+  text: \n<CRIS'S MOM>今天真是野餐的好天气！\!我带了我的拿手好菜……\!鸡肉派、柠檬派，当然，还有我世界闻名的苹果派！
+message_700:
+  text: \n<CURTSEY>我在\c[11]糖果店\c[0]上班，但休息的时候我喜欢来这里！这里总有新东西可看，所以我从来不觉得无聊。
+message_710:
+  text: \n<GINO>...
+message_720:
+  text: \n<HECTOR>汪！\! 汪！\! 汪！\! 汪！\! 汪！\! 汪！\! 汪！\! 汪！\! 汪！\! 汪？\!（我是只好狗狗吗？）
+message_730:
+  text: \n<JESSE>嘿，伙计们！\! 真高兴见到你们。\! 最近新来的这些回收教的人，让这一带彻底变了个样！
+message_731:
+  text: \n<JESSE>我从没见过这么多人主动捡垃圾。我的工作轻松了好多……哈哈……
+message_732:
+  text: \n<JESSE>不过他们总让我觉得有点怪怪的……
+message_740:
+  text: \n<JOY>蹦！ \}还有-\{蹦！ \}还有-\{蹦蹦蹦！
+message_750:
+  text: \n<JOY's DAD>嗨妈，你今天好吗？
+message_751:
+  text: \n<AYEE>有点忙，但还可以! JOY 好吗?
+message_752:
+  text: \n<JOY's DAD>她正在读书...很努力!
+message_753:
+  text: 你完全听不懂他们在说什么。
+message_760:
+  text: \n<KAREN>我们正在贴新墙纸呢！贴完之后要去 \c[11]奥玛超市\c[0] 买点明天的食材……忙死了，忙死了！
+message_770:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \kel糟糕……喂……那个……\n[8]……我们去别的地方吧！
+message_771:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \n<KEL's DAD>凯尔！是你吗？你怎么在这儿？你不是该帮你妈妈跑腿吗？
+message_772:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \kel哦，爸爸好！我没看见您在那儿！嘿嘿……
+message_773:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \kel走吧，\n[8]……我们得走了……
+message_774:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \n<KEL's DAD>哦，那好吧。回见，小家伙！
+message_780:
+  text: 就像上次我们……\! 是啊……\! 然后……\! 说真的，我觉得……\! 没错，绝对没错……
+message_790:
+  text: 汪汪，汪！汪！
+message_800:
+  text: \n<POLLY>我最喜欢向日葵了……
+message_810:
+  text: \n<PREACHER>今天一整天，这片墓地都给我一种奇怪的感觉。\! 上一次出现这种感觉是在……\! 算了……\! 应该只是巧合吧。
+message_820:
+  text: \n<SARAH>最近爸爸妈妈老是吵架……\! 希望他们不要有事才好。
+message_830:
+  text: \n<SARAH'S DAD>我老婆一直说我越来越胖、越来越圆，可我们家住得离 \c[11]吉诺披萨\c[0] 这么近，我根本忍不住啊！
+message_831:
+  text: \n<SARAH'S DAD>唉……\! 不过我还是不该买。\! 昨晚我老婆闻到我嘴里有辣香肠的味道，气得半死……
+message_840:
+  text: \n<SARAH'S MOM>我老公真是个大笨蛋！不是说好全家一起减肥的吗，结果昨晚我在他嘴里闻到了辣香肠的味道！
+message_850:
+  text: \n<SEAN>呼……\! 呼……\! 这活儿真累人，不过一切都值得！
+message_860:
+  faceset: MainCharacter_Basil
+  faceindex: 20
+  text: \n<BASIL>\n[8]……\! 我们……\! 已经出不去了……对吧？
+message_870:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \kel可怜的贝瑟尔这几天受了那么多苦……
+message_880:
+  faceset: MainCharacters_Faraway
+  faceindex: 40
+  text: \her贝瑟尔……\! 你一定累坏了。\! 好好睡一觉吧……\! 我们明天就来接你。
+message_890:
+  text: \n<ANGEL>哇AAAAAAAAAAAAA！！！你们在我家里干什么！？\! 是我姐姐让你进来的吗？
+message_891:
+  text: \n<ANGEL>嘻嘻嘻……\! 现在正是跟你们俩再来一场对决的好时机！\! 不管你们准备好没，我来啦！
+message_892:
+  text: \n<ANGEL>哼……你们根本不知道，我这场架其实是在研究你们的强弱之处……下次再打，可就没那么容易赢了！
+message_893:
+  text: \n<ANGEL>哼……我看得出来你们在放水，我知道……我虽然是个小孩，但不笨！
+message_900:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \kel等一下……\! 你是查琳？\! 我一直以为你叫查利呢……
+message_901:
+  text: \n<CHARLENE>... 你好...\! 我叫...\! CHARLENE...
+message_902:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \kel那你早说啊！？
+message_903:
+  text: \n<查琳>……
+message_910:
+  text: \n<KIM>奥布里……
+message_911:
+  text: \n<KIM>啊!\! 碎碎念...\! 碎碎念...\! 是谁准你就这么闯进别人房间的!?\! 你一定是跟我妈混熟了吧!?\! 只要肯听她唠叨，她就让谁进门...
+message_920:
+  text: \n<THE MAVERICK>我哥我姐真是让人头疼，对吧？这里的人全都一个样！
+message_930:
+  text: \n<VANCE>咔嚓咔嚓……咔嚓咔嚓……咔嚓咔嚓…… \sinv[1]唔…… \c[3]糖果\c[0]……\sinv[0]
+message_931:
+  text: \n<VANCE>哦，嘿。怎么了？
+message_932:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \kel咦？你这么大条……不打算向我们挑战一场之类的吗？
+message_933:
+  text: \n<VANCE>嗯……不了，我跟你们谁也没什么过节。我和KIM就总是一起干同样的事。
+message_934:
+  text: \n<VANCE>我只比他们大一岁，但因为长了胡子，没人相信我……
+message_935:
+  text: \n<VANCE>我知道她话很多，但她心地很好。那我呢？我大概是她的肌肉吧！嘎哈哈……
+message_940:
+  text: \n<ARTIST>我在打下一幅画的草稿，但不知道从哪儿下手……想个好点子真难啊！
+message_950:
+  text: \n<BEBE>我在想要不要给我喜欢的人写封信，告诉他我的心意……
+message_960:
+  text: \n<BEBE'S MOM>我的咖啡机就在厨房里。小心点……味道很浓的！
+message_970:
+  text: \n<BRANDI>哦，嗨！\! 我是布兰迪……\! 我今天刚从大学回来。\! 我已经开始想城里了！\! 这里实在是太安静了。
+message_980:
+  text: \n<BRENT'S MOM>有时候我就来这里看看花。我在想要不要买一盆回家，但听说有些植物会招蚂蚁……
+message_981:
+  text: \n<BRENT'S MOM>夏天越来越热了……我最不想的就是让蚂蚁在家里到处爬！
+message_990:
+  text: \n<CARETAKER>救命呀\!我的牙齿全不见啦！！\!你能帮我找回来吗！？
+message_991:
+  text: \n<CARETAKER>哇哈哈哈！！
+message_992:
+  text: \n<CARETAKER>谢谢你们呀。\! 这附近的鬼有时候喜欢捉弄我！
+message_993:
+  text: \n<CARETAKER>它们也没恶意……\! 只是我这把老眼睛不中用了……
+message_1000:
+  text: \n<克里斯的妈妈>啦嘀嘀！\! 啦哒哒！\! 啦嘀嘀！\! 啦哒哒！
+message_1010:
+  text: \n<CURTSEY>坎迪丝小姐让我买些止痛药，她头痛。听说这附近有很多小孩喜欢偷\c[3]糖果\c[0]……他们胆子可真大。坎迪丝小姐生气的时候真的很可怕……
+message_1020:
+  text: \n<KAREN>嗯……我以前从来没给一整场派对做过饭……也许这次我太不自量力了……
+message_1021:
+  text: \n<KAREN>该买品质好一点的，还是分量多一点的呢？我怎么知道该选哪个牌子？大葱和红洋葱是同一种东西吗？
+message_1022:
+  text: \n<KAREN>唉……也许我们直接点外卖就好了。
+message_1023:
+  text: \n<SEAN>嘿，别为这个紧张，KAREN。我相信你！而且……要是没人吃你做的东西，至少我会吃的！
+message_1024:
+  text: \n<KAREN>哦，SEAN……你真好。我何德何能才能遇到你这样的人呢？
+message_1030:
+  text: \n<KEL'S DAD>我主动提出帮忙准备今晚的晚饭，可你知道她在厨房里的样子……看来我只能坐在这儿看电视了。
+message_1031:
+  text: \n<KEL'S DAD>记得告诉你妈妈，她做的菜有多好吃！
+message_1032:
+  text: \n<KEL'S DAD>别担心你妈妈，HERO。她只是想念你了而已！等她冷静下来就会好的……你们去玩吧！我会照顾好她的。
+message_1033:
+  text: 门锁上了。
+message_1040:
+  text: \n<KEL'S MOM>好吧，你可以去……\! 但一定要在晚饭前回家！
+message_1050:
+  text: \n<KIMS MOM>咔嚓……咔嚓……咔嚓……咔嚓……咔嚓……
+message_1051:
+  text: \n<KIMS MOM>我的儿子和女儿现在早该到家了！到底有什么大事，能让他们连和妈妈待在一起的时间都不要！？
+message_1052:
+  text: \n<KIMS MOM>咔嚓，咔嚓，咔嚓，咔嚓，咔嚓，咔嚓，咔嚓！！
+message_1060:
+  text: \n<POLLY>我注意到贝瑟尔经常去公园，但我去找他的时候他不在……他奶奶的身体不太好……
+message_1061:
+  text: \n<POLLY>我想让他早点做好心理准备，可说着说着他就开始发抖，然后跑掉了……唉……希望他没事……
+message_1070:
+  text: \n<SARAH>爸爸妈妈还没回家。天色越来越晚了……他们会去哪儿呢？
+message_1071:
+  text: \n<SARAH>我想吃得健康一点，可是沙拉酱用完了……我的胡萝卜和芹菜要怎么吃啊？
+message_1080:
+  text: \n<SARAH'S DAD>你真是帮了我大忙。以后有什么需要帮忙的，随时打电话给我。我欠你一个人情！
+message_1090:
+  text: \n<SARAH'S MOM>哎呀，亲爱的！你都要让我脸红了……这个纪念日我会永远记住的！
+message_1100:
+  text: \n<KAREN>嗯……我以前从来没给一整场派对做过饭……也许这次我太不自量力了……
+message_1101:
+  text: \n<KAREN>该买品质好一点的，还是分量多一点的呢？我怎么知道该选哪个牌子？大葱和红洋葱是同一种东西吗？
+message_1102:
+  text: \n<KAREN>唉……也许我们直接点外卖就好了。
+message_1103:
+  text: \n<SEAN>嘿，别为这个紧张，KAREN。我相信你！而且……要是没人吃你做的东西，至少我会吃的！
+message_1104:
+  text: \n<KAREN>哦，SEAN……你真好。我何德何能才能遇到你这样的人呢？
+message_1110:
+  text: \n<ANGEL>看这些超稀有又超贵的卡牌……我想集齐我的收藏，可我身上只有5块钱！当小孩真惨……
+message_1111:
+  text: \n<安琪>哇，这是什么！？我在屁股口袋里发现了一张崭新的20块！今天一定是我的幸运日！呼呼呼呼……看来我今天至少能买一张超稀有卡了……
+message_1112:
+  text: 安琪被冻得结结实实。\! 他可能还得过一阵子才能恢复。
+message_1120:
+  text: \n<查理>你…你好…
+message_1121:
+  text: \n<查理>给…这个给你…
+message_1122:
+  text: 你获得了\c[4]花朵发夹\c[0]。
+message_1123:
+  text: \n<查理>花好漂亮啊…
+message_1130:
+  text: \kim嘿，哟，让我看看这是谁！奥布里和几个书呆子！
+message_1131:
+  text: \aub嘿，金。最近怎么样？
+message_1132:
+  text: \kim还不错，还不错。我和几个兄弟查完那个奇怪的垃圾堆之后，就各自去干自己的事了。
+message_1133:
+  text: \kim我爸说今晚要带我们去一个超赞的派对……应该很酷。
+message_1134:
+  text: \van哇哦，太棒了！有免费的好吃的！
+message_1135:
+  text: \kim所以为了打发时间，我们打算玩我们最爱的游戏……叮咚大逃亡！
+message_1140:
+  text: \n<马弗里克>我打了一整天都想通关这个游戏，结果被它虐得够呛。唉……为什么找一件自己真正擅长的事就这么难！？
+message_1150:
+  text: \van好多……垃圾……
+message_1160:
+  text: \art啊……\! 终于清静下来了…
+message_1170:
+  text: \n<奥布里的妈妈>…
+message_1180:
+  text: \n<贝比>我把喜欢的人告诉姐姐了！她非要我指给她看，所以我们现在站在他平时和朋友们混的那一带…
+message_1190:
+  text: \n<贝比的妈妈>啊，今晚该给女儿们做点什么呢……我女儿布兰迪终于放暑假回家了！不过……我平时不太下厨，要不还是点外卖吧。
+message_1200:
+  text: \n<布兰迪>贝比跟我说她喜欢的人时，我一定要亲眼看看。\! 结果到现在都还没出现……\! 不过贝比说，我们要找的那个人戴着一顶假得要命的金色假发。
+message_1201:
+  text: \n<布兰迪>唉……\! 贝比挑男生的眼光真差……\! 等我回大学去了，谁来照顾她呢？
+message_1202:
+  text: \n<布兰迪>呀！希罗，是你啊！嘿嘿……在这儿看到你，而不是在大学里看到你，感觉好奇怪。我猜你也是回来探亲的吧……家人固然好，但我已经迫不及待想回到朋友们身边了……家里从来都发生不了什么有趣的事，你懂吧？
+message_1210:
+  text: \n<布伦特>嘿，家教们。谢谢你们帮我做那些练习卷……我觉得我现在能自己做了，不过你们真的帮了大忙！
+message_1211:
+  text: \n<布伦特>嘘……其实我真正想谢的是你们昨天让我偷偷溜出去……嘿嘿嘿……你们是最棒的家教！
+message_1220:
+  text: \n<布伦特的妈妈>我刚才说到哪儿了……你敢相信……还有她……然后呢……嗯……
+message_1230:
+  text: \n<CARETAKER>亡魂们整天都在哀号……\!<br>我为这座小镇祈祷。今晚又会有人沉浸在悲伤之中。
+message_1240:
+  text: \n<查理的妈妈>哦，我看到你交到朋友了！你好！欢迎！
+message_1241:
+  text: \n<查理的妈妈>这么好的天气，你们还来看我这个孤独的老太太，真是有心了。我知道你们本来可以用这些时间去做更好的事。
+message_1250:
+  text: \n<克里斯的爸爸>嘿！\! 那下撞晚了啊！\! 旗子到底在哪儿啊！？
+message_1260:
+  text: \n<克里斯的妈妈>我上次烤的派，从烤箱里拿出来时味道有点怪怪的……
+message_1270:
+  text: \n<达芙妮>我弟弟米卡尔从6岁起就再也没吃过面包了……
+message_1271:
+  text: \n<鲍文>很快，他就会认命的……无处可逃……
+message_1272:
+  text: \n<达芙妮>傻弟弟……
+message_1273:
+  text: \n<鲍文>傻弟弟……
+message_1280:
+  text: \n<杰西>唉……我小时候有两个特别要好的朋友，一个叫布伦特，一个叫乔伊，可他们后来对学习特别认真，我就不跟他们一起玩了。不知道他们最近过得怎么样……
+message_1290:
+  text: \n<杰西的爸爸>我也说不清怎么回事，反正这堆垃圾一夜之间就出现在这了。我总觉得是回收教团在搞鬼……
+message_1291:
+  text: \n<杰西的爸爸>唉……我这辈子怕是得困在这儿扫地了。
+message_1300:
+  text: \n<乔伊>我哥哥迈克尔跟我说他今天要离家出去当音乐家……我本来不该说的，可我不小心告诉爸爸了。希望迈克尔别生我的气……
+message_1310:
+  text: \n<乔伊的爸爸>吸鼻子……哦……这几年我对他太严厉了……
+message_1311:
+  text: \n<JOY的爸爸>我...\! 希望有一天还能再见到他...\! <br>说不定他还能上电视呢！\! 哈哈！
+message_1320:
+  text: \n<凯伦>再次谢谢你们帮忙。你们真是心地善良的人！今晚派对上见！
+message_1321:
+  text: \n<肖恩>我们会等你的！
+message_1330:
+  text: \n<凯尔的爸爸>你们几个晚上可以再来坐坐。我很乐意和你们分几个好吃的汉堡！
+message_1331:
+  text: \n<凯尔的爸爸>你们今天就去玩吧。今天天气好极了！
+message_1340:
+  text: \n<凯尔的妈妈>哎呀，小伙子们好！很高兴你们至少愿意陪陪我，享受一下天伦之乐！
+message_1341:
+  text: \n<凯尔的妈妈>请多留一会儿吧。今天天气可太好了！
+message_1350:
+  text: \n<万斯的爸爸>嘿！\! 你知道吗，我也有个儿子和女儿，<br>他们跟你差不多大！\! 他们叫万斯和金！
+message_1351:
+  text: \n<万斯的爸爸>他们很小的时候，我和他们妈妈就离婚了……
+message_1352:
+  text: \n<万斯的爸爸>我没能常常见到他们，所以每次见到都要用\c[3]糖果\c[0]好好宠他们一下！嘿嘿……
+message_1354:
+  text: \n<万斯的爸爸>他们是很好的孩子……\! 真的\! 他们老是惹麻烦，<br>有时候我真会担心他们，<br>不过至少他们还有彼此……
+message_1360:
+  text: \n<金的妈妈>那就像有一次我们……\! 是啊……\! 然后呢……\! 说实话，我觉得……\! 对，绝对是……
+message_1370:
+  text: \n<LUCAS>嗷呜呜！\! 汪，汪，汪！
+message_1380:
+  text: \n<波莉>我觉得贝瑟尔会很欢迎朋友们来玩。他最近总是一个人，肯定很孤单……
+message_1381:
+  text: \n<波莉>知道贝瑟尔有这么多关心他的朋友，真好。
+message_1390:
+  text: \n<牧师>啊，恐怕今天不举行布道，不过欢迎随便四处走走。这里欢迎每一个人。
+message_1400:
+  text: \n<莎莉>呜唔唔……唔唔唔唔……
+message_1401:
+  text: 莎莉把脸挤成了奇怪的样子。
+message_1402:
+  text: 莎莉拽了拽你的鼻子。
+message_1403:
+  text: 莎莉坐在你的脚上了。
+message_1404:
+  text: 莎莉翻了个身。
+message_1410:
+  text: \n<莎拉>妈妈说今晚我们可以去\c[11]吉诺披萨店\c[0]……\! 好耶！
+message_1420:
+  text: \n<莎拉的爸爸>Zzzzzzzzz……\| 呼噜噜……
+message_1430:
+  text: \n<莎拉的妈妈>这部……\! 抽鼻子……\! 是我这辈子最喜欢的电影……\! 抽鼻子……
+message_1440:
+  text: \n<肖恩>嘿，大家！提醒一下，我们今晚要办乔迁派对。街上所有人都收到了邀请。希望今晚能见到你们！我们会准备很多吃的。
+message_1441:
+  text: \n<凯伦>再次谢谢你们帮忙。你们真是一群好心人！今晚派对上见！
+message_1442:
+  text: \n<肖恩>我们会等着你们的！
+message_1450:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \kel那么……\! 今天是我们在一起的最后一天了呢\n[8]？
+message_1451:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \kel在你奔向新的天地之前，能先庆祝一下真好！
+message_1452:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \kel现在你就好好放松、好好享受吧。\! 有这么多伙伴陪着你呢！
+message_1460:
+  faceset: MainCharacters_Faraway
+  faceindex: 40
+  text: \her我已经很久没参加过这样的派对了。\! 大学里也有派对，但没那么……\! 温馨有趣。
+message_1461:
+  faceset: MainCharacters_Faraway
+  faceindex: 40
+  text: \her不过，很高兴大家都喜欢这些食物……\! 我们一起努力做了这些，对吧？
+message_1470:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: \aub哼……\! 他们说得果然没错……
+message_1471:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: \aub自己做的东西，总是格外好吃……
+message_1480:
+  text: \kim嘿，是你啊！\! 真扫兴……\! 现在这个派对都不酷了……
+message_1481:
+  text: \kim嘿嘿……\! 开玩笑的，书呆子。
+message_1482:
+  text: \kim奥布里说你明天就要走了。\! 听起来有点糟，但我相信你没事的。
+message_1483:
+  text: \kim哦！那不是我抱怨的……\! 是我肚子在叫。\! 我得趁这些吃的还没凉赶紧开吃！
+message_1490:
+  text: \n<那个浪子>也许我太早地下结论了……\! 我逃避这件事这么久了，可好像也没别的本事。
+message_1491:
+  text: \n<那个浪子>说不定，我很擅长烘焙呢？
+message_1500:
+  text: \van咔嚓……\! 咔嚓……\! 咔嚓……\! 咔嚓……\! 咔嚓……\! 哇哦，太棒了！\! 免费的食物！
+message_1510:
+  text: \n<贝贝>这里是我第一次遇见暗恋对象的地方……\! 希望他快点来……
+message_1520:
+  text: \n<贝贝的妈妈>你看到贝贝了吗？\! 她要赶不上吃晚饭了……\! 我们今晚点了中餐外卖！
+message_1530:
+  text: \n<布兰迪>真高兴妈妈今晚选了中餐外卖……\! 她做的东西都好淡，可别告诉她这一点。
+message_1531:
+  text: \n<布兰迪>嘿，希罗……\! 你要和我们一起吃晚饭吗？\! 这也太快了吧！\! 不是应该先交往，再见我妈妈吗，你不觉得吗？
+message_1540:
+  text: \n<布伦特>耶！\! 爸爸回来了！
+message_1550:
+  text: \n<布伦特的爸爸>没日没夜地干活，有时候真的很累人，但能像这样和家人一起吃晚饭，让我觉得一切都值得。
+message_1560:
+  text: \n<布伦特的妈妈>大家都能在家，感觉真好。我丈夫有时候工作到很晚。布伦特一定很想他爸爸吧。
+message_1570:
+  text: \n<赫克托>汪，汪，汪，汪，汪，汪，汪，汪，汪，汪！
+message_1580:
+  text: \n<乔伊>爸爸今天对我特别好，嘿嘿...
+message_1581:
+  text: \n<乔伊>他说明天要带我和奶奶去海滩！\! 我等不及了！
+message_1590:
+  text: \n<乔伊的爸爸>抽噎.. 我的大孩子长大了，都离开家了。我在想，我是不是该对乔伊温和一点...
+message_1591:
+  text: \n<乔伊的爸爸>...毕竟她整个夏天都待在房间里。孩子不会永远都是孩子，对吧？
+message_1600:
+  text: \n<凯伦>欢迎来到我们的乔迁派对！请随意，就当自己家一样...就今晚哦...嘿嘿...
+message_1601:
+  text: \n<肖恩>请放松，随便吃点！你们想待多久都行...适度就行！
+message_1602:
+  text: \n<凯尔的爸爸>这是你老爸我的一课。人越大，交朋友就越难...所以如果你觉得遇到了好朋友，就一定要珍惜。朋友可以是一辈子的，听到了没！
+message_1610:
+  text: \n<金和文斯的爸爸>啊...和我的两个孩子享受亲子时光。还想要什么呢？
+message_1620:
+  text: 咔嚓，咔嚓，咔嚓，咔嚓，咔嚓，咔嚓，咔嚓！
+message_1630:
+  text: \n<辛西>我绝对不会忘记你们的。\! 永远都不会...
+message_1640:
+  text: \n<波莉>哦，贝瑟尔...你为什么就是看不出来，大家都是为你好呢？
+message_1641:
+  text: \n<波莉>请尽力帮帮他吧...如果有人能做到，那就是你了！
+message_1650:
+  text: \n<莎拉>呃...\! 我爸妈那样腻歪，我怎么吃得下饭啊？
+message_1660:
+  text: \n<莎拉的爸爸>吸鼻子...\! 我左手拿着披萨，右手牵着老婆的手。\! 这就是一个男人能要求的全部了...
+message_1670:
+  text: \n<莎拉的妈妈>嘿嘿...\! 真好，不是吗，小南瓜？

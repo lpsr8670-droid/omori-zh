@@ -1,0 +1,18 @@
+message_0:
+  text: 你不适合做这件事。
+message_9:
+  text: 这事就交给奥默里吧！
+message_10:
+  text: 这事就交给奥布里吧！
+message_11:
+  text: 这事就交给凯尔吧！
+message_12:
+  text: 这事就交给希罗吧！
+message_13:
+  text: 这事就交给\n[8]吧！
+message_1:
+  text: 奥布里在这里帮不上忙。
+message_2:
+  text: 凯尔在这里帮不上忙。
+message_3:
+  text: 希罗在这里帮不上忙。

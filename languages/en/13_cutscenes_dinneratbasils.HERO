@@ -1,0 +1,336 @@
+message_0:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: 你们看到了吗？<br>奥布里刚才把什么东西扔进垃圾桶了！\! <br>我们去看看吧。\kel
+message_20:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \Com[2]哇！不敢相信！\! 这是贝瑟尔的\c[4]相册\c[0]。\kel
+message_21:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: 真不敢相信她就这么把它扔了。\!<br>还好我们翻了这个垃圾桶。\kel
+message_22:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: 趁天还没黑，把这个还给贝瑟尔吧。\! 他看到一定会很开心的！\kel
+message_23:
+  text: 你得到了贝瑟尔的\c[4]相册\c[0]。
+message_24:
+  text: 按 \DII[pagedown] 打开贝瑟尔的\c[4]相册\c[0]。
+message_40:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \{\Com[2]\sinv[1]咚咚咚！！\! 贝瑟尔！\!\}<br>是你的朋友，凯尔和\n[8]啊！\kel
+message_41:
+  text: 哦，你好呀！你是谁？\n<???>
+message_42:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 嗨，贝瑟尔-\! 啊，等等。\! 你不是贝瑟尔...\kel
+message_43:
+  text: 啊，真抱歉！我叫波莉。\! <br>我是贝瑟尔的看护人。\n<POLLY>
+message_44:
+  faceset: MainCharacter_Basil
+  faceindex: 32
+  text: 哦，嘿，凯尔。\! 有、有什么事吗？\bas
+message_45:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 嗨，贝瑟尔！\! 我们把你的\c[4]相册\c[0]找回来了！\kel
+message_46:
+  faceset: MainCharacter_Basil
+  faceindex: 33
+  text: \com[2]诶、诶？你做到了？\! 哇……\! 谢谢你。\bas
+message_47:
+  text: 你把\c[4]相册\c[0]还给了贝瑟尔。
+message_48:
+  text: 贝瑟尔！你都没告诉我会有朋友来。\!<br>要不要和我们一起吃晚饭？\! <br>我总是会不小心做多一点点。\n<POLLY>
+message_49:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 晚餐？\! 好啊，听起来好棒！\kel
+message_200:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 走吧，\n[8]！有免费晚餐欸！\kel
+message_50:
+  text: 别客气，就当自己家一样！\! <br>我先把饭菜做完。\n<POLLY>
+message_51:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 哇，好久没来这里了。\! <br>你这里的植物比以前多好多啊！\kel
+message_52:
+  faceset: MainCharacter_Basil
+  faceindex: 33
+  text: 啊……\! 是啊，我很喜欢它们。\! 其实，你们以前常来那时候的，还有一些活到现在呢。\bas
+message_53:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 哇，你真是够执着的。\kel
+message_54:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: 是啊，贝瑟尔就是这样...\! 又是花又是照片的...\kel
+message_55:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 哦，你这么一说我想起来了！\! 现在把你的<br>\c[4]相册\c[0]找回来了，大家就能一起<br>翻看那些照片了。\kel
+message_56:
+  faceset: MainCharacter_Basil
+  faceindex: 35
+  text: \com[2]啊！那是- 呃……\!我不知道。\bas
+message_57:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 你也很久没翻过它们了吧？\!<br>来吧！很好玩的！\kel
+message_58:
+  faceset: MainCharacter_Basil
+  faceindex: 34
+  text: 嗯...\! ...\! 好、好吧...\! 好的。\bas
+message_59:
+  faceset: MainCharacter_Basil
+  faceindex: 33
+  text: 就是这个。\bas
+message_60:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: 天呐...\! 看来还有很多照片没找到。\kel
+message_61:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: 也许是奥布里自己留着了...\!<br>我们之后得把那些要回来。\kel
+message_62:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 好的一面是，看我以前有多矮。哈哈！\kel
+message_63:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 我知道自从希罗去上大学后，我至少长高了一大截。\!<br>我等不及要见他回来了...\kel
+message_64:
+  faceset: MainCharacters_Faraway
+  faceindex: 13
+  text: 今年，我终于要比哥哥高了。嘿嘿！\kel
+message_65:
+  faceset: MainCharacters_Faraway
+  faceindex: 13
+  text: '... ... ... \kel'
+message_66:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: 总之，别为那些不见的照片担心了，贝瑟尔。\! <br>我和\n[8]会帮你解决的。\kel
+message_67:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 你只管变回以前那个开心无忧的自己就好。\kel
+message_68:
+  faceset: MainCharacter_Basil
+  faceindex: 33
+  text: 好吧。\! 谢谢你...\! 我会努力的。\bas
+message_69:
+  text: 让你们久等了... 晚饭比我想象的久一点。\! <br>你们几个男孩愿意来帮忙吗？\n<POLLY>
+message_70:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 好啊，没问题！我来帮忙！\!<br>我以前帮我哥哥做饭什么的，还是有点经验的。\kel
+message_71:
+  text: 哦，那真是太好了。\!<br>请跟我来吧。厨房在这边。\n<POLLY>
+message_72:
+  text: 凯尔离开了队伍。
+message_90:
+  faceset: MainCharacter_Basil
+  faceindex: 33
+  text: 哦，\n[8]...\! 没想到会在这里见到你...\! 哈哈...\bas
+message_91:
+  faceset: MainCharacter_Basil
+  faceindex: 34
+  text: '... ... ... \bas'
+message_92:
+  faceset: MainCharacter_Basil
+  faceindex: 33
+  text: 你、你过得怎么样，\n[8]？\! <br>一切都还好吗？\bas
+message_93:
+  faceset: MainCharacter_Basil
+  faceindex: 32
+  text: '...\! 好吧...\! 那、那就当我没说。\bas'
+message_94:
+  faceset: MainCharacter_Basil
+  faceindex: 43
+  text: 奶奶听不见我们说话了，你知道吗？\! <br>她最近身体一直不太好...\bas
+message_95:
+  faceset: MainCharacter_Basil
+  faceindex: 32
+  text: '... ... ... \bas'
+message_96:
+  faceset: MainCharacter_Basil
+  faceindex: 33
+  text: 已经过去四年了，对吧？\bas
+message_97:
+  faceset: MainCharacter_Basil
+  faceindex: 32
+  text: '... ... ... \bas'
+message_98:
+  faceset: MainCharacter_Basil
+  faceindex: 43
+  text: 很高兴看到你还在...\! <br>哪怕只是一小会儿。\bas
+message_99:
+  faceset: MainCharacter_Basil
+  faceindex: 33
+  text: 给。\! 拿着我的\c[4]相册\c[0]...\! 我想把它给你。\bas
+message_100:
+  faceset: MainCharacter_Basil
+  faceindex: 33
+  text: 我把它交给你了，好吗？\! 我只是觉得... 你大概比我更需要它。\bas
+message_101:
+  text: 贝瑟尔把\c[4]相册\c[0]给了你。
+message_103:
+  faceset: MainCharacter_Basil
+  faceindex: 32
+  text: 从拍下这些照片到现在，发生了很多事。\!<br>有时候，感觉这一切都像一场噩梦。\bas
+message_106:
+  faceset: MainCharacter_Basil
+  faceindex: 43
+  text: 现在很难想起来了，不过...\! 我想...\! 那时候...\! <br>我拍的，都是我最害怕失去的东西。\bas
+message_107:
+  faceset: MainCharacter_Basil
+  faceindex: 33
+  text: 翻开这本相册，还能看到那些美好的时光...\! 也许有一天...\! 一切能回到原来的样子。\bas
+message_108:
+  text: \sinv[1]\Com[2]\{\n[8]!\! 贝瑟尔！！\! 开饭啦！！\kel
+message_109:
+  faceset: MainCharacter_Basil
+  faceindex: 33
+  text: 知道了，就来！\bas
+message_120:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 好好吃！\! 你太棒了，波莉！\kel
+message_121:
+  text: 哦，没什么啦... 我只是照着奶奶的菜谱做而已。\! <br>谢谢你帮忙，凯尔。\n<POLLY>
+message_122:
+  faceset: MainCharacters_Faraway
+  faceindex: 24
+  text: 啊呜...啊呜...啊呜...啊呜...\! 所以我刚才说到<br>哪里了，波莉...\!明天...啊呜...\!<br>我哥哥希罗终于要从大学回来了。\kel
+message_123:
+  faceset: MainCharacters_Faraway
+  faceindex: 24
+  text: 我妈现在正疯狂地收拾<br>房子什么的...\! 啊呜...\! <br>我可不想靠近那堆乱摊子。\kel
+message_124:
+  faceset: MainCharacters_Faraway
+  faceindex: 24
+  text: 不过...\! 啊呜...\! 我还挺期待见到他的...<br>啊呜...\! 每次他回来，<br>我们第一件事就是比身高...\! 啊呜...\kel
+message_125:
+  faceset: MainCharacters_Faraway
+  faceindex: 24
+  text: 今年就是...\! 啊呜...\! 我... 啊呜...\! <br>终于会比他高的那一年...\! <br>我能... 啊呜...\! 从骨头里感觉到！\kel
+message_126:
+  text: 呵呵……\! 你和弟弟的关系真好。\! <br>这样很好……\! 家人很重要！\n<POLLY>
+message_127:
+  faceset: MainCharacters_Faraway
+  faceindex: 24
+  text: 哦，嘿！\! Munch……\!<br>你在翻贝瑟尔的\c[4]相册\c[0]干嘛呢，\n[8]？\kel
+message_128:
+  faceset: MainCharacter_Basil
+  faceindex: 33
+  text: 哦、哦……\! 我……\! 是我把它给他了。\! <br>我只是觉得他应该拿着它。\bas
+message_129:
+  faceset: MainCharacters_Faraway
+  faceindex: 24
+  text: 哇，真的吗？\! 咔嚓咔嚓...\! 你真是太够意思了。\! 难怪...\! <br>咔嚓咔嚓...\! 毕竟 \n[8] 要搬走了嘛。\kel
+message_130:
+  faceset: MainCharacter_Basil
+  faceindex: 33
+  text: 什-什么？\! ...\! \n[8]...\! 在动...？\bas
+message_131:
+  faceset: MainCharacters_Faraway
+  faceindex: 24
+  text: 是啊！\! 我以为我已经跟你说过了...\! 嚼嚼...\! <br>我肯定是忘了...\! 嚼嚼...\! 他要搬进来了...\! 应该是三天后，<br>我记得？\! 嚼嚼...\! 抱歉...我以为你已经知道了。\kel
+message_132:
+  faceset: MainCharacter_Basil
+  faceindex: 36
+  text: 哦、哦……\! 呃……\! 不，我想我一定是错过了……\bas
+message_133:
+  faceset: MainCharacter_Basil
+  faceindex: 35
+  text: 对、对不起...\! 呃...\bas
+message_134:
+  faceset: MainCharacter_Basil
+  faceindex: 33
+  text: 请…请问我可以先离席一下吗？\! 我…\! 我得去趟厕所。\bas
+message_135:
+  faceset: MainCharacters_Faraway
+  faceindex: 24
+  text: 他这是怎么了？\! 芒奇……\! <br>唉……\! 就是这样啦。\!<br>想上就上嘛，憋不住的！\kel
+message_136:
+  text: \n<POLLY>贝瑟尔最近老往厕所跑。\!<br>希望不是我的饭菜有问题...
+message_150:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 41
+  text: \fn<OMORI_GAME>一切都会好起来的...\| 一切都会好起来的...\| 一切都会好起来的...\| 一切都会好起来的...\bas
+message_151:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 33
+  text: 哦...是你啊...\! \n[8]...\! 你真的来了...\! 我好开心...\bas
+message_153:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 33
+  text: 你...\! 你也看得见它，对吧？\|<br>那个东西...\| 就在你身后...\bas
+message_152:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 37
+  text: 等...等一下...\! 求...求你了，\n[8]...\! 别丢下我...\| \fn<OMORI_GAME><br>不要再这样了...\bas
+message_170:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 哦，是你啊，\n[8]！\! 我想我们该回家了。\!<br>早就过了我的门禁时间了！\kel
+message_171:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 所以……\! <br>总之，波莉，要是你需要我，这是我的地址。\!<br>我就住在街那头！\kel
+message_172:
+  text: 谢谢你，凯尔。你真好。\n<POLLY>
+message_173:
+  faceset: MainCharacters_Faraway
+  faceindex: 15
+  text: 呵，呵……哦，没什么。\!<br>替我向贝瑟尔道个别吧！\kel
+message_174:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 你要去哪儿？快点啦，\n[8]！免费的晚餐！\kel
+message_190:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 8
+  text: 嘿，\n[8]。\! 谢谢你今天陪我一起玩。\kel
+message_191:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 9
+  text: 真抱歉，添了这么多麻烦。\! 那趟冒险可真是够疯狂的，对吧？\kel
+message_192:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 10
+  text: 我看得出来你已经很久没和人说话了……\!不过没关系！\!多练习就好了！\kel
+message_193:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 11
+  text: 反正，希罗明天就从大学回来了，我相信他会想在你离开前见你。\kel
+message_194:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 8
+  text: 那么……如果你不介意的话……\!<br>我明天早上会再回来接你。\kel
+message_195:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 11
+  text: 晚安，\n[8]。\! 好梦！\kel
+message_300:
+  text: \n<BASIL\'S GRANDMA>\}贝瑟尔……\| 是你吗？
+message_301:
+  text: 贝瑟尔的奶奶呼吸很平稳。
+message_220:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 7
+  text: \{\Com[2]等一下，先停一停，\n[8]！！\}\kel
+message_221:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 10
+  text: 我知道你有一阵子没来我家了，但现在可能不太方便，嘿嘿……\!\kel

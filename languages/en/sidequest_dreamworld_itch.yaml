@@ -1,0 +1,18 @@
+message_1:
+  text: \n<斯科特>\sinv[1]嘿嘿，小家伙们！\sinv[0]\!<br>你们愿意帮我个忙吗？\!<br>我想请你们帮我挠挠痒...
+message_2:
+  text: \n<斯科特>痒在我屁股上，我够不到。\!<br>呃……\! 这 \sinv[1]简直要要了我的命\sinv[0]！
+message_3:
+  text: 你挠了斯科特的屁股。
+message_4:
+  text: \n<SCOTT>\sinv[1]啊……\!舒服多了……\sinv[0]
+message_5:
+  text: \n<SCOTT>嘿！你们就是帮我挠痒痒的小孩吧。\!<br>真是\sinv[1]大解脱\sinv[0]啊...
+message_6:
+  text: \n<SCOTT>给，这个你拿着。\!<br>其实我们这东西多得很。\!<br>我相信总有一天你会用得上它的！
+message_7:
+  text: 你获得了\c[13]安全帽\c[0]。
+message_10:
+  text: \n<斯科特>孩子们，路上小心！\!我真是感激不尽！
+message_8:
+  text: \n<斯科特>嘿！\!你们就是帮我挠痒痒的那几个孩子吧！\!<br>那感觉真是\sinv[1]太解痒了！\sinv[0]

@@ -1,0 +1,92 @@
+message_10:
+  text: \c[11]吉诺披萨\c[0]的招聘启事。\!<br>你今天已经做过这份工作了。
+message_11:
+  text: 你取下了那张“招聘”海报。\! 也许你可以去柜台问问那份工作。
+message_0:
+  text: \n<披萨店老板>哦...\! 我看到你在偷看我贴的那张招聘海报呢。\! 你对这份工作感兴趣吗？
+message_1:
+  text: \n<披萨店老板>\sinv[1]太...酷...了...\sinv[0]\! 我来帮你入个门吧。
+message_2:
+  text: \n<披萨店老板>啊，好吧...\!<br>如果你哪天想赚点买披萨的钱，随时来找我！
+message_40:
+  faceset: MainCharacters_Faraway
+  faceindex: 24
+  text: \kel嘿，\n[8]！你工作干得怎么样？\! 你干活的时候，我决定坐在长椅上和陌生人聊天！\!<br>哇，太好玩了...\! 那个...你准备好我就走！
+message_3:
+  text: \com[2]\{\{\sinv[1]披萨外卖！！
+message_4:
+  text: \n<顾客？>嘿！\! 哇，你们来得比我想象的还快！\! 谢谢你，送餐员！
+message_5:
+  text: \n<顾客？>怎么这么久！？\! \c[11]吉诺披萨\c[0]最近真是越来越不行了...
+message_6:
+  text: \n<顾客？>披萨送到了？\! 太好了。放地上就行。\!<br>我等会儿自己来拿。
+message_7:
+  text: \n<CUSTOMER?>\Com[2]香啊，香喷喷的\c[3]披萨\c[0]！\!我这就来咯，宝贝！
+message_8:
+  text: \n<CUSTOMER?>\}谢...谢谢...
+message_20:
+  text: \n<CUSTOMER?>呃...是啊...\!抱歉，你找错门了。\!<br>我们没订什么\c[3]披萨\c[0]...
+message_21:
+  text: \n<CUSTOMER?>免费的\c[3]披萨\c[0]？！\!哎呀...你太客气了！
+message_22:
+  text: \n<CUSTOMER?>你是谁？\!我们可没订什么该死的\c[3]披萨\c[0]！\!快给我滚出去！
+message_23:
+  text: \n<CUSTOMER?>你竟敢把\c[3]披萨\c[0]带进我们家这个纯素食家庭！\!你不觉得害臊吗！
+message_24:
+  text: \n<CUSTOMER?>你打扰到我与自己独处的宝贵时光了。\!马上离开！
+message_25:
+  text: 情况有点不太妙...\!你该去找找正确的房子。
+message_26:
+  text: 你已经打扰过这个人了。
+message_35:
+  text: 陌生人一把抢走了\c[3]披萨\c[0]。
+message_36:
+  text: 全都送完了...\!该回\c[11]吉诺披萨店\c[0]了！
+message_37:
+  text: \n<PIZZA MAN>嘿，新人！\!我正想见你呢！\!<br>根据最近的一些反馈，你的顾客满意度评分好像是\v[823]/10。
+message_38:
+  text: 你居然真的成功送达了\c[3]披萨\c[0]。\!<br>该去接下一单了。
+message_39:
+  text: 你没能把\c[3]披萨\c[0]送到。\!<br>该去接下一单了...
+message_41:
+  text: 你获得了\c[4]披萨小费\c[0]。
+message_42:
+  text: 你没有按时把所有\c[3]披萨\c[0]送到。
+message_43:
+  text: 不先把\c[3]披萨\c[0]送到就不能走。
+message_44:
+  text: \n<PIZZA MAN>既然你表现得这么好，再送你一份免费赠品！
+message_45:
+  text: \n<PIZZA MAN>这是我最爱的曲子之一。
+message_46:
+  text: \n<PIZZA MAN>你可以去那边那台点唱机播放它！
+message_15:
+  text: 查看纸条
+message_16:
+  text: 辞职
+message_17:
+  text: 算了
+message_19:
+  text: 你想做什么？
+message_18:
+  text: 呃...\!这对生意可没什么好处。
+message_50:
+  text: \n<PIZZA MAN>那么，你想先听好消息还是坏消息？
+message_51:
+  text: \n<PIZZA MAN>啊，我就先说好消息吧。<br>\!好消息就是...\!我们今天接到了三份不同的\c[3]披萨\c[0]订单！\!
+message_60:
+  text: \n<PIZZA MAN>坏消息就是...\!我们的送货员又突然打电话说生病了...
+message_52:
+  text: \n<披萨先生>这些客人都是我们的老熟客，所以我们很久以前就不记他们的地址了。
+message_61:
+  text: \n<披萨先生>我一下子想不起他们住哪儿，但我还记得他们的房子长什么样！
+message_53:
+  text: \n<披萨先生>给！拿着这些笔记就没问题了！
+message_54:
+  text: \n<披萨先生>别害羞！\! 大胆地把制服穿起来！
+message_55:
+  text: \n<披萨先生>记住哦，你要送三份\c[3]披萨\c[0]。\! 送完就骑车回店里来。\! 就靠你了！
+message_100:
+  text: 披萨先生把\c[4]披萨笔记\c[0]给了你。
+message_101:
+  text: \n<披萨先生>我去给你拿制服！

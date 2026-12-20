@@ -1,0 +1,24 @@
+message_1:
+  text: \n<超市女店员>嘿！\! 你要不要 JOB？
+message_2:
+  text: \n<超市女店员>好！
+message_3:
+  text: \n<超市女店员>……\! 好。
+message_10:
+  text: \n<超市女店员>给你 武器。\! 你 打死 苍蝇……\! 好吗？\! 好。
+message_11:
+  text: 你获得了\c[13]苍蝇拍\c[0]。
+message_12:
+  text: 超市女店员收回了她的\c[13]苍蝇拍\c[0]。
+message_13:
+  text: \n<超市女店员>\{\{\com[2]快，上！！
+message_4:
+  text: \n<超市女店员>干得好！
+message_5:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \Kel嘿，\n[8]！\! 你干得怎么样？\! 你打工的时候，<br>我就去长椅上坐着，跟陌生人聊天！\!<br>哇，太好玩了……\! 那个……你准备好了我们就走吧！
+message_6:
+  text: \n<超市女店员>还没干完！
+message_15:
+  text: 还在工作中，不能离开哦。

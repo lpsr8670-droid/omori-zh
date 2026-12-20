@@ -1,0 +1,104 @@
+message_0:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel嘿，邻居！最近怎么样？
+message_1:
+  text: \n<蓝发女孩>嘿，凯尔！\! 哦，还有谁和你一起来的？
+message_32:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel我把我哥哥和我的朋友们都带来了！
+message_33:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel我是奥布里！
+message_34:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel这是我哥哥 HERO!
+message_35:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel这是我的朋友 \n[8]!
+message_2:
+  text: \n<BLUE-HAIRED GIRL>哦，等等！我认出你来了！\! 你是 \n[8] 吗？\!<br>抱歉，好久不见。\! 我想我们只见过几面...
+message_3:
+  text: \n<BLUE-HAIRED GIRL>我家一直住在这里，但我被送去寄宿学校几年了，刚好三年前左右回来的，我想是吧？
+message_4:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel嘿，\n[8]！CRIS 是我隔壁邻居，她真的很酷！\! 她是学校里最快的游泳选手！
+message_5:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel\sinv[1]她一下水，大家就说她像美人鱼……\!还是像鲨鱼……\!甚至像鱼雷！\sinv[0]
+message_6:
+  text: \n<蓝发女孩>哦，凯尔...你从来都不缺夸人的话，哈哈...
+message_7:
+  text: \n<蓝发女孩>你今年不打算去参加校篮球队二队的选拔吗？\! 你肯定能选上的……嘿嘿……
+message_8:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel好吧，我会试试的！\! 我偶尔会去公园和陌生人一起玩！\! 我觉得自己变强了，不过也不太看得出来……\! 嘿……
+message_9:
+  faceset: MainCharacters_Faraway
+  faceindex: 15
+  text: \kel不过要是我像你练游泳那样去练篮球，我可能就有更大的胜算了……
+message_10:
+  text: \n<蓝发女孩>哦，我没那么用功啦...\! 说实话，我觉得这很好玩！\! 而且……\! 虽然我喜欢在泳池里游泳，但我更喜欢在大海里游泳！
+message_11:
+  text: \n<BLUE-HAIRED GIRL>我喜欢大海的一切...\! 沙滩...\! <br>海浪的声音...\! 连海藻的气味...\!<br>啊...\! 呵呵...\! 抱歉，我听起来是不是有点太痴迷了。
+message_12:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel完全没问题！\! <br>能对某件事充满热情，这难道不好吗？
+message_13:
+  text: \n<蓝发女孩>嘿嘿……\! 我想是吧……\! 其实我觉得，这一切都始于我去岛上的寄宿学校上学，而且我在那儿过得特别开心！
+message_14:
+  text: \n<蓝发女孩>大海让我想起了在那里认识的朋友们...\!<br>希望有一天我还能再见到他们。
+message_15:
+  text: \n<蓝发女孩>可是……\! 目前嘛，我想我就先收集\c[4]贝壳\c[0]之类的东西吧。
+message_16:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel你知道吗……那个故事有点让我想起了这件事，不过……\!<br>\n[8] 很快就要搬离这里了！
+message_17:
+  faceset: MainCharacters_Faraway
+  faceindex: 13
+  text: \kel也许你可以教他几招，帮他适应搬到新地方！
+message_18:
+  text: \n<BLUE-HAIRED GIRL>哦，\n[8]要搬走了？\! 嗯……\! 刚开始离开朋友的时候真的挺难过的……\! 不过，变化就是人生的一部分嘛！
+message_19:
+  text: \n<蓝发女孩>真正值得珍惜的，是我们和它们一起创造的回忆。
+message_20:
+  text: \n<BLUE-HAIRED GIRL>你知道吗……\!我刚决定了一件事。<br>\!如果你看到什么\c[4]贝壳\c[0]，能帮我带过来吗？
+message_21:
+  text: \n<BLUE-HAIRED GIRL>它们在这一带挺难找的，不过我会保证这份收获是值得的！
+message_22:
+  text: \n<蓝发女孩>哦，嘿！你找到了一个\c[4]贝壳\c[0]！
+message_23:
+  text: 你把一枚\c[4]贝壳\c[0]交给了蓝发女孩。
+message_24:
+  text: \n<蓝发女孩>哇，这个好可爱啊...\! 呵呵……谢谢你！
+message_25:
+  text: 蓝发女孩正在摆弄着手里的东西。
+message_26:
+  text: \n<蓝发女孩>\com[2]嘿！不许偷看！
+message_27:
+  text: \n<蓝发女孩>\com[2]然后……这里！\! 终于完成了！
+message_28:
+  text: \n<BLUE-HAIRED GIRL>谢谢你收集了这么可爱的 \c[4]SEASHELLS\c[0]！\!<br>这是我为你做的。
+message_29:
+  text: \n<BLUE-HAIRED GIRL>我离开岛上的寄宿学校时，朋友们给我做了一个……\! 所以我想把这份心情分享给别人！
+message_30:
+  text: 你得到了 \c[13]SEASHELL NECKLACE\c[0]。
+message_31:
+  text: \n<BLUE-HAIRED GIRL>希望看到它能让你想起这里的时光！\!<br>祝你好运！我相信你会没事的！
+message_107:
+  text: \n<BLUE-HAIRED GIRL>希望看到那个 \c[13]SEASHELL NECKLACE\c[0] 能让你想起这里的时光！\! 祝你好运！我相信你会没事的！
+message_100:
+  text: 你找到了一个\c[4]贝壳\c[0]！
+message_105:
+  text: \n<蓝发女孩>嗨，凯尔和\n[8]！\!如果你们看到\c[4]贝壳\c[0]，能帮我带过来吗？
+message_106:
+  text: \n<BLUE-HAIRED GIRL>这里的贝壳不太好找，不过我一定会让你觉得不虚此行！

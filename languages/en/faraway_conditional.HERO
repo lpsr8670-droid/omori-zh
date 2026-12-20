@@ -1,0 +1,76 @@
+message_1:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 29
+  text: \kel呃……\!我好讨厌这个地方……瘆得我浑身发毛……
+message_2:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 9
+  text: \aub凯尔，别这么胆小嘛。它们只是虫子而已！
+message_3:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: \kel\{\Com[2]\QUAKE[1]啊啊啊啊啊！！\}\!<br>\Com[2]你头发上有只大虫子！！\QUAKE[0]
+message_4:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 7
+  text: \aub\{\Com[2]\QUAKE[1]什-什么！？\!在哪儿！？\!\Com[2]快把它弄走！！\}\QUAKE[0]
+message_5:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub\Com[2]\QUAKE[1]快把它拿下来，不然我踹你的臭屁兜！\QUAKE[0]
+message_6:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 28
+  text: \kel哇…… \!冷静点，奥布里…… \!只是个恶作剧而已……
+message_7:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub天哪！ \!对不起！ \!我也不知道自己是怎么了……
+message_8:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 9
+  text: \aub总之，这一点都不好笑，凯尔……\!<br>你最好马上跟我道歉，不然-
+message_9:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 26
+  text: \kel好啦好啦……对不起……
+message_10:
+  text: \n<电视女孩>有一部新剧刚刚开播了！ \!<br>虽然有点狗血，但还挺好看的……<br>\!我已经上瘾了！
+message_20:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: \kel\{\Com[2]好吃！！ \Com[2]我最爱酸黄瓜了！\}
+message_21:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: \kel\Com[2]喂！你干嘛啊！？
+message_22:
+  text: \ber不知道…… \!我就是想这么做。
+message_23:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar嘿……奥默里……你还好吗？
+message_24:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar你最近的表情看起来有点难过……\!<br>出什么事了吗？
+message_40:
+  text: 这是一架三角钢琴。 \!<br>正中央刻着\"奥默里\"这个词。
+message_41:
+  text: 要坐下来吗？
+message_42:
+  text: 脑海里回荡着两个音符……<br>\!你摆好了弹奏的姿势。
+message_43:
+  text: 脑海里回荡着几个音符……<br>\!你摆好了弹奏的姿势。
+message_44:
+  text: 一段旋律浮现在你脑海里……<br>\!你摆好了弹奏的姿势。
+message_45:
+  text: 你想起了熟悉的旋律…… \!<br>你的双手自行移动起来。
+message_46:
+  text: \mar哦！嘿，\n[8]…… \!<br>你读谱越来越厉害了，嘿嘿！
+message_47:
+  text: \mar这是我正在学的一首新曲子…… \!你喜欢吗？
+message_48:
+  text: \mar我记得好像有钢琴和小提琴的二重奏版本……
+message_49:
+  text: \mar你想和我一起学吗？

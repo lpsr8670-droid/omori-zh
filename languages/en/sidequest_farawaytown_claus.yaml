@@ -1,0 +1,44 @@
+message_1:
+  text: \n<橘猫>\sinv[1]呼噜噜……\!喵……
+message_2:
+  text: 那只猫给你留下了一份礼物。
+message_3:
+  text: 你得到了\c[4]垃圾\c[0]……
+message_4:
+  text: \n<橘猫>\sinv[1]喵？\!喵呜——…
+message_5:
+  text: 那只猫给你留下了一份礼物。
+message_6:
+  text: 你得到了\c[4]垃圾\c[0]……
+message_7:
+  text: \n<橘猫>\sinv[1]呜喵……\!呜喵？\!喵……
+message_8:
+  text: 那只猫给你留下了一份礼物。
+message_9:
+  text: 你得到了\c[4]气泡膜\c[0]！
+message_10:
+  text: \n<橘猫>\sinv[1]喵呜——…\!呼噜……\!呼噜……\!呼噜……
+message_11:
+  text: 那只猫给你留下了一份礼物。
+message_12:
+  text: 你得到了\c[4]贝壳\c[0]！
+message_13:
+  text: \n<ORANGE CAT>喵！\! 喵呜...\! 喵！
+message_14:
+  text: 那只猫给你留下了一份礼物。
+message_15:
+  text: 你得到了\c[4]舒缓CD\c[0]！
+message_16:
+  text: 你认出了那只猫旁边的坟墓。
+message_17:
+  text: \n<橘猫>\sinv[1]喵？
+message_18:
+  text: 那只猫给你留下了一份礼物。
+message_19:
+  text: 你得到了\c[4]游戏代币\c[0]！
+message_20:
+  text: 你有种感觉，这会是最后一次见到那只猫了。
+message_21:
+  text: 橘猫看起来饿了。\!要喂它\c[3]鱼\c[0]吗？
+message_22:
+  text: 你身上没有\c[3]鱼\c[0]。

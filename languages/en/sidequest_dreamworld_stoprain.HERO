@@ -1,0 +1,98 @@
+message_1:
+  text: \n<蔬菜小孩>\Com[2]啊——！\! 雨下得太大了！\!<br>让我们有点不舒服！
+message_2:
+  text: \n<蔬菜小孩>附近有一个控制降雨的神秘阀门，但只有天选之子才能转动它……
+message_3:
+  text: \n<蔬菜小孩>如果没人帮我们，我们就注定要永远有点不舒服了！
+message_4:
+  text: \n<蔬菜小孩>我们有点不舒服！\! 请让雨停下来吧！
+message_5:
+  text: \n<蔬菜小孩>这个雨量让我有点困扰。
+message_6:
+  text: \n<蔬菜小孩>要是雨能小一点点就好了……
+message_7:
+  text: \n<蔬菜小孩>雨稍微下得有点多，你不觉得吗？
+message_8:
+  text: \n<蔬菜小孩>我不舒服。
+message_9:
+  text: \n<蔬菜小孩>这场雨有点无法忍受。
+message_10:
+  text: \n<蔬菜小孩>我感到轻微的身体不适。
+message_11:
+  text: \n<蔬菜小孩>在舒适到不适的量表上，\. 1是非常舒适，10是非常不适，\. 我给的是6。
+message_12:
+  text: \n<蔬菜小孩>呸！
+message_13:
+  text: \n<蔬菜小子>噫！
+message_14:
+  text: \n<蔬菜小子>好恶心！
+message_15:
+  text: \n<蔬菜小子>呕！
+message_16:
+  text: \n<蔬菜小子>唔呃！
+message_17:
+  text: \n<蔬菜小子>好脏呀！
+message_18:
+  text: 你想把阀门稍微往右转，还是往左转？
+message_19:
+  text: 向右
+message_20:
+  text: 雨现在小了一点。
+message_21:
+  text: 向左
+message_45:
+  text: 雨势愈发猛烈，\c[11]雨镇\c[0]被洪水淹没了。\!<br>\c[11]雨镇\c[0]和它的居民此后再无任何音讯。
+message_46:
+  text: 你是\c[11]雨镇\c[0]的英雄！
+message_22:
+  text: 它纹丝不动。
+message_23:
+  text: \n<蔬菜小子>雨已经被调整好了！\! 太棒了！\!<br>谢谢你，天选之子！\!<br>我们会永远记住你的这份善举。
+message_24:
+  text: \n<蔬菜小子>怎么了，孩子？\! 你想跟他们一起走吗？\! 你确定吗？
+message_25:
+  text: \n<蔬菜小子>既然这是你的愿望……
+message_26:
+  text: \n<蔬菜小子>天选之子……\! 这个孩子想跟着你一起踏上旅程。\!<br>她现在交给你了。\! 请好好照顾她。
+message_27:
+  text: 你获得了\c[13]蔬菜小子\c[0]。
+message_28:
+  text: \n<蔬菜小子>出发吧，英雄们！旅程正等待着你们！
+message_29:
+  text: \n<蔬菜小子>出发吧，英雄们！旅程正等待着你们！
+message_30:
+  text: \n<蔬菜小子>现在的雨量堪称完美！
+message_31:
+  text: \n<蔬菜小子>啊……\! 好……\! 舒服……
+message_32:
+  text: \n<蔬菜小子>我对这个雨量很满意。
+message_33:
+  text: \n<蔬菜小子>雨稍微小一点之后，现在很舒服……
+message_34:
+  text: \n<蔬菜小子>这雨下得刚刚好，你不觉得吗？
+message_35:
+  text: \n<蔬菜小子>我很舒服。
+message_36:
+  text: \n<蔬菜小子>这场雨感觉太棒了！
+message_37:
+  text: \n<蔬菜小子>我觉得很舒服。
+message_38:
+  text: \n<蔬菜小子>在舒服到不舒服的量表上，\.其中1是非常舒服，10是非常不舒服，\.我在1的位置。
+message_39:
+  text: \n<蔬菜小子>万岁！
+message_40:
+  text: \n<蔬菜小子>感觉真棒！
+message_41:
+  text: \n<蔬菜小子>呀呼！
+message_42:
+  text: \n<蔬菜小子>好耶！
+message_43:
+  text: \n<蔬菜小子>呜呼！
+message_44:
+  text: \n<蔬菜小子>耶！
+message_50:
+  text: 水面波光粼粼。
+message_51:
+  text: 要一直盯着它看吗？
+message_52:
+  text: 水面散发着黑暗的能量。

@@ -1,0 +1,30 @@
+message_0:
+  text: \n<老流浪汉>\SINV[2]哦呵呵呵……\! 你好……\! 咳……\! \QUAKE[1]吭咳！\! 吭咳！
+message_1:
+  text: \n<OLD HOBO>啊……\! 今天天气真好，你不这么觉得吗？
+message_2:
+  text: \n<老流浪汉>我虽然一分钱都没有，但至少阳光是免费的！
+message_3:
+  text: \n<老流浪汉>\quake[1]咳咳...\quake[0]\! 那么说，伙计们...\! 这年头不好过，能赏我点零钱吗？
+message_4:
+  text: \n<OLD HOBO>Ah, it's you good lads!\! I have some wonderful news!\!<br>By a stroke of fantastical luck, it seems that I have struck gold and won the lottery!
+message_5:
+  text: \n<OLD HOBO>You have been so gracious to me...\! Please take this as a token of my appreciation.
+message_6:
+  text: 老流浪汉给了你$\v[603].00！
+message_7:
+  text: \n<老流浪汉>看吧\!我说过会还你钱的\!<br>\SINV[2]\QUAKE[1]阿——咳\!阿——咳！
+message_8:
+  text: \n<老流浪汉>嗯？\! 你是不是想问我既然有钱了，为什么还待在这儿？
+message_9:
+  text: \n<老流浪汉>我当然是在晒太阳能啦！\!<br>\sinv[1]别的事明天再说吧！\sinv[0]
+message_20:
+  text: 你目前已向流浪老人捐赠了 \v[603].00$。
+message_21:
+  text: \n<流浪汉>谢了，好小伙子们！我一定会想办法报答你们的！\!<br>\SINV[2]\QUAKE[1]阿——咳！\! 阿——咳！
+message_22:
+  text: 你得到了$\v[603].00！
+message_25:
+  text: \n<流浪汉>啊……\! 今晚的夜色真美，你不觉得吗？
+message_26:
+  text: \n<老流浪汉>我虽然没钱，但至少月光是不用钱的！

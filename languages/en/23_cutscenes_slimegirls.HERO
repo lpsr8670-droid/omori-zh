@@ -1,0 +1,128 @@
+message_0:
+  text: 哎呀，这里的气味简直难闻透了！\!<br>这到底还要多久才能弄完？<br>要知道，我的鼻子可是很敏感的哦！\swh
+message_1:
+  text: 你慢慢就会习惯这个味道的。\! 好啦安静点，小娃娃。我在忙呢。\n<MEDUSA>
+message_2:
+  text: 好了，完成了。\n<MEDUSA>
+message_3:
+  text: 呃……可算完了！\swh
+message_4:
+  text: 你好啊，我完美的求婚者！\! 醒醒！\swh
+message_5:
+  text: 别碰玻璃，你这蠢货！你会毁了我的实验！\n<MEDUSA>
+message_6:
+  text: \quake[1]\{\Com[2]呃……\! \Com[2]我……\! \Com[2]绝不！！\swh
+message_7:
+  text: 发、发生了什么？\swh
+message_8:
+  text: 我的天……\! 这次实验的结果比我预想的还要完美。\! 看看吧，小宝贝。\n<MEDUSA>
+message_9:
+  text: 结果绝对完美。\! 看啊！\! 一个绝对完美的你！\n<MEDUSA>
+message_10:
+  text: 嗯……\! 我不喜欢她。\swh
+message_11:
+  text: 你说什么？我没听错吧？\!<br>但她明明就是你要的一切，甚至还要更好！\n<MEDUSA>
+message_12:
+  text: 哦，你这笨蛋。\! 没有什么比我更完美……<br>不过我看你也不明白这一点。\swh
+message_13:
+  text: 你不过是个蹩脚的货色。\!<br>这完全是浪费我的时间！<br>\!我要拂袖而去了-\swh
+message_14:
+  text: \Com[2]哦，我受够你的胡言乱语了！<br>不管你是不是客户，你真的踩到了我最后的底线！\!<br>谁教你这么说话的？\n<MEDUSA>
+message_15:
+  text: 那么……请恕我告辞，这纯粹是在浪费我宝贵的精力……\! 我还有更重要的事要处理。\n<MEDUSA>
+message_16:
+  text: 你怎么敢先走掉！\!<br>应该是我拂袖而去才对！\swh
+message_30:
+  text: 呃，这地方真恶心……\! <br>你们到底在这里做什么？\swh
+message_31:
+  text: 这不关你的事，太太。<br>坐着放松就好！\n<MARINA>
+message_32:
+  text: 唔……\! 我觉得好恶心……\swh
+message_33:
+  text: 呃……\! 嗯……\! 哎呀……\n<MARINA>
+message_34:
+  text: '...\n<MARINA>'
+message_35:
+  text: 那么……\! 应该可以了。\n<MARINA>
+message_36:
+  text: 好了，完成了。\! 给你，太太…… <br>一位完美的求婚者马上就好。\n<MARINA>
+message_37:
+  text: 跟你的新对象打个招呼吧！\n<MARINA>
+message_38:
+  text: \}你……\!你好……\n<MUTANTHEART>
+message_39:
+  text: 这是开玩笑吗！？\! 你觉得我是什么？\! <br>我比这个……东西美十倍，不……是<br>一百倍！\swh
+message_40:
+  text: 你太让我失望了！\! \Com[2]我要拂袖而去了！\swh
+message_41:
+  text: \{喂，你搞什么名堂！？\!\}<br>你不能说走就走啊，太太！\n<MARINA>
+message_42:
+  text: \quake[1]\{\{我的钱呢！？！？\n<MARINA>
+message_53:
+  text: 这要弄多久啊？我可没空一直等着！\swh
+message_54:
+  text: 我的工作需要有耐心...\! 别说话，亲爱的！我要集中精神。\n<MOLLY>
+message_55:
+  text: 现在呢？\swh
+message_56:
+  text: 快完成了，亲爱的。\n<MOLLY>
+message_57:
+  text: 就这样完成了。\! 终于……\n<MOLLY>
+message_58:
+  text: \{\sinv[1]我最伟大的发明完成了！！\n<MOLLY>
+message_59:
+  text: 快说话！\! 说话啊，我美丽的机器人！\n<MOLLY>
+message_60:
+  text: 这是我从没感受过的感觉<br>浑身暖暖的、酥酥的！<br>我想要抱抱！请抱抱我吧！<br>我需要关怀，需要爱！！\n<ROBOHEART>
+message_61:
+  text: '... ... ... \n<MOLLY>'
+message_62:
+  text: 哦……\! 这听起来不太对劲啊。\! <br>肯定是代码出了问题。\n<MOLLY>
+message_63:
+  text: 都怪你催我赶工！\! <br>它本不该去爱，如今却被编程成了... \!\quake[1]去杀戮！\n<MOLLY>
+message_64:
+  text: 不，求你了！这是个误会<br>我只是想和你做朋友而已！<br>或者……还能更进一步！\n<ROBOHEART>
+message_65:
+  text: 哼\!别怪我！她是你的机器人！\swh
+message_66:
+  text: 都怪你，我找到真爱的希望彻底破碎了！\swh
+message_67:
+  text: 你太让我失望了\! <br>\{我要走了！！！\swh
+message_68:
+  text: 哎呀，真是个麻烦精。\n<MOLLY>
+message_69:
+  text: 好吧，她现在可不是我的麻烦。\n< MOLLY>
+message_70:
+  text: SSBhbSBzbyBsb25lbHkgaGVyZS4uLiBJIG11c3QgdmVudHVy<br>ZSBzb21ld2hlcmUgZWxzZSB0byBmaW5kIG15IHNvdWxtYXRlIGF<br>uZCBsaXZlIGhhcHBpbHkgZXZlciBhZnRlciEgV29vc2gh\n<ROBOHEART>
+message_71:
+  text: 啊，我差点忘了！\! 那个女孩……她还欠我钱呢！\! <br>我得趁她离开前再抓住她。\n<MOLLY>
+message_80:
+  text: 哇，你真的很帅。\n<ROBOHEART>
+message_81:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: 大家小心，是那台机器人！\! 她可是台杀人机器！\her
+message_82:
+  text: 你会爱我吗？\n<ROBOHEART>
+message_83:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \{离我们远点，机器人！！\aub
+message_84:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: 得在它杀了人之前阻止它。\! <br>你死定了，杀人机器人！\kel
+message_100:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 呼……刚才好险啊。\aub
+message_101:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 24
+  text: 还好没人受伤……\!<br>要是更糟一点……\! 有人被杀了……\kel
+message_110:
+  text: \n<HUMPHREY>嗯……\. 哎呀呀，这么吵是在闹什么呀？\!<br>楼下一定有什么好玩的活动吧！
+message_111:
+  text: \n<HUMPHREY>嗨，我是汉弗莱！你是通往\c[11]汉弗莱\c[0]，也就是\c[11]史莱姆女孩老巢\c[0]的通行证。\! 严格来说，我想我就是你们人类所说的\"电梯\"。<br>不过很遗憾，我们一次只能接一个预约，所以你得排队等着。<br><br>但是……\! 如果你能帮我找到\c[4]黏黏钥匙卡\c[0]，我说不定能为你通融一下……\! \quake[1]噗叽，噗叽！\quake[0]
+message_112:
+  text: 你拿到了\c[4]黏黏钥匙卡\c[0]！

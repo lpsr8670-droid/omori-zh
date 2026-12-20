@@ -1,0 +1,46 @@
+message_1:
+  text: \n<FASHIONABLE MOM>我让我儿子去\c[11]维修店\c[0]给我客厅买盏新台灯，可他磨磨蹭蹭的……
+message_2:
+  text: \n<时髦妈妈>\Com[2]哼！\!他做这种事总是慢吞吞的！\!<br>真希望有人能催催他...<br>\!我可没空等一整天！
+message_3:
+  text: \n<奇怪的男人>嗯……\! 我该选哪盏\c[4]落地灯\c[0]呢？\!<br>粉红色的？\! 蓝色的？\! 素色的？\! 华丽的？\!<br>……
+message_4:
+  text: \n<怪人>这有什么重要的？\!<br>反正我看这些全都是\c[4]垃圾\c[0]...
+message_5:
+  text: \n<怪人>呃……\!我最讨厌做决定了……\!我想我要吐了……
+message_6:
+  text: \n<奇怪的男人>\Com[2]诶！？\! 你是谁？\! 你、你想要干什么！？\!<br>哦……\! 是我妈妈在找我吗？
+message_7:
+  text: \n<奇怪的男人>\Com[2]叫她等一下！\!<br>大老远跑出去搬这盏我根本不在乎的\c[4]落地灯\c[0]的人可是我啊。
+message_8:
+  text: \n<怪人>再说...\! 她挑得很！\!<br>我真搞不懂她为什么不自己动手...
+message_9:
+  text: \n<STRANGE MAN>呃……\!这处境真是垃圾透了……\!<br>这些\c[4]落地灯\c[0]全是\c[4]垃圾\c[0]！\!\Com[2]你也是\c[4]垃圾\c[0]！
+message_10:
+  text: \n<STRANGE MAN>Heh...\! Yes...\! It all makes sense to me now...\!<br>This world...\! \quake[1]This world is nothing but \c[4]TRASH\c[0]!\quake[0]
+message_11:
+  text: \n<奇怪的男人>喂，你...\! 我妈这么想要她那盏台灯，你怎么不去帮她拿来！?
+message_12:
+  text: \n<奇怪的男人>\Com[2]\{我有更重要的事要做！！
+message_30:
+  text: 你从奇怪的男人那里拿到了$50.00。
+message_31:
+  text: This $50.00 is meant for a \c[4]FLOOR LAMP\c[0]...
+message_32:
+  text: \n<FIX-IT GUY>嗯……\! 所以你想买一盏\c[4]落地灯\c[0]？\! 要价50美元。\! 你还想买吗？
+message_33:
+  text: \n<修理工>谢谢惠顾啊，伙计。
+message_13:
+  text: 要把\c[4]落地灯\c[0]交给时尚妈妈吗？
+message_14:
+  text: \n<FASHIONABLE MOM>Oh my, what a nice \c[4]FLOOR LAMP\c[0]!\!<br>Thank you! You have impeccable taste!
+message_15:
+  text: \n<FASHIONABLE MOM>Hmm...\! but where is my son BILLY?\!<br>Did he go on one of his tantrums and run off again?
+message_16:
+  text: \n<FASHIONABLE MOM>Sigh...\! He's so temperamental...\!<br>I wish he wouldn't make such a big deal out of everything all the time.
+message_17:
+  text: \n<FASHIONABLE MOM>Anyway, you're very thoughtful for getting this lamp for me.\! Please come over any time!\! I make a mean cup of \c[5]COFFEE\c[0]!
+message_18:
+  text: 你得到了 \c[4]FLOOR LAMP\c[0]!
+message_50:
+  text: 一台咖啡机。

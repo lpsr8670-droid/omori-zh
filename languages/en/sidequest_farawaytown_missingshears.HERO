@@ -1,0 +1,30 @@
+message_1:
+  text: \n<RED-GLASSES LADY>Let me tell you a story...\! I was walking back from \c[11]FIX-IT\c[0] after making a purchase with my hard-earned money...
+message_2:
+  text: \n<RED-GLASSES LADY>When I look down...\! and lo and behold...
+message_3:
+  text: \n<RED-GLASSES LADY>My brand new \c[4]GARDEN SHEARS\c[0] are missing!\! Yes, it's true...\!<br>My new \c[4]GARDEN SHEARS\c[0] tore a hole open in my plastic bag!
+message_4:
+  text: \n<红眼镜女士>\Com[2]哦，我刚才真是傻死了！
+message_5:
+  text: \n<红眼镜女士>你觉得能帮我找找它们吗？\!<br>应该就在这附近。
+message_6:
+  text: 你找到了\c[4]园艺剪刀\c[0]。
+message_7:
+  text: \n<RED-GLASSES LADY>啊，谢谢你们，小伙子们！\! 我再也不会犯这么傻的错了！\! 如今很少有人愿意帮助陌生人啦。
+message_8:
+  text: \n<RED-GLASSES LADY>随时都可以来我家哦！\!<br>你随时都会受到欢迎。
+message_9:
+  text: \n<红眼镜女士>哦，你好呀！这两张脸我这辈子都忘不了。\! 你们俩就是帮我找到\c[4]园艺剪刀\c[0]的那两个孩子吧！
+message_10:
+  text: \n<RED-GLASSES LADY>我正在和我的孩子们一起吃晚饭。\!<br>你要不要也来一起？
+message_11:
+  text: \kim\Com[2]你-你们在搞什么！？\! \Com[2]门口那是凯尔和 \n[8] 吗！？\! \Com[2]你们两个为什么站在我家门口！？
+message_12:
+  text: \kim\{\Com[2]给我滚出去，书呆子！！
+message_13:
+  text: \n<RED-GLASSES LADY>凯尔！你到底怎么回事呀，小宝贝？
+message_14:
+  text: \n<红眼镜女士>抱歉了，小伙子们。\!<br>下次再一起来吃晚饭吧。
+message_20:
+  text: 你把\c[4]园艺剪刀\c[0]交给了红眼镜女士。

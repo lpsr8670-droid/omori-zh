@@ -1,0 +1,150 @@
+message_0:
+  faceset: MainCharacter_Basil
+  faceindex: 33
+  text: \n<贝瑟尔>哦、哦……\! 你好……\! \n[8]……
+message_1:
+  faceset: MainCharacter_Basil
+  faceindex: 33
+  text: \n<贝瑟尔>终于又见到你了，真好……\! 哈哈……
+message_2:
+  faceset: MainCharacter_Basil
+  faceindex: 35
+  text: \n<贝瑟尔>为、为什么……你那样盯着我看？
+message_4:
+  faceset: MainCharacter_Basil
+  faceindex: 36
+  text: \n<BASIL>呃、那个……\! \n[8]？\! 你……\! 没事吧？
+message_10:
+  text: \n<安琪尔>\Com[2]看什么看！？\! 跟你说，我可是这里的常客！开学之前我得把最新的漫画都补一遍！
+message_20:
+  text: \n<查理>……
+message_30:
+  text: \n<独行侠>\Com[2]啊！\! 这不是凯尔和\n[8]嘛！
+message_31:
+  text: \n<独行侠>你们今天早些时候可能已经目睹了我的丢人场面……\! 但现在，就是我，\Com[2]独行侠，重新洗刷耻辱的时刻！
+message_32:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel哈？这回又在搞什么名堂，米卡尔？
+message_33:
+  text: \n<独行侠>可恶……\! 恨死你这副无礼的样子了！
+message_34:
+  text: \n<独行侠>\Com[2]\{凯尔！\!\Com[2] 我要向你发起赛跑挑战！\}
+message_35:
+  faceset: MainCharacters_Faraway
+  faceindex: 22
+  text: \kel……真的吗？\! 赛跑？
+message_36:
+  faceset: MainCharacters_Faraway
+  faceindex: 24
+  text: \kel我不知道……\! 我跑得挺快的……
+message_37:
+  text: \n<独行侠>\Com[2]哈！\! 你现在是这么说！\!<br>但你等着，等我训练的成果出来就知道了！
+message_38:
+  faceset: MainCharacters_Faraway
+  faceindex: 22
+  text: \kel我是认真的，米卡尔。\! 提前警告你是应该的……\!<br>我很快。\! 是\SINV[1]真的\SINV[0]很快。
+message_39:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel嘿，我知道了！\! 为了公平一点，你要是想的话可以用你的滑板车！
+message_40:
+  text: \n<独行侠>\{\Com[2]别小看我！！\}
+message_41:
+  text: \n<独行侠>来吧，凯尔！\!<br>你光会说，敢不敢真的跑一场！？\!<br>\Com[2]有本事就给我来点真正的挑战！?
+message_42:
+  faceset: MainCharacters_Faraway
+  faceindex: 25
+  text: \kel唉...\! 看来我不得不这么做了，对吧？
+message_43:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel抱歉了，\n[8]。\! 会很快结束的。
+message_44:
+  text: \n<独行骑士>\Com[2]\{\SINV[1]准——备——就——绪——！！\SINV[0]
+message_45:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel预备...
+message_46:
+  text: \n<独行客和凯尔>\Com[2]\SINV[1]冲啊\{OO\{OOO\{OOO\{OOOOO!!\SINV[0]
+message_47:
+  text: \n<THE MAVERICK>呼哧...\! 呼哧...\! 呼哧...\! 呼哧...\! 等等...\!<br>我...\! 呼哧...\! 要跟你再比一场...
+message_48:
+  faceset: MainCharacters_Faraway
+  faceindex: 22
+  text: \kel我看还是算了，米卡尔...\!<br>我是说... 天色不早了，对吧？
+message_49:
+  text: \n<THE MAVERICK>呼哧...\! 呼哧...\! 呼哧...\! 呼哧...\! 呼哧...\! 呼哧...\! 呼哧...\! 呼哧...
+message_50:
+  text: \n<THE MAVERICK>呼哧...\! 呼哧...\! 呼哧...\! 呼哧...\! 呼哧...\! 呼哧...\! 呼哧...\! 呼哧...\!<br>拜托了...
+message_51:
+  text: \n<THE MAVERICK>呼哧...\! 我...\! 呼哧...\! 必须...\! 呼哧...\! 捍卫...\! 我的荣誉...\! 呼哧...
+message_52:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel下次再说吧...\! 我和\n[8]先走了...\! 回头见，米卡尔！
+message_53:
+  text: \n<THE MAVERICK>呼哧...\! 呼哧...\! 呼哧...\! 呼哧...\! 呼哧...\! 呼哧...\!<br>可恨的凯尔...\! 呼哧...
+message_54:
+  text: \n<THE MAVERICK>这事还没完呢...\! \Com[2]迈弗里克... 呼哧...
+message_60:
+  text: \n<SHORT HAIR GIRL>我觉得我今天找到了命中注定的真爱...\!<br>希望他能注意到我！
+message_70:
+  text: \n<FASHIONABLE MOM>巧克力可是女孩最好的朋友嘛！\!<br>不过呢...\! 钻石好像也排得挺靠前的...
+message_80:
+  text: \n<STRANGE MAN>这世上的污秽...\! 真让我恶心...\!<br>我真希望能把它们...\! 全都抹掉。
+message_90:
+  text: \n<OLD BEARDY>这帮人挺安静的，不是吗？\! 在这儿完全听不到街上的喧闹呢...
+message_91:
+  text: \n<OLD BEARDY>呵...\! 这里只有游荡的幽灵而已...\!<br>哦，当然还有我！
+message_92:
+  text: \n<OLD BEARDY>你那是什么表情？\!<br>\{\Com[2]我还没死呢！
+message_93:
+  text: \n<老胡子>\SINV[2]\Com[2]哇\{哈\{呵\{哈哈\{哈哈哈！！\SINV[0]
+message_100:
+  text: \n<A TWIN>\SINV[1]我们全家每周都会去一次\c[11]教堂\c[0]……\SINV[0]
+message_101:
+  text: \n<另一个双胞胎>\SINV[1]有时候是两次...\SINV[0]
+message_102:
+  text: \n<双胞胎之一>\SINV[1]有时是三次...\SINV[0]
+message_110:
+  text: \n<POLLY>晚饭很快就好了。\!<br>别客气，就当自己家一样！
+message_111:
+  text: \n<POLLY>你大概想知道我是谁吧？\!<br>其实我没什么身份... 只是一名照顾贝瑟尔祖母的护士。
+message_112:
+  text: \n<POLLY>几个月前，贝瑟尔的父母雇我当他的看护，因为他们经常出国。
+message_113:
+  text: \n<POLLY>我在这里的时候会尽力照顾好贝瑟尔，不过...
+message_114:
+  text: \n<POLLY>自从我住进这里，总觉得贝瑟尔在故意躲着我...
+message_115:
+  text: \n<波莉>我在想，是不是我哪里做错了...
+message_120:
+  text: \n<牧师>嗯...\! 我一般是不赞成有人在布道的时候打架的...\! 但那件事看起来真的很重要。
+message_121:
+  text: \n<牧师>那个叫奥布里的女孩，过去几年里每周都会来这里，可她从不和任何人说话。
+message_122:
+  text: \n<牧师>我有试过和她搭话几次...<br>可她一直骂我...\! 呃...\! 骂些很难听的话...
+message_123:
+  text: \n<牧师>她看起来非常苦恼。\! 也许她需要一个朋友。
+message_130:
+  text: \n<马尾女孩>哦，你好！\! 我听到厨房里有动静。\!<br>是我爸的\c[4]婚戒\c[0]又掉进水槽了吗？<br>\!他总是这样...
+message_131:
+  text: \n<马尾女孩>不过他不知道我早就知道了... 嘿嘿...
+message_132:
+  text: \n<马尾女孩>总之，你好呀！我叫莎拉！\! 很高兴认识你！
+message_133:
+  text: \n<马尾女孩>自从我妈开始疯狂搞健康饮食，我们家就没有薯片和零食了...\! 不过...
+message_134:
+  text: \n<马尾女孩>我觉得胡萝卜和芹菜味道还挺不错的...\! 只要蘸着牧场酱吃...
+message_140:
+  text: \n<冒失鬼>嗯...\! 嘿，小孩们，你们有没有看到一大袋薯片放在哪儿？\! 我敢发誓我前几天才买了一大袋薯片...
+message_150:
+  text: \n<马尾女士>我们全家这周打算开始健康饮食，可是\c[11]吉诺披萨\c[0]的香味实在太诱人了...
+message_151:
+  text: \n<马尾女士>唉...\! 也许偶尔吃点油腻的也没关系吧...
+message_160:
+  text: \n<衣着考究的女士>哦，天哪...\! 抽泣...\!<br>看来我们小儿子又没来\c[11]教堂\c[0]...
+message_161:
+  text: \n<衣着考究的男士>唉...\! 米卡尔...\! 你在哪里？\!<br>你为什么非要让你妈妈担心呢？

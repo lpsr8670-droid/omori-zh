@@ -1,0 +1,468 @@
+message_1:
+  text: 地板正在下沉。
+message_20:
+  text: \bas\fn<OMORI_GAME>\n[8]...
+message_21:
+  text: \bas\fn<OMORI_GAME>请不要……\|再把我一个人丢下……\|好不好……
+message_22:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub奥默里，怎么了？\! 出什么事了吗？
+message_23:
+  text: 好远好远……\| 你要跳吗？
+message_40:
+  text: 一根松脱的电线。\! 这里没有\c[4]灯泡\c[0]。
+message_41:
+  text: 少了一些钥匙。
+message_42:
+  text: 一个野餐篮。\! 你想存档吗？
+message_60:
+  text: \n<SCRIBBLE>你迷路了吗？\! 别担心。\!<br>红色的手知道回去的路。
+message_61:
+  text: \n<SCRIBBLE>你在找什么人吗？\! 还是什么东西？
+message_62:
+  text: \n<SCRIBBLE>有人以前也做过这件事。\!<br>是你吗？\! 是我吗？\! 还是那个花男孩？
+message_63:
+  text: \n<SCRIBBLE>如果你迷路了，你会去哪里？\!<br>去熟悉的地方。\! 去安全的、满是美好回忆的地方。\!<br>可惜没有这样的地方。
+message_64:
+  text: \n<SCRIBBLE>这里什么都没有。\! 什么都不剩了。
+message_65:
+  text: \n<SCRIBBLE>滴答滴答……\! 滴答滴答……
+message_90:
+  text: \n<话痨猫>我是话痨猫 想到什么就问吧
+message_101:
+  text: 生命的意义是什么？
+message_102:
+  text: 我们为什么会在这里？
+message_103:
+  text: 真爱的意义是什么？
+message_104:
+  text: 我要怎样才能获得幸福？
+message_105:
+  text: 自由意志真的存在吗？
+message_106:
+  text: 人死后会发生什么？
+message_107:
+  text: 麦片算汤吗？
+message_91:
+  text: \n<话痨猫>两码皮革
+message_92:
+  text: \n<话痨猫>一根粗缝衣针
+message_93:
+  text: \n<话痨猫>一个布做的番茄
+message_94:
+  text: \n<话痨猫>一把生锈的剪刀
+message_95:
+  text: \n<话痨猫>一张小木桌
+message_96:
+  text: \n<话痨猫>好多好多小别针
+message_97:
+  text: \n<话痨猫>两颗又大又漂亮的纽扣
+message_98:
+  text: \n<话痨猫>一袋白棉花
+message_99:
+  text: 你离家已经很远了。
+message_100:
+  text: 太小了。
+message_123:
+  text: 好痛……\| 好痛……\| 好痛……
+message_140:
+  text: \n<管家>MEWO非常、非常坏哦。
+message_150:
+  text: \n<管家>在等着发生什么吗？
+message_151:
+  text: \n<管家>如果你想要一条出路……
+message_152:
+  text: \n<管家>出路总是有的……\| 但是……
+message_141:
+  text: MEWO注视着你。\! 她不知道发生了什么。
+message_142:
+  text: 你想把MEWO剖开吗？
+message_143:
+  text: MEWO注视着你。\! 她好奇地歪了歪头。
+message_144:
+  text: MEWO注视着你。\! 她的眼睛睁大了。\! 她想马上离开。
+message_145:
+  text: MEWO注视着你。\! 她挣扎着想要挣脱。
+message_146:
+  text: MEWO注视着你。\! 她的眼中满是绝望。
+message_147:
+  text: MEWO注视着你。\!<br>她想尖叫，却发不出任何声音。
+message_148:
+  text: MEWO注视着你。\! 她不知道发生了什么。
+message_149:
+  text: 你把MEWO剖开了。
+message_170:
+  text: 骗子。
+message_171:
+  text: 骗子。骗子。骗子。
+message_172:
+  text: 骗子。骗子。骗子。骗子。骗子。骗子。骗子。骗子。骗子。骗子。骗子。骗子。
+message_173:
+  text: \n<那个东西>\n[8]……\| 我爱你……
+message_174:
+  text: 你想跳下去吗？
+message_189:
+  text: 你想拾起\c[4]花环\c[0]吗？
+message_190:
+  text: 一个\c[4]花环\c[0]。\! 寒冷将它保存了下来。
+message_191:
+  text: 你获得了\c[4]花环\c[0]。
+message_192:
+  text: \bas奥默里……\| 你终于来了……
+message_194:
+  text: \bas\n[8]……\| 怎么会变成这样？
+message_195:
+  text: \bas\n[8]……
+message_196:
+  text: \bas\n[8]……\| \n[8]……
+message_197:
+  text: \bas奥默里……\| 奥默里……\| 奥默里……
+message_198:
+  text: 你想跟上贝瑟尔吗？
+message_199:
+  faceset: MainCharacter_Basil
+  faceindex: 10
+  text: \bas外面有什么东西。\|<br>它在叫我……\| 它也在叫你。
+message_200:
+  faceset: MainCharacter_Basil
+  faceindex: 10
+  text: \bas我们一起去吧。
+message_201:
+  text: \bas\com[2]\{\{\quake[1]奥默里！救命！！
+message_220:
+  text: \bas奥默里……你回来找我了！
+message_221:
+  text: \bas那是我的\c[4]花环\c[0]吗？\! 你能找到它真是太好了。
+message_222:
+  text: 你把\c[4]花环\c[0]还给了贝瑟尔。
+message_223:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas我们离开这里吧……\! 我都听你的！
+message_224:
+  text: 贝瑟尔加入了你的队伍。
+message_225:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas在这里种西瓜很开心，但我真的很想念家里的花……\! 它们现在怎么样了？\! 我不在的时候，是你帮我照顾它们的吗？呵呵……
+message_226:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas西瓜真是好吃啊！
+message_227:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas我们以前在海边总是切西瓜吃！\! 我现在还能想起凯尔满脸都是西瓜子的样子，哈哈...
+message_228:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas和朋友一起过暑假真是最棒的事，对吧？
+message_250:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas哦，谢天谢地你来了，奥默里。\!<br>我还以为自己要永远被困在这里了。
+message_251:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas呼……\! 感觉好多了。
+message_252:
+  faceset: MainCharacter_Basil
+  faceindex: 0
+  text: \bas真不敢相信你居然来这里救我。\! 我好想你啊！
+message_253:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas既然你来了，我终于可以回家了。\!<br>带路吧，奥默里！
+message_254:
+  faceset: MainCharacter_Basil
+  faceindex: 6
+  text: \bas你知道吗……\! 我觉得蜘蛛真的被误解了……\!<br>它们看起来可能有点吓人，但只要不觉得受到威胁，它们从来不会攻击人类。
+message_255:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas而且我种东西的时候，它们也是最大的帮手之一，因为它们会吃掉很多会伤害我植物的害虫。\! 这就是大自然的平衡啊！
+message_256:
+  faceset: MainCharacter_Basil
+  faceindex: 0
+  text: \bas我记得有一次……\! 你告诉我，就在你要在我们秘密基地跳进湖里的时候，一只大蜘蛛掉到了你肩膀上！
+message_257:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas我知道那只蜘蛛在你眼里一定很可怕，但我保证，在蜘蛛眼里你肯定更可怕！\! 当然，我不是在说你……哈哈...
+message_258:
+  faceset: MainCharacter_Basil
+  faceindex: 3
+  text: \bas怎么突然来了这么多蜘蛛……\!<br>我能感觉到它们在我身上爬来爬去。\!<br>也许它们只是在打招呼呢？
+message_259:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas嗨，蜘蛛们！是我呀，你们的朋友贝瑟尔！
+message_260:
+  faceset: MainCharacter_Basil
+  faceindex: 3
+  text: \bas\com[2]呀！它们咬我了！
+message_261:
+  faceset: MainCharacter_Basil
+  faceindex: 4
+  text: \bas哦……可能是我把它们吓到了。
+message_262:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas别怕别怕，蜘蛛们。没事的！\! 我不是来伤害你们的！
+message_263:
+  faceset: MainCharacter_Basil
+  faceindex: 3
+  text: \bas它们太多了……我弄不掉它们！
+message_264:
+  faceset: MainCharacter_Basil
+  faceindex: 4
+  text: \bas呃……
+message_265:
+  faceset: MainCharacter_Basil
+  faceindex: 4
+  text: \bas奥默里……
+message_266:
+  faceset: MainCharacter_Basil
+  faceindex: 5
+  text: \bas奥默里……\| 求你……\| 救救我……
+message_267:
+  text: 一只死掉的蜘蛛。\! 它是因悲伤而逝去的。
+message_268:
+  text: 小蜘蛛们在为母亲的死而悲伤。
+message_269:
+  faceset: MainCharacter_Basil
+  faceindex: 3
+  text: \bas嗯……\! 奥默里？你是不是把谁忘了？
+message_290:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas啊……奥默里！真的是你吗？<br>\!你是怎么找到我的？
+message_291:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas凯尔、奥布里和希罗也在这里吗？\!<br>我好想你们大家啊！
+message_292:
+  faceset: MainCharacter_Basil
+  faceindex: 0
+  text: \bas真高兴树屋还好好地在。\! 那是大家一起努力才建起来的呢。
+message_293:
+  faceset: MainCharacter_Basil
+  faceindex: 6
+  text: \bas……\! 咦？\! 等等，我在说什么来着？
+message_294:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas我们回家吧，奥默里。
+message_295:
+  faceset: MainCharacter_Basil
+  faceindex: 0
+  text: \bas电梯？\! 不知道它会通向哪里。\! 说不定能带我们回家呢！
+message_296:
+  text: 一张不太舒服的床。\! 你想睡觉吗？
+message_320:
+  text: \bas奥默里...\! 嘿...\! 奥默里！\! 我在这儿呢！
+message_321:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas当当！\! 见到我很惊讶吗？\!<br>自从来到这儿，我一直都躲在这个树桩里。
+message_322:
+  faceset: MainCharacter_Basil
+  faceindex: 6
+  text: \bas我不太擅长保护自己，不过至少...我觉得自己还挺会求生的。
+message_323:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas总之...我就知道你会来救我的，奥默里！\! 有你在这儿，我们一定能离开这个地方。
+message_324:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas这里看起来有点危险，不过...我相信你。
+message_325:
+  faceset: MainCharacter_Basil
+  faceindex: 4
+  text: \bas嘿、嘿，奥默里...\! 你好像有点冷淡。\!<br>是我做错了什么吗？
+message_326:
+  text: 要坐木筏走吗？
+message_350:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas奥默里，你来了！
+message_351:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas哦...我好安心。
+message_352:
+  faceset: MainCharacter_Basil
+  faceindex: 6
+  text: \bas我有试过自己找路出去，可是...一直不停地迷路。
+message_353:
+  faceset: MainCharacter_Basil
+  faceindex: 4
+  text: \bas对不起...\! 你一直救我，一定累坏了吧。\! 也许我该再努力一点的。
+message_354:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas总之，你来了就都没事了。\!<br>我们回家吧！
+message_355:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas待在这里的这段时间，我一直靠着翻看我的\c[4]相册\c[0]来陪着自己。
+message_356:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas每次觉得害怕的时候，我就会看看我们一起的快乐回忆。\! 真的让我又重新有了希望！
+message_357:
+  faceset: MainCharacter_Basil
+  faceindex: 0
+  text: \bas我总觉得好像少了几张照片，不过也许是我多想了...
+message_358:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas对了，奥布里、凯尔和希罗他们怎么样了？\! 希望大家没太为我担心。\! 我迫不及待想再见到大家了！
+message_359:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas希罗？\! 是你吗？
+message_360:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas奥默里！快看，是希罗！\!<br>你都没告诉我大家都已经来了！
+message_361:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas快点！我们跟着他吧！
+message_362:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas凯尔！\! 奥布里！\! 真高兴能见到你们！
+message_363:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas你们过得怎么样？\! 有没有想我呀？嘿嘿...
+message_364:
+  faceset: MainCharacter_Basil
+  faceindex: 3
+  text: \bas等、等一下...\! 那是...\! 你们在干什么？
+message_365:
+  faceset: MainCharacter_Basil
+  faceindex: 3
+  text: \bas奥默里-
+message_366:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 13
+  text: \aub嗨，奥默里！我们还盼着你快来呢。\!<br>要和我们一起打牌吗？我们刚好要开新的一局！
+message_367:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 50
+  text: \her\n[3]和\n[2]又吵得不可开交...\!<br>本以为过一阵子他们就会腻了，可他们两个精力实在太旺盛了。
+message_368:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 34
+  text: \kel\SINV[1]太——不——合——理——了——...\sinv[0]\!<br>奥布里想要什么就总能得到...
+message_391:
+  text: \bas我...\| 真的好对不起...\| 你能原谅我吗？\| 我最好的朋友...
+message_392:
+  text: \bas求你了，好痛...\|<br>叫他们放手。
+message_393:
+  text: \bas\com[2]等、等一下！你们在干什么！？
+message_394:
+  text: \bas叫他们停下！
+message_395:
+  text: \bas\fn<OMORI_GAME>求你了，叫他们停下！
+message_396:
+  text: \bas\fn<OMORI_GAME>\{\com[2]\quake[1]救命啊！！！
+message_410:
+  text: 贝瑟尔加入了队伍。
+message_411:
+  text: \bas奥默里！奥默里！\!快醒醒！
+message_412:
+  text: \bas天花板上有光透下来！\|<br>你觉得那是出口吗？
+message_413:
+  faceset: MainCharacter_Basil
+  faceindex: 6
+  text: \bas...\! 奥默里？
+message_414:
+  text: \bas...\| 奥默里...\| 你好重啊...
+message_415:
+  text: \bas来吧...\| 我们要上楼梯咯...
+message_416:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas呼... 太好了，你终于醒了。
+message_417:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas你有没有哪里受伤？\! 我刚才正想把你往楼梯顶端的那道白光那边拉...
+message_418:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas我觉得那道光又暖和又舒服...！\!<br>我们一起上去吧！
+message_420:
+  text: \aub\sinv[1]...\| 我们去冒险吧，奥默里...\| 就...\| 我们两个人...
+message_421:
+  text: \sinv[1]呼噜...\| 呼噜...\| 呼噜...\| 呼噜...\kel
+message_422:
+  text: \kel\sinv[1]呼噜...\| 来吧，奥默里...\| 再睡五分钟嘛...
+message_423:
+  text: \her\sinv[1]...\| 谁要...\| 大家一起抱抱？
+message_424:
+  text: \bas\sinv[1]...\| 我们可以休息了，奥默里...\| 所有朋友都在这儿...
+message_425:
+  text: \mar\sinv[1]...\| 我会一直保护你...\| 弟弟...
+message_426:
+  text: 玛丽的水果篮。\! 总是满满的。
+message_427:
+  text: 一台搅拌机。
+message_428:
+  text: 送给每个人的花。
+message_429:
+  text: 一盆盆栽。
+message_430:
+  text: 一个烤面包机。
+message_431:
+  text: 几顶派对帽。
+message_432:
+  text: 电视上正在放电影。\!<br>四个女孩在为庆典演奏摇滚歌曲。
+message_500:
+  faceset: MainCharacter_Mari
+  faceindex: 35
+  text: \mar
+message_501:
+  faceset: MainCharacter_Mari
+  faceindex: 34
+  text: \her
+message_502:
+  faceset: MainCharacter_Mari
+  faceindex: 33
+  text: \kel
+message_503:
+  faceset: MainCharacter_Mari
+  faceindex: 32
+  text: \aub
+message_504:
+  faceset: MainCharacter_Mari
+  faceindex: 28
+  text: \bas
+message_505:
+  faceset: MainCharacter_Mari
+  faceindex: 29
+  text: \bas
+message_506:
+  faceset: MainCharacter_Mari
+  faceindex: 30
+  text: \mar
+message_507:
+  faceset: MainCharacter_Mari
+  faceindex: 31
+  text: \mar
+message_665:
+  text: \who你想睡着，还是醒着？\!<br>只有这两个选择。
+message_666:
+  text: \who唔……\! 其实一直都有另一个……\| 但是……
+message_667:
+  text: \who离我远点……\| 你不是我的儿子……
+message_668:
+  text: \who为什么……\| 为什么你就是不肯睡？
+message_670:
+  text: 这里没有\c[4]灯泡\c[0]。

@@ -1,0 +1,158 @@
+message_0:
+  text: \hum扫地...\. 扫地...\. 扫地...
+message_1:
+  text: \hum该我摆架势了！
+message_2:
+  text: \hum不，该你摆！
+message_3:
+  text: \hum\sinv[1]呜哦哦哦哦哦哦哦哦哦哦哦哦哦哦哦哦哦哦哦哦哦哦!!
+message_4:
+  text: \hum我揭穿你了！\!你骗不了我的！
+message_5:
+  text: \hum这手牌你可赢不了！\!我要全下了！
+message_6:
+  text: \hum待会儿再聊吧，我正在打牌呢！
+message_7:
+  text: \hum哇，是啊……\!我最得意的杰作……\!哼哼！
+message_8:
+  text: \hum根据我的计算，读书能让人变聪明！
+message_9:
+  text: \hum呼……\!呼……\!呼……\!要保持好身材可得下大功夫啊！
+message_10:
+  text: \hum啊……\!这才是生活啊……\!夏日晒黑，我来了！
+message_50:
+  text: \n<SNALEY>这泳池看起来真不错！
+message_11:
+  text: \hum当然！我最喜欢造桥了！
+message_12:
+  text: \hum好吧！既然大家都在这么做……
+message_13:
+  text: \hum啊，老兄……又得去造桥？\!<br>我什么时候才能吃点东西啊？
+message_22:
+  text: \hum你是说南边那个大瀑布吗？\!好吧！我来跟你比一场！
+message_16:
+  text: \hum你是说桥？
+message_21:
+  text: \hum我早就到了！
+message_14:
+  text: \hum你想拿我当垫脚石，去实现你那说不清的图谋？\!听着不错嘛！
+message_15:
+  text: \hum造桥时间又到了吗？\!时间过得真快啊，是吧？
+message_17:
+  text: \n<汉弗莱造桥，造桥专家>终于，我的时代到来了！
+message_18:
+  text: \n<汉弗莱电梯，电梯专家>电梯比桥好，不过我暂且配合一下吧。
+message_19:
+  text: \hum嗯……\!……\!好吧！
+message_20:
+  text: \hum一位聪明的鲸鱼曾经说过……“行吧，好吧！”
+message_27:
+  text: \hum我们美杜莎辖区的汉弗莱，都以精英中的精英自居！
+message_23:
+  text: \hum美杜莎对我们很好，还按时喂我们……\!<br>玛丽娜和莫莉可就不一定了！
+message_24:
+  text: \hum玛丽娜辖区的汉弗莱一直在消失，所以她还老找美杜莎要……\!<br>咕咚……\!希望下一个不是我……
+message_25:
+  text: \hum美杜莎生气的时候会来回踱步，一眼就能看出来。\!她从来不会冲你大吼，不过……\!还是挺吓人的。
+message_26:
+  text: \hum小心脚下！\!有些洒出来的液体可不是给人碰的！
+message_29:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 2
+  text: \aub汉弗莱！能请你帮我们造座桥吗？
+message_30:
+  text: 一堆高深的科学术语。
+message_31:
+  faceset: 01_OMORI_BATTLE
+  faceindex: 0
+  text: \n<奥默里>……
+message_32:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub小心点！\! 我一点都信不过这家伙...
+message_33:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: \kel呼……\! 我还以为你们会选我呢...
+message_34:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her小心脚下，好吗？<br>要是情况变得太严重，我会支援你们的。
+message_40:
+  text: \n<HUMPHREY>我在读一本关于空调的书！\!<br>里面的内容很有料！
+message_41:
+  text: \n<HUMPHREY>我想放松一下……\! 可我忍不住想起前几天读的那本关于空调的有趣书...
+message_42:
+  text: \n<HUMPHREY>你知道我有多迷一样东西吗？\! 空调。\!<br>是不是棒极了？
+message_45:
+  text: \n<WISE HUMPHREY>\sinv[1]嗨，朋友们好呀！\!\sinv[0]<br>想花300蛤币买一条汉弗莱提示吗？\$
+message_46:
+  text: \n<WISE HUMPHREY>一位智慧的汉弗莱曾说过……\!<br>\"数清你的敌人……\! 然后，顺序将引领你走向胜利。\"
+message_110:
+  text: \n<WISE HUMPHREY>\com[2]什么！？你还卡在这题上？\!<br>呃……好吧。\! 这样行吗？
+message_111:
+  text: \n<WISE HUMPHREY>一位智慧的汉弗莱曾说过……\! \"数清你的敌人以揭示道路……\! 然后在旅途中，观察坠落的水。\"
+message_47:
+  text: \n<WISE HUMPHREY>一位智慧的汉弗莱曾说过……\!<br>\"实在没辙的时候，试试从左往右读！\"
+message_48:
+  text: \n<WISE HUMPHREY>一位智慧的汉弗莱曾说过……\!<br>\"有时候背面比正面更有意思！\"
+message_49:
+  text: \n<WISE HUMPHREY>抱歉，这可不行！\! 少于300蛤币，我可不会白送汉弗莱提示！
+message_51:
+  text: \n<WISE HUMPHREY>\{\{\Com[2]\sinv[1]太好吃了！！
+message_52:
+  text: \n<WISE HUMPHREY>这是你的提示！\! 我只说一遍。
+message_53:
+  text: \n<WISE HUMPHREY>好吧……随便你！
+message_54:
+  text: \n<WISE HUMPHREY>\sinv[1]嗨，朋友们好呀！\!\sinv[0] 不是每个人都擅长解谜。\! 如果你卡住了，我可以帮你一点……\! 或者帮很多！
+message_56:
+  text: \n<HUMPHREY>啊……原来如此！\! 你这么一说的话，计算就简单多了...
+message_57:
+  text: \n<HUMPHREY>那么，如果我把结果乘起来……\! 再减去无穷……\! 然后除以零……\! 再进个位……\! 我就能得到……\!<br>一个虚数！
+message_58:
+  text: \n<WISE HUMPHREY>\sinv[1]嗨，朋友们好呀！\!\sinv[0] 不是每个人都擅长解谜，不过现在这点已经无关紧要了。
+message_60:
+  text: \n<MUTANTHEART>\}亨-亨诺...
+message_61:
+  text: \n<MUTANTHEART>\}亨-亨诺！
+message_62:
+  text: 变异之心戳了回来。
+message_63:
+  text: \n<MUTANTHEART>\sinv[1]\}亨诺~
+message_64:
+  text: 变异之心看起来很开心！
+message_65:
+  text: \n<MUTANTHEART>\}亨……\! 亨诺？
+message_66:
+  text: 你想做什么？
+message_67:
+  text: 戳
+message_68:
+  text: 抚摸
+message_69:
+  text: 战斗
+message_70:
+  text: 什么都不做
+message_71:
+  text: 你戳了戳变异之心。
+message_72:
+  text: 你抚摸了变异之心。
+message_73:
+  text: 你抚摸了这团憎恶之物。
+message_74:
+  text: 你戳了戳这团憎恶之物。
+message_100:
+  text: \n<HUMPHREY>唉...\!听着他们在上面玩得多开心啊。\!那些兼职的过得真轻松。
+message_101:
+  text: \n<HUMPHREY>美杜莎和她的姐妹们研究这个世界已经好几个世纪了。\!这些书就是她们劳动的成果!
+message_102:
+  text: \n<HUMPHREY>不管我做多少次这个实验,结果都不对。\!看来得回去翻翻说明书了...
+message_103:
+  text: \n<HUMPHREY>\sinv[1]呼噜噜噜噜噜噜噜噜噜噜噜...
+message_104:
+  text: \n<HUMPHREY>这么多黏液已经开始变成真正的隐患了。\!我们真该考虑从莫莉的辖区雇一个那种清洁汉弗莱了。
+message_200:
+  text: \n<HUMPHREY>哎呀...你来得正是时候,我正在修这个管道呢!
+message_201:
+  text: \n<HUMPHREY>啊...终于!一个没有瀑布的房间...\!这明亮的白光最适合晒我的夏季小麦色了!

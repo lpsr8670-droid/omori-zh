@@ -1,0 +1,56 @@
+message_0:
+  faceset: 05_MARI_OW
+  faceindex: 0
+  positionType: 0
+  text: '\mar ^_^)b
+
+    '
+message_1:
+  faceset: 05_MARI_OW
+  faceindex: 1
+  extraFaces:
+  - faceset: MainCharacters_DreamWorld
+    faceindex: 6
+  - faceset: MainCharacters_DreamWorld
+    faceindex: 18
+  - faceset: MainCharacters_DreamWorld
+    faceindex: 36
+  text: '一扇白色的门投下淡淡的影子。\!<br>你想做什么？
+
+    '
+message_2:
+  text: 思考一下人生。
+message_3:
+  text: 2+2 = 4...大概吧？
+message_4:
+  text: '选一个东西。\fs[19] AAAAAAA\frAAAAAAA\fs[30]AAAAAAA\frAAAAAAA
+
+    '
+message_5:
+  text: '\fs[30]ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 0123456789
+
+    '
+message_6:
+  text: '\fs[30]+!@#$%^&*()-=
+
+    '
+message_7:
+  text: '\fs[40]ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 0123456789
+
+    '
+message_8:
+  text: '选择一个选项！
+
+    '
+message_9:
+  text: '动态选项？！
+
+    '
+message_10:
+  faceset: MainCharacters_Faraway
+  faceindex: 41
+  text: '\bas\BC[-255,-255,-255]我现在都不知道该说什么好了
+
+    '
+message_11:
+  text: \n<4/29>今天雨下得好大！<br>\!春天的雨好像总是说来就来。<br>奥布里让我给她拍张照，她穿上了新雨衣。\! 粉色是她最喜欢的颜色！

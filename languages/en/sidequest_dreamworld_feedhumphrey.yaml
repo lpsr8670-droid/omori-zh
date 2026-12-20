@@ -1,0 +1,76 @@
+message_0:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 36
+  text: \her嘿，大老板先生！我们来看你啦！
+message_1:
+  text: \jaw希罗……\! 真的是你吗？
+message_2:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 38
+  text: \her没错，就是我！\! 最近过得怎么样？
+message_3:
+  text: \jaw生意很差啊，希罗……\! \quake[1]非常差。\quake[0]
+message_4:
+  text: \jaw自从你离开后，一切都不一样了。\!<br>投资者全都撤了资，工程也停了工，客人还一个接一个地流失！
+message_5:
+  text: \jaw所有的迹象都指向同一件事！ <br>\!我走的这条路，恐怕并不是我人生该走的路……
+message_6:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her别这么说，大老板先生！\!<br>你是最棒的……\! 也是我唯一的老东家！
+message_7:
+  text: \jaw别误会，我可不是在贬低自己。\!<br>我只是在上人生的一课！
+message_8:
+  text: \jaw我各种成功的副业都在搞得风生水起，但是……\! <br>\c[11]终极度假村\c[0]才是我真正的热爱，你懂吧？
+message_9:
+  text: \jaw是啊……\! 我已经做出决定了……<br>\!我想我是时候收手了。
+message_10:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: \her\Com[2]等等，鲨鱼先生！\! 你不能放弃啊——
+message_11:
+  text: \jaw拿着吧，希罗……\!<br>这是为了感谢你为我做的一切。
+message_12:
+  text: 你获得了\c[4]一张巨额支票\c[0]。
+message_13:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: \her哦、哦！\! 那好吧。\! 非常感谢。
+message_14:
+  text: \jaw还有……\! 另一件事。\!<br>希罗，\| 我想请你……\| 替我接手\c[11]终极度假村\c[0]。
+message_40:
+  text: \n<鳄鱼哥>这是你的领带，老板。
+message_15:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: \her\Com[2]什-什么？\!你确定吗？\!可我只有15岁啊！
+message_16:
+  text: \jaw希罗！\!我这辈子从没有像现在这么确定过一件事！\!别告诉他们，但是……\!你一直都是我最喜欢的。
+message_17:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: \her鲨赞先生……
+message_18:
+  text: \jaw呵……\!就这样，一切都搞定了。\!<br>现在只剩下……\!一件事要做了。
+message_19:
+  text: \jaw\{\sinv[1]\Com[2]该去度假啦，宝贝！！\sinv[0]
+message_20:
+  text: \jaw你鲨赞大爷我要爽翻天啦！\!<br>后会有期！可别太想我哦！
+message_28:
+  text: \jaw\Com[2]\Sinv[2]\{\{哈\{哈\{哈！！\Sinv[0]
+message_21:
+  text: \hum\sinv[1]啊————……\!这觉睡得真香。\!<br>肚子终于不疼了。\!不过我\quake[1]还是……\|好……\|饿啊……
+message_22:
+  text: \hum\sinv[1]哎哟，哎哟，哎哟！\sinv[0]\!我闻到了超级美味的东西！\!你手上那是\c[4]巨型支票\c[0]吗？\!<br>能不能……\!给我尝一小口呢？\!
+message_23:
+  text: 你把希罗的\c[4]巨型支票\c[0]给了汉弗莱。
+message_24:
+  text: \hum\sinv[1]\{实在……\{\Com[2]太好吃啦！！\sinv[0]\}
+message_25:
+  text: \hum\sinv[1]这才叫美食啊！\sinv[0]
+message_26:
+  text: \hum啊……就是这样！\!现在我吃饱了，<br>这里面应该都恢复正常了……
+message_27:
+  text: \hum哦……\!可是它看起来好好吃啊……
+message_29:
+  text: \hum那个……\!差一点就……\! \quake[1]啊呜啊呜……\quake[0]

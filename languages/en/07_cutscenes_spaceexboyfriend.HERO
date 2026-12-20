@@ -1,0 +1,138 @@
+message_0:
+  text: 哦，真没想到！你们几个小鬼真的做到了！\!虽然有点脏，但这绝对就是我们丢失的\c[4]特别混音带\c[0]！\!<br>太谢谢你了，老兄。\spg
+message_1:
+  text: 有了这个，我们终于能把太空男友叫醒了！\spg
+message_2:
+  text: 凯尔伸手进你的口袋<br>拿出了\c[4]特别混音带\c[0]。
+message_3:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 其实，关于那个……\!我们可能有坏消息。\!<br>我们听说太空男友和甜心……\!就是……\!他们分手了。\aub
+message_4:
+  text: \Com[2]什——什么？真的吗？\!<br>这次是真的？\!<br>不……\!但那就意味着……\spg
+message_5:
+  text: 再给他放\c[4]特别混音带\c[0]也没有意义了……\!所有的希望……\!都破灭了。\spg
+message_6:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \Com[2]喂，太空男友！我们把你的\c[4]特别混音带\c[0]找回来了！\kel
+message_7:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: '...\kel'
+message_8:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 26
+  text: 哼……你们至少该谢谢我们。\kel
+message_9:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 哦，别这么垂头丧气的，太空海盗家伙！这只是个谣言……\!<br>而且就算是真的，也不是世界末日。\aub
+message_10:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: 人们总能从分手中走出来的！\! <br>我相信太空男友很快就会重新振作的。\!<br>他只是需要一点时间来调整。\aub
+message_11:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: 哦，我知道！我要用他的收音机大声放这盘\c[4]特别混音带\c[0]。\!<br>他起床就该听这个！\kel
+message_12:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: 那样的话，我们恐怕还是该把那盘\c[4]特别混音带\c[0]处理掉。\! 听那些歌可能会让他太感伤。\her
+message_13:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 36
+  text: 给我吧，奥默里。我会好好保管的。\her
+message_14:
+  text: 希罗把手伸进了你的口袋。
+message_15:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: 咦？它在哪？\her
+message_16:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: \{凯尔！！你在干什么！？\her\}
+message_17:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: \Com[2]\quake[1]\{不~~~~\{啊啊啊\{啊啊啊\{啊啊啊啊啊啊！！！\SINV[0]\her
+message_18:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \SINV[1]\{快醒醒，太空男友！！\kel\}\}\SINV[0]
+message_19:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: 糟糕……\! 我有种不祥的预感……\her
+message_20:
+  text: \Com[2]\quake[1]这……\| \Com[2]是……\| \Com[2]什么……\sbf\quake[0]
+message_21:
+  text: \Com[2]\quake[1]\{\{地狱般的……\sbf\quake[0]
+message_22:
+  text: \Com[2]\quake[1]\{\{\{吵闹声！？！\sbf\quake[0]
+message_23:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: 真是的，凯尔！你看你干的好事！\aub
+message_24:
+  text: \Com[2]\{\quake[1]哇哈哈哈\{哈哈哈\{哈哈哈！！\sbf\sinv[0]
+message_25:
+  text: \Com[2]\quake[1]\{颤抖吧，本大爷已经觉醒了！！\sbf\quake[0]
+message_26:
+  text: '...\! 哼……\! <br>稍等一下。\sbf'
+message_27:
+  text: 哼哼哼哼……\|<br>\Com[2]\{\quake[1]哇哈哈哈哈\{哈哈哈哈！！\sbf\sinv[0]
+message_28:
+  text: 舒服多了！\! 那么，我刚才说到哪了……？\! 啊，对了！\sbf
+message_29:
+  text: \Com[2]愚蠢的孩子们！\!<br>我得感谢你们把我从那种可怜的状态中唤醒。\!<br>我早就厌倦躺在床上装病了。\sbf
+message_30:
+  text: 就像我经常说的……\! <br>\{\quake[1]感情是弱者的东西！！\sbf\}
+message_31:
+  text: 那个女人，甜心……\!<br>她会为抛弃我付出代价的！\sbf
+message_32:
+  text: 我为她做了一切！我把一切都给了她！\!<br>\{一切！你听见了没有！？！\sbf\}
+message_33:
+  text: 那个忘恩负义的小……\! 呃啊啊啊啊…… \sbf
+message_34:
+  text: \quake[1]啊————\Com[2]\{呜呜啊啊\Com[2]\{啊啊啊啊\Com[2]\{啊啊啊！！！\sbf\quake[0]
+message_35:
+  text: \quake[1]\{别管了！！\! 把一切都忘掉！！\sbf\quake[0]
+message_37:
+  text: 我一定要找到甜心……\sbf
+message_38:
+  text: \{我一定要让她付出代价！！\sbf\quake[0]
+message_39:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: 抱歉，我们可不能让你这么做，太空男友……\!<br>还是说……我该改口叫\aub
+message_40:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \{\{\Com[2]太空前男友！！\aub
+message_41:
+  text: 有意思。\! 你想挑战我？\!<br>\{你知不知道我是谁！？\sxbf
+message_42:
+  text: \{我可是太空海盗的头目！\sxbf
+message_43:
+  text: 我掌控着太阳系的所有行星，还能随意在宇宙中飞翔！\sxbf
+message_44:
+  text: \Com[2]整个宇宙的力量都听我调遣！\sxbf
+message_45:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: 啰啰嗦嗦的！\! 想说就说吧……我们才不怕你！\kel
+message_46:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 43
+  text: 如果你想到处惹是生非，<br>就先得过我们这一关！\her
+message_47:
+  text: ……\sxbf
+message_48:
+  text: 哼……\! 那就别怪我不客气了。\!<br>如果你们非要拦着我……\!<br>恐怕我们只能硬碰硬地解决了。\sxbf
+message_49:
+  text: \{\quake[1]我把你们全都收拾了！！\quake[0]\sxbf
+message_50:
+  text: \{\{\quake[1]来吧，地球垃圾们！！\quake[0]\sxbf

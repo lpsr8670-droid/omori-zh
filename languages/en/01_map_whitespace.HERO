@@ -1,0 +1,112 @@
+message_0:
+  text: 一扇白色的门投下淡淡的阴影。\!<br>你想做什么？
+message_1:
+  text: 打开门
+message_2:
+  text: 什么都不做
+message_3:
+  text: 你盯着那扇门看。
+message_4:
+  text: \n<MEWO>喵？\!（在等什么吗？）
+message_404:
+  text: \n<MEWO>喵？\!（这附近没什么可做的，对吧？）
+message_405:
+  text: \n<MEWO>喵？\!（还是说有呢？）
+message_406:
+  text: \n<MEWO>喵？\!（你在找出去的路吗？）
+message_407:
+  text: \n<MEWO>喵……\!（总是有的……\| 但是……）
+message_408:
+  text: \n<MEWO>喵？\!（在等什么吗？）
+message_409:
+  text: \n<MEWO>喵？\!（妈妈什么时候回来？）
+message_5:
+  text: 你打开了笔记本电脑。
+message_6:
+  text: 你想做什么？
+message_7:
+  text: 看看键盘
+message_8:
+  text: 盯着屏幕看
+message_40:
+  text: 打开日记本
+message_9:
+  text: 注销
+message_10:
+  text: 你盯着屏幕看。
+message_11:
+  text: 笔记本的余热暖着你的腿。\!\lb 感觉还不错。
+message_12:
+  text: 你没法从这一边使用笔记本电脑。
+message_13:
+  text: 你的素描本。\!\lb 要看看里面吗？
+message_14:
+  text: 是
+message_15:
+  text: 否
+message_16:
+  text: 一盒用来擦掉悲伤的纸巾。
+message_17:
+  text: 一个灯泡从天花板上垂下来，虽然也不知道天花板在哪儿。\!\lb<br>要盯着灯泡看吗？
+message_18:
+  text: 里面一片漆黑。\! 什么也看不见。
+message_19:
+  text: 有什么东西掉在了附近。
+message_20:
+  text: 你找到了\v[49]。\!\lb <br>你能清楚地看到刀刃上映出的自己。
+message_30:
+  text: 里面一片漆黑。\! 什么也看不见。
+message_21:
+  text: 没有武器你没法离开。
+message_31:
+  text: 你获得了【模糊的照片】。
+message_32:
+  text: 你获得了【闪亮的刀】。
+message_100:
+  text: 一扇白色的门投下淡淡的阴影。\!<br>你想做什么？
+message_101:
+  text: 打开门
+message_102:
+  text: 盯着门看
+message_103:
+  text: 你盯着门看。
+message_104:
+  text: \n<CAT>喵？
+message_105:
+  text: 只有一片雪花杂讯。
+message_106:
+  text: 你想做什么？
+message_107:
+  text: 看看键盘
+message_108:
+  text: 盯着屏幕看
+message_109:
+  text: 登出
+message_110:
+  text: 你盯着屏幕看。
+message_112:
+  text: 你没法从这一边使用笔记本电脑。
+message_113:
+  text: 一本速写本。\!\lb 要翻开看看吗？
+message_114:
+  text: 是
+message_115:
+  text: 否
+message_116:
+  text: 一盒纸巾。
+message_117:
+  text: 天花板上挂着一盏灯泡，不管这里是哪。\!\lb<br>要看看灯泡里吗？
+message_118:
+  text: 里面一片漆黑。\! 什么也看不见。
+message_120:
+  faceset: 01_OMORI_BATTLE
+  faceindex: 0
+  text: \n<奥默里>...
+message_121:
+  text: 天花板上挂着一盏灯泡。\!\lb<br>你想把它毁掉吗？
+message_125:
+  text: 你学会了\c[1]赤手空拳\c[0]。
+message_126:
+  text: 你找到了一张地图。
+message_200:
+  text: 黑色的门投下浓重的阴影。\!<br>你想怎么做？

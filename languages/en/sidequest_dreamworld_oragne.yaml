@@ -1,0 +1,90 @@
+message_0:
+  text: 橙子乔正在扔橙子。
+message_1:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 28
+  text: \kel嘿……\! 呃……\! 你在干什么？
+message_2:
+  text: \n<橙子乔>我叫橙子乔，我正在扔橙子！
+message_3:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel哇！好酷！
+message_4:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 28
+  text: \kel可是为什么呢？
+message_5:
+  text: \n<橙子乔>因为……\! 我在……\! 抽鼻子……\!<br>寻找我失散多年的双胞胎兄弟……\! 橙子乔……
+message_6:
+  text: \n<橙子乔>我们一出生就分开了，但在我这颗柑橘味的心里<br>我知道他一定还在世界的某个地方。
+message_7:
+  text: \n<橙子乔>每一个橙子上都刻着一段话，写着我是谁，还有该怎么找到我……
+message_8:
+  text: \n<橙子乔>我希望把这些橙子到处扔出去<br>总有一个能落到他手里，指引他回到我身边！
+message_9:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: \aub啊……\! 真是太感人了。\!<br>希望你最后一定能找到你的兄弟……
+message_10:
+  text: \n<橙子乔>谢谢你，小姑娘！\! 我知道我一定能找到他！\! <br>我的身体很健康，充满了希望和活力！
+message_11:
+  text: \n<橙子乔>不过……\! 以防万一……\! 如果你真的见到了我的双胞胎兄弟，<br>请把\c[4]橙子纹章\c[0]交给他。\! <br>我知道它一定会用某种方式把我引向他的。
+message_12:
+  text: 你获得了\c[4]橙子纹章\c[0]。
+message_13:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: \kel别担心，我亲爱的朋友橙子乔。\! 我们一定会找到你兄弟的！
+message_14:
+  text: \who咦？\! 我在哪里？\! 你是谁？
+message_15:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel等一下……\! 你看起来有点眼熟。\!<br>这个身材……\! 这层柑橘味的外皮……\! 绝不会错！
+message_16:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel你一定是奥兰治·乔的双胞胎兄弟……\! 奥兰格·乔！
+message_17:
+  text: \n<奥兰格·乔>我的名字……\! 是奥兰格·乔？\! 而且……\! 我还有个双胞胎兄弟？
+message_18:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel是啊，他一直在找你！\!<br>给，拿着这个！他让我们把它交给你！
+message_19:
+  text: 你把\c[4]橙子纹章\c[0]交给了奥兰格·乔。
+message_20:
+  text: \n<奥兰格·乔>这个……\! 这个纹章！\! 难道说？\! <br>从小到大，我一直在四处寻找我真正的家……
+message_21:
+  text: \n<奥兰格·乔>我唯一拥有的东西，就是这个刻着橙子形状纹章的吊坠……
+message_22:
+  text: \n<奥兰格·乔>和这个\c[4]橙子纹章\c[0]上的图案一模一样！
+message_23:
+  text: \n<奥兰格·乔>现在一切都明白了……\! <br>我知道我是谁了！\! 我一定是……\!<br>奥兰格·乔！
+message_24:
+  text: \n<奥兰治·乔>\Com[2]兄弟！\! 我简直不敢相信！\! 真的是你！
+message_25:
+  text: \n<奥兰格·乔>是的，兄弟！\! 就是我……\! 奥兰格·乔！
+message_26:
+  text: \n<奥兰治·乔>绝不会错！\! 我这颗柑橘味的心能感觉到。\!<br>哦，我可想死你了，我亲爱的兄弟！
+message_27:
+  text: \n<奥兰格·乔>没错！\! 我的身体里充满了希望和活力！\!<br>我这一天等得太久了！\!<br>我们终于见面了，我亲爱的兄弟！
+message_28:
+  text: \n<ORANGE JOE>让我们相拥吧！
+message_29:
+  text: \n<ORANGE JOE>我必须感谢你们，孩子们...\! 我这一生每天都在思念我亲爱的兄弟，而现在他终于来了！
+message_30:
+  text: \n<ORANGE JOE>请收下这个，作为我的一点心意。
+message_31:
+  text: 你获得了\c[3]生命果酱\c[0]！
+message_32:
+  text: \n<ORAGNE JOE>太好了！\! 谢谢你们让我们重逢...\!<br>我等了这么久，终于找到了我真正的家！\! <br>收下这个！\! 这是我送给你的礼物！
+message_33:
+  text: 你又获得了一份\c[3]生命果酱\c[0]！
+message_34:
+  text: \n<ORANGE JOE>走吧，我亲爱的兄弟！我们回家！
+message_35:
+  text: \n<ORAGNE JOE>你太客气了，我亲爱的兄弟！\!<br>为了庆祝这次重逢，让我们并肩同行吧！
+message_36:
+  text: \n<ORANGE JOE and ORAGNE JOE>\sinv[1]希望与活力！\! 希望与活力！\! 希望与活力！

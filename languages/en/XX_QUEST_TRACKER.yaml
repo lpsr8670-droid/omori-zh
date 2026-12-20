@@ -1,0 +1,328 @@
+message_0:
+  faceset: 05_MARI_OW
+  faceindex: 0
+  text: '\mar你好，\n[1]！大家好呀！<brl>\!今天过得怎么样？
+
+    '
+message_1:
+  faceset: 02_AUBREY_OW
+  faceindex: 6
+  text: '\aub你好，玛丽！
+
+    '
+message_2:
+  faceset: 02_AUBREY_OW
+  faceindex: 3
+  text: '\aub\Com[1000]\{\n[3]又欺负我了！\}
+
+    '
+message_3:
+  faceset: 05_MARI_OW
+  faceindex: 2
+  text: '\mar哦，不！又来了！<brl>他怎么能这样！
+
+    '
+message_4:
+  faceset: 03_KEL_OW1
+  faceindex: 0
+  text: '\kel\Com[1000]\{切，我才没有欺负人！\}<brl>明明是奥布里太爱哭鼻子了...
+
+    '
+message_5:
+  faceset: 05_MARI_OW
+  faceindex: 3
+  text: '\mar嗯... \!那个，\n[3]，你说得很有道理呢！<brl>我现在都不知道该信谁了！
+
+    '
+message_6:
+  faceset: 03_KEL_OW1
+  faceindex: 0
+  text: '\kel\Com[1000]\{信我啊！\}
+
+    '
+message_7:
+  faceset: 02_AUBREY_OW
+  faceindex: 3
+  text: '\aub\Com[1000]\{不，信我的！！\}
+
+    '
+message_8:
+  faceset: 04_HERO_OW
+  faceindex: 2
+  text: '\her叹气...<brl>好啦，你们两个，别吵了...<brl>\}
+
+    '
+message_9:
+  faceset: 04_HERO_BATTLE
+  faceindex: 17
+  text: '\her\}为什么每次都要这样...\{
+
+    '
+message_10:
+  faceset: 05_MARI_OW
+  faceindex: 3
+  text: '\mar哎呀，别灰心，\n[4]！你看你，这么有责任感。
+
+    '
+message_11:
+  faceset: 05_MARI_OW
+  faceindex: 7
+  text: '\mar我真的很喜欢你这一点，嘿嘿……
+
+    '
+message_12:
+  faceset: 04_HERO_OW
+  faceindex: 0
+  text: '\her啊，别闹了，玛丽！现在不行啦……
+
+    '
+message_13:
+  faceset: 05_MARI_OW
+  faceindex: 6
+  text: '\mar哦 \n[4]，你知道我只是开玩笑的嘛。<brl>你慌乱的样子好可爱！
+
+    '
+message_14:
+  faceset: 04_HERO_OW
+  faceindex: 2
+  text: '\her. . .
+
+    '
+message_15:
+  faceset: 05_MARI_OW
+  faceindex: 3
+  text: '\mar呵呵呵……你们能来看我，真是太好了！
+
+    '
+message_17:
+  faceset: 05_MARI_OW
+  faceindex: 0
+  text: '\mar只要你需要，我随时都在。\!<brl>如果你被难住了，或者不知道该做什么，就来跟我说，我会尽力帮你的！
+
+    '
+message_18:
+  faceset: 05_MARI_OW
+  faceindex: 3
+  text: '\mar嗨，奥默里！还是一副苦瓜脸啊。\! 你真该多笑笑！我一直都很喜欢你的笑容。
+
+    '
+message_19:
+  faceset: 05_MARI_OW
+  faceindex: 6
+  text: '\mar哟 \n[3]，最近怎么样！\! 你看起来好像长高了一点呢！说不定哪天你还会比 \n[4] 还高哦！加油！
+
+    '
+message_20:
+  faceset: 05_MARI_OW
+  faceindex: 3
+  text: '\mar哎呀，你好呀，\n[2]！今天也很可爱呢。\!<brl>你的头发总是打理得这么好！
+
+    '
+message_21:
+  faceset: 05_MARI_OW
+  faceindex: 7
+  text: '\mar你好呀，帅哥。
+
+    '
+message_22:
+  faceset: 05_MARI_OW
+  faceindex: 3
+  text: '\mar那么，今天需要我帮什么忙呢？
+
+    '
+message_23:
+  faceset: 05_MARI_OW
+  faceindex: 3
+  text: '\mar那么，今天需要我帮什么忙呢？
+
+    '
+message_24:
+  faceset: 05_MARI_OW
+  faceindex: 2
+  text: '\mar你要去\c[11]广阔森林\c[0]找\c[4]贝莉的球\c[0]，<brl>对吧？\! 可要小心点！那里有敌人出没！
+
+    '
+message_25:
+  faceset: 05_MARI_OW
+  faceindex: 0
+  text: '\mar如果你不知道怎么保护自己，就该看看我找到的这本\c[4]战斗大全\c[0]！\! 需要的话，它就在我旁边哦。
+
+    '
+message_26:
+  faceset: 05_MARI_OW
+  faceindex: 6
+  text: '\mar不错，你把\c[4]贝莉的球\c[0]找回来了！她开心得简直想送你东西表示感谢呢。\!<brl>对她来说真稀奇！
+
+    '
+message_27:
+  faceset: 05_MARI_OW
+  faceindex: 4
+  text: '\mar哦，不！贝瑟尔不见了？他奶奶说他要去\c[11]火车站\c[0]，对吧？\! 那大概是个不错的起点。
+
+    '
+message_28:
+  faceset: 05_MARI_OW
+  faceindex: 2
+  text: '\mar看来贝瑟尔坐\c[4]火车\c[0]走了，那你们就需要一张\c[4]火车票\c[0]！\! 该去排队了！耐心可是美德哦。
+
+    '
+message_29:
+  faceset: 05_MARI_OW
+  faceindex: 2
+  text: '\mar真讨厌……不先拿到那张该死的\c[4]火车票\c[0]，你也没法去找贝瑟尔，是吧？
+
+    '
+message_30:
+  faceset: 05_MARI_OW
+  faceindex: 2
+  text: '\mar唉……你终于拿到了\c[4]火车票\c[0]，可惜\c[4]火车\c[0]已经开走了。
+
+    '
+message_31:
+  faceset: 05_MARI_OW
+  faceindex: 2
+  text: '\mar看来这里也没什么别的事可做了，是吧？
+
+    '
+message_32:
+  faceset: 05_MARI_OW
+  faceindex: 4
+  text: '\mar抱歉，凯尔。我完全不知道\c[13]赫克托\c[0]在哪里。\! 我相信他总会出现的……
+
+    '
+message_33:
+  faceset: 05_MARI_OW
+  faceindex: 3
+  text: '\mar哎呀，黛西想用\c[4]花朵拼图\c[0]引起暗恋对象对她的注意呢！好可爱！
+
+    '
+message_34:
+  faceset: 05_MARI_OW
+  faceindex: 3
+  text: '\mar\c[4]花朵拼图\c[0]很难找，不过不是特别有成就感吗？
+
+    '
+message_35:
+  faceset: 05_MARI_OW
+  faceindex: 2
+  text: '\mar风筝小子觉得有一个风车坏掉了。\! 要是有人能爬上去看看哪里出问题了就好了……
+
+    '
+message_36:
+  faceset: 05_MARI_OW
+  faceindex: 2
+  text: '\mar看起来有人把\c[4]火车票\c[0]落在\c[11]异世界\c[0]了！\! 你可以爬上\c[11]东部森林\c[0]的梯子过去。
+
+    '
+message_37:
+  faceset: 05_MARI_OW
+  faceindex: 2
+  text: '\mar你何不试试和\c[11]异世界营地\c[0]北边的宇宙海盗聊聊？他们也许知道点什么。
+
+    '
+message_38:
+  faceset: 05_MARI_OW
+  faceindex: 2
+  text: '\mar不好了！宇宙男友的\c[4]特制混音带\c[0]好像被不小心丢掉了！\! 一定在\c[11]垃圾场\c[0]的某个地方。
+
+    '
+message_39:
+  faceset: 05_MARI_OW
+  faceindex: 1
+  text: '\mar从宇宙男友的后院有条通往\c[11]垃圾场\c[0]的近路。\! 从那里开始似乎是个好主意。
+
+    '
+message_40:
+  faceset: 05_MARI_OW
+  faceindex: 4
+  text: '\mar不好了！萝莎偷走了\c[4]特制混音带\c[0]，还不肯还回来……\! 一定有办法说服她的。
+
+    '
+message_41:
+  faceset: 05_MARI_OW
+  faceindex: 5
+  text: '\mar敲诈？你怎么能这样？？\! 你该感到羞愧，\n[1]！
+
+    '
+message_45:
+  faceset: 05_MARI_OW
+  faceindex: 3
+  text: '\mar呵呵，开玩笑的啦！
+
+    '
+message_46:
+  faceset: 05_MARI_OW
+  faceindex: 6
+  text: '\mar好，你终于拿到了\c[4]特制混音带\c[0]！\! 现在只要把它还给太空小子就行了！
+
+    '
+message_47:
+  faceset: 05_MARI_OW
+  faceindex: 6
+  text: '\mar稻草人先生的朋友们散落在\c[11]蒲草田\c[0]各处。\!<br>你该尽快帮他们重聚。\! 他看起来有点孤单……
+
+    '
+message_48:
+  faceset: 05_MARI_OW
+  faceindex: 2
+  text: '\mar电视女孩让你去收集\c[4]奇怪清单\c[0]上写着的一些奇怪东西。\! 真是奇怪！
+
+    '
+message_49:
+  faceset: 05_MARI_OW
+  faceindex: 2
+  text: '\mar可疑地鼠在找一张\c[4]B.E.D.\c[0]，对吧？\! 地鼠市长肯定知道这事！他和儿子一起在学校下面的地下室里干活。
+
+    '
+message_50:
+  faceset: 05_MARI_OW
+  faceindex: 2
+  text: '\mar地鼠市长好像一直在为儿子担心。\! 也许我们先找到他，他就愿意帮我们了！
+
+    '
+message_51:
+  faceset: 05_MARI_OW
+  faceindex: 2
+  text: '\mar经历了一连串奇怪的事，你搞到了一张\c[4]B.E.D.\c[0]！\! 不过，把它交给可疑地鼠真的好吗？
+
+    '
+message_52:
+  faceset: 05_MARI_OW
+  faceindex: 2
+  text: '\mar一只满头大汗的芽鼹鼠在找\c[3]豆腐\c[0]。\! 怎么会没有呢？明明到处都是啊！
+
+    '
+message_53:
+  faceset: 05_MARI_OW
+  faceindex: 2
+  text: '\mar干得好，你们！\! 多亏了你们，<brl>太空小子船长的船员们才重归于好，你们还拿到了\c[4]火车通行证\c[0]！
+
+    '
+message_54:
+  faceset: 05_MARI_OW
+  faceindex: 2
+  text: '\mar再快点的话，也许还赶得上火车！
+
+    '
+message_55:
+  faceset: 05_MARI_OW
+  faceindex: 2
+  text: '真可惜，火车已经开走了……
+
+    '
+message_42:
+  faceset: 05_MARI_OW
+  faceindex: 3
+  text: '\mar你已经完成这个任务了！<brl>看来你根本不需要我的帮助，呵呵。
+
+    '
+message_43:
+  faceset: 05_MARI_OW
+  faceindex: 3
+  text: ''
+message_44:
+  faceset: 05_MARI_OW
+  faceindex: 0
+  text: '\mar希望能帮上一点点忙。<brl>需要我的时候随时找我！
+
+    '

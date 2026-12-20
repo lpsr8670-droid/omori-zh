@@ -1,0 +1,148 @@
+message_89:
+  faceset: MainCharacter_Basil
+  faceindex: 0
+  text: 啊，拍得有点歪。\!不过没关系啦。\! <br>这样反而更有味道。\bas
+message_90:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: 希望你们不介意这张照片……\bas
+message_91:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 6
+  text: 我们当然不介意！\!我能看看吗？\aub
+message_92:
+  faceset: MainCharacter_Basil
+  faceindex: 0
+  text: 哦-哦，当然可以。\bas
+message_93:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 2
+  text: 哦~~~~~~，我们都好可爱啊！\aub
+message_94:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: 那么，我的头发看起来怎么样？\her
+message_95:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: 我也想看看！\!哇，我看起来超帅的！\kel
+message_96:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: 哦，是你啊，奥默里！你也想看照片吗？\!<br>给，你拿着吧。\bas
+message_97:
+  text: 贝瑟尔给了你一张\c[4]合照\c[0]。
+message_98:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: 这张很不错吧？\!大家都看起来好开心……\!<br>我应该把它收进我的收藏里！\bas
+message_99:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \Com[2]\{呜呼！\}<br>相册里又多了一张完美的照片！\kel
+message_100:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: 我想看所有的照片！ \!<br>可以吗，贝瑟尔？\aub
+message_101:
+  faceset: MainCharacter_Basil
+  faceindex: 0
+  text: 啊，好吧……\!不过拍得并不怎么样……\bas
+message_102:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: 嘿，大家！你们过得怎么样？\!<br>想翻翻我的\c[4]相册\c[0]吗？\bas
+message_103:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: 大家都看起来好开心！\bas
+message_104:
+  faceset: MainCharacter_Basil
+  faceindex: 0
+  text: 啊……好吧！\!那就下次吧……\bas
+message_110:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: 贝瑟尔拍的照片还是一如既往地棒啊，对吧？\kel
+message_111:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: 好啦，快点！\!玛丽已经想你们了。\her
+message_112:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 等一下，我们得让玛丽看相册！\aub
+message_120:
+  text: 你知道的...\! 我一直最喜欢圆舞曲。\! <br>所以上次演奏会我才选了这首曲子。\mar
+message_121:
+  text: 可你一直都很讨厌它，对吧？\!<br>我还记得自己把自己关在钢琴前...\mar
+message_122:
+  text: 练了那么久...\! 一遍又一遍地弹同一首曲子。\mar
+message_123:
+  text: 你第一次拿起新小提琴的时候，特别急切地想和我一起演奏。\mar
+message_124:
+  text: 但要跟上一个人，并不容易。\mar
+message_125:
+  text: '...\mar'
+message_126:
+  text: 也许是我逼你太紧了。\mar
+message_127:
+  text: 对不起...\! 我只是想让一切完美无缺。\mar
+message_128:
+  text: '...\mar'
+message_129:
+  text: 到最后那场演奏会，我们也没能一起演奏。\mar
+message_130:
+  text: 你现在想和我一起演奏吗？\mar
+message_131:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 31
+  text: \Com[2]哇，吓死我了，\n[8]！\her
+message_132:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 30
+  text: 抱歉这样突然闯进来。\!<br>我明明好像听到了音乐声。\her
+message_133:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 15
+  text: '...\her'
+message_134:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 29
+  text: 你一定很想念玛丽吧。\her
+message_135:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 15
+  text: 对我来说也很不容易。\! 我每天都还在想起她。\her
+message_136:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 29
+  text: 我只是...不明白她为什么要抛下我们...<br>还用那种方式。\her
+message_137:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 30
+  text: 但我认识的她，是那个总是希望我们所有人都开心的人，哪怕那里面没有她。\her
+message_138:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 15
+  text: '...\her'
+message_139:
+  faceset: MainCharacter_Basil
+  faceindex: 13
+  text: 你真的该休息一下。\!<br>上楼去睡吧。我一会儿就来找你。\her
+message_140:
+  text: 你听到有人在哭。
+message_141:
+  text: 啊...\| 玛丽...\her
+message_145:
+  text: 这里没有你的位置了。
+message_146:
+  text: 凯尔和希罗的被子堡垒。\!<br>好久没有客人来过了呢。
+message_150:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 奥-奥默里...\! 我好害怕...\aub
+message_151:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 我们...\! 我们回去吧...\aub

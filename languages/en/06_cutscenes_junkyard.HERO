@@ -1,0 +1,242 @@
+message_0:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 28
+  text: 啊，不要吧！<br>好像有一大堆垃圾挡住了路！\kel
+message_1:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 38
+  text: 你甚至可以叫它……\! 路障……\! 懂吧？\her
+message_2:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: 别担心，大家！\!<br>这块大石头跟我的一棒比起来根本不算什么！\aub
+message_3:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 0
+  text: 嘿奥默里，你知道你能砍断树根和交通锥吧？\! 嗯，这附近可不止你有特殊能力哦！\aub
+message_4:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 2
+  text: 反正我就能把大块头砸个稀巴烂！\aub
+message_5:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: 凯尔和希罗也有各自的特殊能力……<br>\}\!虽然我不太确定凯尔的行不行……嘿嘿……\aub
+message_6:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 2
+  text: 只要在玩家菜单里选择TAG，或者按住 \DII[tag] 让我当队长就行！\! <br>保证轻松搞定这堆破铜烂铁！\aub
+message_7:
+  text: 大门锁住了。\! 大概可以用\c[4]废车场钥匙\c[0]打开。
+message_30:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \Com[2]喂，传送带先生！\!<br>快点帮我们把传送带调个头啦！\kel
+message_31:
+  text: \n<传送带先生>\quake[1]滋滋……\! 哼……\! 没礼貌的人……\quake[0]
+message_32:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: 不能对着人乱喊命令啊，凯尔！\!<br>真是的！你有点礼貌行不行？\aub
+message_33:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: 好啦好啦……没必要吵嘛。\! 交给我来处理吧！\her
+message_34:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 49
+  text: 咳咳……\! 您好，传送带先生。\! 我和我的伙伴们需要您帮忙改变传送带的方向。\! 您和您的朋友们愿意帮我们吗？\her
+message_35:
+  text: \n<传送带机器人>\quake[1]滋滋滋滋！\! 啊……\! 嗯……\! 好人……\! 好吧…… \quake[0]
+message_36:
+  text: \n<传送带机器人>\}\quake[1]滋滋滋…… 没礼貌的人……
+message_37:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: 好啦好啦……没必要吵嘛。\! 交给我来处理吧！\!<br>奥默里，快TAG我！\her
+message_40:
+  text: 你放了个屁。
+message_50:
+  text: \}朋友们好！\! 就是我……谦卑又饥饿的仓鼠EMS！\ems
+message_51:
+  text: \}哦哇，这些都是给我的吗？太棒了！\!<br>你们怎么知道奶酪是我的最爱？\ems
+message_52:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: 不用猜也知道，EMS！\!<br>所有东西都是你的最爱。\her
+message_53:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 36
+  text: 大家，这是仓鼠艾米丽，不过我都叫她EMS！\!<br>她是我的好朋友。\her
+message_54:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 38
+  text: 你知道该怎么做吧，EMS！\her
+message_55:
+  text: \}当然知道！\! \Com[2]马上就好啦！\ems
+message_56:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 26
+  text: 哇哦……\kel
+message_57:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 那么多东西是怎么塞进她身体里的？\aub
+message_58:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 36
+  text: 我说不上来。我尽量不去细想。\her
+message_59:
+  text: 奶酪已经被吃掉了，道路也清理干净了。
+message_60:
+  text: \}真是太满足了！\ems
+message_61:
+  text: \}如果你们下次还需要吃大块奶酪的服务，记得找我哦！\ems
+message_62:
+  text: \}再见了，朋友们！\ems
+message_80:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 唉...\! 这里这么多东西，要怎么找啊!?\!<br>垃圾也太多了吧！\aub
+message_81:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 16
+  text: 等等，我们在找什么东西来着？\kel
+message_82:
+  text: \sinv[2]\{\Com[2]哦呵呵\{哦呵呵\{哦呵呵\{哦呵呵~!!\who
+message_83:
+  text: 终于……我终于找到它了。\who
+message_84:
+  text: 挖了无数个钟头之后...\!<br>这盘独一无二、超稀有的\c[4]特别混音带\c[0]终于归我了！\who
+message_85:
+  text: 罗莎！\! 全球\#1的甜心粉丝！\ros
+message_86:
+  text: 有了收藏里这个独一无二的宝贝，<br>我终于能超越外面那些蹩脚的冒牌货了。\ros
+message_87:
+  text: 等等...\! 吸鼻子...\! 不好！\! <br>这盘\c[4]特别混音带\c[0]...\! 闻起来像便便。\!<br>吸鼻子...吸鼻子...\! 不好！\! 我闻起来像便便！\ros
+message_88:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 2
+  text: 等等... 她说她找到了\c[4]特别混音带\c[0]？\!<br>那正是我们要找的东西！\aub
+message_89:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 16
+  text: \sinv[1]哦耶\}哈哈哈\}哈...\sinv[0]\kel\}
+message_90:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: 快去把它抢回来！\kel
+message_91:
+  text: \Com[2]你们的每一句话我都听得一清二楚哦！\!<br>果然不出我所料，拥有这么珍贵的东西已经给我招来麻烦了。\ros
+message_92:
+  text: \sinv[2]\{\Com[2]哦吼\{哦吼\{哦吼\{哦吼~！！\ros\sinv[0]
+message_93:
+  text: 怎么了？你嫉妒了？？\ros
+message_94:
+  text: 这盘\c[4]特别混音带\c[0]是我的！\!<br>我永远都不会给你！现在不会，以后也不会！\ros
+message_95:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: 喂！我们大老远跑来可不是为了白跑一趟！\!<br>你要是敢不交出那盘\c[4]特别混音带\c[0]，我们可就要动手抢了！\kel
+message_96:
+  text: \Com[2]\{\quake[1]呀啊啊！！太野蛮了！！\quake[0]\}\!<br>暴力从来解决不了任何问题哦。\ros
+message_97:
+  text: 哼！\! 本小姐才不屑参与这种无聊的事。\!<br>再见了，庶民们... 我们永远都别再见了！\ros
+message_98:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: \Com[2]站住！给我回来！<br>\!快追，奥默里！追上她！不能让她跑了！\kel
+message_99:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: 快追，奥默里！追上她！\!<br>不能让她跑了！\kel
+message_120:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: 罗莎... 我们终于抓住你了！\!<br>现在把\c[4]特别混音带\c[0]还给我们！\kel
+message_121:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: '...\kel'
+message_122:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 28
+  text: 她这是怎么了？\!<br>\{\Sinv[1]\Com[2]嘿罗莎，你能听见我们说话吗！？\kel\}\sinv[0]
+message_123:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: 咦？\! 她怎么不回应呢。\!<br>我们过去看看吧。\her
+message_140:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: '...\! 刚才...\! 发生了什么？\her'
+message_141:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: 谁管那么多！？我们得把\c[4]特别混音带\c[0]抢回来！\kel
+message_142:
+  text: 你从罗莎那里拿走了\c[4]特别混音带\c[0]。
+message_143:
+  text: 嗯？这是什么情况啊？\ros
+message_144:
+  text: 喂！那是我的！还给我！\ros
+message_145:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: 没门！谁捡到就是谁的。\!<br>我们要把它放回太空男友的收录机里，那才是它该在的地方！\kel
+message_146:
+  text: 嗯？\!太空……\!男友……\!你说什么？\ros
+message_147:
+  text: 哦，无知的小鬼。\!<br>你没听说最近的新闻吗？\ros
+message_148:
+  text: 我从一个非常可靠的消息来源那里得知，<br>太空男友和甜心早就分道扬镳了！\ros
+message_149:
+  text: 你以为这盘\c[4]特别混音带\c[0]为什么会出现在\c[11]垃圾场\c[0]？\!那就是因为太空男友自己把它扔掉的！\ros
+message_150:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: 太空男友自己扔掉了\c[4]特别混音带\c[0]？！\!<br>糟糕……\!这下麻烦了。\her
+message_151:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 可是如果太空男友和甜心已经不在一起了，我们要怎么把太空男友叫醒呢？\aub
+message_152:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 曾经伟大的太空海盗联盟的未来就靠我们了……\aub
+message_153:
+  text: 哼。\!那是你们的麻烦，不是我的。\ros
+message_154:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 26
+  text: \com[2]等一下！\!我们怎么知道你不是在骗人？\!你说不定只是想骗我们把这盘\c[4]特别混音带\c[0]还给你！\kel
+message_155:
+  text: 呃……\!我……\!\Com[2]才不会！\!<br>我虽然粗鲁又自以为是，但我从不说谎！\ros
+message_156:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: 谁会信你啊！\!我看我们还是自己留着这盘\c[4]特别混音带\c[0]自己查清楚吧。\kel
+message_157:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: 快滚吧，你这难看的植物怪！\!去烦别人吧！\kel
+message_158:
+  text: 哦，我的天！\!真没礼貌。\ros
+message_159:
+  text: 你们会付出代价的，笨小鬼！记住我的话！\ros
+message_170:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: \com[2]好痛！搞什——\!怎么回事啊！？\kel
+message_171:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: 嘿。哟，看看这是啥？\!它头上有个弱点！\!<br>这种弱点我一眼就能认出来。\kel
+message_172:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: 我们试试朝它扔点东西吧！\!<br>我肯定这样行得通。\kel
+message_173:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: 那边那个平台看起来是个不错的投掷点。\!<br>换我来！交给我吧！\kel

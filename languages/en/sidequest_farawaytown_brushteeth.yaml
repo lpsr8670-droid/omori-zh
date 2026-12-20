@@ -1,0 +1,10 @@
+message_1:
+  text: 你要刷牙吗？
+message_2:
+  text: 你刷了牙。\!<br>你的口气现在清新扑鼻。
+message_3:
+  text: 你没有刷牙。
+message_4:
+  text: 你今天刷过牙了。
+message_5:
+  text: 你今天还没有刷牙。

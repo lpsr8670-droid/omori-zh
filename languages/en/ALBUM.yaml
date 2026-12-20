@@ -1,0 +1,348 @@
+wrongPlacingMessage:
+  background: 0
+  position: 2
+  text: 这张照片放在这里感觉不太对。
+puzzleModeClosingMessage:
+  background: 0
+  position: 2
+  text: 你还没有把照片整理完。
+error_message:
+  background: 0
+  position: 2
+  text: 错误 - 快寻求帮助！
+faraway_message1:
+  background: 0
+  position: 2
+  text: \n<12/25 - 圣诞节>我的第一张照片！\!<br>是我最好的朋友 \n[8]，在试他的新小提琴。<br><br>他重新开始上课了，这样就能和他姐姐玛丽一起在演奏会上表演了。\! 好激动！
+faraway_message2:
+  background: 0
+  position: 2
+  text: \n<2/18 - 我的生日>今天是我12岁的生日！\!<br>我以为朋友们都忘了，但他们都用一个草莓蛋糕给了我惊喜。<br>我觉得好幸运……<br>\!今年一定会是美好的一年！
+faraway_message3:
+  background: 0
+  position: 2
+  text: \n<2/18 - 我的生日>又一张合照。<br>\!这是我拆完所有礼物之后不久拍的！<br><br>玛丽给我买了这本相册，其他人送了我相机胶卷。\! 我要努力把它们全用完。
+faraway_message4:
+  background: 0
+  position: 2
+  text: \n<2/18 - 我的生日>凯尔还是那个凯尔……\! 好……\! 多……\! 派对帽……
+faraway_message5:
+  background: 0
+  position: 2
+  text: \n<2/18 - 我的生日>\n[8] 在沙发上打游戏。<br>\!\n[8] 有点害羞，但他真的很会倾听。<br><br>我难过或者有压力的时候，总是找他倾诉。\! 有时候我觉得自己很烦人，但他好像从来都不在意。
+faraway_message6:
+  background: 0
+  position: 2
+  text: \n<2/18 - 我的生日>玛丽和希罗在沙发上睡着了。<br>\!他们俩靠在一起好温馨…… 嘿嘿……<br><br>希望他们不介意这张照片。<br>\!玛丽她爸爸看到的话可能会生气吧……
+faraway_message7:
+  background: 0
+  position: 2
+  text: \n<3/9>希罗和玛丽在洗早餐的碗。<br>\!这个周末我们住在玛丽和 \n[8] 家。<br><br>最近天气越来越暖了，我们打算去公园。\! 凯尔说灌木丛后面有个秘密湖区，我们都要去看看！
+faraway_message8:
+  background: 0
+  position: 2
+  text: \n<3/9>我们从公园回来了，但凯尔还是精力充沛。<br><br><br>他向希罗挑战掰手腕，但大家都知道谁会赢……\! 希罗，请手下留情啊……
+faraway_message9:
+  background: 0
+  position: 2
+  text: \n<3/9>哎…… 对不起，凯尔……\! 下次再努力吧。
+faraway_message10:
+  background: 0
+  position: 2
+  text: \n<3/10>凯尔还在为昨晚掰手腕输给希罗而有点不高兴，于是希罗决定凑过去亲他一口！<br>凯尔看起来好恼火。<br>\!啊，兄弟之间的爱啊……
+faraway_message11:
+  background: 0
+  position: 2
+  text: \n<3/10>我给 \n[8] 看我正在读的书。\! 玛丽趁我没注意，偷走相机拍下了这张。<br><br>我真是该好好看好我的东西了。
+faraway_message12:
+  background: 0
+  position: 2
+  text: \n<3/10>我们所有人都抱着 \n[8] 的毛绒玩具。<br>\!他有好多玩具，而且全都好软！\! 我真想永远躺在这里。
+faraway_message13:
+  background: 0
+  position: 2
+  text: \n<3/31>已经三月最后一天了！\!<br>我们在秘密湖区和玛丽一起野餐。<br><br>玛丽想给大家拍张照！\! 说茄子！
+faraway_message14:
+  background: 0
+  position: 2
+  text: \n<3/31>吃完所有东西后，除了我、希罗和玛丽，其他人都睡着了。<br><br>拍照的时候发生了不幸的事。\! 咳…… 真是谢谢你啊，赫克托。\! 我待会儿得用胶带把它遮住。
+faraway_message15:
+  background: 0
+  position: 2
+  text: \n<4/9>今天放学回家的路上，我撞见玛丽背着 \n[8]。\! 她肯定是在校车上睡着了。<br><br>我觉得太可爱了，赶紧掏出相机，拍下这张千载难逢的照片！\! 唉……\! 有时候真希望我也有个弟弟。
+faraway_message16:
+  background: 0
+  position: 2
+  text: \n<4/21>玛丽在教大家编花环！<br><br><br>\n<4/21>这是 \n[8] 和凯尔拿着玛丽做的示范。\!<br>看起来很棒吧？\!<br>要是玛丽也这么觉得就好了。
+faraway_message17:
+  background: 0
+  position: 2
+  text: \n<4/21>\n[8] 和凯尔编花环编到一半就放弃跑掉了，不过奥布里和我很快就上手了！<br><br>大家都觉得花环特别适合我。\!<br>也许只戴一朵花也不错。
+faraway_message18:
+  background: 0
+  position: 2
+  text: \n<4/21>希罗还在编他的花环。<br>\!他做得有点慢，不过快编好了。\!<br>这份坚持真让人佩服！
+faraway_message19:
+  background: 0
+  position: 2
+  text: \n<4/29>今天雨下得好大！<br>\!春天的雨总是来得莫名其妙。<br>奥布里让我拍一张她穿新雨衣的照片。\! 粉色是她最喜欢的颜色！
+faraway_message20:
+  background: 0
+  position: 2
+  text: \n<4/29>奥布里不让凯尔站到伞下面，可凯尔好像毫不在意。\! 他说他喜欢雨的味道。
+faraway_message21:
+  background: 0
+  position: 2
+  text: \n<4/29>凯尔还是那个凯尔……<br><br><br>我们去了HOBBEEZ，但老板让凯尔把外套留在外面，因为凯尔把他的漫画全弄湿了。<br>\!抱歉了，老板。
+faraway_message22:
+  background: 0
+  position: 2
+  text: \n<5/25>最近学校的事很忙，不过今天我们终于挤出时间聚了聚，一起去了公园。<br><br>这是凯尔用双腿挂在树上的样子。\!<br>他爬树真厉害！\!<br>真希望我也能像他一样无所畏惧。
+faraway_message23:
+  background: 0
+  position: 2
+  text: \n<5/25>玛丽给每个人都买了冰棍，每种口味都来一根！<br>\!\n[8] 是柠檬味，希罗是沙士味，凯尔是橙子味，奥布里是西瓜味，玛丽是葡萄味！<br>我的是香蕉味……\! 味道还行。
+faraway_message24:
+  background: 0
+  position: 2
+  text: \n<5/25>我们所有人的鞋子摆成一圈！\!<br>你能猜出哪双是谁的吗？
+faraway_message25:
+  background: 0
+  position: 2
+  text: \n<6/22>暑假第一天，我们都想去海滩庆祝一下！<br>\!西瓜是奥布里最喜欢的。
+faraway_message26:
+  background: 0
+  position: 2
+  text: \n<6/22>凯尔正用清爽的橙汁解暑！<br><br><br>我可不能靠太近，不然他会把我的相机弄湿。\!<br>凯尔打翻饮料是出了名的。
+faraway_message27:
+  background: 0
+  position: 2
+  text: \n<6/22>我们把 \n[8] 埋进沙子里了！\!<br>花了好久，不过他看起来挺享受的。<br><br>不知道他等一下会不会需要人帮忙挖出来。\!<br>那就先陪他待着吧。
+faraway_message28:
+  background: 0
+  position: 2
+  text: \n<6/22>玛丽说她想晒个夏日小麦色！<br>\!我不敢在阳光下睡着，因为我特别容易晒伤。<br>嗯……不太清楚凯尔在这儿干什么，不过他大概玩得很开心。
+faraway_message29:
+  background: 0
+  position: 2
+  text: \n<6/22>希罗趴在玛丽身上睡着了。\! 他游泳游得筋疲力尽。\! 唉……看来玛丽这次是晒不黑了。
+faraway_message30:
+  background: 0
+  position: 2
+  text: \n<6/22>我们正要回家，不过我还是抓到了和玛丽、希罗的最后一张合影！\! 他们看起来好幸福。<br>真是天造地设的一对！
+faraway_message31:
+  background: 0
+  position: 2
+  text: \n<7/20 - \n[8]的生日>耶！\n[8]今天满12岁啦！\!虽然我和\n[8]、奥布里、凯尔在同一年级，但\n[8]比我们所有人都小。<br>他是大家里最小的，所以我们得好好照顾他！
+faraway_message32:
+  background: 0
+  position: 2
+  text: \n<7/20 - \n[8]的生日>\n[8]抱着一个超大号的礼物，是玛丽和希罗送的！<br>\!嗯……里面会是什么呢。
+faraway_message33:
+  background: 0
+  position: 2
+  text: \n<7/20 - \n[8]的生日>照片里其实看不太出来，但玛丽和希罗给\n[8]买了一套超大的积木。<br><br>不过\n[8]好像对盒子更感兴趣。\!<br>他跟玛丽新养的小猫MEWO一个样！
+faraway_message34:
+  background: 0
+  position: 2
+  text: \n<7/20 - \n[8]的生日>\n[8]死活不肯从盒子里出来，于是凯尔把食盆放了进去。\!<br>看来这个盒子会成为\n[8]和MEWO的新家了。
+faraway_message35:
+  background: 0
+  position: 2
+  text: \n<8/4>今天要去抓甲虫啦！\!<br>看，凯尔已经准备好扑向下一个猎物了！<br>\!哦，\n[8]也来了。\!他看起来有点困。
+faraway_message36:
+  background: 0
+  position: 2
+  text: \n<8/4>玛丽说这只甲虫是巨型独角仙。<br>它突然从树上掉下来，把大家都吓了一大跳！\!<br>希罗被恶心得不敢看。
+faraway_message37:
+  background: 0
+  position: 2
+  text: \n<8/14>当当当当！\!整个夏天我们都在\n[8]家后院的树上盖小屋，今天终于完工啦！<br><br>主要是希罗和他爸爸干的活，不过奥布里和我做了纸植物摆在窗台上！\!我觉得我们干得相当不错！
+faraway_message38:
+  background: 0
+  position: 2
+  text: \n<8/14>我去趟洗手间，回来就看到了这张照片……<br><br><br>凯尔说他是不小心把自己拍进去的，<br>我才不信呢……
+faraway_message39:
+  background: 0
+  position: 2
+  text: \n<8/16>我们全都聚在崭新的树屋里玩！<br>看来\n[8]终于开始看我推荐的那本书了！<br><br>我真想每天都待在这儿，可惜暑假快结束了。\!希望明年夏天我们能多在这儿玩！
+faraway_message40:
+  background: 0
+  position: 2
+  text: \n<8/18>我们去HOBBEEZ看最新一期的《太空男孩队长》了！\!现在大家都迷这个！\!我敢肯定，开学后大家聊的肯定都是这个。
+faraway_message41:
+  background: 0
+  position: 2
+  text: \n<9/6>我在和凯尔、希罗、奥布里打牌。\!他们太好懂了，脸上什么都藏不住！<br><br>玛丽亲手给大家烤了饼干。<br>是巧克力豆口味的，超好吃，一如既往！
+faraway_message42:
+  background: 0
+  position: 2
+  text: \n<9/6>看来我拿到好牌了，嘿嘿……<br>不过还没人知道呢……
+faraway_message43:
+  background: 0
+  position: 2
+  text: \n<9/9>今天是开学第一天！\!我、\n[8]、凯尔和奥布里都早早地起床了。\!奥布里真上镜！
+faraway_message44:
+  background: 0
+  position: 2
+  text: \n<9/9>唉……再见了，暑假！\!明年见……
+faraway_message45:
+  background: 0
+  position: 2
+  text: \n<9/9>\n[8]紧紧抱着玛丽！\!玛丽现在要很晚才回家，因为她在上额外的课准备考大学。<br>我和\n[8]经常一起玩，不过我知道他肯定还是很想她。
+faraway_message46:
+  background: 0
+  position: 2
+  text: \n<9/22>玛丽在练习下个月大型演奏会的曲子。<br>我们都要去看！<br><br>这是玛丽和\n[8]第一次一起演出，但我知道他们一定没问题的！\!我们会在台下为他们加油的！
+faraway_message47:
+  background: 0
+  position: 2
+  text: \n<9/22>玛丽有点不好意思面对镜头，因为她出了个小差错。\!别担心，玛丽！继续弹下去就好！<br>根本没人会注意到的！
+faraway_message48:
+  background: 0
+  position: 2
+  text: \n<9/22>在我软磨硬泡之下，\n[8]终于来陪玛丽练习演奏了……嘿嘿……<br><br>他们还有些地方不够熟练，但已经很好听了！我知道他们一定很棒。<br><br>加油，玛丽！加油，\n[8]！\! 你们一定做得到！
+dreamworld_message1:
+  background: 0
+  position: 2
+  text: \"玛丽在教大家编花环！\!<br>奥默里和凯尔举着玛丽的示范作品。\!好漂亮……\"
+dreamworld_message2:
+  background: 0
+  position: 2
+  text: \"奥默里和凯尔放弃跑掉了，不过我和奥布里很快就上手了！\"
+dreamworld_message3:
+  background: 0
+  position: 2
+  text: \"希罗还在做他的花环。<br>\!他做得有点慢，不过快完成了。\!<br>这份坚持真让人佩服。\"
+dreamworld_message4:
+  background: 0
+  position: 2
+  text: \"大家都在吃西瓜。\!好多汁！\!<br>奥布里脸上沾了几颗瓜子。\!<br>也许该有人告诉她一声。\"
+dreamworld_message5:
+  background: 0
+  position: 2
+  text: \"凯尔在喝一瓶牛奶，他最喜欢的！<br>\!我可不敢靠太近，不然他会把相机弄湿的。\"
+dreamworld_message6:
+  background: 0
+  position: 2
+  text: \"玛丽让希罗给我们拍了张照。\!<br>大家都说花环特别适合我。\"
+dreamworld_message7:
+  background: 0
+  position: 2
+  text: \"希罗凑过来想要亲亲！<br>\!凯尔看起来好不耐烦啊。\!啊，兄弟之爱……\"
+dreamworld_message8:
+  background: 0
+  position: 2
+  text: \"我们今天野餐！\!<br>玛丽想给所有人拍张照。\!说茄子！\"
+dreamworld_message9:
+  background: 0
+  position: 2
+  text: \"吃完东西后，大家都睡着了，只有希罗和玛丽还醒着。\!<br>我自己也有点困了。\"
+dreamworld_message10:
+  background: 0
+  position: 2
+  text: \"凯尔说他不小心把自己拍进了照片里，<br>我才不信呢……\"
+dreamworld_message11:
+  background: 0
+  position: 2
+  text: \"我们的脚全都围成了一个圈！\!<br>你能猜出哪双脚是谁的吗？\"
+dreamworld_message12:
+  background: 0
+  position: 2
+  text: '...'
+blackspace_message1:
+  background: 0
+  position: 2
+  text: '...'
+blackspace_message2:
+  background: 0
+  position: 2
+  text: '...'
+blackspace_message3:
+  background: 0
+  position: 2
+  text: '...'
+blackspace_message4:
+  background: 0
+  position: 2
+  text: '...'
+blackspace_message5:
+  background: 0
+  position: 2
+  text: '...'
+blackspace_message6:
+  background: 0
+  position: 2
+  text: '...'
+blackspace_message7:
+  background: 0
+  position: 2
+  text: '...'
+blackspace_message8:
+  background: 0
+  position: 2
+  text: '...'
+blackspace_message9:
+  background: 0
+  position: 2
+  text: '...'
+blackspace_message10:
+  background: 0
+  position: 2
+  text: '...'
+blackspace_message11:
+  background: 0
+  position: 2
+  text: '...'
+blackspace_message12:
+  background: 0
+  position: 2
+  text: '...'
+blackspace_message13:
+  background: 0
+  position: 2
+  text: '...'
+blackspace_message14:
+  background: 0
+  position: 2
+  text: '...'
+blackspace_message15:
+  background: 0
+  position: 2
+  text: '...'
+blackspace_message16:
+  background: 0
+  position: 2
+  text: '...'
+blackspace_message17:
+  background: 0
+  position: 2
+  text: '...'
+blackspace_message18:
+  background: 0
+  position: 2
+  text: '...'
+blackspace_message19:
+  background: 0
+  position: 2
+  text: '...'
+blackspace_message20:
+  background: 0
+  position: 2
+  text: '...'
+blackspace_message21:
+  background: 0
+  position: 2
+  text: '...'
+blackspace_message22:
+  background: 0
+  position: 2
+  text: '...'
+blackspace_message23:
+  background: 0
+  position: 2
+  text: '...'
+blackspace_message24:
+  background: 0
+  position: 2
+  text: '...'

@@ -1,0 +1,244 @@
+message_0:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: 我们终于出来了！\kel
+message_1:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: 哇，这些装饰是怎么回事？\kel
+message_2:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 2
+  text: 看起来是有人要结婚了！\aub
+message_3:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: 糟了！演出要开始了！\!<br>快躲起来！\her
+message_4:
+  text: 欢迎各位！欢迎各位！\smm
+message_5:
+  text: 今天是极其重要的日子。\smm
+message_6:
+  text: 在《甜心寻心记》播出了<br>四十二季之后……\!<br>现在，终于要播出最终回了。\smm
+message_7:
+  text: 这部戏……\! 吸吸鼻子……\! 真是精彩极了……\! 吸吸鼻子……\!<br>感谢各位一路以来的收看。\smm
+message_9:
+  text: 自开播以来……\!<br>我们一直在为我们亲爱的甜心严格挑选完美的意中人……\smm
+message_10:
+  text: 而每一次……都很遗憾……\!<br>甜心始终没能找到她的真命天子。\smm
+message_11:
+  text: 但这一次，我们相信……\!<br>我们真的超越了自己。\smm
+message_12:
+  text: 这一刻……\! 是终结所有时刻的时刻……\!<br>历史……\! 在此开启。\smm
+message_13:
+  text: 请把灯光调暗……\smm
+message_8:
+  text: \{最终回，现在开始！\smm
+message_14:
+  text: \{\Com[2]让我们开始婚礼吧！！\smm
+message_15:
+  text: 有请……走上红毯……\!<br>\{\Com[2]甜心的完美意中人！！\smm
+message_16:
+  text: 没错！这是真的！\!<br>现在你们全都看到了！\smm
+message_17:
+  text: 答案从一开始就再明显不过了！\smm
+message_18:
+  text: 唯一配得上甜心的求婚者...\smm
+message_19:
+  text: \{...就是甜心本人！\smm
+message_20:
+  text: \{\{\{\Com[2]\quake[1]安静！！\quake[0]\swh
+message_21:
+  text: 咳咳...\! 那么，仪式开始。\swh
+message_22:
+  text: \}亲爱的各位... 今天我们聚集在这里...\smm
+message_23:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \{哈哈哈哈哈哈哈哈哈哈！！\}\!<br>甜心要嫁给自己！也太逊了吧！\kel
+message_24:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 别笑了，凯尔！\! 我...其实...\! 有点同情她。\aub
+message_25:
+  text: '...\! 那么... 有人反对这段神圣的姻缘吗？\smm'
+message_26:
+  text: 现在就说出来，否则永远都别开口！\smm
+message_27:
+  text: 既然如此...\!<br>凭借我被赋予的权力，我宣布你们...\!<br>结为甜心和甜心！\smm
+message_28:
+  text: 现在你们可以接吻了-\smm
+message_29:
+  text: \quake[1]\{\{\Com[2]我反对！！\quake[0]\who
+message_30:
+  text: \Com[2]\{立刻停止这场婚礼！！\who
+message_31:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: 别这样，甜心！\!<br>这场婚礼是场闹剧...\! 爱自己没错，但是...<br>你也太过头了！\aub
+message_32:
+  text: \{又是你！！\}<br>你居然还有脸踏进这里！\swh
+message_33:
+  text: \{\{\Com[2]卫兵！？\! \Com[2]卫兵！？！？\swh
+message_34:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 甜心... 你在犯傻。\!<br>你不能就这样和自己结婚...\aub
+message_35:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 9
+  text: 这世上一定有人属于你...\! 我知道的！\aub
+message_36:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: \}奥布里，你在干什么...？\!<br>她又要送我们去\c[11]地牢\C[0]了...\kel
+message_37:
+  text: 哼...\! 你什么都不懂，某个路人的希罗粉丝。\swh
+message_38:
+  text: 我曾经也是个年幼的公主。\!<br>我曾经也以为，这宇宙中有人是为我而生的...\swh
+message_39:
+  text: 但那些都已成为过去。\swh
+message_40:
+  text: 我不再相信真爱了！\!<br>我再也不会爱上任何人了！\swh
+message_41:
+  text: \Com[2]从今以后我要爱的只有我自己一个人！\swh
+message_42:
+  text: 来吧，卫兵们...\!<br>\{抓住她！！\swh
+message_43:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 27
+  text: \}呃...\! 希罗...\! 我觉得这主意不太好...\kel
+message_44:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 43
+  text: \{\Com[2]甜心，听我说！！\}<br>你不必这么做的！\her
+message_45:
+  text: 这…这是什么？\! 难…难道说？\swh
+message_46:
+  text: \sinv[1]希罗！\!我的英雄来接我了！\swh
+message_47:
+  text: \sinv[1]哦，我亲爱的希罗……<br>我就知道你不会就这样丢下我！\swh
+message_48:
+  text: 你的话真是让我心动！\!<br>虽然我们已经结束了，但我心仍未忘记你。\swh
+message_49:
+  text: 我会给你最后一次机会。\swh
+message_50:
+  text: \{快向我求婚，希罗……就现在！！\!\} <br>答应的话，我就饶你和你的粉丝一命！\swh
+message_51:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: \Com[2]\{等、等等，什么！?!?\!\}<br>我不能那么做……太疯狂了！\her
+message_52:
+  text: '...\| ...\| ...\swh'
+message_300:
+  text: \swh这是什么？\!你拒绝我……\!又一次？
+message_301:
+  text: \swh可是……\!怎么会这样？
+message_302:
+  text: \swh\quake[1]我……\!不……\!不明白……
+message_53:
+  text: '...\| ...\| ...\| ...\| ...<br>\!哦哈哈哈……\swh'
+message_54:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 24
+  text: 糟糕……\!你这下惹大祸了……\kel
+message_55:
+  text: 啊……\!没错……\!我现在看清一切了。\swh
+message_56:
+  text: 我承认……\!我看错你了，希罗。\!<br>我以为你是个合格的伙伴……\!但是……\!原来你和其他人一样，都嫉妒我！\swh
+message_57:
+  text: \Com[2]对！\!一定是这样！\!我耀眼的美貌……\!我迷人的微笑…… \!我善于交际的性格……\!能站在我身边，对你来说一定很痛苦吧！\swh
+message_58:
+  text: 那么……\!你们也不必再绝望了。\!<br>我会终结你们的痛苦…… \!亲手！\!\swh
+message_59:
+  text: \{\quake[1]永别了，痛苦的贱民们！\swh
+message_60:
+  text: \Com[2]\{\sinv[1]我要把你们关进<br>\c[11]地牢\C[0]里，永远出不来！！\swh
+message_70:
+  text: 怎么会这样？\!你、你们……\!你们全都一无是处！\swh
+message_71:
+  text: 你们竟敢违抗我……\!<br>把他们丢进\c[11]地牢\C[0]！\!<br>卫兵……\!卫兵呢！？\swh
+message_72:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: 结束了，甜心……\!<br>婚礼取消了！\aub
+message_73:
+  text: 不、不！我不能接受！\!别再管我了！\swh
+message_74:
+  text: \Com[2]我的甜心！\!哦，我的甜心！<br>啊，还好我及时赶到了，真是谢天谢地。\cap
+message_75:
+  text: 你必须立刻停止这场疯狂！\cap
+message_76:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: 太、太空男孩船长！？\kel
+message_77:
+  text: 你……\! \Com[2]\{你这个笨蛋！！\swh
+message_78:
+  text: 我不是说过吗……<br>永远别让我再看见你！\swh
+message_79:
+  text: \sinv[1]哦，甜心！\!我的甜心啊！\!<br>我甜蜜夹心甜甜圈！\cap
+message_80:
+  text: 求你了，好好看看自己的内心，再给我一次机会吧。\cap
+message_81:
+  text: 我不该让你白等那么久。\cap
+message_82:
+  text: 你……\! 你、你在干什么？\swh
+message_83:
+  text: 对不起，我没有早点这么做。\cap
+message_84:
+  text: \{\sinv[1]甜心，嫁给我吧！！\}<br>就在这舞台上！\cap
+message_85:
+  text: 天哪……\!这……这一切都太突然了！\!<br>怎么会……\!怎么会……\!怎么会……\! \Com[2]\sinv[1]真是浪漫啊！\swh
+message_86:
+  text: 芽鼹鼠迈克……\! 我命令你立刻为我们主持婚礼！\swh
+message_87:
+  text: 遵命！马上就去，我的女王！\smm
+message_88:
+  text: \}亲爱的各位，我们今天聚集在此——\smm
+message_89:
+  text: 哦，别管那些繁文缛节了，迈克！<br>真爱可等不了！\swh
+message_90:
+  text: 是、是的，我的公主！\smm
+message_91:
+  text: 咳咳……\smm
+message_92:
+  text: 以我手中的权力……我正式宣布你们……<br>\!\{\Com[2]成为甜心与太空丈夫！\smm
+message_93:
+  text: 你们可以亲吻新娘了！\smm
+message_94:
+  text: \sinv[1]哦，甜心……\!<br>让我们一起遨游宇宙……<br>把这一切都抛在身后！\n<太空丈夫>
+message_96:
+  text: \sinv[1]好！好的，我的丈夫！<br>\!只要和你在一起，去哪里我都愿意！\swh
+message_97:
+  text: 我们动身吧，我的甜心！<br>我们已经分开太久了。\n<太空丈夫>
+message_98:
+  text: 来吧，我的飞船在等着！\n<太空丈夫>
+message_99:
+  text: 好！当然，亲爱的！\!<br>不过首先……\! 我还有最后一件事必须做。\swh
+message_100:
+  text: 芽鼹鼠迈克，把按钮递给我！\swh
+message_101:
+  text: \Com[2]遵命，我的女王！\smm
+message_102:
+  text: 我们再也不需要这些东西了！\swh
+message_103:
+  text: 我准备好了，亲爱的。\swh
+message_104:
+  text: 终于，我们可以在一起了……\!<br>\sinv[1]来吧，我的女王！我们的马车在等着！\n<太空丈夫>
+message_105:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: 什么幸福结局啊……\! 我觉得这根本不会有什么好结果。\aub
+message_106:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 26
+  text: 就是……\! 我觉得这完全是浪费时间。\kel
+message_107:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: 是啊……\! 我和奥默里之间的羁绊要有意义得多，也真实得多……对吧，奥默里？\aub
+message_109:
+  text: \smm吸鼻子……\! 你不觉得幸福结局很棒吗？
+message_120:
+  text: 你想跳进那个洞里吗？可能就没有回头路了哦。

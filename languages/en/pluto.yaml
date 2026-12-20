@@ -1,0 +1,218 @@
+message_0:
+  text: \n<太空海盗小哥>\Com[2]\{站住别动！！
+message_1:
+  text: \n<太空海盗伙计>我们终于找到你了，普鲁托！<br>\{你逃不掉了！！
+message_2:
+  text: \who\}哦不……\!我那巨大又结实的胳膊和腿撑不住了。
+message_52:
+  text: \who我不能就这么结束。<br>我得找个地方躲起来！
+message_3:
+  text: \who喂，说你呢！\} 呼……呼……\!<br>求求你……\!帮帮我吧！
+message_4:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: \her什、什么？哦……呃……那个……\!呃……
+message_5:
+  text: \who\{快点！我没时间了！！
+message_6:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel你想找个地方躲起来，是吧……
+message_7:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel\{啊哈！我知道了！！
+message_8:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 16
+  text: \kel你现在可以安心了！这一切都在我的掌控之中。
+message_9:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: \kel好，这样就够了！
+message_50:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: \her糟糕，他们来了！
+message_51:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: \her大家快……装作若无其事！
+message_10:
+  text: \n<太空海盗伙计>\}呼……呼……\!可恶！我们把他跟丢了！
+message_11:
+  text: \n<太空海盗小哥>嘿，小家伙们！我们在找一颗很有名、也很昂贵的流浪行星，名字叫普鲁托。\!他是个又大又圆、灰灰的家伙，肌肉超级发达。
+message_12:
+  text: \n<太空海盗小哥>应该挺好认的……\!<br>你们见过他吗？
+message_13:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 0
+  text: \aub呃呃呃……
+message_14:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 16
+  text: \kel呃……
+message_15:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: \her没、没有？我们没见过……
+message_16:
+  text: \n<太空海盗小哥>真的吗？\!…… …… ……\!唉，人生就是这样嘛！\!<br>走吧，伙计！我们继续找。\!<br>总有一天会找到他的！
+message_17:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel\}好了，先生……没人了。\{
+message_18:
+  text: \who\Com[2]\sinv[2]\{哇哈哈\{哈哈\{哈哈哈哈！！\}
+message_19:
+  text: \who反应真快！我佩服！
+message_20:
+  text: \who我永远不会忘记你们的恩情。<br>请问你们叫什么名字？
+message_21:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: \her我是希罗，这些是我的朋友奥布里、凯尔和奥默里。
+message_22:
+  text: \who原来如此！好名字，配你们这些优秀的年轻人！
+message_23:
+  text: \plu我叫普鲁托，是一颗流浪行星……\!<br>可以说我是个流浪汉。\!很抱歉给大家<br>添了这么多麻烦。
+message_24:
+  text: \plu但是……\!我觉得我的使命可不是当个院子里的摆设。
+message_25:
+  text: \plu我想像鸟儿和星星一样，随心所欲地自由翱翔天空！
+message_26:
+  text: \plu如果那让我成了流浪行星，那也无所谓。<br>\!他们爱怎么叫就怎么叫吧，<br>只要我能自由地做自己想做的事！
+message_27:
+  text: \plu\Com[2]我的灵魂渴望自由！\!<br>你们明白的……对吧，孩子们？
+message_28:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: \herW-哇！凯尔，你在哭吗？？
+message_29:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 23
+  text: \kel\}抽抽鼻子……好真挚的感情……\!我都被感动了……<br>\!真是美极了，PLUTO……
+message_30:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 5
+  text: \aub\}吸鼻子...吸鼻子...\! 你说得对，凯尔。
+message_31:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: \her等等，你也是，奥布里？？
+message_32:
+  text: \plu那么，终于……\!<br>我终于可以追寻一生的梦想了……\!<br>开一家属于自己的运输公司！
+message_33:
+  text: \plu我要给它取名为“普鲁托太空航线”！
+message_34:
+  text: \plu这个觉悟让我重新活力满满！\!<br>既然你们如此无私地帮助了我，我一定要报答你们！
+message_35:
+  text: \plu……\! 咳咳！\! 我现在是“普鲁托太空航线”的普鲁托了。\!<br>请假装你们刚刚到达一个交通站点。
+message_36:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: \her哦，好吧！\! 呃……\! 你好？\! 普鲁托？
+message_37:
+  text: \plu\Com[2]\quake[1]\{来自 \Com[2]普鲁托太空航线的问候！！！\}
+message_38:
+  text: \plu\Com[2]\{WHERE WOULD YOU \Com[2]LIKE TO \Com[2]GO<br>TODAY,\Com[2] YOUNG \Com[2]TRAVELERS??
+message_39:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: \her哇啊！
+message_40:
+  text: \plu哦，太过分了吗？<br>\!嗯。\!我应该收敛一点……\!<br>那我们再来一次！
+message_41:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: \her不，没事的！<br>我们只是想回营地，拜托了！
+message_43:
+  text: \plu所以你们想去\c[11]异世界\c[0]的营地？\!<br>……\!啊，我的第一个愿望……\! \sinv[1]真让人兴奋！
+message_54:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: \kel\}不好了……要来了……
+message_53:
+  text: \plu\Com[2]\sinv[2]\{哇哈哈\{哈哈哈\{哈哈哈哈哈哈！！\}
+message_42:
+  text: \plu前往\c[11]异世界\c[0]营地的航班，马上起飞！
+message_49:
+  text: \plu我不会让你们失望的，年轻的旅行者们！\!<br>剩下的就交给我吧！
+message_44:
+  text: \plu大家都系好安全带了吗？
+message_45:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 28
+  text: \kel等等，等一下！我还没准备好啊！
+message_46:
+  text: \plu3……\! \{2……\! \{1……\! \Com[2]\{\sinv[1]起飞！！
+message_128:
+  text: \plu这趟坐得够平稳吧？
+message_129:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: \her环境舒适，音乐放松。<br>我要给五颗星！
+message_130:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 27
+  text: \kel\}呼……呼……\!你还说呢！\!我的手臂都没知觉了……
+message_131:
+  text: \plu凯尔，我不得不说……你刚才拼命撑住的样子干得漂亮。
+message_132:
+  text: \plu你有着变得非常强大的潜力！\! 我来教你一个以后可能派得上用场的\c[1]技能\c[0]。
+message_133:
+  text: \plu咳咳……！\! 跟我念。
+message_134:
+  text: \plu\Com[2]\{\quake[1]当我\c[1]秀肌肉\c[0]，我就是最强的！！\}
+message_135:
+  text: \plu现在换你试试。
+message_136:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: \kel\Com[2]\{当我\c[1]秀肌肉\c[0]，\}我感觉\}我的……
+message_137:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 16
+  text: \kel最强？
+message_138:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel哇！感觉太棒了！我浑身是劲！
+message_139:
+  text: \plu\}嗯……！\! 还得再练练。\! 不过……\{
+message_140:
+  text: \plu你体内确实蕴藏着力量！<br>\!好好用上这一课吧。
+message_141:
+  text: \plu再见了，孩子们。下次见！
+message_142:
+  text: 凯尔学会了\c[1]秀肌肉\c[0]！
+message_47:
+  text: \plu你好，欢迎来到普鲁托太空线！<br>今天你的旅程要带你去哪里呢？
+message_48:
+  text: \plu没问题。\! 那么……坐好放松，享受这段旅程吧。
+message_200:
+  text: \plu所以你想去\v[1000]吗？
+message_210:
+  text: \plu你不是说想去 \c[11]异世界\c[0] 的露营地吗？\! 就坐下来，放松，享受旅程吧。\! 这次我请客！
+message_100:
+  text: \n<SNALEY>天气真好，不是吗？
+message_101:
+  text: \n<斯内利>哦，天哪！\!我挡到你的路了吗？\!<br>对不起。\! 我挪开。
+message_120:
+  text: 你好，欢迎来到普鲁托太空线！<br><br>要等普鲁托吗？
+message_121:
+  text: 一个空荡荡的停靠站。
+message_160:
+  text: 异世界
+message_161:
+  text: 橙色绿洲
+message_162:
+  text: 广袤森林
+message_163:
+  text: 萤火虫森林
+message_164:
+  text: 深井
+message_165:
+  text: 雪景球山
+message_170:
+  text: 你等了普鲁托……！\! 但没有人来。

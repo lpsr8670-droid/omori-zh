@@ -1,0 +1,216 @@
+message_0:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \Com[2]\SINV[1]茄子！\SINV[0]\bas
+message_1:
+  faceset: MainCharacter_Basil
+  faceindex: 0
+  text: 哎呀，照片有点模糊呢……\!<br>不过没关系啦，这样反而更有味道。\bas
+message_2:
+  faceset: MainCharacter_Basil
+  faceindex: 0
+  text: 希望你们不介意这张照片。\bas
+message_3:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 2
+  text: 我们才不介意呢！我想看！\aub
+message_4:
+  faceset: MainCharacter_Basil
+  faceindex: 0
+  text: 哦-哦，当然可以。\bas
+message_5:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: \SINV[1]我们都好可爱呀！\SINV[0]\aub
+message_6:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: 我的头发还好吧？\her
+message_7:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \Com[2]\{我想看！！我想看！！\kel
+message_8:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: 哦，是你啊，奥默里！你也想看照片吗？\bas
+message_9:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: 有点可惜，照片拍模糊了，不过你们看起来还是很可爱。\!我该把它收进我的收藏里！\bas
+message_10:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \sinv[1]好耶！\sinv[0] \c[4]相册\c[0]又多一张照片！\kel
+message_34:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 26
+  text: \Com[2]让开啦，奥布里！我看不见了！\kel
+message_35:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 9
+  text: \{喂，别推我！\aub\}
+message_36:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: \{明明是你先看的吧！！\kel\}
+message_37:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \{给我让开，凯尔！！！\aub\}
+message_38:
+  faceset: MainCharacter_Basil
+  faceindex: 3
+  text: 等等，等一下！没必要打架的！\bas
+message_39:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: \Com[2]\{我先看！\kel
+message_40:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \Com[2]\{不对，是我先看！！\aub
+message_41:
+  faceset: MainCharacter_Basil
+  faceindex: 3
+  text: 啊，别闹了！\!你们把我撞倒了！\bas
+message_42:
+  faceset: MainCharacter_Basil
+  faceindex: 4
+  text: '... ... ... \bas'
+message_43:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: 呃……\!哎呀……\kel
+message_44:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 天呐……\!贝瑟尔……\!对不起……\aub
+message_45:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: 你没事吧，贝瑟尔？\her
+message_46:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 44
+  text: 你们两个麻烦大了！\!这就是为什么你们两个要学会好好相处！\her
+message_47:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 29
+  text: 对不起……我们不是故意的，希罗！<br>\!求你别告诉玛丽……\kel
+message_48:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: 没-没关系的，别放在心上。\!意外嘛……\bas
+message_49:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 36
+  text: 照片还给你们。\!<br>看起来一张都没坏。<br>\!我们一起把它们放回你的\c[4]相册\c[0]里吧。\her
+message_50:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: 谢谢你，希罗！\bas
+message_51:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: 我们先去我家里吧。\!<br>记得进门前要擦鞋哦！\bas
+message_70:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: 好了，跟新的一样。\bas
+message_71:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 贝瑟尔，把你推倒真的很抱歉。\.<br>\}虽然至少有一半是凯尔的错……\aub
+message_72:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 26
+  text: 是啊，我保证以后再也不和奥布里打架了！\.<br>\}除非她先动手……\kel
+message_73:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: 别放在心上啦。\!<br>我知道你们只是想看看我的\c[4]相册\c[0]而已。\!<br>谢谢你们帮我把它修好！\bas
+message_74:
+  faceset: MainCharacter_Basil
+  faceindex: 6
+  text: 嗯？\!好奇怪。\!<br>有一张照片好像没粘牢。\bas
+message_75:
+  faceset: MainCharacter_Basil
+  faceindex: 3
+  text: 咦？这是什么？\!这张照片是我拍的吗？\bas
+message_76:
+  faceset: MainCharacter_Basil
+  faceindex: 4
+  text: 总觉得这一切……\! 有点熟悉。\bas
+message_79:
+  faceset: MainCharacter_Basil
+  faceindex: 5
+  text: 不…不…\! 这不可能……\bas
+message_80:
+  faceset: MainCharacter_Basil
+  faceindex: 7
+  text: \fn<OMORI_GAME>玛丽...\!她...\bas\^
+message_81:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: 准备好了吗，奥默里？要把照片放回去了。\bas
+message_82:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: 太好了！我们开始吧！\bas
+message_101:
+  faceset: MainCharacter_Basil
+  faceindex: 0
+  text: 啊……没关系啦。\!<br>别客气，就当自己家一样！\bas
+message_102:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: 没问题。\! 我会在这里等你准备好。\bas
+message_83:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: \n<KEL>嘿，别看我！\!我不知道照片去哪儿了！
+message_90:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel\Com[2]哇，这梯子好高啊！
+message_91:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: \kel我敢说它一直通到\{太空！\}
+message_92:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 9
+  text: \aub别傻了，\n[3]。梯子不可能\{那么\}高。
+message_93:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 16
+  text: \kel说不定一直往上爬，我们还能爬到一颗新的星球呢。\!
+message_94:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: \kel我要把它据为己有……
+message_95:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel\{还要给它取名叫\c[13]赫克托\c[0]！
+message_96:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 8
+  text: \aub哇，又看上你的宠物石头了？
+message_97:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel才不是！\!我取这个名字是为了纪念他。
+message_98:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 23
+  text: \kel这样他才知道我一直在找他……
+message_99:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: \her一、是啊...\! 待会儿再说吧，凯尔。
+message_100:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 36
+  text: \her我们现在有更重要的事要做。

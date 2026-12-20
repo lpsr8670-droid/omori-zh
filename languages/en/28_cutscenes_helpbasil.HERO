@@ -1,0 +1,236 @@
+message_0:
+  text: 哦……谢天谢地，你们终于回来了……\n<POLLY>
+message_1:
+  faceset: MainCharacters_Faraway
+  faceindex: 31
+  text: 出什么事了吗？\her
+message_2:
+  text: 这个嘛……\! 贝瑟尔是回家了，可是……\! <br>他怎么都不跟我说话。\n<POLLY>
+message_3:
+  faceset: MainCharacters_Faraway
+  faceindex: 32
+  text: 不会吧……\! 有什么是我们能帮上忙的吗？\her
+message_4:
+  text: 现在也很难说啊。\!<br>贝瑟尔回来后，直接跑回房间把门锁上了。\n<POLLY>
+message_5:
+  text: 从那以后我就没能让他开口说一句话。\!<br>也许他只是需要一个人静一静……\! 可是……\! 我也不知道……\!<br>我就是很担心。\n<POLLY>
+message_6:
+  text: 你们能试着和他聊聊吗？\n<POLLY>
+message_7:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: 当然！\! 我们会尽力帮忙的。\kel
+message_8:
+  text: 谢谢你们，大家……\! 准备好了就随时进来吧。\n<POLLY>
+message_20:
+  faceset: MainCharacters_Faraway
+  faceindex: 38
+  text: 嗨贝瑟尔，我是希罗。\!<br>我和凯尔、奥布里，还有\n[8]一起过来的。\! <br>我们都来看你了！\her
+message_21:
+  text: '...'
+message_22:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: 有什么我们能帮上忙的吗？\her
+message_23:
+  text: '...\| ...\| ...'
+message_24:
+  faceset: MainCharacters_Faraway
+  faceindex: 38
+  text: 我们只是想让你知道，我们都在。\! <br>需要什么就跟我们说，好吗？\her
+message_25:
+  text: '...\| ...\| ...\| ...\| ...'
+message_26:
+  text: 唉……\! 也许他只是想一个人待会儿……\!<br>真是抱歉打扰你们了。\n<POLLY>
+message_27:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel别客气，波莉……我们都经历过这种事。\!<br>如果这几天我学到了什么……那就是朋友就该互相支持！
+message_28:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: 嘿，贝瑟尔……\! 我是奥布里。\aub
+message_29:
+  text: '... ... ...'
+message_30:
+  faceset: MainCharacters_Faraway
+  faceindex: 2
+  text: 我只是想说……<br>\!对不起，我之前那样对你。\aub
+message_31:
+  text: '... ... ...'
+message_32:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: 你能不能说句话呀？\!<br>我们只是想知道你没事。\aub
+message_33:
+  text: '...\| ...\| ...\| ...\| ...'
+message_34:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: ……\aub
+message_35:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: 我觉得我们应该留下来陪他。\aub
+message_36:
+  faceset: MainCharacters_Faraway
+  faceindex: 35
+  text: 是啊……\! 上次我们都犯了同一个错，在彼此最需要对方时抛下了对方。\!<br>这一次……\! 我们会一直在一起。 \her
+message_37:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: 波莉……\! 我们能在你这儿借宿一晚吗？\her
+message_38:
+  text: 哦……\! 你们真是太好了……\!<br>当然可以住下啦！\n<POLLY>
+message_39:
+  text: 我想贝瑟尔一定会很感激的……\!<br>我知道这对他会很重要。\n<POLLY>
+message_40:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \{\sinv[1]太棒了！\! 沙发我要定了！！\kel
+message_41:
+  text: 啊，这一切发生得太快了！\n<POLLY>
+message_42:
+  text: 好吧。既然凯尔要睡沙发，其他人就用被子吧！\! 我家被子多的是。\n<POLLY>
+message_43:
+  text: 我现在就去拿。\n<POLLY>
+message_44:
+  faceset: MainCharacters_Faraway
+  faceindex: 3
+  text: 哼...\! 凭什么你能睡沙发?\aub
+message_45:
+  faceset: MainCharacters_Faraway
+  faceindex: 13
+  text: \sinv[1]那还用说!\sinv[0]\! 因为是我先喊的!\kel
+message_46:
+  faceset: MainCharacters_Faraway
+  faceindex: 22
+  text: 哎哟，好痛!\kel
+message_70:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 29
+  text: 嘿，\n[8]...\! 我知道这大概不是你预想中的在镇上的最后一晚。\her
+message_71:
+  faceset: MainCharacter_Basil
+  faceindex: 13
+  text: 但我只是想让你知道，就算你明天就要搬走了...\! 我们永远都是朋友。\her
+message_72:
+  faceset: MainCharacter_Basil
+  faceindex: 44
+  text: 呃...\! 希罗，你肉麻死了。\aub
+message_73:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 31
+  text: 嘿! 我只是说出心里的想法而已!\her
+message_74:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 8
+  text: 呵呵...\! 希罗一直都是个大软心肠...\! <br>就像你一样，奥布里。\kel
+message_75:
+  faceset: MainCharacter_Basil
+  faceindex: 47
+  text: \{\Com[2]\quake[1]你你说什么!?\aub
+message_76:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 30
+  text: 哈哈... \!又能这样一起玩真好。\!<br>我最近忙着上学和念书。<br>已经没什么时间去交朋友了。\her
+message_77:
+  faceset: MainCharacter_Basil
+  faceindex: 44
+  text: '...\aub'
+message_78:
+  faceset: MainCharacter_Basil
+  faceindex: 46
+  text: 好吧...\! 你永远都有我们...\! 我想。\aub
+message_79:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 8
+  text: 看吧... 我就说吧!\! 现在谁才是软心肠啊!\kel
+message_80:
+  faceset: MainCharacter_Basil
+  faceindex: 44
+  text: 哼...\aub
+message_81:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 13
+  text: 不过，是啊... 这是真的。\! <br>我知道我们永远都会互相支持。\! <br>就像我知道玛丽也仍然和我们在一起一样。\kel
+message_82:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 29
+  text: '...\her'
+message_83:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 29
+  text: 你知道吗... 我希望你明天走之前，我们能见到贝瑟尔，\n[8]。\her
+message_84:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 28
+  text: 能好好地道个别就好了...\her
+message_85:
+  faceset: MainCharacter_Basil
+  faceindex: 46
+  text: 嗯...\aub
+message_86:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 13
+  text: \sinv[1]哈...\! 唔... 我困了。\kel
+message_87:
+  text: '...\| ...\| ...\kel'
+message_88:
+  text: \sinv[1]呼噜...\kel
+message_89:
+  faceset: MainCharacter_Basil
+  faceindex: 47
+  text: 搞什么...\! 他已经睡着了!?\aub
+message_90:
+  text: \sinv[1]呼噜...\| 呼噜...\| 呼噜...\| 呼噜...\kel
+message_91:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 30
+  text: 没错，这就是凯尔...\! <br>他这一点都没变。\her
+message_92:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 28
+  text: 嘿 \n[8]...\! 谢谢你做的一切。\! 住了这么久之后要离开你家，应该很难受吧... 但我真的很感激你为我们做到这一点。\her
+message_93:
+  faceset: MainCharacter_Basil
+  faceindex: 13
+  text: 还有，嘿! 明天就是大日子了!\! 希望你不要太为搬到新地方而担心...\! 毕竟，你还有我们啊!\her
+message_94:
+  faceset: MainCharacter_Basil
+  faceindex: 14
+  text: 生活会变好的。\! 只要保持乐观就好了。\her
+message_95:
+  faceset: MainCharacter_Basil
+  faceindex: 44
+  text: 嗯……\! 生活会变好的，是吧……\aub
+message_96:
+  faceset: MainCharacter_Basil
+  faceindex: 46
+  text: 嘿，\n[8]……\! 你搬走以后……\!<br>你应该……\! 偶尔回来看我们一次什么的。\aub
+message_97:
+  faceset: MainCharacter_Basil
+  faceindex: 13
+  text: 是啊！到时候我们可以一起去吃三明治！\! 或者大家一起跑去公园……\! 或者去海边……\! 或者就坐在家里看电视……\! 谁知道呢？我们想做什么就做什么！\her
+message_98:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 0
+  text: 嘿……\! 听起来还不错呢。\!<br>你觉得我的新朋友也能一起来吗？\aub
+message_99:
+  faceset: MainCharacter_Basil
+  faceindex: 13
+  text: 当然可以啊，奥布里！不用问的！\!<br>毕竟人多才更热闹嘛。\her
+message_100:
+  text: \sinv[1]呼噜……\| 好啦，各位……\| <br>该睡觉了……\kel
+message_101:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 0
+  text: 呵呵……\! 好啦好啦……\aub
+message_102:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 0
+  text: 晚安，各位……\aub
+message_103:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 30
+  text: 晚安，凯尔。\! 晚安，奥布里。\! 晚安，\n[8]。\!<br>明早再见了，大家……\her

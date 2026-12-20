@@ -1,0 +1,304 @@
+message_0:
+  text: \{给我站住！！\!\}<br>还不能走呢，小宝贝。\n<MEDUSA>
+message_1:
+  text: 我们只是想要我们的报酬，亲爱的。<br>你难道看不出来玛丽娜有多生气吗？\n<MOLLY>
+message_2:
+  text: \{\quake[1]我的钱呢，女人？！?<br>把我的钱还给我！！！！\n<MARINA>
+message_3:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: 糟糕...是甜心和那些海女巫！\her
+message_4:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: 我们才不会卷进这种事里。\!<br>快跑吧！\kel
+message_5:
+  text: 站住别动，孩子们。\!<br>我必须纠正一下...\!你们实在是大错特错了。\! <br>我们不是女巫...\!而是科学的追随者！\n<MOLLY>
+message_6:
+  text: 恐怕这是个很常见的误解。\!<br>人类总是害怕自己无法理解的东西。\n<MEDUSA>
+message_7:
+  text: 而且...\!我想我知道人们为什么觉得我们是女巫了...\n<MEDUSA>
+message_8:
+  text: 喂！你看着我干什么！？\n<MARINA>
+message_9:
+  text: 话说回来，我们还有个更大的问题。\n<MEDUSA>
+message_10:
+  text: 没错！\!你以为你能跑去哪儿...\!<br>\sinv[1]甜心，亲爱的？\n<MOLLY>
+message_11:
+  text: 你还欠着我们一大袋蛤币呢！\n<MARINA>
+message_12:
+  text: \com[2]哼！你们三个平民也配拿报酬！\swh
+message_13:
+  text: 我本来只想要你们帮我配成完美的一对...\!<br>结果你们三个用三种不同的方式让我失望了！\swh
+message_14:
+  text: 如果你们这么想要那些不值钱的蛤币...\!<br>那就让这几个孩子来付账吧！\swh
+message_15:
+  text: \Com[2]\sinv[2]哦呵呵\{呵呵呵\{呵呵呵\{哈哈哈！！\swh
+message_16:
+  text: \{你想跑去哪儿！？\n<MARINA>
+message_17:
+  text: \quake[1]\{汉弗莱！\!快拦住她！！\n<MARINA>
+message_18:
+  text: \sinv[1]喂——！\sinv[0]\!我是来报告甜心已经被处理掉了。\n<HUMPHREY>
+message_19:
+  text: 你问得好啊！\!我还担心自己快忍不住了呢。\n<HUMPHREY>
+message_20:
+  text: 还有...\!这可能有点让你意外...\!甜心身上的蛤币余额是0。\!<br>零！\!一个都没有！\n<HUMPHREY>
+message_21:
+  text: 这...\!就相当不巧了...<br>因为我有点...\! \quake[1]饿了...\quake[0]\n<HUMPHREY>
+message_22:
+  text: \{那个女人居然背叛了我们！！\!\}<br>我就知道她不对劲。\n<MARINA>
+message_23:
+  text: 嗯...这个倒不一定。\!<br>她确实说过这几个孩子会付账的。\n<MEDUSA>
+message_24:
+  text: 哦，是啊！\!那这么说，她确实付清了。\n<MARINA>
+message_25:
+  text: 先把他们身上的哪部分卖出去呢？\n<MARINA>
+message_26:
+  text: 别这么野蛮，玛丽娜！\!<br>她肯定是说孩子们会把钱付给我们...<br>不是让我们把他们卖掉！\n<MEDUSA>
+message_27:
+  text: 好了，亲爱的们...\!<br>现在乖乖地把你们那一大袋蛤币交出来吧！\n<MOLLY>
+message_28:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: 什、什么？\! 那、那个，呃……\! 是啊……\! 关于那件事……\!<br>就是随便问问……\! 她到底欠你多少钱啊？\kel
+message_29:
+  text: 唔……让我看看算算！\n<MOLLY>
+message_30:
+  text: \}有咨询费……初诊费……建档费……检查费……服务费……材料成本费……保修费……处理费……运费手续费……小费……解约费……赔偿金……滞纳金……\n<MOLLY>
+message_31:
+  text: 所以总费用大约是……<br>\!1000000 蛤币。\n<MOLLY>
+message_32:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 7
+  text: \quake[1]\com[2]\{1000000 蛤币！？！\!\}<br>\quake[0]我们可没有那么多钱！\aub
+message_150:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 7
+  text: \quake[1]\com[2]\{1000000 蛤币！？！\!\}<br>\quake[0]我们不可能把那么多钱都给你！\aub
+message_33:
+  text: ……\! 哦？\n<MOLLY>
+message_34:
+  text: '...\. ...\. ... \n<MEDUSA>'
+message_35:
+  text: '...\. ...\. ...\. ...\. ... \n<MARINA>'
+message_36:
+  text: 唉……\! 那真是太可惜了。\n<MOLLY>
+message_37:
+  text: \quake[1]\Com[2]\{汉弗莱！！\! 封住所有出口！！！\n<MARINA>
+message_39:
+  text: 真倒霉啊，孩子们……\! 你们找错鲸鱼了。\n<MARINA>
+message_40:
+  text: 总得有人来赔这一切吧。\n<MARINA>
+message_42:
+  text: 要我说， situation 危急就得用非常手段。\n<MARINA>
+message_43:
+  text: 姐妹们，你们说是不是？\n<MARINA>
+message_44:
+  text: \sinv[1]噢哦……\! 这个长得太漂亮了，舍不得卖呢……你说对吧，MOLLY？\n<MEDUSA>
+message_45:
+  text: \sinv[1]唔……我喜欢那个安静的。\! 他会是很棒的宠物哦。\n<MOLLY>
+message_46:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \{别碰他！\}!\!<br>快放我们走！我们没做错任何事！\aub
+message_47:
+  text: \sinv[1]哦，够精神！\! 我觉得你会喜欢这个的，MARINA！\sinv[1]呵呵呵……\sinv[0]\n<MOLLY>
+message_48:
+  text: 哼。\! 好吧……\! 那就只卖一个吧。\n<MARINA>
+message_49:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: 喂、喂！\! 快放开我！\kel
+message_50:
+  text: 如果你们这些小孩付不出蛤币……<br>\!那就用手脚来抵债吧！\n<MARINA>
+message_51:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: \{凯尔！！不——\{啊啊啊啊\{啊啊啊！！\her
+message_52:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: \{快放开我！！\kel
+message_116:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 33
+  text: \{\quake[1]快放我下来！！\! 快放我下来！！！\kel
+message_66:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: '...\| \quake[1]\Com[2]\{呜啊啊啊啊\Com[2]\{嗯嗯啊啊\Com[2]\{嗤嗤嗤!!!\kel'
+message_53:
+  text: 可恶！\! 搞什么！？他咬我了！\n<MARINA>
+message_54:
+  text: 好啦好啦，别激动，玛丽娜…… \sinv[1]噗嘻嘻~！\sinv[0]\! <br>只是咬一小口而已啦！\n<MOLLY>
+message_55:
+  text: \quake[1]\{你们会付出代价的，小鬼！！！\n<MARINA>
+message_56:
+  text: 哎呀呀，看来你们可真是把玛丽娜给惹火了！\! <br>我们的小猎物开始反咬人了。\n<MEDUSA>
+message_57:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: 大家……\! 看来我们得打出去才能离开这里了！\her
+message_58:
+  text: 哦……\! 你们是想打一架吗？那就来吧。\n<MOLLY>
+message_59:
+  text: 好久没打猎了，我都手痒了！\n<MOLLY>
+message_60:
+  text: 是啊……看来我们的猎物需要被管教一下。\! <br>得有人教教你们这些小孩子什么叫做规矩！\n<MEDUSA>
+message_61:
+  text: 当猎物的还这么挑……\!<br>\sinv[1]你们不想被卖掉……\! 也不想当宠物……\!<br>你们真该搞清楚自己的身份……\n<MARINA>
+message_62:
+  text: 好吧……\! 随便你们……\! 我们也不在乎。\n<MARINA>
+message_63:
+  text: 反正总是还有别的办法的。\sinv[1]嘻嘻嘻～ \n<MOLLY>
+message_64:
+  text: 既然你们还想继续挣扎……<br>那就别怪我们没有别的选择。<br>\!恐怕我们只能……\n<MEDUSA>
+message_65:
+  text: \{干脆把你变成鱼饵好了！！！\n<MARINA>
+message_90:
+  text: 呼……\! 呼……\!<br>真是的……\! 我们这是怎么了？\!<br>这种战斗明明该是小菜一碟。\n<MARINA>
+message_91:
+  text: 呼……\! 别打猎了……\! 我已经不适合干这种蠢事了。\! 我只是……呼……\! 以后只想搞研究而已。\n<MOLLY>
+message_92:
+  text: 唉，玩偶们……\! 我们都已经不再年轻了。\! <br>要是我们能年轻200岁就好了。\n<MEDUSA>
+message_93:
+  text: 我不是想吓你们……\!<br>但恐怕我的食欲变得……\n<HUMPHREY>
+message_117:
+  text: \quake[1]越来越……\! \{越来越……\! \{更大……\! \{更大吧！！\n<HUMPHREY>
+message_94:
+  text: 好啦好啦，汉弗莱……我们养你还不行吗。\n<MARINA>
+message_95:
+  text: 莫莉，去给汉弗莱拿点蛤币来。\n<MARINA>
+message_96:
+  text: 嗯？我记得上次是我喂他的啊！\! 而且……<br>上次那单任务的软件已经把我的蛤币花光了。\n<MOLLY>
+message_97:
+  text: \sinv[1]我开始觉得... \quake[1]\{更饿了！\n<HUMPHREY>
+message_98:
+  text: 好吧好吧。\! 那美杜莎你呢？\n<MARINA>
+message_99:
+  text: 呃，我……\! 我没想过这么快又要喂汉弗莱。\! 如果我没记错的话，玛丽娜，这次该轮到你喂他了吧？\n<MEDUSA>
+message_100:
+  text: 哦等等，是吗？\n<MARINA>
+message_101:
+  text: 我以为该莫莉来着。\n<MARINA>
+message_102:
+  text: 我记得这次该美杜莎来吧。\n<MOLLY>
+message_103:
+  text: \sinv[1]哎呀，哎呀，哎呀……\sinv[0]<br>看来你们都有点陷入困境了呢。\n<HUMPHREY>
+message_104:
+  text: 既然你们不肯喂我……\!<br>\quake[1]那我就只能自己动手了！\n<HUMPHREY>
+message_105:
+  text: \{\quake[1]不——不要啊！！我的家具啊！！\n<MEDUSA>
+message_106:
+  text: 我们现在该怎么办！？\! 汉弗莱要把一切都消化掉了！\n<玛丽娜>
+message_107:
+  text: 嗯……\! 或许……我们该想想怎么逃出去？\n<美杜莎>
+message_108:
+  text: 我们已经消耗了太多能量。\! 也许终于该去和鱼作伴了……\n<莫莉>
+message_109:
+  text: \sinv[1]\{吼\{吼吼——\{吼吼哦\{吼吼吼吼吼！！！\n<汉弗莱>
+message_110:
+  text: \quake[1]\{啊\{啊啊啊啊\{啊啊\{啊啊啊！！！！\n<史莱姆女孩>
+message_111:
+  text: 嗯……\! \com[538]海鲜……\n<汉弗莱>
+message_112:
+  text: \sinv[1]\{太……美……\{\Com[2]味……了！！\n<HUMPHREY>
+message_113:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: 汉弗莱失控了！\kel
+message_114:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 7
+  text: \{我们该怎么从这里出去！？\aub
+message_115:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 43
+  text: 大家冷静，我们找找出口！\her
+message_130:
+  text: \sinv[1]我的朋友们！我可以说，你们现在看起来都很美味哦？\n<汉弗莱>
+message_131:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \Com[2]汉弗莱，住手！\! 你难道还没吃够吗？\! 我们保证待会儿会喂你的！\aub
+message_132:
+  text: 可是……\! 你现在就能喂我啊！\! <br>只要……\! \quake[1]让我吃了你就行。\n<汉弗莱>
+message_133:
+  text: \sinv[1]开饭啦！\! 开饭啦！\!<br>\{该送你们上路的时候到了！！\n<汉弗莱>
+message_134:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 33
+  text: 求你别吃我们，汉弗莱！<br>我们不想被吃掉！\kel
+message_135:
+  text: 嗯，现在说这个有点太晚了，不是吗？\!<br>你们走进我嘴里之前就该想想！\quake[1]啊呜，啊呜！\quake[0]\n<汉弗莱>
+message_136:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: 没办法了，各位……\!<br>我不知道这里有没有出口。\her
+message_137:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: 别这么说，希罗！\aub
+message_138:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: 就是，我们不能就这么结束！\kel
+message_139:
+  text: \quake[1]啊呜，啊呜，啊呜，啊呜，啊呜，啊呜，啊呜，啊呜！！\quake[0]\n<汉弗莱>
+message_140:
+  text: \sinv[1]哦，没必要挣扎的，孩子们！\n<汉弗莱>
+message_141:
+  text: 不过话说回来……\!<br>自己准备的食材总是更美味嘛！\n<汉弗莱>
+message_142:
+  text: 来，你们乖乖别动……\n<汉弗莱>
+message_143:
+  text: \sinv[1]准备工作都已经做好了……\n<汉弗莱>
+message_144:
+  text: \sinv[1]晚餐开始上菜了……\!<br>\quake[1]\{然后……\. 你们就是菜单上的菜！！\n<汉弗莱>
+message_180:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 48
+  text: \her呼……\! 呼……\! 没用了……
+message_181:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 48
+  text: \her如果汉弗莱一直把<br>我们吞下去，我们要怎么出去？
+message_182:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 7
+  text: \aub奥默里……\! 我好害怕……\! 我们怎么会落到这个地步？
+message_183:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: \kel别担心，奥布里。我们一定能挺过去的！\!<br>以前那么多险境我们不都闯过来了嘛！
+message_184:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 48
+  text: \her就是说啊……现在可不能放弃！\!<br>一定有办法离开这里的……
+message_145:
+  text: \sinv[1]想去哪儿啊？\. \quake[1]啊呜，啊呜！\quake[0]\n<汉弗莱>
+message_160:
+  text: \quake[1]咕\{噜\{噜！\!!\}\}\quake[0]<br>噗……\!呃，这一点儿也不顺利啊！\n<汉弗莱>
+message_161:
+  text: 嗯……\!突然……\!我好困啊……\!<br>\}我觉得……\! \}\sinv[1]我先睡个午觉吧。\n<汉弗莱>
+message_162:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 48
+  text: 呼……\!呼……\!刚才真是……呼……\!好险啊。\her
+message_163:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: 呼……\!是啊。\!<br>千万别小看饿肚子的威力啊……\kel
+message_164:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 7
+  text: 真的好可怕…… \}呼……\aub
+message_165:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 不过你知道吗…… \}呼……\aub
+message_166:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 0
+  text: 至少我们是一起挺过来的！ \}呼……\aub

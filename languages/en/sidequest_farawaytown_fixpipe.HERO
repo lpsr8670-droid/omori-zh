@@ -1,0 +1,132 @@
+message_1:
+  text: \n<暴躁男>嘿，陌生人！你今天过得怎么样？\!<br>我今天过得简直太棒了！
+message_2:
+  text: \n<暴躁男>想知道为什么吗？\! 因为今天，我终于要把我家里的漏水修好了！
+message_3:
+  text: \n<暴躁男>我的麻烦是几个星期前开始的……\! 我在客厅的角落里发现了一处特别顽固的漏水……\!<br>我到现在也不知道它是怎么冒出来的……
+message_4:
+  text: \n<暴躁男>一开始还不算明显，但那处漏水每天都在一点点变严重。
+message_5:
+  text: \n<暴躁男>老实说，我早就听惯了滴水的声音，也摸惯了潮湿的地毯！
+message_6:
+  text: \n<暴躁男>不过你知道吗？\! 今天就是改变一切的日子……\! 没错！\! 我终于来到了\c[11]FIX-IT\c[0]！\! 我的工具都准备好了……\!<br>而我……\! 我要把它修好了！
+message_7:
+  text: \n<暴躁男>呼……\! 抱歉跟你唠叨了这么多。\!<br>这处漏水可能早就把我逼疯了，而我自己都没发现……
+message_8:
+  text: \n<暴躁男>我家就在这西南方\c[11]教堂\c[0]的旁边。\!<br>如果你想过来见证这个伟大的时刻，请务必光临！
+message_9:
+  text: \n<暴躁男>嘿，小家伙们！\! 你们来得正好，可以亲眼看着我把这根水管彻底修好！\! 快进来，快进来！
+message_10:
+  text: \n<暴躁男>只要再做最后几处调整，我就能终于把这小家伙彻底搞定了……
+message_11:
+  text: \n<粗犷男人>\SINV[1]啊……\! 终于安静了……\SINV[0]
+message_12:
+  text: \n<GRUFF GUY>\sinv[1]咕哝，咕哝……
+message_13:
+  text: \n<GRUFF GUY>该死的老鼠……\! 我明天再试试吧……
+message_14:
+  text: \n<GRUFF GUY>\sinv[1]咕哝……咕哝……
+message_15:
+  text: \n<GRUFF GUY>嘿，孩子们……你们今天过得怎么样？\!<br>我的一天还不错……
+message_16:
+  text: \n<GRUFF GUY>这个顽固的漏水让我生活一团糟。\! 我昨晚又折腾了它一番，可它越来越糟了！\! 也许是时候请个专业人士了……
+message_17:
+  text: \n<GRUFF GUY>呃……\! 不……\! 我在说什么啊！？\! 我的自尊心不允许我这么做！\! 我得自己修好它！
+message_18:
+  text: \n<GRUFF GUY>\Com[2]我会回来找你的，你这个该死的漏水！
+message_19:
+  text: \n<GRUFF GUY>\Com[2]\quake[1]GYAAA\{AAAA\{AAAAA\{AAAAAAA!!!
+message_20:
+  text: \n<GRUFF GUY>嘿，又是你们！\!<br>你们是来给我打气的吗？
+message_21:
+  text: \n<暴躁大叔>嘿，嘿……\! 真是多谢你了。
+message_22:
+  text: \n<暴躁大叔>快进来吧！\! 这该死的漏水我快修好了！
+message_23:
+  text: \n<暴躁男>\Com[2]\SINV[2]哇哈哈\{哈哈哈\{哈哈哈\{哈哈哈！！！\SINV[0]
+message_24:
+  text: \n<暴躁男>最好永远都别回来了！
+message_26:
+  text: \n<暴躁大叔>...
+message_25:
+  text: \n<GRUFF GUY>\quake[1]AAAAAA\{AAARR\{RRRGHH\{HHHHH\{HHH!!!\quake[0]
+message_30:
+  text: \n<暴躁大叔>\sinv[1]嘟囔... 嘟囔...
+message_31:
+  text: \n<暴躁大叔>唉...
+message_32:
+  text: \n<暴躁大叔>嘿，又是你们这几个小鬼...
+message_33:
+  text: \n<暴躁大叔>今天过得怎么样？\! 我今天过得糟透了...
+message_34:
+  text: \n<暴躁大叔>你猜怎么着？\! 水管又坏了...
+message_35:
+  text: \n<暴躁大叔>而且不知怎么的...\! 我把自家房子弄出了没法挽回的损坏...
+message_36:
+  text: \n<暴躁大叔>我怎么会料到会这样呢？
+message_37:
+  text: \n<暴躁大叔>唉...\! 我真是个废物...
+message_38:
+  text: \n<暴躁大叔>\}我只是...\! 抽鼻子...\! 我只是想让他们为我骄傲...
+message_39:
+  text: \n<暴躁大叔>...
+message_40:
+  text: \n<暴躁大叔>\Com[2]唔呃！\! 我得振作起来！\!<br>不就是一根破水管嘛！我一定能搞定！
+message_41:
+  text: \n<暴躁大叔>我准备好了新工具，我要再试最后一次！
+message_42:
+  text: \n<粗鲁的家伙>我一定要打起精神来！\!<br>\Com[2]没错！我做得到！
+message_43:
+  text: \n<暴躁男>你逃不掉的，漏水……\!<br>这次我要彻底解决掉你！
+message_44:
+  text: \n<暴躁男>呼……\! 呼……\! 呼……\! 呼……
+message_45:
+  text: \n<GRUFF GUY>嘿……嘿……\! 又是你们……
+message_46:
+  text: \n<暴躁大叔>你们该不会是担心我，特意跑来的吧？
+message_47:
+  text: \n<GRUFF GUY>抽泣……\! 你们真体贴……
+message_48:
+  text: \n<GRUFF GUY>进来！\! 我觉得这次我真的行了！\!<br>我能感觉到，我的灵魂在颤动！
+message_50:
+  text: \n<GRUFF GUY>现在一定要修好它！\! 非修好不可！
+message_51:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: \n<AUBREY>……\! 这个……\! 我拿到了……
+message_52:
+  text: \n<GRUFF GUY>哦？
+message_53:
+  text: \n<GRUFF GUY>我简直不敢相信……\! 修好了！\! 真的修好了！\!<br>\Com[2]我高兴得想哭！
+message_54:
+  text: \n<GRUFF GUY>你们太棒了！\! 简直太棒了！\! 简直非凡！\!<br>我怎么才能报答你们呢！？
+message_55:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: \n<AUBREY>这……\! 嗯……\! 没什么……\! 别放在心上。
+message_56:
+  text: \n<GRUFF GUY>抽泣…… \!大家……\!<br>谢谢你们在我困难的时候陪在我身边……
+message_64:
+  text: \n<GRUFF GUY>作为回报，请收下这个 \c[4]CD\c[0]。\! 我是在墙上的一个洞里找到的！
+message_57:
+  text: \n<GRUFF GUY>你知道的，我有个儿子和一个女儿，年纪差不多和你们一样大。\!<br>他们叫 VANCE 和 KIM！
+message_58:
+  text: \n<GRUFF GUY>KIM 还是个婴儿的时候，我和他母亲就分开了……
+message_59:
+  text: \n<GRUFF GUY>我没能经常见到他们，所以每次见面都会用 \c[3]糖果\c[0] 宠坏他们！嘿嘿……
+message_60:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: \n<AUBREY>哦，你是 KIM 和 VANCE 的爸爸？
+message_61:
+  text: \n<GRUFF GUY>没错，我为此感到自豪！\! 就算他们总是惹麻烦……至少他们互相照顾！
+message_62:
+  faceset: MainCharacters_Faraway
+  faceindex: 1
+  text: \n<AUBREY>哈哈……\! 是啊……\! 那真好……
+message_65:
+  text: \n<GRUFF GUY>Anyway, I think it's about time that I enjoy some drip-free rest and relaxation!
+message_66:
+  text: \n<GRUFF GUY>Thanks again, guys.\! You're always welcome here!
+message_67:
+  text: \n<GRUFF GUY>Me and the kids are going to our neighbor's housewarming party tonight!\! Gotta love free food!

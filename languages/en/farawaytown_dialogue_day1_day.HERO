@@ -1,0 +1,194 @@
+message_1:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 嗯……\! 没人应答……\kel
+message_2:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: 也许贝瑟尔在洗手间之类的地方。\kel
+message_3:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: 好吧，没关系。我们晚点再找他吧。\kel
+message_4:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 走吧，\n[8]！我们还得去找一本\c[4]相册\c[0]呢！\kel
+message_10:
+  text: \n<天使>老师去了\c[11]远方广场\c[0]的喷泉那儿。\!<br>他说他要在那儿见几个女孩，去做……\!<br>约会之类的事……
+message_20:
+  text: \n<查理>……
+message_21:
+  text: \n<查理>…… …… ……
+message_30:
+  text: \n<梅弗里克>除非你叫我<br>\Com[2]梅弗里克大人！不然我才不告诉你奥布里在哪！
+message_40:
+  text: \n<艺术家>嗯……\! 这幅画可能是我最好的作品了！
+message_50:
+  text: \n<短发女孩>我刚刚许了个愿，希望今天能遇到我的真命天子！
+message_51:
+  text: \n<短发女孩>哇……\! 那个戴金色假发的男孩好酷……\!<br>真希望我也有他那样的自信。
+message_60:
+  text: \n<时髦妈妈>我儿子比利特别注重环保。\! 他和他的朋友们总是在镇上捡\c[4]垃圾\c[0]。
+message_61:
+  text: \n<时髦妈妈>如今能看到这么多年轻人爱护地球，真是不错！
+message_70:
+  text: \n<奇怪的男人>这一区的所有容器都能被回收，一遍又一遍地重组成新的容器……\!<br>多么美好的理念，不是吗？
+message_80:
+  text: \n<学校校长>干得好，家教老师……\! 明天欢迎再来！
+message_90:
+  text: \n<大胡子爷爷>哎，小家伙们。我正好在休息呢！
+message_91:
+  text: \n<OLD BEARDY>\SINV[2]GW\{哈\{哈哈哈\{哈\{哈！！\SINV[0]
+message_92:
+  text: \n<大胡子爷爷>我花了快十分钟想吃什么，可也不知道自己干嘛这么纠结……
+message_93:
+  text: \n<大胡子爷爷>不管买啥肯定都好吃！
+message_100:
+  text: \n<丸子头老奶奶>小女儿平时最关心我了……\! 不知道她去哪儿了。
+message_101:
+  text: \n<丸子头老奶奶>她一直都很安静，不过最近交了不少新朋友。\! 希望她别忘了我……
+message_110:
+  text: 美国大兵的目光紧紧锁定在电视上。
+message_111:
+  text: \n<美国大兵>\Com[2]85号完全空位了啊！\! \Com[2]那传的是什么球！？
+message_120:
+  text: \n<美国大妈>派好吃吗？\!<br>我正在改良我的配方，为了夏末的县集市！
+message_121:
+  text: \n<美国大妈>我参赛的每一年都得奖了，希望今年也不会例外！\! 哦呵呵！
+message_130:
+  text: \n<可爱女孩>欢迎光临！\! 希望我们的\c[3]笑脸糖\c[0]能让你笑口常开！
+message_131:
+  text: \n<坎迪斯小姐>\{\com[2]我告诉过你了，柯西！\! 是\sinv[1]\"笑脸糖\"\sinv[0]！\!
+message_132:
+  text: \n<MISS CANDICE>\{\{\quake[1]\sinv[1]\"S\.M\.I\.L\.E\.Y\.!\"\sinv[0]
+message_133:
+  text: \n<可爱女孩>是-是-是-是-是的，女士！
+message_134:
+  text: \n<可爱女孩>欢迎光临！\! 希望我们的\c[3]笑脸糖\c[0]让你笑得开心！
+message_140:
+  text: \n<双胞胎>\SINV[1]新鲜的面包……\SINV[0]
+message_141:
+  text: \n<另一个双胞胎>\SINV[1]新鲜的面包……\SINV[0]
+message_142:
+  text: \n<双胞胎>\SINV[1]想要来点新鲜的面包吗？\SINV[0]
+message_150:
+  text: \n<眼镜男>你好，你好！\! 我叫吉诺！
+message_151:
+  text: \n<眼镜男>我知道你在想什么，不……我不是这家店的老板……\! 不过他们每年我生日都会送我一份\c[3]整只披萨\c[0]，这感觉还挺棒的。
+message_160:
+  text: \n<赫克托>\quake[1]\Com[2]汪！ \{汪！ \{汪！\}\} 汪！\! \{汪！ \}汪！ \}汪！\quake[0]<br>\!(我是只好狗！)
+message_170:
+  text: \n<运动男>呼……\! 呼……\! 哦，嘿！\! 怎么了？\! 呼……\!<br>凯尔，你怎么在这儿？<br>你就住这一带吗？
+message_171:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel哦，哇！真没想到会在这儿碰到你，杰！
+message_172:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: \kel\n[8]，这是杰。他是我高中的橄榄球队队长！\! 我不知道你也打篮球啊！
+message_173:
+  text: \n<运动男>呃……\! 呼……\! 我只是来打发时间的。\! 这算是个爱好吧。
+message_174:
+  text: \n<运动男>你今年要参加篮球队的选拔对吧，凯尔？\! 也许你能教我几招你的绝技！
+message_175:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel是啊，肯定的！听起来挺有趣的……
+message_176:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: \kel不过……下次再说吧。\! 我的发小\n[8]这几天就要离开镇子了，所以我们今天一整天都得一起玩。
+message_177:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel不过我之后一定去找你玩！
+message_178:
+  text: \n<运动男>行啊，我们下周再约。\!<br>还是老时间，老地方？
+message_179:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel好！没问题！到时候见！
+message_180:
+  text: \n<运动男>呼……\! 呼……\! 呼……\! 呼……
+message_190:
+  text: \n<皱纹额头>嘿，朋友们！真高兴见到你们。\! 我就是到处扫扫地，捡捡\c[4]垃圾\c[0]，擦擦台面……\!<br>你懂的……\! 都是些日常工作。
+message_191:
+  text: \n<皱纹额头>唉……\! 有那么多要打扫的……\! 一个人根本做不完啊！
+message_200:
+  text: \n<小女孩>我哥迈克尔退学去当音乐家了，所以爸爸对我特别严格……
+message_201:
+  text: \n<小女孩>他有时候会在\c[11]远方广场\c[0]弹吉他！\!<br>他弹得超棒！
+message_210:
+  text: \n<粗眉毛>教得真好！你应该考虑全职当家教！\!<br>明天请再来哦！
+message_220:
+  text: \n<双马尾女士>有空的话一定要来找我们玩哦！
+message_221:
+  text: \n<双马尾女士>我们打算两天后办个乔迁派对。\! 你要是能来就太好了！
+message_230:
+  text: \n<花哨女孩>这家店虽然有点小，但有很多老旧的稀有收藏品。\! 甚至有人专门从城里跑来这里买东西！
+message_240:
+  text: \n<暴躁大叔>嘟囔，嘟囔……\! 水管又坏了……
+message_241:
+  text: \n<暴躁大叔>真该死……\! 看来我只能明天再试了……
+message_250:
+  text: \SINV[2]咔嚓，咔嚓……\! 咔嚓，咔嚓，咔嚓……\SINV[0]
+message_251:
+  text: \n<红眼镜女士>啊，你们好呀！没想到你们这么快就来了！
+message_252:
+  text: \n<红眼镜女士>看这里！\! 打理这些盆栽是我的一个爱好。\!<br>这让我……\! 能缓解压力。
+message_253:
+  text: \n<红眼镜女士>之后我打算给我家孩子金和万斯做今天的晚饭。\! 他们最好别再迟到了……\! 不然……
+message_254:
+  text: \SINV[2]咔嚓，\{咔嚓，咔嚓，\{咔嚓，咔嚓，\{咔嚓！！
+message_260:
+  text: \n<乖狗狗>\quake[1]\{汪！\}汪！\! \{汪！\{汪！\}汪！\}汪！
+message_261:
+  text: \n<艺术家>\Com[2]\{卢卡斯，别废话了！
+message_270:
+  text: 她正埋头认真地画着画。
+message_280:
+  text: \n<美少年>最近生活压力有点大，不过在这里看人来人往，让我想通了很多事。
+message_281:
+  text: \n<美少年>我可能得多来这个公园走走了……\!<br>有时候放松下来，只需要停下来闻闻花香呢！
+message_282:
+  text: \n<美少年>糟糕，你受伤了！\! 给你一个\c[5]创可贴\c[0]。\! 你也可以去\c[11]万物超市\c[0]里的\c[11]药房\c[0]买更多。
+message_283:
+  text: 你获得了\c[5]创可贴\c[0]。
+message_290:
+  text: \n<？？？>唉……\! 难道我什么也做不了吗？
+message_300:
+  text: \n<牧师>我正要去\c[11]教堂\c[0]，不过在布道之前先散散步是我的老习惯了。
+message_301:
+  text: \n<牧师>我从小就有严重的怯场毛病，不过在风景好的地方走走总能让我平静下来！
+message_310:
+  text: \n<回收教徒>我们是回收教徒，是圣桶的信徒！
+message_311:
+  text: \n<回收教徒>既然人人都乱扔垃圾，那人人都得承认自己是\c[4]垃圾\c[0]！
+message_312:
+  text: \n<回收教徒>\Com[2]\{减少使用，重复利用，回收再造！！
+message_320:
+  text: \n<马尾女孩>我和妈妈来\c[11]万物超市\c[0]买健康食品，因为她昨天把家里所有的零食都扔了……
+message_321:
+  text: \n<马尾女孩>我猜是因为爸爸最近只吃垃圾食品，所以她开始疯狂追求健康……\! 为什么不能两者兼得呢？
+message_323:
+  text: \n<马尾女士>我老公一直在吃垃圾食品！\! 我得确保他吃上一顿健康的饭。
+message_330:
+  text: \n<冒失鬼>我老婆一直说我越来越胖、越来越圆，可我们家住得离\c[11]吉诺披萨\c[0]这么近，我实在忍不住啊！
+message_331:
+  text: \n<冒失鬼>哦……\! 唔……\! 披萨……
+message_340:
+  text: \n<跳棋男>太感谢你的帮忙了！\! 我们俩都是这附近的人，不过最近才一起搬进了一栋全新的房子……
+message_341:
+  text: \n<跳棋男>就在\c[11]教堂\c[0]旁边的那条街上。
+message_350:
+  text: \n<诡异男>你好啊，人类！\! 请叫我塔克……
+message_400:
+  text: 一个不起眼的蜂巢。\! 你要去打扰它吗？
+message_420:
+  text: \n<药剂师>你们俩没事吧？\! 有几个路人发现你们俩昏倒在地板上，浑身都是黄蜂蛰的包，就把你们送来了。
+message_421:
+  text: \n<药剂师>我已经给你们处理过了……\! 而且……\! 幸运的是，你们俩看起来都没有过敏，所以应该没事了！
+message_422:
+  text: \n<药剂师>但下次别再去玩黄蜂窝了。\! 那可是开玩笑不得的事！

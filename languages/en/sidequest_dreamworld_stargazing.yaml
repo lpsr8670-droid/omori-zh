@@ -1,0 +1,20 @@
+message_1:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel哇，大姐姐。你真的好高啊……
+message_2:
+  text: \n<PO>谢谢你，小家伙！\!<br>其实大部分时候都挺麻烦的…… <br>不过看星星确实更清楚。
+message_3:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel\Com[2]什么！个子高才不麻烦！\!<br>个子高，什么都好。
+message_4:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel总有一天，我也会长得像你这么高！
+message_5:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: \aub是啊是啊，\n[3]。你就继续做梦吧……
+message_6:
+  text: \n<PO>夜里看着星星，会觉得世上其他一切都变得好渺小。

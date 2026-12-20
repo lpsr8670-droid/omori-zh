@@ -1,0 +1,374 @@
+message_24:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_25:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<陌生人>...
+message_20:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<陌生人>\fn<OMORI_GAME>迷失在这份困惑之中，便藏着万物的根源。
+message_21:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<STRANGER>\fn<OMORI_GAME>你锁起来的真相...\! 无论如何，你都必须找到它。
+message_22:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<STRANGER>\fn<OMORI_GAME>你必须...\! 为了我们两个。
+message_0:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<STRANGER>\fn<OMORI_GAME>这些房间...\! 到处都是破碎的东西...\! 但至少在这里，我能看清你真正的样子。
+message_1:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<STRANGER>\fn<OMORI_GAME>你在这个世界之上创造的那个世界...\! 你造出它，是为了保护这里，还是为了把它藏起来？
+message_2:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<STRANGER>\fn<OMORI_GAME>不管怎样...\! 它都已经变得比你更强大了。
+message_4:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<STRANGER>\fn<OMORI_GAME>当你藏起真相的时候，也把一部分的我一起封印了进去。
+message_5:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<STRANGER>\fn<OMORI_GAME>他一直在等有人来救他，等了这么久。
+message_6:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<STRANGER>\fn<OMORI_GAME>那一天...\! 当你变得一无所有...\! 我被撕成了两半。\! 你觉得哪一边更痛呢？
+message_8:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<STRANGER>\fn<OMORI_GAME>我想你，\n[8]。\! 你一直是那个我能依靠、愿意听我说的人。
+message_9:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<陌生人>\fn<OMORI_GAME>我的烦恼...我的希望...我的梦想...\! 你全都知道。
+message_10:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<STRANGER>\fn<OMORI_GAME>所以如果你还在那里的话...\! 请让我的话再一次传到你耳边吧。
+message_46:
+  text: 一朵雏菊。
+message_11:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<STRANGER>\fn<OMORI_GAME>那些因为我们而受苦的朋友们。\! 我们还能说他们是朋友吗？
+message_12:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<STRANGER>\fn<OMORI_GAME>无论我多么希望，一切都无法回到从前了。
+message_13:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<STRANGER>\fn<OMORI_GAME>可为什么我心里还有一部分不肯放手？
+message_14:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<STRANGER>\fn<OMORI_GAME>我们还有希望吗，\n[8]？
+message_15:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<陌生人>\fn<OMORI_GAME>那时候……\! 我只想挽回剩下的一切。\!<br>可就算这样……\! 你还是抛下了我，\n[8]……
+message_16:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<STRANGER>\fn<OMORI_GAME>我等了那么久，等你回来。
+message_17:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<STRANGER>\fn<OMORI_GAME>就算现在见到你...\! 我也没法好好思考。\! 我能感觉到心在痛，只想捂住脸躲起来。
+message_67:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<STRANGER>\fn<OMORI_GAME>我有好多话想对你说...\! 可这些话就是说不出口。
+message_66:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<STRANGER>\fn<OMORI_GAME>我只是...\! 我等了那么久，等你回来，\n[8]...\! 可是...\! 你始终没有回来。
+message_68:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<STRANGER>\fn<OMORI_GAME>我不知道该不该道歉...
+message_18:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<STRANGER>\fn<OMORI_GAME>这么久以来，你一直把真相拒之门外。
+message_19:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<STRANGER>\fn<OMORI_GAME>但有什么东西让它漏了出来。
+message_27:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<STRANGER>\fn<OMORI_GAME>而它留下的那个洞...\! 除非你找到一切的根源，否则它会一直扩大。
+message_28:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<STRANGER>\fn<OMORI_GAME>那个见过真相的人...
+message_29:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<STRANGER>\fn<OMORI_GAME>你愿意带我去找他吗，\n[8]？
+message_23:
+  text: 一个空鱼缸。
+message_26:
+  text: \n<妈妈>\"\n[8]...\! 我们要搬走了。\"
+message_30:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<陌生人>\fn<OMORI_GAME>\n[8]...\! 真相就在这里。
+message_31:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<陌生人>\fn<OMORI_GAME>你已经逃避这件事太久了。
+message_33:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<陌生人>\fn<OMORI_GAME>但这一次，我们可以一起面对。
+message_34:
+  text: \n<贝瑟尔>我...\| 我好抱歉。
+message_35:
+  text: \n<贝瑟尔>你会原谅我吗？\| 我最好的朋友...
+message_36:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<陌生人>\fn<OMORI_GAME>\n[8]...\| 你逃避真相已经逃避了这么久...\| 你到底还要逃到什么时候？
+message_37:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<陌生人>\fn<OMORI_GAME>我不会再让这一切重演...
+message_38:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<陌生人>\fn<OMORI_GAME>我...\| 我不会再让你离开我了，\n[8]...
+message_39:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<陌生人>\fn<OMORI_GAME>不会再有下一次了。
+message_40:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<陌生人>\fn<OMORI_GAME>\n[8]...
+message_45:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<陌生人>\fn<OMORI_GAME>如果你不肯面对真相...\! 那就面对我吧。
+message_41:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<陌生人>\fn<OMORI_GAME>面对你亲手带给自己所爱之人的痛苦吧...
+message_42:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<陌生人>\fn<OMORI_GAME>清楚自己已经失去了什么的那种痛楚...
+message_43:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<陌生人>\fn<OMORI_GAME>还有憎恨自己太过懦弱，什么都不敢改变...
+message_44:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<陌生人>\fn<OMORI_GAME>就让这些感情在这里把你吞掉吧...\! 直到你的内在彻底腐烂。
+message_47:
+  text: '\>陌生人: \<\fn<OMORI_GAME>
+
+    '
+message_48:
+  text: '\>陌生人: \<\fn<OMORI_GAME>
+
+    '
+message_49:
+  text: '\>陌生人: \<\fn<OMORI_GAME>
+
+    '
+message_50:
+  text: '\>陌生人: \<\fn<OMORI_GAME>
+
+    '
+message_51:
+  text: '\>陌生人: \<\fn<OMORI_GAME>
+
+    '
+message_52:
+  text: '\>陌生人: \<\fn<OMORI_GAME>
+
+    '
+message_53:
+  text: '\>陌生人: \<\fn<OMORI_GAME>\n[8]...\! 我一次次地向你伸出手...‎\! 你为什么都不回应？
+
+    '
+message_54:
+  text: '\>陌生人: \<\fn<OMORI_GAME>你答应过我会一起面对...‎\! 可你却把我一个人丢下了。
+
+    '
+message_55:
+  text: '\>陌生人: \<\fn<OMORI_GAME>如果我们无法一起面对...‎\! 那至少能在这里永远在一起。
+
+    '
+message_56:
+  text: '\>陌生人: \<\fn<OMORI_GAME>\n[8]...\! 我会把你永远困在这里陪着我。
+
+    '
+message_57:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<陌生人>\fn<OMORI_GAME>所以你选择了那样活下去。\! 我在想...\! 那真的能叫做活着吗？
+message_58:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: \n<陌生人>\fn<OMORI_GAME>把我留在这里吧。\! 我已经没有希望了。
+message_59:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_60:
+  text: \n[8]……\!你终于来了。\bas
+message_61:
+  text: 我一直梦想着你会回来找我……\!<br>但也许已经太迟了。\bas
+message_62:
+  text: \bas那一天的真相会很难接受。
+message_63:
+  text: \bas当你看到它时……\!你必须坚强起来。
+message_64:
+  text: \bas如果你能做到的话……
+message_65:
+  text: \bas求你了……\!原谅我……
+message_69:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_70:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_71:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_72:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_73:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_74:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_75:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_76:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_77:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_78:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_79:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_80:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_81:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_82:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_83:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_84:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_85:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_86:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_87:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_88:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_89:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_90:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_91:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_92:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_93:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_94:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_95:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_96:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_97:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_98:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_99:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_100:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null
+message_101:
+  faceset: MainCharacter_Basil
+  faceindex: 8
+  text: null

@@ -1,0 +1,156 @@
+message_0:
+  text: 你能听到大声的音乐从<br>HEADPHONE KID的耳机里传出来。
+message_1:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel戳戳……
+message_2:
+  text: \n<HEADPHONES KID>\Com[2]咦！\! 你们是谁！？\! 干什么？
+message_3:
+  text: \n<HEADPHONES KID>...
+message_4:
+  faceset: MainCharacters_Faraway
+  faceindex: 16
+  text: \kel哦……\! 嘿！\! 是JESSE吧？\!<br>我们是……\! 嗯……\! 我们是你爸爸的朋友……
+message_5:
+  faceset: MainCharacters_Faraway
+  faceindex: 24
+  text: \kel他让我们叫你下楼去客厅吃蛋糕！
+message_6:
+  text: \n<戴耳机的小孩>爸爸和一群青少年是朋友？\!好奇怪哦...
+message_7:
+  faceset: MainCharacters_Faraway
+  faceindex: 22
+  text: \kel怎么一副愁眉苦脸？不是今天你生日吗？\!<br>为什么不下来庆祝一下呢？\!<br>你爸爸还给你准备了个酷炫的礼物呢！
+message_8:
+  text: \n<戴耳机的男孩>\quake[1]呜呜呜呜呜呜……\quake[0]\!<br>\Com[2]我跟我爸说过了，不用给我准备任何东西的！
+message_9:
+  text: \n<耳机男孩>\Com[2]你就告诉他，把东西全都还回来，然后给我滚出我的房间！
+message_10:
+  faceset: MainCharacters_Faraway
+  faceindex: 21
+  text: \kel喂！我可不喜欢你这种态度...\!<br>\Com[2]你到底跟你爸有什么过不去啊！？
+message_11:
+  text: \n<耳机男孩>...
+message_12:
+  text: \n<耳机男孩>唉...\! 你看到我这儿这些超酷的东西了吗？
+message_13:
+  text: \n<HEADPHONES KID>我……\! 这些都是妈妈给我的。
+message_14:
+  text: \n<耳机男孩>妈妈现在已经不住这儿了，但她还是会经常寄这种东西给我……
+message_15:
+  text: \n<HEADPHONES KID>但是爸爸……\! 爸爸不懂潮流……\! <br>他送的东西不会比我已有的更好。\! 所以……\! 他送什么都是浪费钱……
+message_16:
+  text: \n<HEADPHONES KID>所以即使是我的生日……\!<br>\Com[2]他不需要给我买任何东西！
+message_17:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel但是……他这么做是因为他愿意！\!<br>你应该下去庆祝。\!<br>这对他来说比你想象的更重要！
+message_18:
+  text: \n<HEADPHONES KID>但是……\! 我……
+message_19:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: \kel\Com[2]就去吧！
+message_20:
+  text: \n<戴耳机的男孩>\Com[2]喂！你在干什么！？
+message_21:
+  faceset: MainCharacters_Faraway
+  faceindex: 21
+  text: \kel你会这样，是因为你在乎他，对吧！？\!<br>他这么做，也是因为他在乎你啊！
+message_22:
+  faceset: MainCharacters_Faraway
+  faceindex: 22
+  text: \kel就算你打算把他晾在一边，他也至少该得到一个解释！
+message_23:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel现在就去客厅跟他谈谈！\!<br>你不谈完就别想坐这把椅子！
+message_24:
+  text: \n<戴耳机的男孩>……
+message_25:
+  text: \n<戴耳机的男孩>哼……\!你真是强人所难……
+message_26:
+  text: \n<戴耳机的男孩>……\!可是……\!那我去看看爸爸好了……
+message_60:
+  faceset: MainCharacters_Faraway
+  faceindex: 38
+  text: \her哇，凯尔……\!你真的很成熟呢……
+message_61:
+  faceset: MainCharacters_Faraway
+  faceindex: 15
+  text: \kel是嘛？
+message_62:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: \her嗯……\!我看得出来你真的长大了。\!看来你不再是小孩子了。
+message_63:
+  faceset: MainCharacters_Faraway
+  faceindex: 22
+  text: \kel呜呜……为什么不行？\!大人一点都不好玩……\!还是当小孩好多了！
+message_64:
+  faceset: MainCharacters_Faraway
+  faceindex: 41
+  text: \her……\|算了……\!就当我什么都没说……
+message_28:
+  text: \n<额头起皱的男人>\{\{\Com[2]\SINV[1]生日快乐，儿子！！！
+message_29:
+  text: \n<额头起皱的男人>我知道我们没什么钱，但是……\!<br>我去给你买了个我觉得你会喜欢的东西……
+message_30:
+  text: \n<HEADPHONES KID>爸爸……\! 你不用……
+message_31:
+  text: \n<WRINKLY FOREHEAD>给你！\! 是个新游戏，叫 \c[4]超级无敌芽鼹鼠终结者 - \c[4]鼹鼠的复仇 III\c[0]！
+message_32:
+  text: \n<WRINKLY FOREHEAD>这些新玩意儿我也搞不太懂，但我觉得你应该会喜欢！
+message_33:
+  text: \n<戴耳机的男孩>爸爸...\!我...\!我没有能玩这个游戏的游戏机...
+message_34:
+  text: \n<满是皱纹的额头>游戏...\!游戏机？\!<br>啊...\!抱歉，我听不懂...
+message_35:
+  text: \n<戴耳机的男孩>爸爸...\!我...
+message_36:
+  text: \n<满是皱纹的额头>儿子！\!我知道没有你妈妈的日子过得很辛苦...\!<br>但我要让你知道，我一直都在你身边支持你！
+message_37:
+  text: \n<戴耳机的男孩>\com[2]爸！别操心我了！\!<br>我很好！\! 你还是操心操心自己吧！
+message_38:
+  text: \n<满脸皱纹>哦，杰西……这事我做不到。\!<br>你毕竟是我的儿子啊！\! 我怎么可能不担心你！
+message_39:
+  text: \n<满脸皱纹>虽然我给不了你像你妈妈那么好的东西……\!<br>但你也不能怪我尽力了，对吧？
+message_40:
+  text: \n<满脸皱纹>每次见到你，我都觉得你怎么长得这么快……
+message_41:
+  text: \n<满脸皱纹>等你再大一些……\! 大概就完全不需要我了……\! 所以现在就让我留在你的生活里吧，好吗？
+message_42:
+  text: \n<满脸皱纹>那么……\! 我知道今天是你的生日……\! 我也知道你现在喜欢一个人待着……\! 所以你把这块\c[3]蛋糕\c[0]带回房间吃，好不好？
+message_43:
+  text: \n<满脸皱纹>是草莓味的……\! 你最喜欢的……
+message_44:
+  text: \n<HEADPHONES KID>...
+message_45:
+  text: \n<HEADPHONES KID>没……\! 没关系，爸爸……\! 我在这里吃也可以。
+message_46:
+  text: \n<WRINKLY FOREHEAD>哦！你确定吗？\!<br>你通常都把食物带回房间吃……
+message_47:
+  text: \n<戴耳机的男孩>……
+message_48:
+  text: \n<HEADPHONES KID>\}吸鼻子……\! 吸鼻子……\! 爸爸……\! 我……\! 对不起……
+message_49:
+  text: \n<WRINKLY FOREHEAD>\Com[2]事、什么事啊，儿子！？\! \Com[2]你、你还好吧！？\!<br>是不是我哪里做错了！？
+message_50:
+  text: \n<HEADPHONES KID>\}不...不要...\!我没事...\!<br>谢谢你送的礼物，爸爸...\!我...\!抽了抽鼻子...\!我真的好喜欢...
+message_51:
+  text: \n<WRINKLY FOREHEAD>谢谢你劝我儿子下来。\! 你们都是真正的好朋友！
+message_52:
+  text: \n<WRINKLY FOREHEAD>请，和我们一起吃蛋糕吧！\! 我从打折筐里买的，因为明天就过期了……\! 但味道还不错！
+message_53:
+  text: \n<HEADPHONES KID>\}抽泣……\! 抽泣……\! 爸爸……
+message_55:
+  text: \n<WRINKLY FOREHEAD>今天是我儿子10岁生日！\! ……\! 但他就是不肯离开房间让我们庆祝！
+message_56:
+  text: \n<WRINKLY FOREHEAD>叹……\! 我还给他买了蛋糕……
+message_57:
+  text: 你得到了 \c[3]一块蛋糕\c[0]！
+message_58:
+  text: 一块令人难过的 \c[3]蛋糕\c[0]。
+message_59:
+  text: 一块苦乐参半的\c[3]蛋糕\c[0]。

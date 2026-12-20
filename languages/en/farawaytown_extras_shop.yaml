@@ -1,0 +1,232 @@
+message_1:
+  text: \n<超市阿姨>你好\! 你是要 美味 \c[3]鱼\c[0] 吗?\! 是!
+message_2:
+  text: \n<超市阿姨>好的\! 谢谢你, 孩子!
+message_3:
+  text: \n<超市阿姨>你好\! 你是要 \c[3]鱼\c[0] 吗?\! 是!
+message_4:
+  text: 你得到了\c[4]肉\c[0]。
+message_5:
+  text: 你得到了\c[3]鱼\c[0]。
+message_6:
+  text: \n<超市阿姨>抱歉。\! 没钱。
+message_100:
+  text: \n<超市阿姨>这个价格可以吗? $<SHOPTOTAL>.00.\^
+message_101:
+  text: \n<超市阿姨>装不下了，抱歉！\.\^
+message_102:
+  text: \n<超市阿姨>多少钱？\.\^
+message_103:
+  text: \n<超市阿姨>多少钱？\.\^
+message_104:
+  text: \n<超市阿姨>这个价格可以吗？$<SHOPTOTAL>.00。
+message_105:
+  text: \n<超市阿姨>干得好。
+message_106:
+  text: \n<超市阿姨>好的。
+message_7:
+  text: \n<面包师傅>欢迎光临我们家面包店！想要点什么？
+message_8:
+  text: \n<面包师傅>好眼光！我马上帮你包起来！
+message_9:
+  text: \n<面包师傅>你的钱不够买我们这么香的面包哦！
+message_80:
+  text: \n<面包师傅>好的！一共是$<SHOPTOTAL>.00。\.\^
+message_81:
+  text: \n<面包师傅>看来你只能拿这么多。\.\^
+message_82:
+  text: \n<面包师傅>你要买几个？\.\^
+message_83:
+  text: \n<面包师傅>哦？你想卖点东西给我们？
+message_84:
+  text: \n<面包师傅>一共是$<SHOPTOTAL>.00。\.\^
+message_85:
+  text: \n<MR. BAKER>谢谢惠顾，欢迎下次再来！
+message_86:
+  text: \n<MR. BAKER>哦？你改主意了？
+message_10:
+  text: \n<MRS. BAKER>哎呀，是你们呀，孩子们！\!我家也有个跟你们差不多大的孩子。\!<br>他总是跟一群讨厌的家伙到处乱跑，还戴着那顶可怕的假发……
+message_11:
+  text: \n<MRS. BAKER>他真该学学他的哥哥姐姐们，成熟负责一点！
+message_12:
+  text: \n<MRS. BAKER>这家面包店已经开了四代啦，从我妈妈渡海来到这儿的时候就开始咯！
+message_13:
+  text: \n<MRS. BAKER>我希望有一天，我的孩子们能接手这家面包店，把传统延续下去……\!那对我和我丈夫来说就是最大的幸福了！
+message_14:
+  text: \n<MISS CANDICE>嗨～嗨！是我呀！\!快乐又开朗的坎迪斯小姐！<br>今天想要点什么？笑一个，笑一个！
+message_15:
+  text: \n<MISS CANDICE>谢谢你！笑一个，笑一个！
+message_16:
+  text: \n<MISS CANDICE>哎呀……\!你的钱好像不太够呢！\!<br>笑一个，笑一个！
+message_70:
+  text: \n<MISS CANDICE>没问题！一共是$<SHOPTOTAL>.00元。<br>笑一个，笑一个！\.\^
+message_71:
+  text: \n<MISS CANDICE>抱歉，你好像拿不下这么多东西哦！\!<br>笑一个，笑一个！\.\^
+message_72:
+  text: \n<MISS CANDICE>太好了！你要几个呀？笑一个，笑一个！\.\^
+message_73:
+  text: \n<MISS CANDICE>这是？你要卖给我吗？笑一个，笑一个！\.\^
+message_74:
+  text: \n<MISS CANDICE>我想我出这个价！笑一个，笑一个！\.\^
+message_75:
+  text: \n<MISS CANDICE>太感谢啦！笑一个，笑一个！
+message_76:
+  text: \n<MISS CANDICE>哦，没关系的！这样就好啦！<br>笑一个，笑一个！
+message_77:
+  text: \n<MISS CANDICE>欢迎下次再来！\!（不然……）
+message_78:
+  text: \n<MISS CANDICE>笑一个，笑一个！
+message_17:
+  text: \n<PHARMACIST>孩子们，你们需要治擦伤割伤的药吗？
+message_18:
+  text: \n<PHARMACIST>不知道我儿子布伦特在家怎么样了……\!<br>希望我不在，他不会太孤单。
+message_90:
+  text: \n<PHARMACIST>好的，孩子。一共是$<SHOPTOTAL>.00元。\.\^
+message_91:
+  text: \n<PHARMACIST>孩子，你拿不了更多了！\.\^
+message_92:
+  text: \n<PHARMACIST>当然可以。孩子，你要几个？\.\^
+message_93:
+  text: \n<PHARMACIST>哦，你是想让我买点东西？\.\^
+message_94:
+  text: \n<PHARMACIST>好的，孩子。一共是$<SHOPTOTAL>.00元。\.\^
+message_95:
+  text: \n<PHARMACIST>谢谢你。欢迎再来，孩子！
+message_96:
+  text: \n<PHARMACIST>怎么样，改主意了吗？
+message_97:
+  text: \n<PHARMACIST>给你，孩子……路上小心！
+message_98:
+  text: \n<PHARMACIST>你的钱不够买这个，孩子。
+message_19:
+  text: \n<SHOPKEEP>哟，小子们！看到想要的就跟我说一声！
+message_20:
+  text: \n<SHOPKEEP>多谢惠顾。\!希望你会喜欢这些几乎全新的宝贝。
+message_21:
+  text: \n<SHOPKEEP>哇哦，你的钱好像不太够。\!抱歉啦，小子。
+message_40:
+  text: \n<SHOPKEEP>这样可以吗？一共是$<SHOPTOTAL>.00。\.\^
+message_41:
+  text: \n<SHOPKEEP>你带的那个已经太多了。我可不想把你塞爆！\.\^
+message_42:
+  text: \n<SHOPKEEP>当然可以，小子。你要几个？\.\^
+message_43:
+  text: \n<SHOPKEEP>爱好屋可不只是模型店……这里还是当铺哦！\!<br>你不想要的东西我都收！\!今天想卖点什么？
+message_44:
+  text: \n<SHOPKEEP>给你$<SHOPTOTAL>.00，怎么样？\.\^
+message_45:
+  text: \n<SHOPKEEP>谢啦，小子！
+message_46:
+  text: \n<SHOPKEEP>所以，你改主意了？
+message_700:
+  text: \n<SHOPKEEP>那些你想卖几个？\.\^
+message_22:
+  text: \n<PIZZA MAN>你好，欢迎光临\c[11]吉诺披萨\c[0]！\!<br>想吃点什么？
+message_23:
+  text: \n<PIZZA MAN>好品味！马上就好！
+message_24:
+  text: \n<PIZZA MAN>唔……？Purchase Item?……<br>\! 啊不，一份？Purchase Item?，马上就好！
+message_25:
+  text: \n<PIZZA MAN>抱歉……要是能给你，我肯定给你！<br>等凑够钱了再来吧！
+message_50:
+  text: \n<PIZZA MAN>好嘞！一共是……$<SHOPTOTAL>.00。\.\^
+message_51:
+  text: \n<PIZZA MAN>你确定拿得下这么多？\!<br>看着不太像啊……\.\^
+message_52:
+  text: \n<PIZZA MAN>好嘞！你要几个？\.\^
+message_53:
+  text: \n<PIZZA MAN>行啊……你要卖几个？\.\^
+message_54:
+  text: \n<PIZZA MAN>嗯……你觉得这个行吗？
+message_55:
+  text: \n<PIZZA MAN>太感谢啦！
+message_56:
+  text: \n<PIZZA MAN>啊……你改主意了？
+message_26:
+  text: \n<FIX-IT GUY>欢迎光临\c[11]FIX-IT\c[0]……<br>在这里你能买东西，还能\c[11]自己动手修\c[0]！\!<br>想来点什么？
+message_27:
+  text: \n<FIX-IT GUY>太好了！我马上帮你包起来。
+message_28:
+  text: \n<FIX-IT GUY>抱歉啊老兄。你身上的钱不够买这个。
+message_60:
+  text: \n<FIX-IT GUY>这样行吗？总共是$<SHOPTOTAL>.00。\.\^
+message_61:
+  text: \n<FIX-IT GUY>你没地方装了！\.\^
+message_62:
+  text: \n<修理师傅>你要买几个？\.\^
+message_63:
+  text: \n<修理师傅>你要卖掉几个？\.\^
+message_64:
+  text: \n<修理师傅>总共是……大概这么多。\.\^
+message_65:
+  text: \n<修理师傅>干得好。
+message_66:
+  text: \n<修理师傅>好吧……那就这样吧。
+message_120:
+  text: \n<橙汁男>太好了！这个怎么样？
+message_121:
+  text: \n<橙汁男>你拿不了那么多果汁！
+message_122:
+  text: \n<橙汁男>你要买几瓶？
+message_123:
+  text: \n<橙汁男>你要卖几瓶？
+message_124:
+  text: \n<橙汁男>总共是……$<SHOPTOTAL>.00。
+message_125:
+  text: \n<橙汁男>谢谢！
+message_126:
+  text: \n<橙汁男>不要吗？可是这很健康啊……
+message_130:
+  text: \n<苹果男>太好了！这个怎么样？
+message_131:
+  text: \n<苹果男>你拿不了那么多果汁！
+message_132:
+  text: \n<苹果男>你要买几瓶？
+message_133:
+  text: \n<苹果男>你要卖几瓶？
+message_134:
+  text: \n<苹果男>总共是……$<SHOPTOTAL>.00。
+message_135:
+  text: \n<苹果男>谢谢！
+message_136:
+  text: \n<苹果男>不要吗？可是这很健康啊……
+message_30:
+  text: \n<超市收银员>现在市面上的玉米蒸肉卷种类可真多啊\! 那些花里胡哨的我可不需要。罐头玉米蒸肉卷对我来说就够了！
+message_31:
+  text: \n<超市收银员>在我看来，食物只是酱汁的载体。
+message_32:
+  text: \n<超市收银员>如果你觉得有压力，要不要来点茶？\! 伯爵茶和洋甘菊都不错，但我最喜欢珍珠奶茶！
+message_33:
+  text: \n<超市收银员>食物对我来说没什么吸引力，但工作总得有人做\! 不过我确实挺喜欢鸡块的。
+message_34:
+  text: \n<超市收银员>我最爱大葱了\!<br>又好吃又有营养！
+message_140:
+  text: 一台自动售货机。\!<br>要花$1.00买一瓶\c[3]美味汽水\c[0]吗？\$
+message_142:
+  text: 你的钱不够。
+message_144:
+  text: 你没有空间装下\c[3]美味汽水\c[0]了。
+message_143:
+  text: 一瓶冰凉的\c[3]美味汽水\c[0]从自动售货机里掉了出来！
+message_141:
+  text: 一台自动贩卖机。\! 什么都卖光了。
+message_201:
+  text: \n<卖肉男>我只有一份工作，就是卖\c[4]肉\c[0]！
+message_202:
+  text: \n<卖肉男>连我都搬不动那么多\c[4]肉\c[0]。
+message_203:
+  text: \n<肉店老板>我能切开这块\c[4]肉\c[0]，可切不动我的价格。
+message_204:
+  text: \n<卖肉男>好吧，拿好。\! 享用美味的\c[4]肉\c[0]吧！
+message_205:
+  text: \n<卖肉男>你要来几份？\.\^
+message_206:
+  text: \n<卖肉男>怎么样？总价是 $<SHOPTOTAL>.00。\.\^
+message_207:
+  text: \n<卖肉男>没问题，唰的一下就好了。
+message_208:
+  text: \n<卖肉男>改主意了？
+message_209:
+  text: \n<卖肉男>希望我们还能再\c[4]肉\c[0]（见面）。
+message_300:
+  text: \n<维修店员工>曼多把这儿的活儿全推给我了。\! 梯子都被卖光了，我怎么够得到最上层的货架？

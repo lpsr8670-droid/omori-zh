@@ -1,0 +1,12 @@
+message_1:
+  text: \n<SHOPKEEP>喂！我看你盯着那个电子游戏了！\!<br>它叫做 CAPT. SPACEBOY'S SPACE ADVENTURE。
+message_2:
+  text: \n<SHOPKEEP>几年前它更受欢迎，但至今仍保留着一些竞技玩家。
+message_3:
+  text: \n<SHOPKEEP>镇上的人都试过，但我得告诉你，我至今仍保持着最高分！嘿嘿…… \!<br>如果你能打破它，我会给你一些酷东西。
+message_4:
+  text: \n<SHOPKEEP>嗯，让我印象深刻……\! 你真的打破了我的分数！\! 看来我得为新一代腾出位置了，嘿嘿……
+message_5:
+  text: \n<SHOPKEEP>这是你的奖品，如承诺！\! 我只把这个送给我认为真的很酷的人。
+message_6:
+  text: 你得到了 \c[13]COOL GLASSES\c[0]！

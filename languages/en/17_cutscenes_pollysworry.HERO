@@ -1,0 +1,196 @@
+message_0:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \{\com[2]嗨，\n[8]！！\}\!<br>一大早就跟你说声好，嘿嘿。\kel
+message_1:
+  faceset: MainCharacters_Faraway
+  faceindex: 15
+  text: 呃……\!其实都到中午了。\!希罗说要到今天晚饭时分才回来，所以我想着晚点再来。\kel
+message_2:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: 妈妈让我在她回来前去\c[11]远方广场\c[0]买点东西，而且……\!我觉得我们一起去会更有趣！\kel
+message_3:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 你想一起去吗，\n[8]？\!<br>你当然想！\!走吧……\kel
+message_4:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 让我想想……\!我记得我们得先去\c[11]吉诺披萨\c[0]，还有\c[11]异世界超市\c[0]里的面包店……\!带路吧，\n[8]！\kel
+message_20:
+  text: \c[11]吉诺披萨\c[0]简直太赞了！\!这盘芝士披萨又恶心、又脏、又油腻……正合我意！\kim
+message_21:
+  text: \Com[2]\{开吃吧！！\kim
+message_22:
+  text: 那么……\!嚼嚼……\!嚼嚼……\!嚼嚼……\!我们今天还是去我们的秘密基地玩，对吧？\ang
+message_23:
+  text: 我要带上我的钓鱼竿！\!嚼嚼……\!我自己做的……\!嚼嚼……昨天用一根超棒的树枝和一根跳绳做的。\!<br>你说这能管用吗，查理？\ang
+message_24:
+  text: ……\cha
+message_25:
+  text: 嘿。\!那我们要去秘密基地吗？\!嚼嚼…… \!<br>那可是约会圣地啊！\!嚼嚼……\!我一定会带上我的某位心上人。\mav
+message_26:
+  text: 游泳……\!嚼嚼嚼嚼……\!听起来…… \!<br>嚼嚼嚼嚼嚼嚼嚼嚼……\! <br>挺好玩的。\van
+message_27:
+  text: 好哇！\!嚼嚼……\!你们一个个跟小孩似的瞎胡闹，<br>我可要忙着打水漂哦！\kim
+message_28:
+  text: 我这一整个星期都在找完美的……\!零食……\!石头！\kim
+message_29:
+  text: 呵。\!零食……\!你想怎么试随你，KIM，但你永远破不了奥布里的纪录！\mav
+message_30:
+  text: 闭嘴，MIKHAEL！\!女生怎么可能愿意……\!嚼……\!跟你去湖边，除非你掏钱请客！\kim
+message_31:
+  text: 我说了叫我「大梅弗」- <br>\{\Com[2]\quake[1]里克！！\! \Com[2]我舌头打结啦！！\mav
+message_32:
+  text: \{\sinv[2]哈哈哈哈哈哈哈哈哈哈！！\!\}<br>真是个废物！\kim
+message_33:
+  text: \quake[1]\{呜哇啊啊啊！！主人，你没事吧！？\ang
+message_34:
+  text: \quake[1]\{都、都怪你啦，KIM！\mav
+message_35:
+  text: \{\Com[2]\sinv[2]哈\{哈哈哈\{哈哈哈哈哈哈！！\!\kim
+message_36:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: 我们去面包店吧！\!我妈妈在那儿订了货！\kel
+message_60:
+  faceset: MainCharacters_Faraway
+  faceindex: 18
+  text: 烘焙点心……\!搞定！\!三明治……\!搞定！\kel
+message_61:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 东西都齐了，时间也刚刚好。\! <br>太阳看起来快要下山了！\kel
+message_62:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: 回我家吧。<br>希罗应该快到家了！\kel
+message_63:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 现在只差去 \c[11]OTHERMART\c[0] 买饼干了！\kel
+message_64:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 现在只差去 \c[11]GINO'S PIZZA\c[0] 取我们的订单了！\kel
+message_80:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 在我们进去之前……\! 我得先说一声，我买菜花了这么长时间，我妈妈可能会有点生气。\kel
+message_81:
+  faceset: MainCharacters_Faraway
+  faceindex: 15
+  text: 我本来应该在中午左右就把东西都买回来的，<br>结果我忙着做别的事就忘了……\! <br>唉，你是知道的。\kel
+message_82:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 不过没关系，我想到了一个解决办法！\kel
+message_83:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 所以……\! 我觉得……\! 你应该先进去。\!<br>这样她就会先看到你，然后特别兴奋。\! <br>而最重要的是……\! 她就会忘了骂我！\kel
+message_84:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 怎么样？这对大家都好嘛！嘿嘿！\!<br>明白了吗？\! 好，走吧！\kel
+message_100:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \{\{\sinv[1]妈妈，\n[8]回来啦！！\kel
+message_101:
+  text: \Com[2]你怎么这么久才回来，凯尔？我几个小时前就让你去了！<br>买几个三明治要多久啊-\n<凯尔的妈妈>
+message_102:
+  text: 哎呀，是\n[8]吗？\! 肯定是他！\n<凯尔的妈妈>
+message_103:
+  text: 又见到你真是太好了！\! 可是亲爱的……你看起来好瘦啊……你有好好吃饭吗？\n<凯尔的妈妈>
+message_104:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 妈，你要的东西都买回来了！\kel
+message_105:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 快点，\n[8]！我们去楼上的我房间吧！\kel
+message_106:
+  text: \Com[2]哎，等一下，小伙子-\n<凯尔的妈妈>
+message_107:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 拜拜，妈妈！晚饭的时候见！\kel
+message_120:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 喏，就是这里了……别客气，当自己家一样！\!<br>看！我弄到了篮筐，还有录音机，都是<br>我一直想要的。\! 来，我给你放首歌！\kel
+message_121:
+  faceset: MainCharacters_Faraway
+  faceindex: 13
+  text: 嗯，挺棒的吧。\kel
+message_122:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 不过妈妈不让我开太大声，她说对萨莉不好。\kel
+message_123:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 哦，等等！\! 你还没见过萨莉吧？\kel
+message_124:
+  faceset: MainCharacters_Faraway
+  faceindex: 13
+  text: 嘿嘿！\! 猜猜怎么着，\n[8]！\! <br>我当哥哥啦！\kel
+message_125:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: 萨莉是我的小妹妹。\! 妈妈大概会在晚饭时把她抱下楼。\! 她小小的，特别可爱，嘿嘿！\kel
+message_126:
+  text: \Com[2]凯尔！\! 门口有个女孩！<br>她说是来找你的！\n<凯尔的妈妈>
+message_127:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 咦？会是谁呢？\kel
+message_140:
+  text: 嗨，凯尔……嗨，\n[8]……\! 打、打扰了。\n<波莉>
+message_141:
+  text: 我想问问你知不知道贝瑟尔在哪儿。\!<br>我以为他跟你在一起呢。\n<波莉>
+message_142:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: 贝瑟尔？\! 嗯……\! 不，抱歉。\! 我们一整天都没见过他。\kel
+message_143:
+  text: 哦，没关系的！\! 我……\! 我相信他总会出现的。\! <br>他之前跑出去了，到现在还没回来……\n<波莉>
+message_144:
+  text: 如果你们见到他，能让他回家吗？\!<br>我真的很担心他。\n<波莉>
+message_145:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: 当然可以，波莉！\! 我们会留意的。\kel
+message_146:
+  text: 谢谢……\! 我就知道你们靠得住！\n<波莉>
+message_147:
+  faceset: MainCharacters_Faraway
+  faceindex: 18
+  text: '...\kel'
+message_148:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: 贝瑟尔今天不见了？\! 我有种不祥的预感……\!<br>尤其是奥布里和滑板帮那帮人还在附近。\! <br>也许我们该在天黑前把他找回来。\kel
+message_149:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 妈妈，我们能去找找他吗？\! 求求你了嘛？\kel
+message_150:
+  text: 嗯……\! 那小姑娘看起来确实担心得厉害。\!<br>\sinv[1]唉……\sinv[0]\! 好吧。\! 一定要在晚饭前回家！\n<凯尔的妈妈>
+message_154:
+  text: 一定要在晚饭前回家！\! 我可不想去年那种事再来一次！\n<凯尔的妈妈>
+message_151:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: 贝瑟尔？\! 嗯……\! 我们之前在公园见过他，但那已经是好一会儿前的事了。\kel
+message_152:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: 贝瑟尔今天不见了？\! 我有种不祥的预感……<br>尤其是奥布里和滑板帮那帮人还在附近。\!\kel
+message_153:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: 唔……贝瑟尔会不会躲在\c[11]远方公园\c[0]的什么地方？\kel

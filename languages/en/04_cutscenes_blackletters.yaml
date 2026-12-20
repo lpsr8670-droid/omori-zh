@@ -1,0 +1,24 @@
+message_0:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: 奥默里！原来你躲在这儿！\kel
+message_1:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: 你见过贝瑟尔吗？<br>\!我们到处都找不到他。\her
+message_2:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: 贝瑟尔...\! 他就像凭空消失了一样。\!<br>我们到处都找不到他...\! 我连玛丽都问过了，她也不知情。\her
+message_3:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 我们打算回贝瑟尔家看看有没有漏掉什么。\! 带路就交给你了，奥默里？\aub
+message_114:
+  text: 地板上有一个信封。\! 要捡起来吗？
+message_103:
+  text: 你获得了\c[4]信件清单\c[0]和\c[4]地图\c[0]。
+message_104:
+  text: 按 \DII[pageup] 查看。
+message_105:
+  text: 按 \DII[pagedown] 查看\c[4]地图\c[0]。

@@ -1,0 +1,202 @@
+message_0:
+  text: \Com[2]止步，孩子们！\!<br>你们现在正进入...的势力范围\spg
+message_1:
+  text: 太空海盗的头目...\!<br>太阳系的霸主...\!<br>宇宙的王子...\spg
+message_2:
+  text: 独一无二的太空男——\! 我是说...\! 呃...\!<br>你们正进入... \!太空...\! 男友的家。\spg
+message_3:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: 哇，太空海盗的头目就住这儿？\!<br>\{太酷了！！\}\kel
+message_4:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: 我也想当太空海盗！\kel
+message_5:
+  text: 是啊，嗯...\! 我曾经也是...\! 以前是。\spg
+message_6:
+  text: 太空男友这些天什么都不干，所以大部分太空海盗都受够了，跟着主船走了。\spg
+message_7:
+  text: 只剩下我们这几个掉队的在这儿做太空男友的杂活什么的。\spg
+message_8:
+  text: 昨天，我和兄弟们花了一整天打扫，把他所有的垃圾都扔掉了。\spg
+message_9:
+  text: 唉...\! 我辞掉旧工作可不是为了干这个...\!<br>我又不是保姆！\spg
+message_10:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 啊...好抱歉...听起来好惨。\!<br>也许我们能劝他讲点道理。\aub
+message_11:
+  text: 哦，我要是你就不会这么做。\! 太空男——<br>我是说...\! 太空男友是有两副面孔的，你懂吧。\spg
+message_12:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: 我们至少该试一试！\! 谁知道呢...\!<br>他说不定知道怎么找到贝瑟尔！\her
+message_13:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: 说不定他还知道我那块宠物石头\c[13]赫克托\c[0]在哪儿！\kel
+message_14:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: 是、是啊，这个也行。\her
+message_15:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: 还等什么呢？快去见见他吧！\kel
+message_16:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 你的工作...我很抱歉，先生。\aub
+message_17:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 0
+  text: 很快就会好起来的，我保证！\aub
+message_18:
+  text: 唉……\!谢谢你，小姑娘。\!希望如此吧。\spg
+message_51:
+  text: 咳……\!咳咳……\sbf
+message_52:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: 糟糕……\!太空队长——\!<br>我是说，太空男友看起来不太对劲。\her
+message_53:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 16
+  text: 别担心，交给我吧！\kel
+message_54:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: \{\{喂，\Com[2]太空男友！！\kel
+message_55:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \{\{\{快醒醒！！！\kel
+message_56:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 43
+  text: 凯尔！\her
+message_57:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 16
+  text: 干嘛？\kel
+message_58:
+  text: \}\quake[1]咳……\!呃啊……\!咳咳……\!唉……\!<br>我的……宝贝……\!甜心……\sbf\quake[0]
+message_59:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 好可怜……他听起来好难过。\!<br>一定有办法帮他的。\aub
+message_60:
+  text: \}\quake[1]咳咳……\!咳……\!哦，我的甜心……\!<br>你这次又跑到哪儿去了？\sbf\quake[0]
+message_61:
+  text: 不……又来了……\!<br>太空男友又陷入重度忧郁了。\spg
+message_62:
+  text: 给，兄弟。听了这个你马上就会打起精神。\spg
+message_63:
+  text: 咦？\!怎么什么都没放出来？\spg
+message_64:
+  text: 不好了……\!录音机……\!里面是空的！\!<br>他现在永远醒不过来了！\!或者更糟……\! <br>他会醒过来……然后怒气冲冲。\spg
+message_65:
+  text: 哦，天哪……天哪……\!<br>那盘\c[4]特别混音带\c[0]到底去哪儿了？\spg
+message_66:
+  text: 肯定是我们打扫的时候，有人把他的\c[4]特别混音带\c[0]扔掉了！\spg
+message_67:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 28
+  text: 有什么大不了的？不就是一盘磁带吗？\kel
+message_68:
+  text: 这个嘛，这么说吧……\!只要和甜心分开，太空男友就会特别难过，整天躺在床上。\spg
+message_69:
+  text: 唯一能让他振作起来的办法，就是放他的\c[4]特别混音带\c[0]。\!全宇宙只有那一盘。\spg
+message_70:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 哦，原来如此……\!太空男友不是生病了……\!<br>他是……相思病了……\aub
+message_71:
+  text: 唉……\!要是太空男友一直这样，曾经伟大的太空海盗联盟就会永远消失了……\spg
+message_72:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 28
+  text: 哦……\!天哪……\!那也太惨了吧。\kel
+message_73:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 16
+  text: 那个……我们走吧！\kel
+message_74:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: 等等！你要去哪儿？我们应该帮他啊！\!<br>你应该知道，失去对自己重要的东西有多难受。\aub
+message_75:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: 你敢把\c[13]赫克托\c[0]扯进来试试！\kel
+message_76:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: 我说的是你偷走我\c[13]毛绒玩具\c[0]那次！\aub
+message_77:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 16
+  text: 哈？\!我不记得有这回事啊。\kel
+message_78:
+  text: 离这里不远处有一片\c[11]垃圾场\c[0]，但那个地方超大！\!在里面想找点东西可不容易。\spg
+message_79:
+  text: \Com[2]咳咳！\sbf
+message_80:
+  text: \quake[1]\}哦……甜心……\!我完美的女神……\sbf\quake[0]
+message_81:
+  text: \quake[1]\}咳……\!我甜蜜的……\!果酱……甜甜圈……\sbf\quake[0]
+message_82:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 5
+  text: 我觉得他情况越来越糟了……\aub
+message_83:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 我们该怎么办，奥默里？要帮他吗？\aub
+message_84:
+  text: 谢谢你们，伙计们……我真的很感激。\!<br>给，拿着这个。\spg
+message_85:
+  text: 你获得了\c[4]垃圾场钥匙\c[0]。
+message_86:
+  text: 这把钥匙能打开\c[11]垃圾场\c[0]。<br>\!那卷\c[4]特制混音带\c[0]应该就在里面。\spg
+message_87:
+  text: 你可以从这个通往太空男友后院的秘密入口过去。\!很方便吧，哈？\spg
+message_88:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub拜托了，\n[1]！我觉得他真的需要我们的帮助。\!如果你生病躺在床上，你也希望有人帮你，对吧？
+message_89:
+  text: 希望船长能早日康复……\spg
+message_110:
+  text: 唉……\!这下我们真闯祸了，老兄……\spd
+message_111:
+  text: 希望我们告诉船长他最喜欢的星球不见了时，他不会太生气。\!你知道他生气起来有多可怕。\spd
+message_112:
+  text: 老兄，你现在不能再叫他船长了。\!<br>你得叫他太空男友，记得吗？\spb
+message_113:
+  text: 哦对，差点忘了……\spd
+message_114:
+  text: 呃…… \!\{\quake[1]啊啊\{啊啊啊啊\{啊啊啊啊啊！！！\spd\}
+message_115:
+  text: 跟你说，老兄……\!我有时怀疑我们还算不算太空海盗。\spd
+message_116:
+  text: 自从那个甜心出现后，我们一件酷事都没干过！\!我们干脆退出，去找份正经工作吧。\spd
+message_117:
+  text: 别胡说八道，老兄！\!<br>如果不是太空海盗的生活，我们的人生还有什么意义？\spb
+message_118:
+  text: 我相信船长总有一天会想通的，我们又能一起飞翔。\!我们只要相信他就好了！\spb
+message_119:
+  text: 唉……\!谢了，老兄。\!你总在我需要的时候陪着我。\spd
+message_130:
+  text: 这家伙看起来挺吓人的……\!<br>要去打扰他吗？
+message_131:
+  text: \who……\!嗯。\!还不错。
+message_150:
+  text: \quake[1]\}咳……\!咳咳……\sbf\quake[0]
+message_160:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 等一下，奥默里！\!我们应该先去看看船长太空——\!<br>呃，我是说太空男友。\aub
+message_161:
+  text: 你使用了\c[4]垃圾场钥匙\c[0]。

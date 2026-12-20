@@ -1,0 +1,56 @@
+message_0:
+  text: \art嘿，你们有我那个傻弟弟安吉尔吗？\!<br>今天早上我给了他一些钱，让他出去办点事，可他到现在还没回来。
+message_1:
+  text: \art以他的性格……他大概只是忘了而已……\!<br>如果你找到他，能帮我看看他吗？
+message_2:
+  text: \art告诉他……\!他姐姐……\!已经有点不耐烦了……
+message_3:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel嘿，天使！你姐姐在找你……\!<br>她说今天早上她派你出门跑腿了！
+message_4:
+  text: \ang嗯……\!跑腿？\!什么跑腿？
+message_5:
+  text: \ang\Com[2]哦，糟糕！\!我忘了今天早上要帮她买美术用品了！
+message_6:
+  text: \ang呃……\! 糟糕……\! 难怪我口袋里会有那些钱……\!<br>……\! 哎呀……
+message_7:
+  text: \ang喂，那个……\! 你跟我姐姐说话的时候……\!<br>她……\! 她看起来生气了吗？
+message_8:
+  text: \ang她……\! 生气了？
+message_9:
+  text: \ang嗯……\! 那我还回不回那个家啊？\!<br>现在回去到底还有没有必要？
+message_10:
+  text: \ang\Com[2]啊\! 不行，我要是一直逃下去，事情只会越来越糟\!<br>加油，天使！你必须正面面对自己的恐惧！
+message_11:
+  text: \ang\{\Com[2]前进吧，天使\! \Com[2]你做得到！！
+message_12:
+  text: \ang哼……\! 是嘛……\! 不过啊，谁也没法完全确定，你说对吧？
+message_13:
+  text: \ang我还是先回去吧……\! 保险起见……
+message_14:
+  text: \ang我待会儿再去找你们...
+message_15:
+  text: \ang我……\! 嗯……\! 我得走了……
+message_20:
+  text: \art\{\{\COM[2]\QUAKE[1]天使，给我回来！！！！\QUAKE[0]
+message_21:
+  text: \ang\{\{\COM[2]\QUAKE[1]对不起，姐姐！！！\QUAKE[0]
+message_22:
+  text: \ang\COM[2]\QUAKE[1]求你了……\! 我求你……\!<br>\{\COM[2]不要那个!!!\! \COM[2]什么都行，但不要那个!!!!\QUAKE[0]
+message_23:
+  text: \ang\COM[2]\QUAKE[1]AHH\{HHHHH\{HHHH\{HHHHH\{HHHHHH!!!!\QUAKE[0]
+message_24:
+  text: \artHuff...\! Oh, it's just you guys.\!<br>Thanks for fetching my baby brother...
+message_25:
+  text: \art他……\! 他现在去了更好的地方……
+message_26:
+  text: \art开玩笑的……\! 他只是站在角落里罚站。\! 下次他再用我的钱买集换卡之前，也许会三思而后行！
+message_27:
+  text: \art\}嘘……\!给。\!拿着吧。
+message_100:
+  text: 你得到了一张\c[4]稀有卡\c[0]。
+message_28:
+  text: \art\}我刚才假装撕了他的超稀有卡，就是想小小地吓他一下……\!不过那张才是真的。
+message_29:
+  text: \art\}就先……\!替他保管个几天再还给他吧。\!嘿嘿……\!这也算给他个教训。

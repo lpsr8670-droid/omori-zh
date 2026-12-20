@@ -1,0 +1,106 @@
+message_0:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel嗯...\! 今天是大家一起度过的最后一天了呢，\n[8]？
+message_1:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel在你出发去迎接新生活之前，能和大家一起庆祝，真是太好了！
+message_2:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: \kel现在就先好好享受，放松一下吧。<br>\!有大家在身边真好！
+message_3:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel嗯...咔嚓...\! 今天是大家一起度过的最后一天了呢，\n[8]？
+message_4:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel能和大家一起庆祝...\! 咔嚓...\! 在你出发去迎接新生活之前，真是太好了！
+message_5:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: \kel现在就先好好享受，放松一下吧。<br>\!咔嚓...\! 有大家在身边真好！
+message_10:
+  faceset: MainCharacters_Faraway
+  faceindex: 37
+  text: \her我很久没参加过这样的派对了。\! 大学里也有派对，但没那么...\! 呃...\! 古朴有趣。
+message_11:
+  faceset: MainCharacters_Faraway
+  faceindex: 29
+  text: \her不过，很高兴大家都很喜欢这些食物...\!<br>这可是我们努力成果的结晶！
+message_20:
+  faceset: MainCharacters_Faraway
+  faceindex: 2
+  text: \aub派对其实不太适合我...\! 不过这次感觉还不错。
+message_21:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: \aub哼...\! 看来他们说的那句话是真的...
+message_22:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: \aub自己做的东西果然还是最好吃...
+message_30:
+  text: \kim嘿，是你啊！\!<br>真讨厌...\! 看来这个派对也不酷了...
+message_31:
+  text: \kim呵呵...\! 开玩笑的啦...\! 书呆子。
+message_32:
+  text: \kim总之...\! 奥布里说你明天就要搬走了。\! 听起来挺糟的，不过我相信你肯定没问题。
+message_33:
+  text: \kim哦！刚才嘀咕的不是我...\! 是我的肚子。\!<br>我得赶紧吃点，不然都要被吃光了...
+message_40:
+  text: \n<特立独行者>也许我太早就看扁了家里的生意...\!<br>我逃避这件事逃避了太久，可除此之外我好像什么都做不好。
+message_41:
+  text: \n<梅弗里克>难道说我，\Com[2]梅弗里克，也有可能是烘焙高手？
+message_50:
+  text: \van咔嚓...\!咔嚓...\!咔嚓...\!咔嚓...\!咔嚓...\!啊~~~，太棒了\!免费的食物！
+message_60:
+  text: \n<短发女孩>这是我第一次遇见暗恋对象的地方...<br>希望他快点出现...
+message_70:
+  text: \n<时髦妈妈>你看到BEBE了吗？她要赶不上晚饭了...\!<br>今晚我们点了中餐外卖！
+message_80:
+  text: \n<凶悍女孩>还好妈妈今晚买了中餐外卖...她做的菜全都淡得没味道，可别告诉她哦。
+message_81:
+  text: \n<凶悍女孩>嘿，希罗...你要和我们一起吃晚饭吗\!？这也太快了吧！不是说好要先交往，再让你见我妈妈的吗？嘻嘻...
+message_90:
+  text: \n<聪明相男孩>耶！爸爸回来了！
+message_100:
+  text: \n<药剂师>没日没夜地工作有时候真的很磨人，但像这样和家人一起吃晚饭，让我觉得一切都值得。
+message_110:
+  text: \n<校长>难得大家都聚在一起，真好。\!<br>我丈夫有时候要上夜班到很晚...<br>我相信布伦特一定很想他爸爸。
+message_120:
+  text: \n<HECTOR>\Com[2]汪！ \{汪！ \{汪！\}\} 汪！\! \{汪！ \}汪！ \}汪？<br>\!(我是乖狗狗吗？)
+message_130:
+  text: \n<小女孩>爸爸今天对我特别好，嘿嘿...
+message_131:
+  text: \n<小女孩>他说明天要带我和奶奶去海滩！\!我等不及了！
+message_140:
+  text: \n<浓眉>抽鼻子...\!我家大男孩长大了，离巢了。\!<br>唉...我刚才还在想，我应该对乔伊宽松一点...
+message_141:
+  text: \n<浓眉>毕竟她整个夏天都待在房间里。\!<br>孩子不会永远都是孩子，对吧？
+message_150:
+  text: \n<双马尾女士>欢迎参加我们的乔迁派对！\!请随意当自己家...\!不过只能待几个小时哦...
+message_151:
+  text: \n<格子男>请放松，随便吃点东西！\!你想待多久都行...\!适度就行！
+message_160:
+  text: \n<凯尔的爸爸>听你老爸一句忠告。\!人越大，交朋友就会越来越难...
+message_161:
+  text: \n<凯尔的爸爸>所以如果你觉得交到了好朋友...\!就一定要好好珍惜。\!朋友可以是一辈子的，听到了没！
+message_170:
+  text: \n<严肃大叔>啊...\!和两个孩子共度的美好时光。<br>还想要什么呢？
+message_180:
+  text: \SINV[2]咔嚓，\{咔嚓，咔嚓，\{咔嚓，咔嚓，\{咔嚓！！
+message_190:
+  text: \n<明茜>我绝对不会忘记你们的。\!永远都不会...
+message_200:
+  text: \n<POLLY>哦，贝瑟尔...\!<br>你为什么就是看不出来，大家都在为你好呢？
+message_201:
+  text: \n<POLLY>请尽你所能帮助贝瑟尔...\!<br>如果有人能帮到他，那就是你了！
+message_210:
+  text: \n<马尾女孩>呃...\!我爸妈那样腻歪，我怎么吃得下饭啊？
+message_220:
+  text: \n<笨手笨脚男>抽鼻子...\!我左手拿着披萨，右手牵着老婆。\!男人还能奢求什么呢...
+message_230:
+  text: \n<马尾女士>嘿嘿...这样真好，对吧，小南瓜？

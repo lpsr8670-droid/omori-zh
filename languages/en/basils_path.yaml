@@ -1,0 +1,306 @@
+message_0:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel哇！\! 那是什么丑丑的植物怪物？
+message_1:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub凯尔，你不知道吗？\! 那是芽鼹鼠！
+message_2:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 0
+  text: \aub芽鼹鼠是非常聪明的生物，但一旦迷路就会变得极其凶暴危险。
+message_3:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas嘿，芽鼹鼠先生！你还好吗？
+message_4:
+  faceset: MainCharacter_Basil
+  faceindex: 0
+  text: \bas你、你该不会是迷路了吧？
+message_5:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: \her糟糕...\! 看来我们得到答案了！
+message_6:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: \her\Com[2]大家小心！他正朝我们冲过来！
+message_10:
+  faceset: MainCharacter_Basil
+  faceindex: 6
+  text: \bas呼...\! 大家都没事吧？
+message_11:
+  faceset: MainCharacter_Basil
+  faceindex: 0
+  text: \bas抱歉...\! 最近这一带出现了很多迷路的芽鼹鼠。\! 我不太喜欢打架，但既然你们来了，我相信一切都会好起来的。
+message_12:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: \aub别担心，贝瑟尔！\! 接下来交给我们来处理吧！
+message_15:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 38
+  text: \her嘿，奥默里！\! 既然我们已经摸清了战斗的门道...\! 这是本笔记，可以把遇到的有趣敌人都记下来。
+message_16:
+  text: 希罗给了你\c[4]敌人资料\c[0]这本笔记。
+message_17:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: \her好了，现在它已经在你的口袋里了。\! 这本笔记归你来记录，不过我们偶尔也会帮忙记上几笔！
+message_18:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 38
+  text: \her按下 \DII[escape] 打开玩家菜单，在口袋里就能查看它。
+message_20:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas大家过来一下！我想给你们看点东西。
+message_21:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas这些是向日葵。\! 之所以叫这个名字，是因为它们总是朝着太阳。
+message_22:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas我也想像这样……\! 做一个永远能看到光明面的人。
+message_23:
+  faceset: MainCharacter_Basil
+  faceindex: 0
+  text: \bas这些花叫铃兰。\! 据说它们能驱散邪灵，帮助人们看见更光明的未来……
+message_24:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas我想这就是它们让我想起玛丽的原因！\!<br>她总能帮我保持乐观！
+message_30:
+  faceset: MainCharacter_Basil
+  faceindex: 3
+  text: \bas哦，不！又是一个迷路的芽鼹鼠！
+message_31:
+  faceset: MainCharacter_Basil
+  faceindex: 3
+  text: \bas\Com[2]拜托了，芽鼹鼠先生！别再踩了！<br>你把花全都踩坏了……
+message_36:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas啊……\! 大部分花都好好的……\! 真是松了口气！
+message_37:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas我们快到我家门口了。\! 继续沿着这条路走吧！
+message_40:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas这些是玫瑰！<br>你能猜出它们让我想起谁吗？
+message_41:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas……\! 它们让我想起希罗！\! 你猜对了吗？
+message_42:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas玫瑰有很多种颜色，每种颜色都有自己独特的含义。
+message_43:
+  faceset: MainCharacter_Basil
+  faceindex: 0
+  text: \bas粉色玫瑰代表倾慕……橙色玫瑰代表热情……黄色玫瑰代表友谊……还有好多呢！
+message_44:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas希罗不像哪一种特定的玫瑰。\!<br>我觉得希罗就像所有的玫瑰，因为他样样都行，人人都爱！
+message_45:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas啊！\! 这是一种叫唐菖蒲的花！
+message_46:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel唐……什么蒲？
+message_47:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas唐菖蒲！也被称为“剑花”！
+message_48:
+  faceset: MainCharacter_Basil
+  faceindex: 0
+  text: \bas你们应该猜得到，它们代表着品格的力量。\! 诚实、有坚定的道德准则……\! 始终坚持自己信念的人……
+message_49:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas唐菖蒲让我想起奥布里，因为她总是忠于自己！
+message_50:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel哦，原来如此……<br>\!所以你是说奥布里其实很固执！
+message_51:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub喂！我才不呢！
+message_52:
+  faceset: MainCharacter_Basil
+  faceindex: 6
+  text: \bas哈哈……\! 好啦！我们继续走吧！
+message_60:
+  faceset: MainCharacter_Basil
+  faceindex: 3
+  text: \bas\Com[2]不，又来了！\! 拜托了，芽鼹鼠先生！别转了！\! 你把花全都弄坏了！
+message_70:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel哇！这些花叫什么？又好酷又带刺！
+message_71:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas其实，凯尔……这是仙人掌！\! 它更像是植物而不是花……\! 而且你问得真巧，它们正好让我想起你！
+message_72:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: \aub是因为……\! 他是个刺头吗？
+message_73:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: \kel喂！
+message_74:
+  faceset: MainCharacter_Basil
+  faceindex: 0
+  text: \bas这个嘛……\! 这也是一个原因，但主要是因为仙人掌天生就非常结实、坚韧。<br><br>它们不需要太多照顾，即使在看似不可能的环境下也能活下去！
+message_75:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas我是想说……就连你都能养活一棵仙人掌，凯尔！
+message_76:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel哇，好棒！\! 仙人掌超厉害的！
+message_77:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas啊……\! 这些是白郁金香。\!<br>朴素、简单、圆滚滚的……就像奥默里一样！
+message_78:
+  faceset: MainCharacter_Basil
+  faceindex: 0
+  text: \bas我不知道……我只是觉得它很可爱。
+message_200:
+  text: \bas这些是向日葵。\! 之所以叫这个名字，是因为它们总是朝着太阳。
+message_201:
+  text: \bas我也想像那样……\! 做一个永远能看到事物光明面的人。
+message_202:
+  text: \bas这些花叫做铃兰。\! 据说它们能驱散邪灵，还能帮助人们看见更光明的未来……
+message_203:
+  text: \bas我想这就是它们让我想起玛丽的原因。\!<br>她总能帮我保持乐观向上。
+message_204:
+  text: \bas玫瑰有很多种颜色，每种颜色都有自己独特的花语。
+message_205:
+  text: \bas粉玫瑰代表着倾慕……橙玫瑰代表着热情……黄玫瑰代表着友谊……这样的例子还有很多。
+message_206:
+  text: \bas希罗不属于哪一种玫瑰。\!<br>我觉得希罗像所有的玫瑰，因为他 versatile 百搭，人见人爱。
+message_207:
+  text: \bas这是一种叫做唐菖蒲的花，也被叫做“剑花”。
+message_208:
+  text: \bas就像你能猜到的那样，它们代表着品格的坚强。\! 诚实、道德信念坚定的人……\! 始终坚持自己信念的人……
+message_209:
+  text: \bas唐菖蒲让我想起奥布里，因为她总是忠于自己。
+message_210:
+  text: \bas仙人掌天生就是非常坚强、有韧性的植物。\! 它们不需要太多照顾，即使在看似不可能的环境下也能活下来。
+message_211:
+  text: \bas我是想说……就连你都能养活一棵仙人掌，凯尔……
+message_213:
+  text: \bas而这些……\! 这些是白郁金香。\! 郁金香算不上什么扎眼的花。\! 不算太大，也不算太小，不算太繁复，也不算张扬。
+message_214:
+  text: \bas如果换个说法……\! 我想我会说……\! 它们让人觉得很舒服。\! 朴素、低调、完美。\!<br>就像\n[8]一样。
+message_80:
+  faceset: MainCharacter_Basil
+  faceindex: 3
+  text: \bas啊！又来一只芽鼹鼠！
+message_81:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel没事的，贝瑟尔！\! 我们现在已经很在行了！
+message_90:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her天呐，这场架可真不好打……\! 不过别担心！<br>只要我们齐心协力就能行！
+message_91:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 38
+  text: \her看来我得上堂课教教你们什么叫团队合作了！\! 再来一次吧，奥默里！<br>这次我们一定打得过他！
+message_92:
+  faceset: MainCharacter_Basil
+  faceindex: 6
+  text: \bas请、请不要踩到花！
+message_93:
+  text: 一朵花。
+message_100:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her等一下，奥默里！贝瑟尔家不是这边走！
+message_101:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: \aub你要去哪儿，奥默里？\!<br>我们去帮贝瑟尔整理他的\c[4]相册\c[0]吧！
+message_102:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas你准备好把照片放回去了吗，奥默里？\!<br>我在这儿等你准备好。
+message_156:
+  text: 贝瑟尔的\c[4]相册\c[0]。\! 他最珍贵的东西。
+message_163:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: \her就是这样了……\! 希罗的战斗入门教程101！\! 我相信随着我们打更多的仗，我们的配合会越来越默契！
+message_157:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: 哇，你们几个！\! 刚才太厉害了！\bas
+message_158:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: 啊，那没什么啦……呵呵。\! 我打过比这大得多的家伙呢！\! 改天我该教你们几招我的\c[1]技能\c[0]！\kel
+message_159:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: 贝瑟尔……我知道你不是喜欢打架的类型……\! 但学会保护自己也是有好处的！\aub
+message_160:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: 跟你说……\! 其实我一直在写一本专门讲战斗的书！\! 下次我们可以一起研究。\! 我先把它交给奥默里保管吧。 \her
+message_169:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 38
+  text: \her随着我们变强，我会更新\c[4]自助指南\c[0]里的“后续”部分，记得时不时翻一翻哦！
+message_152:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: 奥默里，你应该知道……\! 当我们获得经验并升级时，有时还会学会\c[1]技能\c[0]。\her
+message_153:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 36
+  text: \c[1]技能\c[0]很强，效果也各种各样，但我们每人一次最多只能记住4个\c[1]技能\c[0]。\her
+message_154:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: 学会新的\c[1]技能\c[0]之后，别忘了从角色菜单里装备上哦，好吗？\her
+message_161:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 26
+  text: 好啦好啦……我们知道啦！\! 现在能去贝瑟尔家了吗？\kel
+message_162:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: 好！我要说的都说完了！\! 耐心点，凯尔……\her
+message_165:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: 唔……\! 我们好像会遇到很多带有情绪的敌人。\her
+message_166:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 38
+  text: \her要是你们还不知道的话，情绪会决定攻击的强弱。\! 开心克制愤怒……\! 愤怒克制悲伤……\! 而悲伤克制开心！
+message_167:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 38
+  text: 给！我甚至画了一份讲解它们如何运作的指南！\! 我画画不怎么样，但应该能看懂意思。\! 我把它放进你的口袋里，之后可以随时翻看。\her
+message_168:
+  text: 你获得了\c[4]情绪表\c[0]。
+message_170:
+  text: 要现在看看\c[4]情绪表\c[0]吗？

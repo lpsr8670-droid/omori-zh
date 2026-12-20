@@ -1,0 +1,126 @@
+plugins:
+  mainMenu:
+    commands:
+    - - ???
+      - 换人
+      - 捅一刀
+    - 装备
+    - 口袋
+    - 技能
+    - 选项
+    status:
+      tag: 换谁上场？
+      select: 选择谁？
+  equipMenu:
+    weapon: 武器
+    charm: 饰品
+    replace: 替换为？
+  skillMenu:
+    skills: 技能
+    replace: 替换为？
+    DoWhat: 做什么？
+    use: 使用
+    swap: 交换
+    useon: 对谁使用？
+  pocketMenu:
+    consumables: 消耗品
+    toys: 玩具
+    important: 重要物品
+    trash: 垃圾
+    use: 使用
+    sure: 你确定吗？
+    useon: 对谁使用？
+  optionsMenu:
+    general:
+      screenResolution:
+        text: 屏幕分辨率
+        options:
+        - X1
+        - X2
+        - X3
+        - X4
+        help: 更改屏幕的分辨率。
+        spacing: 80
+      fullScreen:
+        text: 全屏
+        options:
+        - 'ON'
+        - 'OFF'
+        help: 让游戏以全屏模式运行。
+        boolIndex: true
+        spacing: 80
+      commandRemember:
+        text: 记住选用的指令
+        options:
+        - 'ON'
+        - 'OFF'
+        help: 记住战斗中选用的指令。
+        boolIndex: true
+        spacing: 80
+      battleAnimations:
+        text: 战斗动画
+        options:
+        - 'ON'
+        - 'OFF'
+        help: 帮助文本
+        boolIndex: true
+        spacing: 80
+      battleAnimationSpeed:
+        text: 战斗动画速度
+        options:
+        - NORMAL
+        - FAST
+        - 较快
+        - 最快
+        help: 帮助文本
+        spacing: 130
+      battleLogSpeed:
+        text: 战斗日志速度
+        options:
+        - NORMAL
+        - 自动
+        help: 帮助文本
+        spacing: 130
+      alwaysDash:
+        text: 角色移动方式
+        options:
+        - 奔跑
+        - 步行
+        help: 帮助文本
+        boolIndex: true
+        spacing: 130
+    audio:
+      bgmVolume:
+        text: BGM 音量
+        help: 调整背景音乐的音量。
+      bgsVolume:
+        text: BGS 音量
+        help: 调整背景音效的音量。
+      meVolume:
+        text: ME 音量
+        help: 调整音乐效果的音量。
+      seVolume:
+        text: SE 音量
+        help: 调整音效的音量。
+    controls:
+      keyboardHeader: 键盘
+      gamepadHeader: 手柄
+      pressKeyPrompt: 请按下按键
+      resetAll: 全部重置
+      help: 按下按键即可更改输入设置。
+      inputNames:
+        up: 上 (↑)
+        down: 下 (↓)
+        left: 左 (←)
+        right: 右 (→)
+        ok: 确认
+        escape: 取消
+        shift: 奔跑
+        tag: 切换
+        tab: 侧移
+        pageup: LB
+        pagedown: RB
+    system:
+      load:
+        text: 读取存档
+        help: 读取一个存档文件。

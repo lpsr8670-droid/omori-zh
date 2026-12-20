@@ -1,0 +1,18 @@
+message_0:
+  text: 一个男孩正全神贯注地盯着他的风筝。\!<br>要打扰他吗？
+message_1:
+  text: \kit我只是个带着风筝的男孩。\! <br>我们看起来也许很不起眼，但我们之间的羁绊牢不可破。\!<br>这不是随便什么人都能理解的。
+message_2:
+  text: \kit我们会让你看到我们齐心协力时有多强！
+message_3:
+  text: \kit唉... 我就知道。\! 没有完美的天气，我们发挥不出全部实力。
+message_4:
+  text: \kit今天的风感觉变弱了...\!<br>也许是其中一个风车出了问题。
+message_5:
+  text: \kit也许我和风筝该去别的地方试试飞...
+message_6:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 28
+  text: \kel咦？\! 那东西是怎么上去的？
+message_7:
+  text: 这个风车好像转不太动。\!<br>要是有人能朝它扔点什么就好了...

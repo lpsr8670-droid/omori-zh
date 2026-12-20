@@ -1,0 +1,56 @@
+message_1:
+  text: \tvg\quake[1]噗\{\Com[2]哇啊啊\{\Com[2]哈\{哈！
+message_2:
+  text: \tvg拜托！好歹提前提醒我一下嘛，行不行？\!<br>我这儿很少有人上门的啦！
+message_3:
+  text: \tvg哦，嘿！既然你都来了，能不能够意思一回，帮我拿清单上的东西？
+message_4:
+  text: \tvg都拿到了吗？
+message_5:
+  text: \tvg你要找的东西应该都在\c[11]垃圾场\c[0]里。\!<br>谢啦，伙计！我欠你一个人情。
+message_6:
+  text: \tvg啥？\!什么叫闪得太快来不及看？
+message_7:
+  text: \tvg呃……好吧。\! <br>给你一份清单，想看多久都行。
+message_8:
+  text: \tvg这次记住了吗？\!我看我很快还会再见到你的。
+message_10:
+  text: 电视女孩沉迷在她的连续剧里，没空理你。
+message_20:
+  text: \tvg哦太好了，清单上的东西全找到了！\!<br>我早该多找些陌生人帮忙的。
+message_21:
+  text: \tvg\sinv[1]嘟...\| 嘟嘟嘟嘟...\| 嘟！\| 嘟... 嘟！\sinv[0]
+message_22:
+  text: \tvg\sinv[1]嘟...\| 嘟嘟嘟嘟... 嘟... 嘟！\| 嘟嘟...\| 嘟...\| 嘟嘟嘟嘟嘟...\sinv[0]
+message_23:
+  text: \tvg然后呢...\! \{\SINV[1]VO\{IL\{A!!\SINV[0]\}\}
+message_24:
+  text: \tvg\sinv[1]啊……太对味了！\sinv[0]
+message_25:
+  text: \tvg我那台旧咖啡机很久以前就坏了，只是一直太忙，没空去凑齐缺的零件。
+message_26:
+  text: \tvg这台新的修好了，我再也不用喝那种难喝速溶咖啡了。
+message_27:
+  text: \tvg这是给你的谢礼。
+message_28:
+  text: 你获得了\c[5]炸药\c[0]。\!<br>这个看起来好像有点危险……
+message_37:
+  text: \tvg那么，各位恕我先走一步，我还有要紧事要办。
+message_29:
+  text: \n<咖啡机>你-你-你们正在冲泡\c[3]咖啡\c[0]！\!<br>等这段广告播完就能喝了！
+message_30:
+  text: \n<咖啡机>\Com[2]\{\Sinv[1]恭-恭-恭喜！！\!\Sinv[1]\}<br>你的\c[3]咖啡\c[0]好了！
+message_31:
+  text: \n<咖啡机>你-你-你现在要拿\c[3]咖啡\c[0]吗？
+message_32:
+  text: 咖啡机里传出了一个声音。
+message_33:
+  text: \n<咖啡机>这-这-这是请你的\c[3]咖啡\c[0]，算我请客……
+message_34:
+  text: 一台崭新的咖啡机。
+message_35:
+  text: 一台坏掉的咖啡机。
+message_36:
+  text: 你得到了一些\c[3]咖啡\c[0]。
+message_38:
+  text: 你得到了\c[4]一张奇怪的清单\c[0]。

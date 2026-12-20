@@ -1,0 +1,326 @@
+message_1:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar嘿，奥默里！你们都还好吗？
+message_2:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar前几天，鼻子跟我讲起她遇到的一片可爱的小叶子……\!可是……\!她想和那片叶子做朋友时，叶子只想说自己有多讨厌兔子……
+message_3:
+  faceset: MainCharacter_Mari
+  faceindex: 5
+  text: \mar\Com[2]怎么会有人讨厌兔子！？\!<br>我真搞不懂有些人……
+message_10:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar大家好呀！你们来得正好，一起来野餐吧！
+message_11:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar随便坐吧！\!东西都已经准备好了，<br>我还带了些水果！
+message_12:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel咔嚓咔嚓，咔嚓咔嚓……\!<br>\Com[2]哇呼！谢谢玛丽！你最好了！
+message_13:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar哎呀，没什么啦……\!我只是想照顾一下大家嘛……
+message_14:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas啊，玛丽……我真希望能像你一样！\!<br>你好像总能把一切都打理得妥妥当当。
+message_15:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar才不是那样呢！\!<br>只是从外面看起来是这样而已！
+message_16:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 36
+  text: \her不管怎么说，你确实让所有事看起来都很轻松。
+message_17:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: \aub是啊，我也同意！\!玛丽总是那么优雅从容……
+message_18:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 2
+  text: \aub你不这么觉得吗，奥默里？
+message_19:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 9
+  text: \aub奥默里，别闹啦！\!<br>你怎么能这样跟姐姐说话？
+message_20:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar\sinv[1]呜呜……\sinv[1]\!既然你们都这么说，那我就稍微相信一点好啦！
+message_21:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas我家就在这边……\!<br>大家都准备好了吗？
+message_23:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: \aub你准备好了，我就准备好了！
+message_24:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel玛丽，我们回头见！
+message_25:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar需要什么就告诉我哦！\!<br>再见啦！
+message_26:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar来吧，奥默里！吃点水果嘛！\!水果对身体好！
+message_27:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 9
+  text: \aub奥默里……\!玛丽费了好大劲采来这么多好吃的水果，你就打算这么直接走掉？
+message_30:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar哦，嘿，奥默里！没想到在这儿也能碰到你。
+message_31:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar这里的风比地面上大得多呢！\!<br>不知道是为什么呢……
+message_32:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar这天气简直太适合放风筝了！
+message_40:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar欢迎来到\c[11]异世界\c[0]……\!这里是疲惫太空旅人的非正式休息站，也是备受欢迎的亲子露营胜地！
+message_41:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar\sinv[1]啊————……\!\sinv[0]<br>你不觉得柴火的味道很棒吗？\!流水的声音呢？\!还有清爽的太空微风？
+message_42:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar这些让浩瀚空虚的太空变得能忍受了一点，你不觉得吗？
+message_50:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar嘿，奥默里……这里很漂亮吧？\!<br>雪花落得那么慢，可最后每一片好像都恰好落到了该落的地方。
+message_51:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar它让我想起要耐心一点。
+message_52:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar嘿，我知道了！\!我们改天去滑冰吧！\!<br>听起来很好玩吧，奥默里？
+message_60:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar嘿，大家！希望你们都玩得开心！\!<br>我把这堆杂物清理了一下，结果发现了一只相当不错的烤鸡。
+message_61:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar看到了吧，奥默里？打扫是有好处的！\!<br>没错！\!我得给我那个偶尔会弄乱的<br>弟弟做个好榜样！
+message_70:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar哦，你们终于来了，我真放心了！
+message_71:
+  faceset: MainCharacter_Mari
+  faceindex: 5
+  text: \mar这片森林里全是爬来爬去的小虫子……\!<br>真是把我吓得够呛！
+message_72:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar更不用说，前面还一直有窸窸窣窣的声音……\!<br>感觉可能有什么危险的东西，所以<br>你们最好先休息一下。
+message_73:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar没错！\!姐姐我永远有备无患！<br>\!你可以依靠我，奥默里！
+message_74:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar这里真的杂草丛生吧？\!你们能穿过这片森林真是太勇敢了！
+message_75:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar这里甚至有一辆旧矿车经过……\!我猜它是用来做什么的呢？
+message_80:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar这些芽鼹鼠真是有趣的小东西……\!<br>我真想抓起一只来捏爆它！嘿嘿！
+message_81:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar你知道吗？芽鼹鼠超爱\c[3]豆腐\c[0]！\!<br>我刚才在\c[3]豆腐\c[0]摊买了一些\c[3]豆腐\c[0]……<br>随便吃，别客气！
+message_90:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar嘿，大家……\!你们好像陷进小麻烦里了，所以……
+message_91:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar我偷偷带了些酸黄瓜进来！嘿嘿……
+message_92:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: \kel啊……好恶心！\!我最讨厌酸黄瓜了！\!<br>下次能不能偷偷带果酱进来？
+message_93:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 27
+  text: \kel可是……\!我不喜欢酸黄瓜……
+message_95:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar嘿，奥默里！你猜怎么着！\!<br>这里的沙子……\!根本不是沙子！\!是红糖！
+message_96:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar是不是很甜呀？嘿嘿！
+message_97:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar不过这里真的很热……\!<br>大家记得多喝水！
+message_100:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar在\c[11]雨镇\c[0]，好像总在下着一点点雨……
+message_101:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar这天气不太适合野餐，但这从来没能阻止过我！
+message_102:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel就是！什么时候都适合野餐！
+message_103:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar嘿嘿……说得对，凯尔！<br>\!什么时候都好，尤其是和朋友在一起的时候！
+message_110:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar嘿，大家……\! 看起来你们好像遇到了点小麻烦，所以……
+message_111:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar我给你们带了些果酱！
+message_112:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel\{\Com[2]果酱！？\! \Com[2]我最爱果酱了！！\}
+message_113:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub\Com[2]凯尔，你个小笨蛋！也给我们其他人留点啊！
+message_114:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 26
+  text: \kel\sinv[1]呜呜呜呜……一定要这样吗？\sinv[0]
+message_120:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar嗨，弟弟！\! 现在感觉好点了吗？
+message_121:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar要不要和我一起享受一场愉快的野餐呢？\!<br>每次都能让你重新打起精神。
+message_125:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar嗨，弟弟！\! 我们最近见面的次数好多呀？
+message_126:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar总之，来坐吧！\! 你可不是会拒绝野餐的人哦。
+message_127:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar快看那里！\! 你不得不承认……\!<br>风景\sinv[1]确实\sinv[0]挺不错的。
+message_130:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar嘿奥默里，看起来我们到路的尽头了……字面意义上的尽头。
+message_131:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar前面好像有一座很长的桥。
+message_132:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar千万、千万不要往下看！
+message_133:
+  faceset: MainCharacter_Mari
+  faceindex: 5
+  text: \mar奥默里！你真的给那些收费站鳄鱼付钱了！？\! 你不能助长他们的犯罪行径！
+message_134:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar你的蛤币肯定快不够了吧。\! 来，拿点我的积蓄吧。\! 希望能帮上一点忙。
+message_135:
+  text: 你获得了500蛤币。
+message_137:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar那些收费站鳄鱼没有为难你吧？
+message_140:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar那么，奥默里……\! 我知道你在想什么……\!<br>你正在心里默默想着……\!<br>“哇，姐姐。这野餐的地点也太奇怪了吧。”
+message_141:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar嗯……\! 让我来告诉你……\!
+message_142:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar虽然一般建议只在森林或营地这种正常的地方野餐……\!<br>但是……那样有什么意思呢？
+message_143:
+  faceset: MainCharacter_Mari
+  faceindex: 5
+  text: \mar如果我想一边吃东西，一边研究鲸鱼的解剖结构呢？\! 那又怎样？
+message_144:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar开阔你的思维吧，奥默里！\!<br>我得给我这个有时候有点无聊的<br>弟弟做个好榜样！
+message_150:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar\quake[1]嘶……\quake[0]\! 这里是不是有点冷，还是只有我觉得冷？\!<br>看起来这里没什么旅行者会来……
+message_151:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar感觉只有想一个人静一静的时候才会来的地方。
+message_155:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar这里的芽鼹鼠可真多啊。\!<br>而且它们都好爱甜心！
+message_156:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar刚才我试着给一只芽鼹鼠一些吃的，结果她叫我平民，还把东西扔回给我了……
+message_157:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar芽鼹鼠真是种奇怪的生物，不是吗？
+message_160:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar看来你们都挺忙的呀。\! 希望你们都玩得开心，冒险顺利。
+message_161:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar要是你累了，别忘了随时都可以来我的野餐会好好休息一下哦！\! 姐姐可是随时都有准备的！
+message_170:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar嗨，弟弟。\! 今天又是适合出去探险的好日子呢！
+message_171:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar现在没什么着急的事，不过这种感觉是不是很舒服？\! 去做你想做的任何事吧！整个世界都任你挑选。
+message_172:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar只要你需要我，我一直都会在这里。

@@ -1,0 +1,552 @@
+message_0:
+  text: \ber喂，等一下！你们打算去哪儿啊！？
+message_1:
+  text: \ber不跟我们一起玩捉迷藏就想走？没那么容易！
+message_2:
+  text: \n<VAN>留下来和我们一起玩吧！\!人多才热闹嘛！
+message_3:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: \her你还想再玩一次捉迷藏吗？
+message_4:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: \kel可是……\!你知道上次最后变成什么样了……
+message_5:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: \aub嗯-嗯……\!抱歉了，贝尔莉。\!<br>我们可能得先走了。
+message_6:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel我们现在要去贝瑟尔家……\!所以……\!回头再找你们玩！
+message_7:
+  text: \ber\com[2]别跑！\! 你们又想躲着我吗！？\!<br>你们俩怎么了？\! 是我的脸吗？\!<br>还是我粗犷的外表？
+message_8:
+  text: \ber至少我没BOSS那么糟！\!幸好上次出了那种事后，我把他赶出游乐场不许他来了……
+message_9:
+  text: \ber不知道那个白痴现在又在搞什么名堂？\!<br>...\! 切……\! 走了正好！
+message_10:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her那么……\!贝瑟尔，你想玩捉迷藏吗？
+message_11:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas随我怎么样都行。\! 反正也不急着去我家。\! 我想还是让奥默里来决定吧。\!<br>你想怎么做？
+message_12:
+  text: \ber奥默里，奥默里！我最好的朋友！<br>\!来吧！你知道怎么玩捉迷藏的吧？
+message_13:
+  text: \ber嘿，我就知道你是这么想的！\! 那还等什么？\!<br>来吧，我们来玩！我去把大家都叫来！
+message_14:
+  text: \ber\com[2]咦!? 你居然不会玩捉迷藏!?\!<br>你到底是什么样的小孩啊?<br><br>那你就得和我们一起玩!\!<br>等我把大家都找齐了再教你规则!
+message_15:
+  text: \ber\Com[2]\{立正！
+message_16:
+  text: \ber好了，小鬼们！规则如下！\!我们要用捉迷藏来消遣消遣！
+message_17:
+  text: \ber我手里有些吸管，看到了吧！\!<br>在场的每个人都要抽一根。
+message_175:
+  text: \ber抽到最短那根的人就当“鬼”，要去把其他人全找出来！\!听起来很简单吧？
+message_18:
+  text: \ber大家都拿到吸管了吗？\! 很好！
+message_19:
+  text: \ber那么，来看看谁当“鬼”吧！
+message_20:
+  text: \ber哎呀，哎呀，哎呀！\!<br>看来抽到最短签的人是……\!奥默里！
+message_21:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel哦，等等……奥默里当“鬼”吗？
+message_22:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub可是奥默里不喜欢一个人待着……
+message_23:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her你没问题吧，奥默里？
+message_24:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas你要是愿意，我可以代替你。\!<br>我不介意……真的！
+message_25:
+  text: \ber喂，我听见你们在那边嘀咕什么呢！\!<br>规则是吸管定的，又不是我！
+message_26:
+  text: \ber拜托，别哭鼻子嘛！没那么可怕的。\!<br>奥默里会没事的！
+message_170:
+  text: \ber准备好的时候，就走到牵绳球柱那儿，然后闭上眼睛。\! \com[2]不许偷看！不然的话！
+message_27:
+  text: \ber\com[2]喂，你想跑到哪儿去！？<br>给我站住！
+message_28:
+  text: \ber走到这根牵绳球柱前，把头贴上去！
+message_173:
+  text: 5...\| 4...\| 3...\| 2...\| 1...\| \sinv[1]\Com[2]\{开始！
+message_29:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel哇！你找到我了！
+message_30:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 16
+  text: \kel现在我可以帮你找大家了！\!<br>不过别告诉贝莉这件事，好吗？嘿嘿…
+message_31:
+  text: 凯尔加入了你的队伍。
+message_32:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel奥默里！\! 喂…奥默里！\! 我就在这儿！
+message_33:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: \aub哎呀…你找到我了…\! 真讨厌…嘿嘿…\!<br>我们一起去找到其他人吧，奥默里！
+message_34:
+  text: 奥布里加入了你的队伍。
+message_35:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: \her哦，嘿，大家！呼…\! 你们知道…呼…\! 我找到了一个特别好的藏身点，不过呼…\! 肖恩和雷恩…呼…\! 邀请我跟他们一起…呼…\! 做锻炼！
+message_36:
+  text: \n<雷恩>很好玩！
+message_37:
+  text: \n<肖恩>而且对身体好！
+message_38:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 48
+  text: \her你们真的该试试这个！\!<br>呼……\!这真的是……呼……\!一场锻炼啊……\!<br>天呐，我……呼……好累啊……
+message_39:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel哇哦…\! 你真是不懂怎么对别人说“不”啊，希罗？
+message_40:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 2
+  text: \aub快点啦，希罗！我们得帮奥默里找到其他人！
+message_41:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: \her好啦，好啦…呼…\! 我来了！
+message_42:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 38
+  text: \her再见，肖恩！再见，雷恩！玩得好开心！
+message_43:
+  text: \n<雷恩>好啊！下次再一起练！
+message_44:
+  text: \n<肖恩>回见，希罗！
+message_176:
+  text: 希罗加入了你的队伍。
+message_45:
+  text: \who轮到鼻子！
+message_46:
+  text: \who嘘…要是太大声，他们会听到我们的！
+message_47:
+  text: \n<鼻子>\com[2]轮到鼻子！轮到小面包！
+message_48:
+  text: \n<小面包>啊！小声点，鼻子！我们在躲猫猫呢，记得吗？
+message_49:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel\Com[2]哈！\! 找到你们了，小面包和鼻子！
+message_50:
+  text: \n<小面包>鼻子…他们找到我们了！
+message_51:
+  text: \n<鼻子>\}轮到…鼻子…
+message_52:
+  text: \n<BUN>哎呀……你知道的，我可生不了你的气。\!<br>来玩拍拍手吧！
+message_53:
+  text: \n<HAPPY>\sinv[1]Boing！我是开心！
+message_54:
+  text: \n<HAPPY>既然被你找到了，那我就得换个花样了……
+message_55:
+  text: \n<HAPPY>哦，我知道了！我要倒着数一遍字母表！
+message_56:
+  text: \n<HAPPY>Z……\! Y……\! X……\! W……\! V……\! U……\! O……\! M……\!呃……\! O……
+message_57:
+  text: \n<BANGS>可恶，被你找到了。\! 看来我输了呢……
+message_58:
+  text: \n<BANGS>你知道这种时候开心会说什么吗？
+message_59:
+  text: \n<BANGS>她大概会说……<br>“Bangs，做任何事都要全力以赴才行哦！\!<br>不然别人怎么看得出你有多厉害呢？”
+message_60:
+  text: \n<BANGS>……\! 下次再说吧。
+message_61:
+  text: \n<BROWS>\SINV[2]\Com[2]啊啊啊啊\{啊啊啊啊啊\{啊啊啊啊!!!\LECLEAR
+message_62:
+  text: \n<MIKAL>\Com[2]咦!? 这是哪儿?
+message_63:
+  text: \n<MIKAL>唉……\! 我刚才梦见自己在一座私人海滩上，四周全是仆人用棕榈叶给我扇风……\! 结果突然……
+message_64:
+  text: \n<MIKAL>\Com[2]砰！\! 现在我登场啦！
+message_65:
+  text: \n<MIKAL>我躲着躲着就睡着了……\! 看来这局是我输了。
+message_66:
+  text: \n<VAN>结果嘛……\! 就我这体型，这附近真没什么地方能藏……\! 不过还是玩得很开心！\! 只要贝莉开心，我就开心。
+message_177:
+  text: \n<SHARLEEN>...
+message_67:
+  text: \n<NOSE and BUN>\sinv[1]拍拍手！拍拍手！面包师傅！\sinv[0]
+message_68:
+  text: \n<NOSE and BUN>\sinv[1]以最快速度给我烤个蛋糕吧！
+message_69:
+  text: \n<HAPPY>Q……R……S……T……U……H……I……J……\! 嗯……
+message_70:
+  text: \n<BANGS>这里的地面感觉挺舒服的。
+message_71:
+  text: \n<BROWS>\SINV[2]\Com[2]啊啊啊啊\{哈哈哈哈哈哈\{哈哈哈哈！！！\LECLEAR
+message_72:
+  text: \n<MIKAL>\sinv[1]呼噜噜噜噜噜噜噜噜...
+message_73:
+  text: \n<VAN>只要贝莉开心，我就开心。
+message_74:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar嗨，奥默里！\! 我看到大家都决定多留一会儿，玩捉迷藏呢！
+message_75:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar要是觉得为难，我可以帮你一把。\!<br>姐姐永远都会帮你的！呵呵……
+message_76:
+  faceset: MainCharacter_Mari
+  faceindex: 1
+  text: \mar那么……\! 需要我帮忙吗？
+message_77:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar据我所见……<br>还有 \v[1001] 个朋友没被找到呢！
+message_78:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar你可以的，奥默里！\! 我为你加油！
+message_79:
+  text: \n<NEB>嘘... 嘘... 嘘...
+message_80:
+  text: \n<DAISY>嘿嘿... 嘘... 嘘... 嘘...
+message_81:
+  text: \n<SHARLEEN>\}...\! 啊...
+message_82:
+  text: 地上插着一根吸管。\! 要把它拔出来吗？
+message_83:
+  text: \ber\quake[1]啪\{\Com[2]哇啊啊\{\Com[2]哈\{哈!!
+message_84:
+  text: \ber你们可算是来了...\!<br>我还以为要闷死在里面了呢！
+message_85:
+  text: \ber我挑的这个藏身之处怎么样？\! 很不错吧？
+message_86:
+  text: \ber看来你差不多把其他人都找到了呢\!<br>真没想到...\! 不过我很喜欢！
+message_87:
+  text: \ber我们来最后点一次名吧！
+message_88:
+  text: \ber夏琳！
+message_89:
+  text: \n<SHARLEEN>\}在...在这里...
+message_90:
+  text: \ber梵！
+message_91:
+  text: \n<VAN>我一直都在，老兄。
+message_92:
+  text: \ber米卡尔！
+message_93:
+  text: \n<MIKAL>\sinv[1]呼噜噜噜噜噜噜噜噜...
+message_94:
+  text: \n<MIKAL>哎哟！干嘛呀！？
+message_95:
+  text: \ber开心！
+message_96:
+  text: \n<HAPPY>到！到！
+message_97:
+  text: \ber布劳斯！
+message_98:
+  text: \n<BROWS>\{\SINV[2]\Com[2]啊啊啊\{哈哈哈\{哈哈哈哈!!!\LECLEAR
+message_99:
+  text: \ber邦格斯！
+message_100:
+  text: \n<BANGS>在这儿...
+message_101:
+  text: \ber班！
+message_102:
+  text: \n<BUN>班在这儿！
+message_103:
+  text: \ber诺斯！
+message_104:
+  text: \n<NOSE>诺斯在此！
+message_105:
+  text: \ber希罗！
+message_106:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 49
+  text: \her到！
+message_107:
+  text: \ber凯尔！
+message_108:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 24
+  text: \kel呼啊……\! 贝莉，你每次都非要这样吗？
+message_109:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: \kel喂！你也太不——
+message_110:
+  text: \ber奥布里！
+message_111:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: \aub我在这儿！
+message_112:
+  text: \ber咦？贝瑟尔呢？
+message_113:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her好奇怪……\! 我明明看见他躲到那边那棵树附近了。
+message_114:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub贝瑟尔！你在哪儿？\! 听得到我们说话吗？
+message_115:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel贝瑟尔！\! 可以出来了！\! 你已经赢啦！
+message_116:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel\{\{\sinv[1]喂——有人吗！？贝瑟尔！？
+message_117:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her嘿，贝瑟尔在那儿！
+message_118:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 28
+  text: \kel贝瑟尔，你还好吗？
+message_119:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 26
+  text: \kel你……\! 是不是卡住了？
+message_120:
+  text: \n<BOSS>\com[2]\sinv[1]\{嘿嘿嘿嘿\{嘿嘿嘿嘿\{呃嘿嘿！！
+message_121:
+  text: \ber你们在那边干什么呢！？
+message_122:
+  text: \ber老大！我就知道是你干的！
+message_123:
+  text: \ber你这个没用的混蛋...\!快放开贝瑟尔！
+message_124:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: \kel就是啊！贝瑟尔到底碍着你什么了！？
+message_125:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub贝瑟尔是我们的朋友！\!不许伤害他！
+message_126:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 44
+  text: \her放开贝瑟尔，老大！\!他什么都没做错！
+message_127:
+  text: \n<BOSS>\com[2]\sinv[1]\{呼嘿嘿\{呼嘿嘿\{呃嘿嘿！！
+message_128:
+  text: \n<BOSS>你们这群白痴！\!你以为我是为了贝瑟尔吗？
+message_129:
+  text: \n<BOSS>别装傻！\!你们知道我为什么来！
+message_130:
+  text: \n<BOSS>居然敢不邀请我玩捉迷藏！
+message_131:
+  text: \n<BOSS>最早教你们怎么玩的人就是我！
+message_138:
+  text: \n<BOSS>\com[2]你们连玩都玩不对！\!不撞人的捉迷藏还叫捉迷藏吗！？
+message_132:
+  faceset: MainCharacter_Basil
+  faceindex: 3
+  text: \bas我的\c[4]花环\c[0]！
+message_133:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub住手！那是我们做给贝瑟尔的\c[4]花环\c[0]！
+message_134:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: \kel你怎么能这样！？\! 快放开他，你这个恶霸！
+message_135:
+  text: \n<老大>才不要！？\! 既然我不能和大家一起玩，那谁都别想玩！
+message_136:
+  text: \n<老大>这里现在可是老大专属区……
+message_137:
+  text: \n<老大>\com[2]\quake[1]\{\{而且你们没被邀请！！
+message_139:
+  text: \n<老大>\{这根本不公平！！
+message_140:
+  text: \n<老大>\com[2]\{再来一局！！\! 我要再来一局！！
+message_141:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub贝瑟尔……你受伤了吗？
+message_142:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas啊，别担心我。\! 我没事的。
+message_143:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas老大……\! 看到大家玩得开心却把你丢在一边，一定很难受吧……
+message_144:
+  faceset: MainCharacter_Basil
+  faceindex: 0
+  text: \bas但那也不代表你可以破坏别人的乐趣……
+message_145:
+  text: \n<老大>哼！？\! 我当然知道！
+message_146:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas好啦……\! 有没有觉得舒服一点？
+message_147:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub贝瑟尔！你确定这样做没问题吗？
+message_148:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: \kel老大可不是什么好东西！？\! 还好奥默里在最后一击时撑住了，不然我们全都得烤焦了……
+message_149:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas没事的！我信得过他。\! 你们打的时候，他一直很努力地想保护我不受伤。
+message_301:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her是这样吗，老大？
+message_302:
+  text: \n<老大>……\! 哼！
+message_303:
+  text: \n<老大>净说些胡话……\! 我才不想听这些谎话！
+message_304:
+  text: \n<老大>这是我的地盘！？\! 这里不欢迎任何人！
+message_305:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: \her好吧……\! 只要他能一直待在那个样子，应该就不会惹出什么麻烦。
+message_306:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: \her那也就是说，我们现在可以去贝瑟尔家了。
+message_307:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas这个主意听起来不错！
+message_320:
+  faceset: MainCharacter_Basil
+  faceindex: 2
+  text: \bas我们要走了，老大。\! 别再惹麻烦了哦？
+message_308:
+  text: \n<老大>……
+message_309:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas好，我准备好了！\! 走吧！
+message_150:
+  text: \her等等……我觉得凯尔刚刚变成烤焦面包了！
+message_151:
+  text: \aub咦？哦，你说得对。
+message_152:
+  text: \aub还是一样没用啊。
+message_153:
+  text: \her这下糟了...\! 有没有人身上带着\c[3]生命果酱\c[0]，能不能—
+message_154:
+  text: \n<LIFE JAM GUY>\com[2]\{是谁提到了\{\c[3]生命果酱\c[0]!?
+message_155:
+  text: \n<LIFE JAM GUY>嘿，小家伙们！我就是\c[3]生命果酱\c[0]的推销员！<br>\!我卖\c[3]生命果酱\c[0]！\!效果真的很好！
+message_156:
+  text: \n<LIFE JAM GUY>要不要先来点免费的试用装？
+message_157:
+  text: \n<LIFE JAM GUY>别开玩笑了...\! \com[2]你当然想要！
+message_158:
+  text: \n<LIFE JAM GUY>很好，对吧？<br>\!那么... 要来点\c[3]生命果酱\c[0]吗？<br>\!只要250个蛤币就行。\$
+message_159:
+  text: \n<LIFE JAM GUY>要来点\c[3]生命果酱\c[0]吗？<br>\!只要250个蛤币就行。\$
+message_160:
+  text: 你获得了\c[3]生命果酱\c[0]。
+message_161:
+  text: \n<LIFE JAM GUY>嗯，你的蛤币不够。<br>\!攒够了再来吧！
+message_162:
+  text: \n<LIFE JAM GUY>哈哈，没关系。\! 你以后会用得上它的。
+message_163:
+  text: \n<LIFE JAM GUY>\com[2]\c[3]生命果酱\c[0]！\!效果真的很好！
+message_164:
+  text: \n<LIFE JAM GUY>我的免费试用装怎么样？\! 哈哈，逗你玩的。\!<br>我知道你肯定很喜欢！
+message_165:
+  text: \n<LIFE JAM GUY>哦！我看到你还受着伤呢。\! 别担心！我来帮你治好，哈哈！
+message_180:
+  text: \bas哈哈，真是个奇怪的人。\!<br>凯尔，你感觉怎么样？
+message_181:
+  text: \kel嗯？干嘛这么问？
+message_182:
+  text: \aub你刚被变成了烤焦！你不记得了吗？
+message_183:
+  text: \kel我被变成烤焦了？不确定啊，这种事听着就挺离谱的。要是真发生了，我肯定会记得。
+message_184:
+  text: \kel哇，你把大家都找到了吗，奥默里？你捉迷藏挺在行的嘛？
+message_185:
+  text: \aub... 我们现在要去贝瑟尔家。
+message_171:
+  text: \ber嘿，奥默里！猜猜怎么着？\!<br>我今天有个计划... 超级大的计划！\! 你先在这儿乖乖待一会儿。\! 你很快就明白我的意思了！
+message_172:
+  text: \n<VAN>波莉一兴奋起来说话就像连珠炮。\!<br>根本跟不上她的节奏...
+message_174:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 0
+  text: 急什么呀，奥默里？\!<br>我们应该先跟大家打个招呼才对！\aub
+message_250:
+  text: 嗯... 这附近到底有地方能藏吗？\n<VAN>
+message_251:
+  text: \}...\! 我会尽力试试的...\n<SHARLEEN>
+message_252:
+  text: \sinv[1]呼...\! 我好困...\n<MIKAL>
+message_253:
+  text: \{好耶！\} 该\{\sinv[1]开始玩啦！\}\n<HAPPY>
+message_254:
+  text: \sinv[1]啊？\sinv[0]\n<BROWS>
+message_255:
+  text: 唉...\! 我不知道该藏在哪儿。\!<br>我一点创意都没有...\n<BANGS>
+message_256:
+  text: 我和鼻子该藏到哪里去呢……\n<BUN>
+message_257:
+  text: 点鼻子！\n<NOSE>
+message_258:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: \her你没问题的，奥默里。\!只要相信自己就好！
+message_259:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel这事你稳操胜券，伙计！
+message_260:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: \aub你做得到！\!我相信你，奥默里！
+message_261:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas别担心，奥默里。\!我知道你一定没问题的！
+message_262:
+  text: \ber想开始的时候，去调查一下那根杆子就行。\!<br>来吧，奥默里！别当胆小鬼！
+message_263:
+  text: \n<肖恩和伦恩>呼……呼……呼……\!<br>我们不是在玩……\!我们是在锻炼！
+message_264:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel奥默里，你要去哪儿？\!你现在不能走！我们还没赢呢！
+message_279:
+  text: \n<老板>……
+message_280:
+  text: 哈？贝瑟尔又不见了？\!<br>这次真的不是我，我保证！\!<br>现在让我一个人好好反省吧！\n<老板>
+message_281:
+  text: 你们还没找到贝瑟尔吗？\!<br>你们真是废物！\n<老板>
+message_282:
+  text: ……\!如果找到他了记得告诉我，好吗？\!<br>我只想知道他平安无事……\n<老板>
+message_400:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel我们还不能走，奥默里！我们还没赢呢！
+message_401:
+  text: \n<NEB AND DAISY>\}\sinv[1]嘘，小声点……\| 嘘，小声点……
+message_402:
+  text: 你最好还是别去打扰他们。

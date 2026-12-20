@@ -1,0 +1,16 @@
+message_1:
+  text: \art\com[2]呸！我的狗 LUCAS 又跑出门了。\! 他总想离开家……\! 有时候我怀疑他是不是只为了吃饭才住在这里。
+message_2:
+  text: \art唉……\! 这次他去哪儿了？
+message_3:
+  text: \n<GOOD DOG>\com[2]汪汪...\! \{汪汪，汪汪！
+message_4:
+  text: \art唉……\! 卢卡斯……\! 别让我担心了。
+message_5:
+  text: \art嘿，你把卢卡斯送回来了吗？\! <br>给你添麻烦了。\! 给你，拿着这个。
+message_6:
+  text: 你得到了 \c[13]画笔\c[0]。
+message_7:
+  text: \n<GOOD DOG>\{\com[2]汪汪，汪汪！\! \{汪汪！
+message_8:
+  text: 你得到了 \c[4]垃圾\c[0]……

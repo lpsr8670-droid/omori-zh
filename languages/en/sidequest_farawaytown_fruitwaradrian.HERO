@@ -1,0 +1,46 @@
+message_1:
+  text: \n<APPLE GUY>Huff...\! Huff...\! Huff...\! Huff...\! \Com[2]Drink \c[3]APPLE JUICE\c[0]!
+message_2:
+  text: \n<APPLE GUY>Have you ever heard the phrase...<br>“An apple a day keeps the doctor away?”
+message_3:
+  text: \n<APPLE GUY>The same concept applies to \c[3]APPLE JUICE\c[0]!
+message_4:
+  text: \n<APPLE GUY>\c[3]苹果汁\c[0]有助于补水！\! 它含有有益的植物化合物，可能有助于心脏健康……\! 还可能保护你的大脑，随年龄增长！
+message_5:
+  text: \n<APPLE GUY>据我所知，没有缺点！
+message_6:
+  text: \n<APPLE GUY>你手里拿的是 \c[3]橙汁\c[0] 吗？\!<br>\Com[2]那是垃圾！\! 别喝那玩意儿！
+message_7:
+  text: APPLE GUY 扔掉了你的 \c[3]橙汁\c[0]……
+message_8:
+  text: \n<APPLE GUY>哈！这下让他知道厉害了！
+message_9:
+  text: \n<APPLE GUY>那么……你想买些 \c[3]苹果汁\c[0] 吗？$2.00？\$
+message_100:
+  text: 你得到了 \c[3]苹果汁\c[0]！
+message_10:
+  text: \n<APPLE GUY>好！\Com[2]喝 \c[3]苹果汁\c[0]！\! 你会喜欢的！
+message_11:
+  text: \n<APPLE GUY>好吧……\! 没关系……\!<br>只要你不买 \c[3]橙汁\c[0]……
+message_12:
+  text: \n<APPLE GUY>哈……\! 哈……\! 哈！\! 正如我所料……\! \c[3]苹果汁\c[0] 比 \c[3]橙汁\c[0] 好得多！\! 我哥哥很快就会明白他有多愚蠢了！
+message_13:
+  text: \n<APPLE GUY>我哥哥总是夸耀他 \c[3]橙汁\c[0] 摊位的生意……
+message_14:
+  text: \n<APPLE GUY>哈……\! 不管怎样……\! 哈……\! 我永远是 \c[3]苹果汁\c[0] 的坚定信徒！\! 没人能从我这里夺走这一点！
+message_15:
+  text: \n<APPLE GUY>嗯……\! 看起来你没有足够的钱买一杯美味的 \c[3]苹果汁\c[0]……
+message_16:
+  text: \n<APPLE GUY>等等，那是……\! \c[13]橙色头带\c[0]……\! 你戴着？\! 你不摘掉它，我就不卖给你任何 \c[3]苹果汁\c[0]！
+message_101:
+  text: \n<APPLE GUY>\{\{\sinv[1]呼——哈——哈——哈——哈——哈——哈——哈——哈！！
+message_17:
+  text: \n<APPLE GUY>送你这份礼物，感谢你是如此好的顾客！\! <br>这是一个 \c[13]红色头带\c[0]，苹果的颜色！
+message_18:
+  text: \n<APPLE GUY>哼！我看见你的一个朋友戴着 \c[13]橙色头带\c[0]……\! 这次我原谅你，就这一次！
+message_19:
+  faceset: MainCharacters_Faraway
+  faceindex: 37
+  text: \her嘿嘿……\! 对不起……
+message_20:
+  text: 你得到了 \c[13]红色头带\c[0]！

@@ -1,0 +1,126 @@
+message_0:
+  faceset: MainCharacter_Basil
+  faceindex: 12
+  text: \n<贝瑟尔>\}哦，\n[8]……\! 我们……\! 出不去了……\! 对吧？
+message_1:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: \kel贝瑟尔这几天经历了太多事了……
+message_2:
+  faceset: MainCharacters_Faraway
+  faceindex: 32
+  text: \her贝瑟尔……你一定累坏了吧。\! 好好休息吧…… <br>我们明天来接你。
+message_10:
+  text: \n<ANGEL>\Com[2]\sinv[1]\{\{啊啊啊啊！！有入侵者！！
+message_11:
+  text: \n<ANGEL>哦……是你们啊。
+message_15:
+  text: \n<ANGEL>嘿，等一下！\! \SINV[2]嘻嘻嘻……\!\SINV[0]<br>现在正是和你们两个再来一场的绝佳时机！\!<br>\Com[2]准备好了没，我来啦！
+message_12:
+  text: \n<ANGEL>哼……\! 你们可不知道，我其实是在用这场战斗研究你们的长处和弱点……\! 下次再打，可就没这么容易赢了！
+message_13:
+  text: \n<ANGEL>哼……\! 我看得出来你们在让着我，我知道的……\!<br>我是个小鬼，但我不笨！
+message_20:
+  text: \n<CHARLENE>\}……\! 你好……\! 我的名字是……\! 卡莲……
+message_21:
+  faceset: MainCharacters_Faraway
+  faceindex: 16
+  text: \kel\com[2]卡莲？\! 我一直以为你叫卡利呢！
+message_22:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel嗨，卡莲！\! 我是凯尔……这是 \n[8] 和希罗！
+message_23:
+  text: \n<CHARLENE>\}……\! 你好……\! 大家……\! 呵呵……
+message_30:
+  text: \n<KIM>\}奥布里……\! 你为什么不肯告诉我你到底怎么了？
+message_31:
+  text: \n<KIM>\Com[2]啊！\! 咕哝……咕哝……\!<br>呃……原来只是你们两个……\! 谁给你们胆子这样闯进别人房间的！？
+message_32:
+  text: \n<KIM>你们一定是和我妈交朋友了吧？\!<br>只要肯听她唠叨，她谁都让进来……
+message_40:
+  text: \n<THE MAVERICK>我感觉到有一股邪恶的气息从我家里传来……\! 也许是我多心了……\! 但再小心也不为过……
+message_41:
+  text: \n<THE MAVERICK>唉……\! 我哥我姐真是拖后腿，对吧？\! 这里的人都一个样！
+message_42:
+  text: \n<梅弗里克>啊……你们已经打败了那个大魔王。\!<br>为此你们付出了什么代价？\!我依然能看见你们眼中的痛苦。
+message_50:
+  text: \n<VANCE>咔嚓……\! 咔嚓……\! 咔嚓……
+message_51:
+  text: \n<VANCE>哦，嘿。\! 怎么了？
+message_52:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel哈？你怎么这么淡定……\! 你不打算向我们挑战一下之类的吗？
+message_53:
+  text: \n<VANCE>嗯……\! 不，我跟你们谁都没有过节。\!<br>我和KIM只是一直凑在一起做同样的事而已。
+message_54:
+  text: \n<VANCE>我只比她大一岁，但因为我的胡子，没人相信我……
+message_55:
+  text: \n<VANCE>她话是挺多的，但她心地很好。\!<br>那我呢？\!我可有一身结实的肌肉。
+message_60:
+  text: \n<ARTIST>我在打下一幅画的草稿，但不知道从哪儿下手……\! 想不出好点子太难了！我还不如不画画，去当个动物园管理员什么的。
+message_70:
+  text: \n<SHORT HAIR GIRL>我在想要不要给我喜欢的人写封信，告诉他我的心意……
+message_80:
+  text: \n<FASHIONABLE MOM>我的咖啡机就在厨房里。<br>\!小心……\! 它劲儿可大了！
+message_90:
+  text: \n<气势逼人的女孩>我今天刚从大学回来。\!<br>我已经开始想念城里了！这里实在太安静了。
+message_100:
+  text: \n<校长>有时候我会来这里看看花。\!<br>我想摘几朵带回家，但听说有些花会招蚂蚁...
+message_101:
+  text: \n<校长>蚂蚁简直是我的天敌...\!<br>我最不想看到的就是蚂蚁在我家里到处爬！
+message_110:
+  text: \n<大胡子爷爷>\QUAKE[1]救命呀\! 俺的牙齿不见啦！！\! 你能帮俺找回来吗！？\QUAKE[0]
+message_112:
+  text: \n<大胡子老头>谢谢你们，小伙子们。\!<br>这附近的鬼有时候就喜欢捉弄我！
+message_113:
+  text: \n<大胡子老头>它们没有恶意的...\!<br>只是我这把老眼睛不如从前了...
+message_120:
+  text: \n<全美妈妈>\SINV[1]啦哩嘀！\! 啦哩哒！\! 啦哩嘀！\! 啦哩哒！\SINV[0]
+message_130:
+  text: \n<可爱女孩>坎迪丝阿姨让我帮她买些止痛药，她头痛。\!听说这附近有很多小孩喜欢偷\c[3]糖果\c[0]...
+message_131:
+  text: \n<可爱女孩>她们可真勇敢。\!坎迪丝阿姨生气的时候超可怕的...
+message_140:
+  text: \n<双马尾女士>嗯...我以前从来没给这么多人做过饭...\!<br>也许我这次太不自量力了...
+message_141:
+  text: \n<双马尾女士>我该买质量更好的，还是分量更多的呢\!?到底该选哪个牌子啊？
+message_142:
+  text: \n<双马尾女士>大葱和红葱是同一种东西吗？
+message_143:
+  text: \n<双马尾女士>唉...\!早知道就该点外卖了。
+message_144:
+  text: \n<格子衫男>嘿，别为这个紧张，凯伦。我相信你！\!再说...要是别人都不吃你做的菜...<br>至少还有我吃呀！
+message_145:
+  text: \n<双马尾女士>哦，肖恩...你真好。<br>我到底积了什么德，才能遇到你这样的人？
+message_150:
+  text: \n<凯尔的爸爸>我主动提出帮今晚的晚饭下厨，可你知道的，她一进厨房会是什么样子...
+message_151:
+  text: \n<凯尔的爸爸>记得替我说说她做的菜有多好吃！
+message_152:
+  text: \n<凯尔的爸爸>别太为你妈妈担心了，希罗。<br>她只是想念你而已！\!<br>等她冷静下来就会好多了...
+message_153:
+  text: \n<凯尔的爸爸>你们俩去玩你们的吧！<br>我会照顾好她的。
+message_154:
+  text: 门锁上了。
+message_160:
+  text: \n<凯尔的妈妈>好吧，你们去吧...\!记得赶在晚饭前回家！
+message_161:
+  text: \n<凯尔的妈妈>
+message_171:
+  text: \n<红眼镜女士>我儿子和女儿现在早该到家了！到底有什么事比陪妈妈还重要！?
+message_180:
+  text: \n<波莉>我注意到贝瑟尔经常去公园，可我去找他的时候他不在...
+message_181:
+  text: \n<波莉>他奶奶的身体不太好...\!<br>我想安慰他，可说着说着，他就开始发抖，然后跑掉了...\!唉...\!希望他没事...
+message_190:
+  text: \n<马尾女孩>爸爸妈妈还没回家。\!<br>天色越来越晚了...他们会去哪儿呢？
+message_191:
+  text: \n<马尾女孩>我正努力吃得健康一点，可家里的沙拉酱用完了...\!<br>那我的胡萝卜和芹菜要怎么吃啊？
+message_192:
+  text: \n<马尾女孩>恋爱真恶心...
+message_200:
+  text: \n<冒失男>\sinv[1]你现在真是太美了，我都想亲你一口！\sinv[0]
+message_210:
+  text: \n<马尾女士>哎呀，亲爱的！你都要让我脸红了...\!<br>这个纪念日我会永远记住的！

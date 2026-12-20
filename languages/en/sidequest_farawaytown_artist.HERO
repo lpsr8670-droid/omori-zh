@@ -1,0 +1,34 @@
+message_0:
+  text: \art帮我看看这张素描吧。\!<br>你觉得怎么样？\!这画画得是不是太僵硬了？
+message_1:
+  text: \art谢谢，我也这么觉得。
+message_2:
+  text: \art啊...这样看起来好多了。
+message_3:
+  text: \art真的吗？\!嗯...\!我不太确定...\!还是有点僵硬。
+message_4:
+  text: \art嘿，能占用你一下吗？\!<br>我觉得这幅画少了点什么。\!<br>也许这个角色还需要再加点细节？
+message_5:
+  text: \art...\! 啊，我知道了！\!<br>我可以在这里、这里、这里，还有这里加点细节！\!<br>这样就对了，对吧？
+message_6:
+  text: \art那是当然……不是很明显吗，你不觉得？
+message_7:
+  text: \art啊，真美。\!<br>加了这些细节果然不一样！
+message_8:
+  text: \art嗯……\! 你确定吗？\!<br>我觉得还可以再多一点细节……
+message_9:
+  text: \art嘿，能听听你的意见吗？\!<br>你觉得这里的颜色怎么样？\!<br>背景该用红色还是蓝色？
+message_10:
+  text: \art...\! 等等，你别回答。\!<br>红色背景肯定更好看，对吧？
+message_11:
+  text: \art我完全同意！\!<br>红色绝对是这里的不二之选。\!<br>红色会让这幅画更上一层楼！
+message_12:
+  text: \art这幅画终于完成了！
+message_13:
+  text: \art谢谢！\! 没有你我可画不完这幅画。
+message_14:
+  text: \art真的吗？\! 我以为红色会很合适呢……
+message_19:
+  text: \art是啊……我全都想通了！\!<br>\sinv[1]\{灵感降临！！
+message_20:
+  text: \art然后……\! \{\SINV[1]VO\{IL\{A!!\SINV[0]\}\}

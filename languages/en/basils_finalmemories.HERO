@@ -1,0 +1,426 @@
+message_0:
+  text: \her太好了！我要的东西终于拿到了！
+message_1:
+  text: \kel糟糕... 我的手看起来不太妙。
+message_2:
+  text: \mar这种事不能直接说出来啊，凯尔！<br>你得学会面不改色才行。
+message_3:
+  text: \kel\Com[2]啊！玛丽，你什么时候到我身后来的？
+message_4:
+  text: \mar我刚到啦，傻家伙。\!<br>给！我给大家带了饼干。
+message_5:
+  text: \mar贝瑟尔...\! 你在拍照吗？
+message_6:
+  text: \bas哦！是、是啊...\! 嘿嘿...
+message_7:
+  text: \kel拜托，别啊...\! 我这么狼狈的时候别拍照啊！
+message_8:
+  text: \mar哦，别这么夸张啦，凯尔！不就是玩牌嘛。
+message_9:
+  text: \bas嘿嘿...
+message_10:
+  text: \kel哈？\! 又拍？\! 到底有什么好笑的都是？
+message_11:
+  text: \kel贝瑟尔，你是不是有什么事没告诉我们？
+message_12:
+  text: \bas别担心啦。\! 你很快就会知道了。
+message_13:
+  text: 你看向奥布里的手。\!<br>是一张2、一张5和一张10。
+message_14:
+  text: \aub嗯……你觉得呢，\n[8]？我该怎么做？
+message_15:
+  text: \aub真是艰难的抉择啊……
+message_16:
+  text: 你看向凯尔的手。\!<br>是一张4、一张6和一张6。
+message_17:
+  text: \kel别、别看了，\n[8]……\! 这个……\! 这也太惨了！
+message_18:
+  text: \kel唉……\! 我要输了呢，对吧？
+message_19:
+  text: 你看向贝瑟尔的手。\!<br>是一张J和一张A。
+message_20:
+  text: \bas\sinv[1]嘘……\sinv[0]\! 别告诉任何人哦，好吗？
+message_21:
+  text: \her玛丽的饼干最好吃了……对吧，\n[8]？
+message_22:
+  text: \mar哎呀，希罗，别这么谦虚啦。<br>你的饼干可比我的好吃多了！
+message_23:
+  text: \her喂，这要看个人喜好啦！\!玛丽的饼干……\!<br>玛丽的饼干里可是烤进了更多的爱。<br>\!我可以一辈子吃下去！
+message_24:
+  text: \mar哎呀！别说了，希罗……你让我好难为情。
+message_25:
+  text: \mar能在夏天最后的这几天待在这里，真好。\!我们每年都该这样。\!给！吃块饼干吧！
+message_26:
+  text: 你获得了\c[3]玛丽的饼干\c[0]。
+message_27:
+  text: 外面烤得恰到好处地酥脆，里面又甜又软糯。
+message_28:
+  text: 你看向希罗的手。\!<br>是一张K、一张Q和一张A。
+message_29:
+  text: \her嘿嘿……\! 这运气真是没话说……对吧，\n[8]？
+message_30:
+  text: \bas怎么了，\n[8]？\! 你想看我的照片吗？
+message_31:
+  text: \bas好吧，给你看……\! 但你必须忍住不许笑，好吗？
+message_32:
+  text: 你看向自己的手。\!<br>是一张A和一张A。\! 还是跟平常一样倒霉。
+message_40:
+  text: \her然后……好啦！西瓜都切好了。\!<br>大家快来！每人拿一块。
+message_41:
+  text: \mar耶！谢谢你，希罗！
+message_42:
+  text: \mar看看你……真是个高大又强壮的男子汉呢。
+message_43:
+  text: \her啊……别闹了，玛丽……哈哈……
+message_44:
+  text: \kel\sinv[1]\{哇呼——！！！\!\}\sinv[0]<br>大热天里，没有什么比又多汁又美味的西瓜更棒的了！
+message_45:
+  text: \kel\com[2]咔嚓！咔嚓！咔嚓！咔嚓！咔嚓！咔嚓！
+message_46:
+  text: \aub咔嚓……\| 咔嚓……\| 咔嚓……\| 咔嚓……\| 咔嚓……
+message_47:
+  text: \aub喂，别在我吃东西的时候给我拍照啦，贝瑟尔！
+message_48:
+  text: \bas啊！对不起，奥布里。我只是觉得你看起来很可爱！\! 洗出来我就给你看。
+message_49:
+  text: \aub唔……\! 好吧，好吧……\! 我信你，贝瑟尔。
+message_50:
+  text: \kel……\! \sinv[2]什什什什-\{什什什什么\{啊啊啊啊\{啊啊啊!!!
+message_51:
+  text: \aub呸！好恶心！\! 别朝我吐籽了，凯尔！
+message_52:
+  text: \kel哈哈，你脸上全是籽！
+message_53:
+  text: \aub唔……\! 那就看这个吧！？
+message_54:
+  text: \aub……\! \sinv[2]什什什什-\{什什什什么\{啊啊啊啊\{啊啊啊!!!
+message_55:
+  text: \kel好恶心啊，别闹了，奥布里……<br>你会把\quake[1]传染病传给我的！！\quake[0]
+message_56:
+  text: \bas嘿，\n[8]！你想看奥布里的照片吗？
+message_57:
+  text: \bas奥布里好可爱，对吧？
+message_58:
+  text: \her各位……\! 拜托……我们可是在海滩上啊！\!<br>本来是来放松的。
+message_59:
+  text: \mar让他们玩吧，希罗。他们只是互相打闹而已。\!<br>还记得我们小时候的样子吗？
+message_60:
+  text: \mar我以前老是往你桌子里藏虫子，就想看看你的反应！\! 你那时候总是很好笑。
+message_61:
+  text: \her等等，那是你干！？
+message_62:
+  text: \mar哎呀……\! 希罗，我是不是要挨骂了？呵呵……
+message_63:
+  text: \mar嘿，\n[8]！你玩得开心吗？\! 我知道你不喜欢大热天，谢谢你陪我们来。
+message_64:
+  text: \mar别担心！\! 如果你真想凉快一下，等会儿我们把你埋在沙子里。
+message_65:
+  text: 你想踢球吗？
+message_80:
+  text: \her嗯……\! 大家好像都睡着了。
+message_81:
+  text: \bas现在大概只剩我们三个了。
+message_82:
+  text: \mar吃了这么多，大家都困了吧。
+message_83:
+  text: \bas谢谢你为我们大家做饭，希罗。
+message_84:
+  text: \her哎呀，没什么啦……\! 我只是稍微练习一下。\!<br>你们喜欢就好。
+message_85:
+  text: \mar总有一天，你会成为世界闻名的大厨，做好多好吃的给我吃！
+message_86:
+  text: \her哈？\! 等等！\! 我吗！？
+message_87:
+  text: \mar当然是你啊！我相信你，希罗！
+message_88:
+  text: \her好吧……\! 既然你这么说。
+message_89:
+  text: \mar我很高兴你现在多用相机了，贝瑟尔。\!<br>你好像很享受你的新爱好。
+message_90:
+  text: \bas是啊！\! 上手之后确实挺有意思的。
+message_91:
+  text: \bas等、等一下……\! 这张照片里有奇怪的东西……
+message_92:
+  text: \bas嗅嗅……嗅嗅……
+message_93:
+  text: \bas赫克特！\! 你怎么能这样！？
+message_94:
+  text: \mar哎呀，小弟弟！\! 对不起，我们把你吵醒了吗？
+message_95:
+  text: \mar你睡在那儿的样子好安详……\!<br>让我想起你还是个小婴儿的时候。
+message_96:
+  text: \her嘿，\n[8]……\! 我能借用一下你的脑子吗？\!<br>我真的很喜欢做饭，玛丽也总说我做得很棒，但我爸妈想让我当医生……
+message_97:
+  text: \her你觉得我该去当厨师吗？
+message_98:
+  text: \her哈哈……\! 也许吧……
+message_99:
+  text: \her哈哈……\! 也许……\! 但是……
+message_100:
+  text: \her\com[2]我们还年轻呢！应该敢做大梦想，对吧！？
+message_101:
+  text: \her……\! 嗯……不过也是……
+message_102:
+  text: \her我妈肯定会有话说的。
+message_110:
+  text: \her嗯……我该怎么办呢？
+message_103:
+  text: \kel\sinv[1]呼噜……\| 呼噜……\| 呼噜……\| 呼噜……
+message_104:
+  text: 奥布里睡觉的时候几乎一点声音都没有。\!<br>好可爱……
+message_105:
+  text: \bas嘿，\n[8]！\!<br>我刚才给大家拍了张照片。\! <br>要看吗？
+message_106:
+  text: \bas这本来可以是一张很棒的照片……
+message_107:
+  text: \bas但赫克特偏偏用他的便便毁掉了这张照片！
+message_108:
+  text: \bas唉……\! 也许我之后能用胶带把它贴住。
+message_109:
+  text: \n<HECTOR>\Com[2]汪，汪！
+message_130:
+  text: \kel嘿，\n[8]！嘿，贝瑟尔！你们俩怎么这么久！？
+message_131:
+  text: \bas对不起……\! 我们玩那个新游戏玩得太投入了，就是用那些叫\c[13]宠物石头\c[0]的东西互相打架-
+message_132:
+  text: \aub\com[2]贝瑟尔，贝瑟尔！\! 给我的新雨衣拍张照！
+message_133:
+  text: \bas哦！好的！\! 等一下……
+message_134:
+  text: \aub你喜欢吗，\n[8]？\! 这是我最喜欢的颜色……粉色！
+message_135:
+  text: \kel噁心……粉色是最恶心的颜色。
+message_136:
+  text: \aub才不是呢，凯尔！\Com[2] 你才是恶心的颜色！
+message_137:
+  text: \kel这根本毫无道理。
+message_138:
+  text: \aub哦，\n[8]！你这么一说我想起来了！
+message_139:
+  text: \aub玛丽和我说过要一起染头发。
+message_140:
+  text: \aub玛丽说她要把头发染成紫色。
+message_141:
+  text: \kel紫-紫色！?
+message_142:
+  text: \aub你想知道我选了什么颜色吗？
+message_143:
+  text: \kel等等...\! 你是说你想把头发染成……粉色！?
+message_144:
+  text: \kel好恶心……好怪哦...\! 你为什么要那么做啊？
+message_145:
+  text: \aub我不知道……我只是觉得那样很可爱！\!<br>玛丽也这么觉得！
+message_146:
+  text: \kel哼...\! 我永远搞不懂你们两个的疯狂想法。
+message_147:
+  text: \bas我觉得粉色很适合你，奥布里。
+message_148:
+  text: \bas你觉得呢，\n[8]？
+message_149:
+  text: \bas嗯...\! 这件事还是别告诉奥布里比较好。
+message_150:
+  text: \bas\n[8]说他觉得粉色是很棒的颜色！
+message_151:
+  text: \aub看吧，连贝瑟尔和\n[8]都同意...\!<br>奇怪的人是你吧，凯尔！
+message_152:
+  text: \kel切...\! 随便啦...
+message_153:
+  text: \aub耶！就这么定了。
+message_154:
+  text: \aub总有一天，我要把头发染成粉色！
+message_155:
+  text: \aub不过...\! 可能暂时还不行...\!<br>我爸对这种事挺严格的。
+message_156:
+  text: \kel你说你和贝瑟尔在玩那个新的\c[13]宠物石头\c[0]游戏？\! 嗯...\! 那我也来玩玩好了。
+message_157:
+  text: \kel嘿，我知道！\! 不然我们去\c[11]爱好商店\c[0]看看有没有新货吧？
+message_158:
+  text: \bas怎么了，\n[8]？你想看那张照片吗？
+message_159:
+  text: \bas每次我拍奥布里的照片，你都想看我拍的那张。
+message_160:
+  text: \bas我是不是……\!好像……\!察觉到了什么小心动呢？
+message_161:
+  text: 你感觉自己的耳朵都变红了……
+message_162:
+  text: \bas呵呵...\! 别担心，我什么都不会说的！\!<br>我会守口如瓶的。
+message_163:
+  text: \kel哦，你要先走吗，\n[8]？\! 别担心我们，我们马上就跟上来！
+message_177:
+  text: \aub你确定不想一起拍进照片里吗，\n[8]？
+message_178:
+  text: \mar\n[8]有点怕镜头呢...\!<br>谁都有这种时候嘛，对吧？
+message_179:
+  text: \mar没关系的，\n[8]！\! 你很快就会习惯的！呵呵...
+message_180:
+  text: \aub哇！这个蛋糕看起来太棒了！\!<br>希罗，你这次真的超厉害。
+message_181:
+  text: \bas耶... 谢谢，希罗！\! 我最喜欢草莓了。
+message_182:
+  text: \aub贝瑟尔，贝瑟尔！你要许什么愿望呀？
+message_183:
+  text: \kel喂，不能问这个啦，奥布里！
+message_184:
+  text: \kel不然... 愿望就不会实现了。
+message_185:
+  text: \aub咦？是这样吗？
+message_186:
+  text: \aub那就这样吧...\!<br>我许愿...\! 希望凯尔在学校能拿全A！
+message_187:
+  text: \kel喂，你不能这样！
+message_188:
+  text: \bas唔...\! 愿望？\! 啊...\! 我该许什么愿呢？\!<br>我想要的东西不都在这里了吗！
+message_189:
+  text: \bas...
+message_190:
+  text: \bas哦，我知道了！呵呵...
+message_191:
+  text: \bas我想...\!我要许个愿...
+message_192:
+  text: \bas...
+message_193:
+  text: \bas开玩笑的。
+message_194:
+  text: \bas这是秘密！
+message_195:
+  text: \aub啊...\!不过我还是想知道嘛...
+message_196:
+  text: \her大家，再不快点的话，蜡烛就要化掉了！\!<br>都准备好唱歌了吗？
+message_197:
+  text: \kel是啊，那是当然！
+message_198:
+  text: \her玛丽，要不要由你先起头？
+message_199:
+  text: \mar当然。
+message_200:
+  text: \mar咳咳...\!来，一、二、三、四...
+message_201:
+  text: \sinv[1]祝你生日快乐！\!祝你生日快乐！\n<EVERYONE>
+message_202:
+  text: \sinv[1]生日快乐，亲爱的贝瑟尔！\!祝你生日快乐～～～～！\n<EVERYONE>
+message_203:
+  text: \kel\sinv[1]\{哇哦——哦呼啊啊啊！！\!\}\sinv[0]<br>吹蜡烛吧，贝瑟尔！
+message_204:
+  text: \aub许个愿吧...
+message_220:
+  text: \kel哇……\!一个新篮球！？\!谢啦，兄弟！
+message_221:
+  text: \her没问题，凯尔……\!<br>你要是想谢我，就在功课上再努力一点吧。
+message_222:
+  text: \kel嗯哼……那是当然！
+message_223:
+  text: \her好了，\n[8]……该拆开你的礼物了。
+message_224:
+  text: \mar今年你只有一份礼物哦……\!来自我们大家。
+message_225:
+  text: \bas它可能看起来不太起眼……<br>但这是我们大家一起攒钱买的。
+message_226:
+  text: \aub是啊！\!我和贝瑟尔夏天还去卖过饼干和柠檬水呢。
+message_227:
+  text: \her玛丽和我还在面包店打了一段时间的工，<br>你还记得吧。
+message_228:
+  text: \kel那我呢？\!我可是每天早上送报纸，送了差不多三个月呢……
+message_229:
+  text: \kel\Com[2]你知道我有多讨厌早上！
+message_230:
+  text: \mar我们知道这可能会让你有压力，但是……
+message_231:
+  text: \her你不拉小提琴已经好一阵子了。
+message_232:
+  text: \bas玛丽跟我们说，她练钢琴的时候，你总是坐在房间里陪着她。
+message_233:
+  text: \kel还有一次，我看见你想拉你那把旧的小提琴，虽然那把琴对你来说太小了。
+message_234:
+  text: \aub总之……\!这是贝瑟尔的主意……\!但我们大家都决定凑钱，买一把特别好的……\!所以……\!就是这样！
+message_235:
+  text: \mar希望你会喜欢，\n[8]。
+message_236:
+  text: \mar这是我们大家送给你的。
+message_237:
+  text: 你打开了小提琴的琴盒。
+message_238:
+  text: \kel\{\sinv[1]锵——锵！
+message_239:
+  text: \aub这是专属于你的小提琴！
+message_240:
+  text: \bas希望你会喜欢，\n[8]……<br>\!快试试看吧！
+message_241:
+  text: '...'
+message_242:
+  text: 你感到指尖一阵酥麻……\!<br>就好像不用思考……\!你的身体已经准备好拉起小提琴了。
+message_260:
+  text: 你想起了……
+message_261:
+  text: 刚出炉的饼干香。
+message_262:
+  text: 知道那是玛丽亲手做的，闻起来更香了。
+message_263:
+  text: \c[4]小提琴\c[0]恢复了原来的样子。
+message_270:
+  text: 西瓜的味道。
+message_271:
+  text: 在炎热的夏天里和大家一起吃，味道格外甜。
+message_272:
+  text: 那把\c[4]小提琴\c[0]把自己的一部分修好了。
+message_280:
+  text: 躺在玛丽膝上入睡的感觉。
+message_281:
+  text: 那种感觉格外安心，因为你知道，无论发生什么……玛丽都会一直保护你。
+message_290:
+  text: 雨点敲打雨伞的声音。
+message_291:
+  text: 知道身旁站着最好的朋友们，那声音听起来更加让人心安。
+message_300:
+  text: 贝瑟尔准备吹熄生日蜡烛时的笑容。
+message_301:
+  text: 但你也想起了……
+message_302:
+  text: 贝瑟尔许愿的时候，你也许下了一个愿望。
+message_303:
+  text: 那时候……\! 你希望每个人都能开心。
+message_304:
+  text: 在新小提琴上拉出第一个音符时，心里那份忐忑。
+message_305:
+  text: 那让你感到害怕，但你并不讨厌……
+message_306:
+  text: 因为他们都相信着你。
+message_307:
+  text: 而且无论发生什么……
+message_308:
+  text: 你都不想让他们失望。\!<br>因为他们是你的朋友。
+message_309:
+  text: 那把\c[4]小提琴\c[0]把自己的一部分拼到了一起。
+message_310:
+  text: 你得到了一把\c[4]小提琴\c[0]。
+message_311:
+  text: 你得到了\c[4]乐谱\c[0]。
+message_312:
+  text: 几缕长长的黑发缠在了琴弦上。
+message_313:
+  text: 纸被撕破了，还被血浸得皱巴巴的……\!<br>但上面的内容依然能看清。
+message_319:
+  text: 空荡荡的谱架。\!<br>要把\c[4]乐谱\c[0]放上去吗？
+message_320:
+  text: 你把\c[4]乐谱\c[0]放到了谱架上。
+message_400:
+  text: 舞台已经为你准备好了。\!<br>要演奏\c[4]小提琴\c[0]吗？
+message_420:
+  text: 要打开玩具箱吗？
+message_600:
+  text: \who玛丽的曲奇……\| 玛丽的曲奇里烤进了更多的爱。\| 我可以永远吃下去。
+message_601:
+  text: \who西瓜……\| 是夏天里我最喜欢的东西……
+message_602:
+  text: \who我们还小嘛……\| 我们应该敢做大梦，对吧？
+message_603:
+  text: \who愿望？\| 可我该许什么愿呢？\|我现在已经拥有我想要的一切了。
+message_604:
+  text: \who今年，你只有一份礼物……\| 来自我们大家的。
+message_605:
+  text: \who你在那儿睡着的样子真安静...\| 让我想起你还是个小婴儿的时候。
+message_607:
+  text: \who你们怎么先走了？\| 别担心我们...\| 我们一会儿就追上来了。
+message_608:
+  text: 玛丽的饼干。
+message_609:
+  text: null

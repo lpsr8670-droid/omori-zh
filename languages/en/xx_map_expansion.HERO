@@ -1,0 +1,502 @@
+message_0:
+  text: \pluAh. This is a surprise, children.\!<br>Have you come to do battle with me again?
+message_1:
+  text: \plu\Com[2]\sinv[2]\{GWAHA\{HAHA\{HAHAHAHA!!\}
+message_2:
+  text: \pluI understand you well...\!<br>I am still feeling the aftereffects of our heated battle.<br>\!It was a memory I will cherish forever!
+message_3:
+  text: \pluYou've all grown incredibly strong, but as with everything, there is still room to improve.
+message_4:
+  text: \plu\Com[2]\c[1]FLEX\c[0] for me, KEL!<br>Show me what I've taught you!
+message_5:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kelYes, sir! PLUTO, sir!
+message_6:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel\{\{\com[2]HOO-HA!!\}
+message_7:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 16
+  text: \kelKEL is ready for action! Now, who am I punching!?
+message_8:
+  text: \plu...
+message_9:
+  text: \pluNo, I'm afraid you are mistaken.
+message_10:
+  text: \pluIn this challenge, I won't be testing your power.\!<br>I will be testing...\! your endurance.
+message_11:
+  text: \pluBrace yourself, KEL! I won't be holding back.
+message_12:
+  text: KEL gained 50 HEART.<br>\!...And lost a tooth.
+message_13:
+  text: \plu\Com[2]\sinv[2]\{GWAHA\{HAHA\{HAHAHAHA!!\}
+message_20:
+  text: \n<BERLY>Grumble... grumble...
+message_21:
+  text: \n<BERLY>Hey, VAN! Come here for me!
+message_22:
+  text: \n<VAN>Huh? Did you want something, BERLY?
+message_23:
+  text: \n<BERLY>Yeah, stand right here and look that way.
+message_24:
+  text: \n<VAN>Okie-dokes!
+message_25:
+  text: \n<BERLY>AUBREY, come here!
+message_26:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 8
+  text: \aubWhat do you want now, BERLY?
+message_27:
+  text: \n<BERLY>AUBREY!\! \sinv[1]AUBREY, AUBREY, AUBREY...\sinv[0]\!<br>What's with that sassy tone?\! Come on! We're best friends!
+message_28:
+  text: \n<BERLY>Now, you see that big guy over there?
+message_29:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 8
+  text: \aubI know who VAN is...
+message_30:
+  text: \n<BERLY>Great!\! Go on and give him a good whacking for me!
+message_31:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub\com[2]W-What!? Why!?\! What if he gets hurt?
+message_32:
+  text: \n<BERLY>Always with the questions! Can't you just do something without thinking for once!?
+message_33:
+  text: \n<BERLY>Go on! Smash!
+message_34:
+  text: \n<BERLY>Hey! I asked for AUBREY! Not you!
+message_35:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 8
+  text: \aubOkay, there. I did it. Now what?
+message_36:
+  text: \n<BERLY>Do it again! Do it until I say stop!
+message_37:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: \aubOkay...\! But...\! What am I doing exactly?
+message_38:
+  text: \n<BERLY>No questions! Only smash!
+message_39:
+  text: \n<BERLY>You're getting somewhere, I think!\!<br>Come on, you can do it!\! Stamina! Stamina!
+message_40:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 6
+  text: \aubHuff... huff...\!<br>How long do I have to keep doing this!?
+message_41:
+  text: \n<BERLY>Until I say stop! Don't slow down now!
+message_42:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 7
+  text: \aubHuff... Huff...\! Help! My arms feel like noodles!
+message_43:
+  text: \n<BERLY>Keep pushing! You're almost there!
+message_44:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: \aubI think...\! I'm going to pass out.
+message_45:
+  text: \n<BERLY>请……\! 再来一次……
+message_46:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 6
+  text: \aub呼……呼……呼……
+message_47:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub\sinv[2]\{HIII\{IIYAAAA\{AAHHHHHH!!!
+message_48:
+  text: AUBREY 获得了 50 点果汁！
+message_49:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 7
+  text: \aub呼……\! 刚才……呼……\! 那是什么？
+message_50:
+  text: \n<BERLY>...
+message_51:
+  text: \n<BERLY>不，没什么。我只是无聊罢了。\!<br>但老实说……\! 这也挺无聊的。
+message_52:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub\Com[2]\{\quake[1]什么！？\! 呼……\! 就这些！？\quake[0]
+message_53:
+  text: \n<BERLY>嘿，至少你有所收获！\!<br>我还在无聊！\! 咕噜……咕噜……
+message_54:
+  text: \n<BERLY>来吧，VAN……\! 我们玩拴球吧。
+message_55:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: \aub呼……\! 呼……\!<br>我……\! 呼……\! 我就是不明白 BERLY……
+message_56:
+  text: \n<BERLY>嘿，给我回来！我还没说你能走呢！
+message_70:
+  text: \n<MR. SCAREBRO>嘿，兄弟们。\!<br>你们都在 \c[11]CLUB SANDWICH\c[0] 玩得开心吗？\!<br>我倒是挺开心的……
+message_71:
+  text: \n<MR. SCAREBRO>我的朋友们都说我很会看人。
+message_72:
+  text: \n<MR. SCAREBRO>啊。\! 是啊，我现在看得很清楚……\! 你，就是你，穿条纹西装的家伙！\!<br>你知道你的问题在哪里吗，兄弟？\!<br>你就是太好心了。
+message_73:
+  text: \n<MR. SCAREBRO>我可以侮辱你，侮辱你的朋友，侮辱你的妈妈，而你连手指头都不会碰我一下。\! 不是吗，兄弟？
+message_74:
+  text: \n<MR. SCAREBRO>那现在怎么办，兄弟？你就这么忍了？\!<br>不……你不能就这样放过我，兄弟。
+message_75:
+  text: \n<MR. SCAREBRO>给我来一拳，兄弟。\!<br>来吧。打吧，兄弟。
+message_76:
+  text: \n<MR. SCAREBRO>嘿，不是你，兄弟。我说的是穿条纹西装的那个兄弟！
+message_77:
+  text: 你想打SCAREBRO吗？
+message_78:
+  text: \n<MR. SCAREBRO>你说什么，兄弟？\!<br>你不会对我手下留情吧？
+message_79:
+  text: \n<MR. SCAREBRO>兄弟不会做那种事。<br>\!再试一次。你能行的，兄弟。
+message_80:
+  text: 你想打SCAREBRO吗？
+message_81:
+  text: 希罗获得了20点攻击力。
+message_82:
+  text: \n<MR. SCAREBRO>兄弟……
+message_83:
+  text: \n<MR. SCAREBRO>是啊，兄弟。\! 就那样...
+message_84:
+  text: \n<MR. SCAREBRO>是啊，兄弟。\! 就那样...
+message_85:
+  text: \n<MR. SCAREBRO>来吧，兄弟！\! 我要好好揍一顿！
+message_100:
+  text: 一朵看起来可疑的蘑菇。\!<br>你想尝一口吗？
+message_101:
+  text: 一个坚硬的球茎。\! 你能听到里面有什么东西在挣扎。
+message_102:
+  text: \n<J. SHROOM>你！\! 圆头家伙！\!<br>你的眼睛……它们告诉我，你渴望学习！
+message_103:
+  text: \n<J. SHROOM>太棒了！\! 太棒了，太棒了，太棒了...\!<br>我来教你。\! 过来。
+message_104:
+  text: \n<J. SHROOM>嗯……你眼里没有那位圆头家伙的光芒！\! 我只教他一个人！
+message_105:
+  text: \n<J. SHROOM>你来了！\! 太棒了！\!<br>现在请看。\! 我身后的坚硬球茎里关着像我这样的生物。<br>然而，我们无法靠自己的力量逃脱。
+message_106:
+  text: \n<J. SHROOM>只要使用一种非常特殊而精巧的切割技巧，就能让我们摆脱这种命运。
+message_107:
+  text: \n<J. SHROOM>然而，这种技巧需要数年，甚至数十年才能掌握！\! 如果你同意学习它，没人知道这要花多长时间！
+message_108:
+  text: \n<J. SHROOM>不过随着时间的推移，我相信你会成就大事！\! 你准备好接受挑战，成为我的弟子了吗？
+message_109:
+  text: 奥默里训练了很长时间。
+message_110:
+  text: \n<MASTER J. SHROOM>太棒了！太棒了，太棒了，太棒了……\!<br>你长大了许多！\! 不像……我身后的这个球茎……<br><br>现在，用你完美的技巧把它剪掉，让它能活下去！
+message_111:
+  text: \n<J. SHROOM>太棒了！太棒了，太棒了，太棒了……
+message_112:
+  text: \n<YOUNG SHROOM>终于，我自由了！\! 太棒了，太棒了，太棒了...
+message_113:
+  text: \n<YOUNG SHROOM>拿着！这是我送你的礼物！
+message_114:
+  text: 你得到了 \c[5]蒲公英\c[0]！
+message_115:
+  text: \n<YOUNG SHROOM>太棒了！太棒了，太棒了，太棒了……
+message_119:
+  text: 墙上凹陷着一张奇特的面孔。\!<br>你不确定它是什么意思。
+message_120:
+  text: \n<LARGE FACE>这些……\!空洞的空间，我做了标记。\!<br>在里面……\!我藏起了我最珍贵的东西……\!是的。
+message_121:
+  text: \n<LARGE FACE>我用脸撞来记事……\!但很轻。\!<br>再用力一点，脸就碎了。
+message_122:
+  text: \n<LARGE FACE>撞……\!再用力……\!脸就碎了。
+message_123:
+  text: \n<LARGE FACE>我最珍贵的东西……
+message_130:
+  text: \n<???>密码是什么？
+message_131:
+  text: \n<???>...
+message_132:
+  text: \n<???>没有密码，不得入内。
+message_133:
+  text: \n<???>密码是什么？
+message_134:
+  text: \n<???>...
+message_135:
+  text: \n<???>没有密码，不得入内。
+message_136:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: \her哦，嘿！就是这里！\!你们想进去吗？\!<br>MR. JAWSUM 曾经告诉过我密码，好让我完成他的一个差事。
+message_137:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 38
+  text: \her我喜欢这些家伙！他们超级有趣。
+message_138:
+  text: \n<???>密码是什么？
+message_139:
+  text: \n<???>...
+message_140:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: \her嘿，HOAGIE！是我，希罗！\!<br>密码是 ☐☐☐☐☐☐☐。
+message_141:
+  text: \n<HOAGIE>希罗，我的兄弟！欢迎，欢迎！\!<br>门开了。快进来吧！
+message_150:
+  text: \n<REUBEN>我和 HOAGIE 是这家店的老板..\!<br>他是肌肉……我也是肌肉。
+message_151:
+  text: \n<REUBEN>不能给未成年人卖 \c[3]果汁\c[0]。你知道规矩！\!<br>但你随时可以留下来欣赏音乐。
+message_152:
+  text: \n<REUBEN>我们都有烦恼。\!<br>如果你想放松一下，我在这儿。\!<br>来，请你喝一杯 \c[3]葡萄汽水\c[0]！
+message_153:
+  text: 你得到了 \c[3]葡萄汽水\c[0]！
+message_154:
+  text: \n<REUBEN>不能给未成年人卖 \c[3]果汁\c[0]。你知道规矩！\!<br>但你随时可以留下来欣赏音乐。
+message_155:
+  text: \n<REUBEN>我们都有烦恼。\!<br>如果你想放松一下，我在这儿。\!<br>来，请你喝一杯 \c[3]葡萄汽水\c[0]！
+message_156:
+  text: 你得到了一瓶 \c[3]葡萄汽水\c[0]！
+message_157:
+  text: \n<REUBEN>我和 HOAGIE 是这家店的老板..\!<br>他是肌肉……我也是肌肉。
+message_158:
+  text: \n<REUBEN>我和 HOAGIE 是从零开始创办了这个地方。\!<br>现在有来自世界各地的顾客光顾！\!<br>没有什么比这种感觉更棒了。
+message_159:
+  text: \n<REUBEN>我们偶尔会遇到一些有趣的人物，但通常这里是个放松的地方。<br><br>大部分时间甚至不觉得是在工作，哈哈！<br>除了碗盆堆积如山的时候……
+message_160:
+  text: \n<REUBEN>HOAGIE 总是说我们是天造地设的一对。\! 他有点粗鲁，但他懂我，你知道吗？
+message_161:
+  text: \n<REUBEN>我们都有烦恼。\!<br>如果你想放松一下，我在这儿。\!<br>来，请你喝一杯 \c[3]葡萄汽水\c[0]！
+message_162:
+  text: 你得到了 \c[3]葡萄汽水\c[0]！
+message_163:
+  text: \n<HOAGIE>请随意，孩子们。<br>希罗的朋友就是我的朋友。
+message_164:
+  text: \n<HOAGIE>鲁本又在说我了？\! 我叫他别那样做。\! ...\! 不过算了...\! 反正也没什么...\! 我生不了那家伙的气。
+message_175:
+  text: 你感觉到手里有东西。
+message_176:
+  text: 你得到了 \itemget。
+message_185:
+  text: 被困的生物看起来很不安。
+message_186:
+  text: 被困的生物看起来很难过。
+message_187:
+  text: 被困的生物想要获得自由。
+message_188:
+  text: 被困的生物需要你的帮助。
+message_190:
+  text: 你想释放这些生物吗？
+message_191:
+  text: 你确定吗？
+message_199:
+  text: 一个草莓蛋糕。\!<br>你想尝一口吗？
+message_200:
+  text: 一个闻起来像甜菜的草莓蛋糕。\!<br>你想尝一口吗？
+message_201:
+  text: 一个闻起来像迷迭香的草莓蛋糕。\!<br>你想尝一口吗？
+message_202:
+  text: 一个闻起来像垃圾的草莓蛋糕。\!<br>你想尝一口吗？
+message_203:
+  text: 一个闻起来像海洋的草莓蛋糕。\!<br>你想尝一口吗？
+message_204:
+  text: \n<城堡守护者>你们年轻人，竟敢跟我说话，真是勇敢。\!<br>告诉我。你们在甜心的城堡里玩得开心吗？
+message_205:
+  text: \n<城堡守护者>那个女孩。\! 她真是个精心打造的家伙。\!<br>这座居所。它会呈现出一个人最深层的渴望。\!<br>一个可以回去的地方。\! 一个可以称之为家的地方。
+message_206:
+  text: \n<城堡守护者>很久以前，甜心来找我，一个来自沙漠的可怜女孩...\! 她跪下来恳求我让这个地方成为她的。
+message_207:
+  text: \n<城堡守护者>我给了她想要的一切。\! 一座充满财富的城堡，可以指挥的仆人，一个可以炫耀权力的舞台。
+message_208:
+  text: \n<城堡守护者>然而... 她仍然想要更多。\! 这一定是一种诅咒。
+message_209:
+  text: \n<城堡守护者>很快，她就会离开，再也不回来。\! 我知道这一点。
+message_210:
+  text: \n<城堡守护者>当我认为她在别处找到了家，我就会去寻找新的主人。
+message_211:
+  text: \n<城堡守护者>那时，回到我这里来。\! 你，空洞眼神的人。\! 你的灵魂分裂了，但你只能选择一条路。\! 看看你会把这个居所变成什么样，这将很有趣。
+message_212:
+  text: \n<城堡守护者>你们年轻人，竟敢再次跟我说话，真是勇敢。
+message_213:
+  text: \n<城堡守护者>时间过去了。\!<br>甜心已经离开，不会再回来了。\! 我知道这一点。\!<br>现在，是我寻找新主人的时候了。
+message_214:
+  text: \n<城堡守护者>你，空洞眼神的人。\! 你现在在这里。\! 你的灵魂分裂了，但你只能选择一条路。\! 看看你会把这个居所变成什么样，这将很有趣。
+message_215:
+  text: \n<城堡守护者>你想要那种力量吗？
+message_230:
+  text: \n<KEEPER OF THE CASTLE>\c[11]甜心的城堡\c[0]将不复存在。\!<br>你确定这就是你想要的吗？
+message_231:
+  text: \n<KEEPER OF THE CASTLE>那么我将把这个地方的所有权授予你。
+message_240:
+  text: \n<KEEPER OF THE CASTLE>你很快就会改变主意的。\!<br>所有灵魂都渴望他们所谓的家。
+message_241:
+  text: \n<KEEPER OF THE CASTLE>你们年轻人敢跟我说话，真是勇敢。\!<br>告诉我。你们喜欢甜心的城堡吗？
+message_242:
+  text: \n<KEEPER OF THE CASTLE>那个女孩。\! 她是个精心打造的家伙。\!<br>这座住所。它会塑造成一个人最深层的渴望。\!<br>一个可以回去的地方。\! 一个可以称之为家的地方。
+message_243:
+  text: \n<KEEPER OF THE CASTLE>很久以前，甜心来找我，一个来自沙漠的可怜女孩，她跪在地上恳求我把这个地方变成她的。
+message_244:
+  text: \n<KEEPER OF THE CASTLE>我给了她想要的。\! 一座充满财富的城堡，可以指挥的仆人，一个炫耀她权力的舞台。
+message_245:
+  text: \n<KEEPER OF THE CASTLE>然而……她仍然想要更多。\! 这一定是一种诅咒。
+message_246:
+  text: \n<KEEPER OF THE CASTLE>她已经离开，不会再回来了。\! 我知道这一点。\! 现在，是我寻找新主人的时候了。
+message_247:
+  text: \n<KEEPER OF THE CASTLE>你，这双空洞的眼睛的人。\! 你现在在这里。\! 你的灵魂分裂了，但你只能选择一条路。\! 看看你会把这个住所变成什么样子，这将很有趣。
+message_248:
+  text: \n<KEEPER OF THE CASTLE>你想要那种力量吗？
+message_255:
+  text: \n<KEEPER OF THE CASTLE>甜心的城堡将不复存在。\!<br>你确定这就是你想要的吗？
+message_256:
+  text: \n<KEEPER OF THE CASTLE>那么，我授予你这个地方的所有权。
+message_257:
+  text: \n<KEEPER OF THE CASTLE>你很快就会改变主意的。\!<br>所有灵魂都渴望他们所谓的家。
+message_270:
+  text: \$\n<POPCORN GIRL>嗨，你想要爆米花吗？80个蛤币。
+message_271:
+  text: \n<POPCORN GIRL>好！给你！这是\c[3]爆米花\c[0]！
+message_272:
+  text: \n<POPCORN GIRL>嗯，好吧。没关系。
+message_273:
+  text: 你得到了\c[3]爆米花\c[0]。
+message_274:
+  text: \n<POPCORN GIRL>嘿，你的蛤币不够买\c[3]爆米花\c[0]的。
+message_280:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel这部电梯真酷！\!<br>闻起来有点像香水和烟味。
+message_281:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel哦，嗨，玛丽！
+message_282:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar你好，你们两个！
+message_283:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 26
+  text: \kel让我想想……<br>\!如果我没搞错的话，奥布里在5楼。
+message_284:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 27
+  text: \kel……\! 为什么不管用？
+message_285:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: \kel哦，对！我完全忘了！\! 我们需要一张\c[4]酷炫钥匙卡\c[0]！
+message_286:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel他们把我的收走了，因为我总是弄丢……\!<br>但我发誓它们是自己消失的！
+message_287:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel让我们去其他楼层找找看。<br>\!这里肯定有一张\c[4]酷炫钥匙卡\c[0]！
+message_300:
+  text: 一个面无表情的玩偶。\!<br>它看起来不像是属于这里的东西。\!<br>你想把它扔掉吗？
+message_301:
+  text: 一个长着熟悉面孔的玩偶。
+message_302:
+  text: 它的眼睛被挖空了。\! 你想看看里面吗？
+message_310:
+  text: 一座清澈的桥横跨壕沟。\!<br>你想过去吗？
+message_320:
+  text: \n<GATOR GUY>嘿，等等！\! 你是……希罗，对吧？\!<br>你是老大最宠爱的人！
+message_321:
+  text: \n<GATOR GUY>抱歉，先生。我差点没认出你。\! 这副墨镜太暗了，你懂我的意思吧？
+message_322:
+  text: \n<GATOR GUY>就算你是老大最宠爱的人，规矩就是规矩。\! 不过我可以给你个更公道的价格……
+message_323:
+  text: \n<GATOR GUY>\v[1012] 蛤币怎么样？\$
+message_326:
+  text: \n<GATOR GUY>\v[1001] 蛤币怎么样？\$
+message_327:
+  text: \n<GATOR GUY>\v[979] 蛤币怎么样？\$
+message_324:
+  text: \n<GATOR GUY>谢谢，伙计。\!<br>帮我在老大面前说句好话，行吗？
+message_325:
+  text: \n<GATOR GUY>喂，你是认真的吗？\! 我可不是对谁都白送的，你知道的？
+message_330:
+  text: 一株枝状珊瑚喃喃说着胡言乱语。
+message_331:
+  text: \n<BRANCH CORAL>自从你走到这一步，已经过去很久了。<br><br><br>随着梦境者变得越来越绝望，他世界的更深层次也随之敞开。<br><br>即使是想象力也有其局限。
+message_332:
+  text: \n<BRANCH CORAL>你有我能回答的问题。\!<br>是你已经遗忘的答案。
+message_333:
+  text: \n<BRANCH CORAL>我会把它们摆在你面前。\!<br>如果你好奇，你会做出选择。
+message_335:
+  text: 我失去的朋友
+message_336:
+  text: 那只大黄猫
+message_337:
+  text: 白色空间
+message_340:
+  text: \n<BRANCH CORAL>你想了解更多关于你失去的朋友的事吗？
+message_341:
+  text: \n<BRANCH CORAL>你失去的朋友不在这个世界上。\!<br>他被移走的那天，在别处重生了。
+message_342:
+  text: \n<BRANCH CORAL>他对你很特别。\! 一根命运之线将你们两人联系在一起。\! 他无法独自离开那个地方。
+message_343:
+  text: \n<BRANCH CORAL>要把他带回来，你也必须移走自己，但要以一种在这个世界看来自然的方式。\! 为了 \c[11]脑内世界\c[0]。
+message_344:
+  text: \n<BRANCH CORAL>这段旅程即将结束。\!<br>你已经知道该做什么了，梦境者。
+message_350:
+  text: \n<BRANCH CORAL>你想了解更多关于那只大黄猫的事吗？
+message_351:
+  text: \n<BRANCH CORAL>在这个世界被创造之前，曾存在过三种伟大的生物……\! 最古老的、最睿智的和最受宠爱的。
+message_352:
+  text: \n<BRANCH CORAL>最古老的还活着，但已不再是从前的模样了。
+message_353:
+  text: \n<BRANCH CORAL>岁月夺走了他的良知，他进化成了自身内部的寄生虫。\! 他就住在这里，就在洞穴那边。
+message_354:
+  text: \n<BRANCH CORAL>最睿智的，违背自己的理性，做了一件违背梦境者意志的事。\! 就连我也不知道那件事。
+message_355:
+  text: \n<BRANCH CORAL>结果，她被剥夺了智慧，被流放到隔离之地……\! 一个位于极深之处的特殊监狱。
+message_356:
+  text: \n<BRANCH CORAL>最后也是最受宠爱的，大黄猫，被选中看管 DREAMER 最珍贵的房间。
+message_357:
+  text: \n<BRANCH CORAL>他至今仍是 DREAMER 的最爱……\! 勤勉地守望……\! 等待着某件事发生。
+message_365:
+  text: \n<BRANCH CORAL>你想了解更多关于 \c[11]WHITE SPACE\c[0] 的事吗？
+message_366:
+  text: \n<BRANCH CORAL>待在 \c[11]WHITE SPACE\c[0] 中，便是虚无。
+message_367:
+  text: \n<BRANCH CORAL>\c[11]WHITE SPACE\c[0] 是空虚，一个没有温暖的家。<br>一个可以生存，却无法生活的地方。
+message_368:
+  text: \n<BRANCH CORAL>即便如此，你的良知也无法抹去。\!<br>它总会找到进入的方式。
+message_369:
+  text: \n<BRANCH CORAL>即使在 \c[11]WHITE SPACE\c[0] 中，它也会以某种形式……\!<br>如果有人愿意，就会形成某种东西来镇压它。
+message_370:
+  text: \n<BRANCH CORAL>一盏悬挂的黑色灯泡……\! 对一个想法的压抑。
+message_371:
+  text: \n<BRANCH CORAL>...
+message_372:
+  text: \n<BRANCH CORAL>是的。\! 也许是时候承认你是人类了，DREAMER。
+message_373:
+  text: \n<BRANCH CORAL>还有其他你想了解更多的吗？
+message_374:
+  text: \n<BRANCH CORAL>你听得很认真。\! 我赐予你知识，但要知道，我在这里也能赐予你力量。
+message_375:
+  text: \n<BRANCH CORAL>这里有一个挑战，将大大帮助你在这个世界。\!<br>它简单到无需思考……如果你成功，我也将消失。
+message_376:
+  text: \n<BRANCH CORAL>我献上这个祭品。\! 你愿意抓住这个机会吗？
+message_377:
+  text: \n<BRANCH CORAL>我明白了。\! 站得很稳，DREAMER。
+message_378:
+  text: 一颗红色多汁的 \c[3]APPLE\c[0] 挂在这棵树上。
+message_379:
+  text: 你想吃这个 \c[3]APPLE\c[0] 吗？
+message_380:
+  text: OMORI 获得了 50 点 HEART。<br>\!OMORI 获得了 50 点 JUICE。
+message_381:
+  text: OMORI 获得了 10 点 ATTACK。<br>\!OMORI 获得了 10 点 DEFENSE。<br>\!OMORI 获得了 10 点 SPEED。
+message_382:
+  text: 一根珊瑚枝。\! 它没有生命。
+message_388:
+  text: \n<BRANCH CORAL>你想放弃这个挑战吗？
+message_383:
+  text: \n<BRANCH CORAL>我看你选择了另一条路。\!<br>不过，我的提议依然有效。
+message_384:
+  text: \n<BRANCH CORAL>如果你想变得强大得多，再来找我。
+message_385:
+  text: \n<BRANCH CORAL>我看你回来了。<br>\!我再告诉你一次……
+message_386:
+  text: \n<BRANCH CORAL>这里有一个挑战，将大大帮助你在这个世界。\!<br>它简单到无需思考……如果你成功，我也将消失。
+message_387:
+  text: \n<BRANCH CORAL>我献上这个祭品。\! 你愿意抓住这个机会吗？
+message_390:
+  text: 所有人都获得了 5 点 JUICE！

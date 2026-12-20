@@ -1,0 +1,134 @@
+message_0:
+  text: 什、什么？发生什么事了？\! 我、我在哪里？\! 你、你是谁？\who
+message_1:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: 嘿，这边！你感觉怎么样？\her
+message_2:
+  text: 哦，你好……\! 我是太空男孩队长！\!<br>很高兴认识你-\cap
+message_3:
+  text: \quake[1]噢，我的胸口！\quake[0]\cap
+message_4:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 噢不，你没事吧？\!<br>你刚才有点激动，所以我们只好……\aub
+message_5:
+  text: 啊……\! 原来如此……\! 一定是我的另一半占了上风。\cap
+message_6:
+  text: 我必须向你们道歉。你们的行为想必是情有可原的。\!<br>只希望我没有给你们添太多麻烦。\cap
+message_7:
+  text: 我最近很难控制自己的情绪。\!<br>我拼命想把它们压下去，可越来越难做到了。\cap
+message_8:
+  text: 甜心……\! 她是我一生的挚爱……\!<br>我几乎无法想象没有她的生活。\cap
+message_9:
+  text: 我想我有点迷失了。\cap
+message_10:
+  text: 这张\c[4]特别混音带\c[0]里全是我和甜心最喜欢的歌。\! 我做它的时候倾注了满满的爱。\cap
+message_11:
+  text: 谢谢你们把它还给我。\!<br>毕竟这里面装满了珍贵的回忆。\cap
+message_12:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: 呃……这没什么……\! 嗯，至少不算太麻烦。\kel
+message_13:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: 是啊，我们很乐意帮忙！\aub
+message_14:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: 你就安心去休息吧。\her
+message_15:
+  text: 恐怕休息再多，也没法真正治愈一颗破碎的心。\! 我必须另外想办法忘掉这件事……\cap
+message_16:
+  text: 太空男孩船长——啊不，是太空男友！\spb
+message_17:
+  text: 我真的、真的、真的很抱歉，但我有个非常、非常糟糕的消息。\!<br>你最喜欢的行星普鲁托逃走了，我们到处都找不到他。\spb
+message_18:
+  text: 别生我们的气。对不起！\spd
+message_19:
+  text: 请、请对我们温柔一点……\spb
+message_20:
+  text: 啊，原来如此。\cap
+message_21:
+  text: 没关系的，你们两个。\! 我相信就连行星也会因为整天慢慢转圈圈而觉得无聊。\! 也许普鲁托一开始就不该当行星。\cap
+message_22:
+  text: 什、什么？\! 真的吗？？\! 所以你们不生气？\spb
+message_23:
+  text: 您说的是认真的吗，太空男孩船长——啊不，太空男友？\spd
+message_24:
+  text: 当然是认真的。\! 把其他船员都叫上。\!<br>我们去\c[11]冰封湖\c[0]买点\c[3]雪花冰\c[0]吧。\cap
+message_25:
+  text: 躺在床上休息也许治不好破碎的心，<BR>但和朋友一起吃\c[3]雪花冰\c[0]或许有效！\cap
+message_26:
+  text: 还有，你们不用再叫我太空男友了。\!<br>我是太空男孩船长！\cap
+message_27:
+  text: 等、等等，这是不是说……？\spd
+message_28:
+  text: \{\sinv[1]\Com[2]哇哦哦哦…… \|\{呼哦哦哦\{哦哦哦哦！！\sinv[0]\spd
+message_29:
+  text: 船长回来了！我迫不及待要告诉大家了！\!<br>走吧，伙计！\spd
+message_30:
+  text: 紧跟在你后面，伙计！\spb
+message_31:
+  text: 你们为我做的这一切，我真是感激不尽。\cap
+message_32:
+  text: 要是你们没出现，我和船员们真不知道会发生什么事。\cap
+message_33:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: 啊，这没什么啦！\!<br>很高兴你能恢复原来的样子。\aub
+message_34:
+  text: 多谢你。\!如果你需要我或者太空海盗帮忙，请尽管开口。\cap
+message_35:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her其实……\!我真不敢相信我居然把这事忘了……\!我们其实是在找我们的朋友贝瑟尔。
+message_36:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her他戴着\c[4]花环\c[0]，而且总是随身带着他的\c[4]相册\c[0]。\!你有见过他吗？
+message_41:
+  text: ……\!恐怕没有……\!<br>不过如果我看到了，一定会第一个告诉你。\cap
+message_46:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 贝瑟尔……\!他能去哪儿呢？\aub
+message_47:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 5
+  text: 抽噎……\!抽噎，抽噎……\aub
+message_48:
+  text: \Com[2]啊……\!别哭了，小姑娘！\cap
+message_49:
+  text: 给，拿着这个。\cap
+message_50:
+  text: 你获得了\c[4]刨冰券\c[0]！
+message_51:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 12
+  text: 抽噎……\!抽噎……抽噎……\!抽噎……\!\quake[1]呜呜呜……\quake[0]\aub
+message_52:
+  text: 糟糕……\!拜托了，小姑娘……别哭呀！\!<br>呃……\!这个也给你！\cap
+message_53:
+  text: 你获得了\c[4]车票\c[0]。
+message_54:
+  text: 我小时候就是靠它坐火车到处跑的……\!<br>那还是在我成为太空船长之前很久的事呢。\cap
+message_55:
+  text: 连我都能从坐火车变成驾驶自己的飞船，你一定能找到你朋友的。\cap
+message_56:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 12
+  text: 抽噎……抽噎……\!哦……\!<br>抽噎……\!好、好吧……\aub
+message_57:
+  text: 嘿，船长！准备好了吗？\!<br>大家都在等你呢！\spg
+message_58:
+  text: 啊！好了，等一下。我来了！\cap
+message_59:
+  text: 一定要保持希望，小姑娘！\!<br>如果太难过了，就吃点\c[3]刨冰\c[0]吧！\!<br>也许会让你好受一点。\cap
+message_60:
+  text: 我不能让船员们等太久。\!<br>祝你一切顺利，再次感谢你！\cap
+message_61:
+  text: 这看起来像\c[3]果汁\c[0]，但味道难喝极了！
+message_100:
+  text: 这里什么也没有。

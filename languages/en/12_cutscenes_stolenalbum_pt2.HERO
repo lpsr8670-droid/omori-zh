@@ -1,0 +1,496 @@
+message_0:
+  faceset: MainCharacters_Faraway
+  faceindex: 18
+  text: 嗯……\! 以金和万斯的性子，他们大概就在这一带。\kel
+message_1:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 哦嘿，她在那儿！\kel
+message_2:
+  text: 快点，万斯……<br>趁没人看见，赶紧把这些全塞进兜里！\kim
+message_3:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 嘿，金！你有没有见过奥布里——\kel
+message_4:
+  text: \{\Com[2]糟了！！是那个书呆子，凯尔！！\}<br>快走，万斯！我们得跑了！\kim
+message_5:
+  text: 嗯，没问题，金。就跟在你后面。\van
+message_6:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: 哇，等一下！<br>那些东西你们好像没付钱吧。\kel
+message_7:
+  text: \Com[2]\{给我让开，书呆子！！<br>你根本不知道我们是谁！！！\kim
+message_8:
+  faceset: MainCharacters_Faraway
+  faceindex: 22
+  text: 嘿，嘿！等一下……我不是来告状的！\! 我们只是想找到奥布里。\! 你知道她在哪吗？ \kel
+message_9:
+  text: 什、什么？\! 奥布里？\! 我、我什么都不知道。\! <br>而且就算我知道，我也不会告诉你！\kim
+message_10:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: 唉……\! 今天真是受够了。<br>\!金，我们做个交易吧！\kel
+message_24:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 你告诉我奥布里在哪，我就不举报你们偷了那么多\c[3]糖果\c[0]。\kel
+message_11:
+  text: 你不是说你不爱告状吗！\kim
+message_12:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 只要你告诉我奥布里在哪，我就不需要告状了！\kel
+message_13:
+  text: \{\Com[2]又是你们两个！？\!\}<br>我不是说过永远别再踏进这里吗！笑一个，笑一个！\n<坎迪斯小姐>
+message_14:
+  text: 糟糕……\van
+message_15:
+  text: \com[2]把偷来的\c[3]糖果\c[0]交出来！\! <br>别逼我把你们这些小鬼抓去叫警察！笑一个，笑一个！\n<坎迪斯小姐>
+message_16:
+  text: 我们被发现了。\van
+message_23:
+  text: \kim\{\{\Com[2]好吧！！
+message_17:
+  text: \{\{\Com[2]拿去，这是你们的臭\c[3]糖果\c[0]！！\kim
+message_18:
+  text: 走吧，文斯…… 我们快离开这鬼地方。\kim
+message_19:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \{哈哈哈！！活该！！\kel
+message_20:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: '...\kel'
+message_21:
+  faceset: MainCharacters_Faraway
+  faceindex: 16
+  text: 等等……\! 我们现在怎么找奥布里在哪？\kel
+message_22:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: 唉……\! 走吧，\n[8]。我们去跟着他们……\kel
+message_38:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 先等一下，\n[8]。\! 我好像想到办法了！\kel
+message_39:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 抱歉让你久等了……\! 我们去追上金和文斯吧！\kel
+message_40:
+  text: 嘟囔，嘟囔……\! 抱歉了，文斯。\! 今天没有\c[3]糖果\c[0]了……\kim
+message_41:
+  text: 不要……\! 又来了……\! 我不知道我还能撑多久。\! 我们要死了。\van
+message_42:
+  text: 唉……\! 我们回家吧。\! 我们要赶不上晚饭了。\kim
+message_43:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 等等，金！\! 我有东西要给你！\kel
+message_44:
+  text: 又是你，凯尔？你这个霸凌王到底想干什么！？\kim
+message_45:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 说出奥布里在哪儿，我就把这整<br>\c[4]大袋糖果\c[0]都给你！\kel
+message_46:
+  text: 真、真的吗，整袋都给？\!<br>我是说，等等-\! \Com[2]我们才不会用\c[3]糖果\c[0]就被收买！\!<br>你把我们从当成什么人了？\kim
+message_47:
+  text: 我不知道啊，金。\! 我们整整一<br>个星期都没吃过\c[3]糖果\c[0]了……\! 而一整袋就在我们眼前。\!<br>还不用我们花钱！\van
+message_48:
+  text: \}你能不能至少问问他那袋里有没有太妃糖？\van
+message_49:
+  text: 别说了，文斯！我们要意志坚定！\! <br>等我们去了爸爸家，\c[3]糖果\c[0]想有多少就有多少。\kim
+message_50:
+  text: 好吧……\! 我就为了你问吧，姐。\van
+message_51:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \sinv[1]金……\! 文斯……\! 我还等着呢……\sinv[0]\kel
+message_52:
+  text: 哼！\! 我们才不收一群书呆子的\c[3]糖果\c[0]。\kim
+message_53:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: ……\! 啊，拜托…… 真的假的？\! 我还以为这招绝对管用呢。\kel
+message_54:
+  text: 这纯粹是浪费时间…… 我们快走吧！\kim
+message_55:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: \com[2]等、等等！\! 求你了，金…… 你们是唯一的线索了。\kel
+message_56:
+  faceset: MainCharacters_Faraway
+  faceindex: 18
+  text: 求你们收下这\c[4]大袋糖果\c[0]吧。\!<br>我们……\! 我们这里面甚至……还有太妃糖。\kel
+message_57:
+  text: 有人……\! 说了太妃糖吗？\van
+message_58:
+  text: 原来如此...\! ...\!<br>那事情就不一样了。\kim
+message_59:
+  text: 好吧。\! 你们就这么想知道啊？\kim
+message_60:
+  text: \{那就用拳头来解决吧！\kim
+message_61:
+  text: 如果我们赢了，我就告诉你奥布里在哪...\! 但如果我们赢了，你就把那袋太妃糖给我们，然后再也别来烦我们。\kim
+message_62:
+  faceset: MainCharacters_Faraway
+  faceindex: 22
+  text: 等一下，没必要动手啊！\! 只要你们告诉我<br>她在哪，这一整袋我都给你们！\kel
+message_63:
+  text: 可是...\! 我想打一架...\!<br>\Com[2]来吧！你俩快摆好架势！\! <br>该好好打一场了！\kim
+message_64:
+  text: 未使用
+message_65:
+  faceset: MainCharacters_Faraway
+  faceindex: 25
+  text: 唉...\! 你们怎么老想着打架啊？\!<br>好吧...\! 看来我们也没别的办法了。\kel
+message_66:
+  faceset: MainCharacters_Faraway
+  faceindex: 25
+  text: 来吧，\n[8]。\! 规矩你懂的。\kel
+message_80:
+  text: \kim哼...\! 就当是给你们长个教训，别多管闲事。
+message_81:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: \kel\com[2]等等！别走啊！\!<br>求你了KIM...\! 我知道你知道奥布里在哪。
+message_82:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \kel她...\! 她拿走了贝瑟尔很重要的东西。
+message_83:
+  faceset: MainCharacters_Faraway
+  faceindex: 18
+  text: \kel我知道你们是朋友什么的...\! 可是...\! 就连你也得承认，奥布里有时候确实太过分了。
+message_84:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: \kel求你了...\! 我们只是想帮朋友而已。
+message_90:
+  text: 咕哝，咕哝...\! 咕哝，咕哝，咕哝...\! <br>唉...真不敢相信我们输了。 <br>\!这事绝对不能让奥布里知道。\kim
+message_91:
+  text: 别磨蹭了，KIM...我们得回家了。\! 快到晚饭时间了，要是迟到了妈妈会非常生气的。\van
+message_92:
+  text: 真烦...我们赶紧离开这儿吧。\kim
+message_93:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: \Com[2]等等！你们打算去哪儿？\! <br>我们赢了，所以你们得告诉我们奥布里在哪！\kel
+message_94:
+  text: 哦...\! 是啊...没错。\kim
+message_95:
+  text: '...\| ...\| ...\kim'
+message_96:
+  text: 奥布里在\c[11]教堂\c[0]。\! 就是她家附近的那座。\kim
+message_97:
+  faceset: MainCharacters_Faraway
+  faceindex: 22
+  text: 哈？\! 奥布里在...\! \c[11]教堂\c[0]？\kel
+message_98:
+  text: 喂，别看我啊！\!<br>是你自己想知道的。\kim
+message_99:
+  text: 还有，如果她问是谁告诉你的，就说不是我！ \!<br>就说是一个...\! MIKHAEL 之类的家伙。\kim
+message_100:
+  text: 快点，KIM...我们得赶紧溜了...\!<br>你知道我们迟到的话妈妈会是什么样子。\van
+message_101:
+  text: 是啊，是啊...知道了...\! 走吧...\kim
+message_102:
+  text: \SINV[1]回头见啦...\! \Com[2]再\{见\{啦！！\SINV[0]\kim
+message_103:
+  text: \van那个给我吧。
+message_104:
+  text: 梵斯拿走了\c[4]一大袋糖果\c[0]。
+message_105:
+  text: \van谢谢。
+message_106:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: 糟糕，我不注意的时候，他们把\c[4]一大袋糖果\c[0]拿走了！\! 那两个人的手也太不老实了。\kel
+message_107:
+  faceset: MainCharacters_Faraway
+  faceindex: 24
+  text: 算了吧……\! 至少我们知道奥布里在哪儿了！\! 呃，至少我是这么觉得。\kel
+message_108:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 真难以想象奥布里会在\c[11]教堂\c[0]……\! 不过还是亲眼看到才信。\kel
+message_120:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: 好吧，到了。\!<br>这里真是我完全没想到她会来的地方。\kel
+message_121:
+  faceset: MainCharacters_Faraway
+  faceindex: 18
+  text: ……\kel
+message_122:
+  faceset: MainCharacters_Faraway
+  faceindex: 18
+  text: 其实我有点怀疑。\! 这可能是个陷阱。\! <br>我把门开一条缝看看。\kel
+message_123:
+  faceset: MainCharacters_Faraway
+  faceindex: 21
+  text: \}嗯……\! 看起来挺正常的……<br>\!我觉得他们正在布道呢。\kel
+message_124:
+  faceset: MainCharacters_Faraway
+  faceindex: 21
+  text: \}哦！\! 她在右边。\! 嗯……\! 她就只是……\! 坐在那儿……\!<br>一切正常……\! 好奇怪！\kel
+message_125:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 是啊，打断他们不太好。\! <br>我们最好等布道结束再说吧。\kel
+message_126:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 等一下，\n[8]！\! 我们在这儿等布道结束吧。\kel
+message_127:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 好吧，我们都已经进来了。\! 干脆继续走吧。\kel
+message_128:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 嗯……看起来他们在为布道做准备。\! 你也不想在最后的日子里一直待在\c[11]教堂\c[0]吧？\kel
+message_140:
+  faceset: MainCharacters_Faraway
+  faceindex: 16
+  text: 哇！真没想到你真就这么走进来了，\n[8]。\! <br>好吧……\! 现在没法回头了……\!<br>\}来吧，我们得超级小声。\kel
+message_141:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \}她在右边。\! 我们走到她后面的长椅那儿。\kel
+message_160:
+  faceset: MainCharacters_Faraway
+  faceindex: 18
+  text: \}奥布里……\! 嘘……\! 奥布里！\kel
+message_161:
+  faceset: MainCharacters_Faraway
+  faceindex: 5
+  text: \}\Com[2]什么——？\! 你、你们来这儿干嘛！？\aub
+message_162:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: \}我们要你把贝瑟尔的\c[4]相册\c[0]还回来！\kel
+message_163:
+  faceset: MainCharacters_Faraway
+  faceindex: 3
+  text: \}还在说这个？\! 这不关你们的事。\aub
+message_164:
+  faceset: MainCharacters_Faraway
+  faceindex: 22
+  text: \}是吗？\! 不关我的事？\!<br>我们以前可是最好的朋友，现在却成了不关我的事？\kel
+message_165:
+  faceset: MainCharacters_Faraway
+  faceindex: 3
+  text: \}是啊，凯尔……\! 就是这样。\! 我们以前是朋友……\aub
+message_166:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: \}……\kel
+message_167:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \}你知道吗，玛丽听到这话会很难过的。\kel
+message_168:
+  faceset: MainCharacters_Faraway
+  faceindex: 10
+  text: \}呵……\! 是吗？\! 你真想把玛丽扯进来？\aub
+message_169:
+  faceset: MainCharacters_Faraway
+  faceindex: 2
+  text: \}谁在乎玛丽怎么想？\! 玛丽已经死了。\aub
+message_170:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: 奥布里，你认真的吗！？\! 你到底怎么了？\kel
+message_171:
+  faceset: MainCharacters_Faraway
+  faceindex: 21
+  text: \}……\! 我知道你现在有新朋友了，但你不能就这样把老朋友忘掉！\kel
+message_172:
+  faceset: MainCharacters_Faraway
+  faceindex: 3
+  text: \}我的老朋友？\aub
+message_173:
+  faceset: MainCharacters_Faraway
+  faceindex: 3
+  text: \}……\aub
+message_174:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: \}我需要她们的时候，我那些老朋友都不在身边。\aub
+message_175:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \}原来这一切都是为了这个……\kel
+message_176:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: \}玛丽……\!去世的时候，\!我们也都只顾着自己的伤心。\! <br>我们都还是小孩子。\! 那真的很难！\kel
+message_177:
+  faceset: MainCharacters_Faraway
+  faceindex: 2
+  text: \}你把事情想得太简单了。\! 你一直都这么单纯，凯尔。\aub
+message_178:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: \}那又怎么样？\! 我宁愿单纯一点，也不要像你这样！\! <br>你怎么能对贝瑟尔做那种事？\! <br>你知道他那本\c[4]相册\c[0]对他有多重要！\kel
+message_179:
+  faceset: MainCharacters_Faraway
+  faceindex: 2
+  text: \}它对我们所有人都很重要……\aub
+message_180:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: \}但那不代表你就可以把它偷走！\kel
+message_181:
+  faceset: MainCharacters_Faraway
+  faceindex: 4
+  text: \}那是贝瑟尔跟你说的！？\!是我一直在保管它。\aub
+message_182:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: \}你在胡说什么？\!那本\c[4]相册\c[0]是贝瑟尔的，你不答应还回来，我是不会走的！\kel
+message_183:
+  faceset: MainCharacters_Faraway
+  faceindex: 3
+  text: \}呃……\! 你还真是死缠烂打。\aub
+message_184:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: \}玛丽去世的时候，你很快就走出来了。\aub
+message_185:
+  faceset: MainCharacters_Faraway
+  faceindex: 2
+  text: \}你知道我为什么每个星期都来这里吗？\!<br>就算过了这么久，我还是想找到一点平静……\! <br>但今天看来是不可能了。\aub
+message_186:
+  faceset: MainCharacters_Faraway
+  faceindex: 3
+  text: \}我们已经四年没说过话了，凯尔。\! <br>四年里，很多东西都变了。\aub
+message_187:
+  faceset: MainCharacters_Faraway
+  faceindex: 4
+  text: \}你和\n[8]以为能随便闯回我的人生，还来对我指手画脚吗？\! \Com[2]别太天真了！\aub
+message_188:
+  faceset: MainCharacters_Faraway
+  faceindex: 18
+  text: \}你也许长得变了，性子也变了，奥布里……\!<br>但你还是同一个人。\kel
+message_189:
+  faceset: MainCharacters_Faraway
+  faceindex: 2
+  text: \}哼……\! 你认识的那个奥布里早就已经不在了。\!<br>而曾经是你的朋友的那个奥布里……\! 也早就没了。\aub
+message_190:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \}……\kel
+message_191:
+  faceset: MainCharacters_Faraway
+  faceindex: 18
+  text: \}好吧，好吧。\! 我知道你在生气。\!<br>听着，如果你想要一句道歉，那就给你。\!<br>对不起，行了吧？\kel
+message_192:
+  faceset: MainCharacters_Faraway
+  faceindex: 18
+  text: \}失去玛丽的时候，我本该陪在你身边的。\kel
+message_193:
+  faceset: MainCharacters_Faraway
+  faceindex: 3
+  text: \}……\aub
+message_194:
+  faceset: MainCharacters_Faraway
+  faceindex: 2
+  text: \}... ... ... ... ... ... ... ... ...  \aub
+message_195:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: \}不。\! 我不会接受这个。\aub
+message_196:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: \Com[2]等等！\! 你要去哪儿！？\kel
+message_197:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: \Com[2]你不答应把\c[4]相册\c[0]还给贝瑟尔，我就不会放你走，小偷！\kel
+message_198:
+  text: \}发生什么事了？\| ……\| 贝瑟尔？\| …… \|那不是那个…… \|我看到被奥布里和她的朋友们欺负的…… \|现在她居然也开始偷东西了……
+message_199:
+  faceset: MainCharacters_Faraway
+  faceindex: 16
+  text: 哎呀……\kel
+message_200:
+  faceset: MainCharacters_Faraway
+  faceindex: 6
+  text: '... ... ... \aub'
+message_201:
+  faceset: MainCharacters_Faraway
+  faceindex: 2
+  text: '...\aub'
+message_202:
+  faceset: MainCharacters_Faraway
+  faceindex: 10
+  text: 你以为你是好人，是吧，凯尔？\aub
+message_203:
+  faceset: MainCharacters_Faraway
+  faceindex: 11
+  text: 而我是那个又高又坏的恶霸……\!<br>专门来欺负可怜又无助的贝瑟尔。\aub
+message_204:
+  faceset: MainCharacters_Faraway
+  faceindex: 4
+  text: \com[2]跟随身带刀的精神病混在一起的才是你吧！\aub
+message_205:
+  faceset: MainCharacters_Faraway
+  faceindex: 25
+  text: \}现在不是闹的时候，奥布里……\kel
+message_206:
+  faceset: MainCharacters_Faraway
+  faceindex: 7
+  text: 你没资格这么说！\!<br>\Com[2]擅自闯进来的才是你吧！\aub
+message_207:
+  faceset: MainCharacters_Faraway
+  faceindex: 22
+  text: 我已经为所有事道过歉了！\kel
+message_208:
+  faceset: MainCharacters_Faraway
+  faceindex: 4
+  text: 你要是想让我当恶霸……\! <br>\Com[2]\{\quake[1]那我就当给你看！！\aub
+message_209:
+  faceset: MainCharacters_Faraway
+  faceindex: 7
+  text: 你们俩最好快点上……<br>\!\{\quake[1]不然我就先动手了！！\aub
+message_220:
+  text: \}啊，自从她爸爸离开以后……\| ...\| 她就完全管不住了……\| ...\| <br>真没礼貌……\| ...\| 我很同情她妈妈……
+message_221:
+  faceset: MainCharacters_Faraway
+  faceindex: 8
+  text: '...\aub'
+message_222:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: 该死……\! 我知道她最近状态确实很糟糕……\! 但我还是很同情她。\! 也许这么做是个错误。\kel
+message_223:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: \kel老兄……刚才那场架真是把我累坏了。\! 你身上有\c[5]绷带\c[0]吗，\n[8]？\! 或者更好的……\! 来点零食怎么样？\! 吃点东西也很管用！
+message_300:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel嗯……\! 看来牧师还要继续布道。
+message_301:
+  faceset: MainCharacters_Faraway
+  faceindex: 15
+  text: \kel我们最好还是别再打断了……\! 嘿嘿……
+message_302:
+  faceset: MainCharacters_Faraway
+  faceindex: 16
+  text: \kel……\! 哎呀……
+message_400:
+  text: \n<CHURCHGOER>你们还有没有点教养？怎么能在那儿打架？\! 真该感到羞耻！
+message_401:
+  text: \n<CHURCHGOER>我只想安安静静地过个休息日……
+message_402:
+  text: \n<CHURCHGOER>我不想妄下判断。\! 审判你们的是主。
+message_403:
+  text: \n<CHURCHGOER>那个女孩总算离开了。\! 这下，我的朋友们说不定会重新回到\c[11]教堂\c[0]来！

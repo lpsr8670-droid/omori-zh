@@ -1,0 +1,234 @@
+message_0:
+  text: \n<???>\sinv[1]天哪！\sinv[0]\!难、难道说！?
+message_1:
+  text: \n<???>啊，终于……\!总算有人来陪我了……
+message_2:
+  text: \n<???>\sinv[2]哈哈哈哈哈哈哈哈！
+message_3:
+  text: \n<???>我孤独了太久……\!仿佛过了整整一个永恒……\!终于……\!我有了……\!观众！
+message_4:
+  text: \n<???>\sinv[2]哈哈哈哈哈哈哈哈！
+message_5:
+  text: \n<???>你问我是谁？
+message_6:
+  text: \n<ROCOCO>为什么……\!我就是伟大的新锐艺术家，洛可可！
+message_7:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 28
+  text: \kel这家伙……\!有点怪。\!我们快走吧。
+message_8:
+  text: \n<ROCOCO>\com[2]等等，别走啊！\!求你听听我的故事吧！
+message_9:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 27
+  text: \kel失敬了……\!我们走。
+message_10:
+  text: \n<ROCOCO>\{\com[2]\quake[1]求你听我说！我好孤独啊！！
+message_11:
+  text: \n<ROCOCO>咳咳……\!好。\!那我该从哪儿讲起呢？
+message_12:
+  text: \n<ROCOCO>起初是我……\!在宇宙中央的舱里哭泣……\!亲眼看着我的母星在眼前炸开。
+message_13:
+  text: \n<ROCOCO>我至今还清晰地记得那一幕……\!<br>火……\|火……\|到处都是……\|然后是黑暗。
+message_14:
+  text: \n<ROCOCO>等我醒来时，我发现自己身处沙漠中央……\!四周是红糖的海洋，在那个我后来才知道叫做\c[11]橙色绿洲\c[0]的异乡。
+message_15:
+  text: \n<ROCOCO>即使还是个婴儿，我就知道自己是我族群唯一的幸存者……\!整个宇宙中最后一个精灵。
+message_16:
+  text: \n<ROCOCO>\"原来这就是结局……\"我当时这么想。
+message_17:
+  text: \n<ROCOCO>然而……\! 说来也是幸运，我被一位名叫甜心的年轻\c[3]甜甜圈\c[0]给捡到了。\! 她把我带回了她的家族，他们把我当成了自家人。
+message_18:
+  text: \n<ROCOCO>我和甜心……\!我们是一起长大的。
+message_19:
+  text: \n<ROCOCO>我的童年过得很不好。\!我们经常打架，但赢的总是她……\!要是我还手……\!嗯……\!……
+message_20:
+  text: \n<ROCOCO>总之！我学会了逃跑！\!而且跑得相当在行……\!<br>可是……\!再怎么跑也只有那么远。
+message_21:
+  text: \n<ROCOCO>是的，那段日子很难熬。\!但即使在那般痛苦中，我也依然挺了过来。
+message_22:
+  text: \n<ROCOCO>因为即使在那时，我也明白一切都有它的意义。\!我被送到这颗星球并活下来，原因只有一个，且只有一个……\!让我的族群重新繁衍生息。
+message_23:
+  text: \n<ROCOCO>之后的记忆里有一段明显的空白，所以我直接快进到几年后吧。
+message_24:
+  text: \n<ROCOCO>不知从何时起……\!我和甜心深深相爱了，订下了婚约，还一起搬进了这座巨大的城堡！
+message_25:
+  text: \n<ROCOCO>我和她形影不离……我们彼此深爱！\!我愿意为她做任何事，我是说任何事！
+message_26:
+  text: \n<ROCOCO>我准备好和她共度余生……\!一起变老……\!还有养育成百上千个孩子！
+message_27:
+  text: \n<ROCOCO>嗯……现在想想，也不知道我有没有跟她把这件事说清楚。
+message_28:
+  text: \n<ROCOCO>总之，我的故事还没讲完……
+message_29:
+  text: \n<ROCOCO>唉，美好的时光总是会有尽头。\! 随着甜心的粉丝越来越多，我和她的距离也越来越远了。
+message_30:
+  text: \n<ROCOCO>她开始收到来自宇宙各地的追求者送来的礼物和信件……\! 都希望能有机会向她证明自己的爱意。
+message_31:
+  text: \n<ROCOCO>作为她唯一的真爱，我强烈反对这种做法！可她根本听不进去！
+message_32:
+  text: \n<ROCOCO>“甜心是要和大家分享的！”她总是这么说！
+message_33:
+  text: \n<ROCOCO>...
+message_34:
+  text: \n<ROCOCO>所以……\! 有一天夜里我睡着的时候……\! 甜心和她的仆人们把我绑了起来，封进了城堡的墙里。
+message_35:
+  text: \n<ROCOCO>从那时起，我就一直在墙内的黑暗中漫无目的地游荡……\! 靠过期的烤焦和\c[3]豆腐\c[0]苟活着。
+message_37:
+  text: \n<ROCOCO>又过了好几年，然后……就来到了现在！
+message_38:
+  text: \n<ROCOCO>没错……\! 你们四个是我在那命运之日之后见到的第一批活物。
+message_39:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: \her哇，先生。\! 这可真是……嗯……\| 令人震惊的故事啊。
+message_40:
+  text: \n<ROCOCO>\sinv[1]抽泣……哦……甜心……\! 你为什么要这么做？<br>\!是我还不够好吗？
+message_41:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub那个……\! 之前的事都很抱歉……\! 我们要走了。
+message_42:
+  text: \n<ROCOCO>\com[2]\quake[1]\{等一下，我还没讲完呢！
+message_43:
+  text: \n<ROCOCO>我正要说到重点呢！
+message_44:
+  text: \n<ROCOCO>\sinv[1]叹气……\sinv[0]\! 这几年里，我有的是时间思考。
+message_45:
+  text: \n<ROCOCO>我现在有点放弃梦想之类的东西了……\!<br>感觉一切都那么遥远，那么没有意义……
+message_46:
+  text: \n<ROCOCO>所以……\! 我决定放下一切，转而成为一名艺术家！
+message_47:
+  text: \n<ROCOCO>\sinv[1]叹气……\sinv[0]\! 既然我才刚刚起步，我想我可以给你们打个折。
+message_48:
+  text: \n<ROCOCO>作为我人生第一幅杰作……\! 我只收你们1000蛤币！
+message_49:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her那个……\! 你们觉得怎么样？\! 1000蛤币是不是有点贵了？
+message_50:
+  text: \n<ROCOCO>\{\com[2]\quake[1]求你们委托我吧！
+message_51:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: \her我们……\! 我们会考虑的。
+message_52:
+  text: \n<ROCOCO>啊！好……好，当然！你们慢慢考虑！
+message_999:
+  text: \n<ROCOCO>我会一直站在这里等你们的！
+message_53:
+  text: \$\n<ROCOCO>作为我人生第一幅杰作，我只收你们1000蛤币！\! 你们决定好陪我踏上自我探索之旅了吗？
+message_54:
+  text: \n<ROCOCO>\{\{\sinv[1]太了不起了！！
+message_55:
+  text: \n<ROCOCO>请再多经历一些冒险之后回来吧！\!<br>毕竟，伟大是需要时间的！
+message_56:
+  text: \n<ROCOCO>哦……\!没关系……\! \sinv[1]唉……\sinv[0]\!<br>我确信……\!总会有人一眼就看出我是真正的艺术家。
+message_57:
+  text: \n<ROCOCO>\sinv[1]\com[2]\{别让我等太久！！
+message_58:
+  text: \n<ROCOCO>\sinv[1]\com[2]\{我一定不会让你失望！！
+message_59:
+  text: \n<ROCOCO>\sinv[1]天哪！\sinv[0]\! 你回来了！
+message_60:
+  text: \n<ROCOCO>请欣赏我最新的杰作。\!它已经装框挂在前面的画廊里了。
+message_61:
+  text: \n<ROCOCO>怎么样？你对我的杰作满意吗？
+message_62:
+  text: \n<ROCOCO>先提醒你一下……\!随着我的技艺越来越精湛，我的委托费也会跟着上涨！
+message_63:
+  text: \$\n<ROCOCO>下一件杰作要花你 \v[1000] 个蛤币！\! 你愿意继续陪我踏上自我探索之旅吗？
+message_64:
+  text: \n<ROCOCO>谢谢你们，同为生灵的朋友们。\! Through these few commissions...\! 在这几笔委托中，我感觉自己在自我发现的道路上取得了巨大的飞跃。\!而且我现在也很富有了。
+message_65:
+  text: \n<ROCOCO>我能为你做的就这些了！\!我真的感到圆满了！
+message_70:
+  text: \"无题\"<br>\!- 出自伟大艺术家 ROCOCO 之手
+message_71:
+  text: \n<艺术家点评>\"嘿，我才刚起步，好吗？放过我吧。\"
+message_72:
+  text: \"有水果的人们\"<br>\!- 出自伟大艺术家 ROCOCO 之手
+message_73:
+  text: \n<艺术家点评>"看我的进步！\! 不过，明眼人都看得出来我还是个学生。\! 下一件作品我一定要甩掉这股青涩劲儿。"
+message_74:
+  text: \"LA FIESTA DE CUATRO\"<br>\!- 出自伟大艺术家 ROCOCO 之手
+message_75:
+  text: \n<艺术家点评>"正如所有伟大的艺术家所说……写实太无聊了！\! 这可是我最有表现力的一件作品！\! 你感受到我的心意了吗？"
+message_76:
+  text: \"奥默里的离奇冒险\"<br>\!- 出自伟大艺术家 ROCOCO 之手
+message_77:
+  text: \n<艺术家点评>“什么！？很惊讶吗？\! 你在说什么呀？艺术家难道就不能换个风格吗！？”
+message_78:
+  text: \"最终的启示\"<br>\!- 出自伟大艺术家 ROCOCO 之手
+message_79:
+  text: \n<艺术家点评>\"我不骗你。\!这幅我画得很挣扎，但我觉得还算过得去。\!下一件作品会更好！\"
+message_80:
+  text: \"奥默里、奥布里、凯尔与希罗\"<br>\!- 出自伟大艺术家 ROCOCO 之手
+message_81:
+  text: \n<艺术家点评>\"随着这幅杰作，我的艺术真正升华了。\!我终于捕捉到了你们真正的本质。\!我为你们做的已经到此为止了。\"
+message_1000:
+  text: \n<ROCOCO>啊……\!看来你的蛤币不够啊。\!很抱歉，我的价格是固定的……\!而且我不做免费劳动！
+message_90:
+  text: \n<鳄鱼先生>呼……\!我们献给“世纪员工”的雕像我差不多做完了。<br><br>瞧瞧我，又是雕雕像又是忙活别的……\!从没想过我真能行，但老板一直相信我！
+message_91:
+  text: \n<鳄鱼先生>嘿，希罗！按老板的吩咐，我正在给你的雕像收尾。\!说真的，做得相当不错……
+message_92:
+  text: \n<鳄鱼先生>嘿，新老板！\! 我早就料到你总有一天会接手老头子的活儿。\! 希望工作待你不薄。
+message_93:
+  text: \n<鳄鱼先生>你们四个看起来关系很铁，不过你的雕像搁在那儿有点孤单啊，希罗。
+message_94:
+  text: \n<鳄鱼先生>要是你们想让我把你们所有人都雕在一起，我倒是可以办到……\! 不过我只是个小小的雕塑家……可挣不到你们那么多大钱。
+message_95:
+  text: \n<鳄鱼先生>不过呢，我还是欠老老板一个人情。\! 你们要让我干活，还是得付材料钱……\! 大概每人3000蛤币吧。
+message_96:
+  text: \n<鳄鱼先生>那么，你们想让我雕你们其中谁的雕像？
+message_97:
+  text: \n<鳄鱼先生>你想让我雕谁的雕像？
+message_98:
+  text: \n<鳄鱼先生>好嘞，老板！\! 你们先去忙自己的事，待会儿再回来看吧！\! 我很快就能给你雕个新朋友出来，老板。
+message_99:
+  text: \n<鳄鱼先生>好吧！听您的，老板……\! 不过以我这个小人物的眼光看，我觉得你的雕像还需要几个朋友。
+message_1002:
+  text: \n<鳄鱼先生>好吧……\! 听您的，老板……
+message_100:
+  text: \n<鳄鱼先生>怎么样，老板？\! 我看你的雕像现在没那么孤单了。
+message_101:
+  text: \n<鳄鱼先生>你想让我再雕一个朋友吗？\!<br>那要收你3000蛤币。
+message_102:
+  text: \n<鳄鱼先生>怎么样，老板？\! 我看你的雕像现在没那么孤单了。
+message_103:
+  text: \n<鳄鱼先生>这么说吧……我刚和野餐时你的朋友们聊了聊，我觉得他们也该被邀请来参加这个雕像派对！
+message_104:
+  text: \n<鳄鱼先生>你想让我再雕一个朋友吗？\!<br>那要收你3000蛤币。
+message_105:
+  text: \n<鳄鱼先生>你想让我雕谁的雕像？
+message_106:
+  text: \n<鳄鱼先生>怎么样，老板？\! 我看你的雕像现在没那么孤单了。
+message_107:
+  text: \n<鳄鱼先生>糟糕……现在轮到我感到孤单了……\! 老板，要是不过分的话，我能加入你的雕像派对吗？
+message_108:
+  text: \n<鳄鱼先生>好啦，完成了。\! 这个派对正式举办成功！
+message_109:
+  text: \n<鳄鱼先生>没什么比看着所有朋友的大脸凑在一起更棒的了。
+message_110:
+  text: \n<鳄鱼先生>谢谢你们把我算进这个团体，就算只是以雕像的身份。\! 你们真是够意思。
+message_111:
+  text: \n<鳄鱼先生>这是我的电话号码，老板。\! 需要帮忙的时候尽管打给我。
+message_112:
+  text: 希罗学会了\c[1]鳄鱼援助\c[0]！
+message_1001:
+  text: \n<鳄鱼先生>老板，你身上的蛤币不够啊！\! 没事，我可以等。\! 我相信你很快就能赚到。
+message_1010:
+  text: 一尊以你为原型的震撼雕像。\!<br>看到你的脸这么大，感觉好怪。
+message_1011:
+  text: 一尊气势非凡的奥布里雕像。\!<br>她那份欢快的气息点亮了整片区域。
+message_1012:
+  text: 一座气势非凡的凯尔雕像。\!<br>完美地捕捉到了他的精髓。
+message_1013:
+  text: 一座气势恢宏的希罗雕像。\! 哇……
+message_1014:
+  text: 一座气势非凡的玛丽雕像。\!<br>你永远不知道她那俏皮的微笑背后藏着什么。
+message_1015:
+  text: 一尊气势十足的贝瑟尔雕像。\!<br>就算变成了雕像，他还是拿相机挡着脸。
+message_1016:
+  text: 一座气势非凡的鳄鱼哥雕像。\!<br>看起来真不赖……

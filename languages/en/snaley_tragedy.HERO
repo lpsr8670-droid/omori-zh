@@ -1,0 +1,78 @@
+message_0:
+  text: \n<SNALEY>朋友们，见到你们真好！\! 天气很不错，不是吗？
+message_1:
+  text: \n<SNALEY>你看起来很强壮，我也想变得像你一样强壮！\! 你愿意帮我训练吗？
+message_2:
+  text: \n<SNALEY>我会全力以赴的！
+message_3:
+  text: \n<SNALEY>可是我也想变得像你一样强……
+message_4:
+  text: \n<SNALEY>哇，你真是行家啊！\! 为表感谢，这杯\c[3]咖啡\c[0]就给你吧！\! 是我朋友给我的！
+message_5:
+  text: \n<SNALEY>我要进这个看起来很危险的洞窟锻炼身心了。\! 下次见面时，我会强大多了！
+message_6:
+  text: \n<SNALEY>朋友，又见到你真好！\! 天气不错，对吧？
+message_7:
+  text: \n<SNALEY>自上次见面后，我变得强大多了。\! 你愿意帮我测试一下实力吗？
+message_9:
+  text: \n<SNALEY>谢谢！我现在感觉强大多了……\! 为表感谢，这杯\c[3]咖啡\c[0]就给你吧！\! 是我朋友给我的！
+message_10:
+  text: \n<SNALEY>我要走过这座看起来很危险的桥，把\c[1]技巧\c[0]磨练到完美。\! 下次见面时，我会更强！
+message_11:
+  text: \n<SNALEY>朋友，又又又见到你真好！\!<br>天气不错，对吧？
+message_12:
+  text: \n<SNALEY>我的身心达到了完美的和谐，还学会了终极\c[1]技巧\c[0]！\! 我觉得这值得再测试一次。\! 你不这么觉得吗？
+message_16:
+  text: 你获得了\c[3]咖啡\c[0]！
+message_21:
+  text: '\>SNALEY: \<哇！我的第一场战斗！\! 我来了！
+
+    '
+message_22:
+  text: '\>SNALEY: \<战斗比看起来难多了……\! 我得更加努力！
+
+    '
+message_23:
+  text: '\>SNALEY: \<唉……\! 我不知道自己是不是这块料……
+
+    '
+message_24:
+  text: '\>SNALEY: \<好了，别打了！够了！
+
+    '
+message_25:
+  text: '\>斯纳利：\<上次战斗之后我自学会了几招\c[1]技能\c[0]！\!你最好小心点！
+
+    '
+message_26:
+  text: '\>斯纳利：\<\sinv[1]刚才帅不帅！？\sinv[0]我超厉害的！
+
+    '
+message_27:
+  text: '\>斯纳利：\<我还会\c[1]追击技能\c[0]呢！看好了！
+
+    '
+message_28:
+  text: '\>斯纳利：\<刚才怎么样！？\!总有一天我会变得和你一样强！
+
+    '
+message_29:
+  text: '\>斯纳利：\<我敢说我现在快和你一样强了！\!你最好认真起来！
+
+    '
+message_30:
+  text: '\>斯纳利：\<哼！会用情绪的可不止你们！
+
+    '
+message_31:
+  text: '\>斯纳利：\<现在该我的\sinv[1]\c[1]终极技能\c[0]\sinv[0]上场了！
+
+    '
+message_32:
+  text: '斯纳利悲伤了……
+
+    '
+message_33:
+  text: '斯纳利开心了！
+
+    '

@@ -1,0 +1,98 @@
+message_0:
+  text: \n<辫发女士>哦，你好！\! 我记得你！你是给我们家挑墙纸的男孩。\! 我看你带着朋友来了！
+message_1:
+  text: \n<马尾女士>如果你是来参加派对的，真是抱歉。还稍微早了一点……
+message_2:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel哎呀……是我们的错！\! 我们晚点再来吧！
+message_3:
+  faceset: MainCharacters_Faraway
+  faceindex: 31
+  text: \her嗯？\! 嗅……\! 哼？\! 你们闻到什么味道了吗？\!<br>好像有什么东西烧焦了……
+message_4:
+  text: \n<辫发女士>\com[2]\{\quake[1]啊啊啊啊啊啊啊啊啊啊!!\quake[0] 抱歉，等一下！
+message_5:
+  text: \n<辫发女士>……
+message_6:
+  text: \n<辫发女士>其实……\! 嗯……\! 你们不会碰巧会做饭吧？\! 我可能需要一点帮忙做晚饭……
+message_7:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel你需要做饭帮忙？\! 那你今天可走运了！<br>\!我哥哥希罗是个超棒的厨师！\! 他肯定能马上做出好吃的！嘿嘿……
+message_8:
+  faceset: MainCharacters_Faraway
+  faceindex: 37
+  text: \her诶？\! 我……我吗？
+message_9:
+  text: \n<辫发女士>哦，谢谢你！\! 请……进来吧！
+message_10:
+  text: \n<辫发女士>不好意思麻烦你们了……\! 这是我第一次给这么多人做饭，所以有点紧张……
+message_11:
+  faceset: MainCharacters_Faraway
+  faceindex: 13
+  text: \kel没关系。\! 我们会帮你的！对吧，大家？\! \sinv[1]对吧？\sinv[0]
+message_12:
+  faceset: MainCharacters_Faraway
+  faceindex: 38
+  text: \her哦……好吧…… \!来吧，团队。\!<br>我要让你们都干活了！
+message_13:
+  faceset: MainCharacters_Faraway
+  faceindex: 5
+  text: \aub咦？等、等一下……连我也会！？
+message_14:
+  faceset: MainCharacters_Faraway
+  faceindex: 38
+  text: \her是啊，当然啦！\!我们小时候经常一起做饭的，对吧？
+message_15:
+  text: \n<双马尾女士>太感谢你了！食材随便用！\! 不过我这儿不太多……
+message_16:
+  faceset: MainCharacters_Faraway
+  faceindex: 30
+  text: \her别担心……我相信我们一定能做出美味的东西！\!<br>开工吧！
+message_17:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel\Com[2]\{\SINV[1]遵命，船长！！\SINV[0]
+message_18:
+  text: \n<跳棋男>哇……这里面什么这么香啊？
+message_19:
+  text: \n<双马尾女士>哦，你好，肖恩！\! 我的新朋友们正在帮我准备今晚派对上的晚餐呢！
+message_20:
+  text: \n<跳棋男>嗯……\! 看来你们干得相当出色嘛！\!<br>外面的布置我已经弄好了，让我也来帮帮忙吧！
+message_21:
+  text: \n<双马尾女士>\sinv[1]太好了！\! 现在大家都能一起做饭啦！
+message_22:
+  text: \n<双马尾女士>\sinv[1]呼……\sinv[0] 全部搞定！\! 有你们帮忙，这场派对一定会办得非常成功！
+message_23:
+  text: \n<双马尾女士>再次感谢你们的帮忙。<br>\!你们真是心地善良的好人！
+message_24:
+  faceset: MainCharacters_Faraway
+  faceindex: 29
+  text: \her随时都行！\! 谢谢你们放心把厨房交给我们……<br>\!和大家一起做饭真的很有意思！
+message_25:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel是啊，真是太好玩了！\! 我都等不及今晚在派对上把所有东西吃个遍了！
+message_26:
+  text: \n<跳棋男>我们会等着你们的！
+message_27:
+  text: \n<双马尾女士>请保重哦！
+message_100:
+  text: \n<双马尾女士>大家好！快进来吧！\! 派对已经开始啦！
+message_101:
+  text: 美味的\c[3]曲奇\c[0]！
+message_102:
+  text: 一个老旧的\c[3]派\c[0]！
+message_103:
+  text: 一个新鲜的\c[3]派\c[0]！
+message_104:
+  text: 一只大烤鸡。
+message_105:
+  text: 沙拉……
+message_106:
+  text: \n<格子衫男人>嘿！你今晚兴奋吗？\! 我们会在那里见的！
+message_107:
+  text: 一盘没做完的食物。
+message_108:
+  text: 一块美味的 \c[3]蛋糕片\c[0]！

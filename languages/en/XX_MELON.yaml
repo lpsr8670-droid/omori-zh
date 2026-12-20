@@ -1,0 +1,1564 @@
+message_750:
+  text: \n<芽鼹鼠>咳咳……\! 请把你们的\c[4]演出门票\c[0]交给我吧。
+message_751:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: \aub是是，当然可以，芽鼹鼠先生！\!<br>我们的票就在这里！
+message_752:
+  text: 奥布里从你的口袋里掏出了\c[4]演出门票\c[0]。
+message_753:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: \aub给你，芽鼹鼠先生。
+message_754:
+  text: \n<芽鼹鼠>哦……\! \com[2]天哪！\! 我简直不敢相信……\! 这可是前排的票啊！\! 你们……\! 你们今天能来到这里，一定做出了不小的牺牲吧……\! 我敬佩你们。
+message_755:
+  text: \n<芽鼹鼠>请原谅我刚才说你们长得奇奇怪怪的。\!<br>再仔细一看，你们四个是我见过长得最正常的芽鼹鼠了。
+message_760:
+  text: \n<芽鼹鼠>请好好享受第一排的座位吧，正常长相的芽鼹鼠同胞们！
+message_761:
+  text: \n<芽鼹鼠>哇！多么震撼的收尾！\!<br>甜心是不是最棒的？
+message_762:
+  text: 你得到了一盘没有标签的磁带。
+message_763:
+  text: 奥默里获得了1颗心。
+message_764:
+  text: 奥布里获得了1颗心。
+message_765:
+  text: 凯尔获得了1颗心。
+message_766:
+  text: 希罗获得了1颗心。
+message_767:
+  text: \"已停用\"
+message_778:
+  text: \"施工中\"
+message_768:
+  text: 我❤莫莉
+message_769:
+  text: 密码
+message_770:
+  text: 汉弗莱
+message_771:
+  text: 轰
+message_772:
+  text: 机器人
+message_773:
+  text: 算了吧
+message_774:
+  text: 炸弹
+message_775:
+  text: BOMO
+message_776:
+  text: 妈妈
+message_777:
+  text: 轰
+message_780:
+  text: 里面什么都没有。
+message_801:
+  text: 一块普通的石头。
+message_802:
+  text: \n<令人惊叹的雕像>你说，"算了。"
+message_803:
+  text: \n<超赞热狗>看来我的长度刚好能堵住这条路。
+message_804:
+  text: 太空海盗们都被他们的船长迷住了。
+message_805:
+  text: \n<尊贵的亚历克斯>身为尊贵的精英一员，我有一个特殊的暗号来隐藏秘密...\!不过你大概对此一无所知吧。
+message_806:
+  text: \n<卓越的布莱恩>走路小心点...\!你面前可是甜心 distinguished 精英之一。\!我会用生命守护这座城堡的智慧！
+message_807:
+  text: \n<辉煌的卡罗尔>守护神圣的密码是一项艰巨的任务。<br>\!也许有一天，你们这些优秀的年轻鼹鼠也能承担这份辉煌精英的重任。
+message_808:
+  text: \n<灾难的海伦>呃……你好？\!我，就是……超级忙，要站在这里当什么灾难精英之类的。\!那个……我能帮你什么忙吗？
+message_809:
+  text: 你想砍倒圣诞树吗？
+message_810:
+  text: 你想剪断电线吗？
+message_811:
+  text: 你使用了\c[4]酷酷钥匙卡\c[0]。
+message_812:
+  text: 你想放置你的\c[4]乐谱\c[0]吗？
+message_813:
+  text: 所有的字都被涂掉了。
+message_814:
+  text: 奥默里学会了\c[1]眩晕\c[0]。
+message_815:
+  text: 奥默里学会了\c[1]致残\c[0]。
+message_816:
+  text: 奥默里学会了\c[1]窒息\c[0]。
+message_817:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her贝瑟尔一定就在这附近的某个地方。
+message_821:
+  text: '1'
+message_822:
+  text: '2'
+message_823:
+  text: '3'
+message_824:
+  text: '4'
+message_825:
+  text: '5'
+message_826:
+  text: '6'
+message_827:
+  text: '7'
+message_828:
+  text: '8'
+message_829:
+  text: '9'
+message_834:
+  text: '0'
+message_830:
+  text: 要把你的\c[4]黏糊糊的门禁卡\c[0]交给汉弗莱吗？
+message_831:
+  text: \n<HUMPHREY>\sinv[1]哦哦哦哦哦……\sinv[0]一张\c[4]黏糊糊的门禁卡\c[0]！
+message_832:
+  text: \n<HUMPHREY>\sinv[1]唔，唔！\sinv[0]\!那么……\!你现在想去楼下吗？
+message_833:
+  text: \n<HUMPHREY>\sinv[1]好嘞~\! 我就在这儿呢！\quake[1]喵呜，喵呜！\quake[0]
+message_840:
+  text: 等...等等...\!求...求你了，\n[8]...\!别丢下我...\! \fn<OMORI_GAME><br>不要再来了...\who
+message_850:
+  text: 玛丽
+message_851:
+  text: 贝瑟尔
+message_860:
+  faceset: MainCharacters_Faraway
+  faceindex: 24
+  text: 不过也有好的一面，至少我们拿到了贝瑟尔的\c[4]相册\c[0]……而且只花了半天呢！\! 这才叫团队合作嘛！\! 来击个掌吧，\n[8]？\kel
+message_861:
+  faceset: MainCharacters_Faraway
+  faceindex: 13
+  text: 你知道吗，\n[8]。\!你刚才真的很厉害……\!就这样跳进湖里把贝瑟尔救出来。\kel
+message_867:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: 就算最后是希罗拯救了大家，我觉得你也值得被表扬一下。\! 要不要击个掌？\kel
+message_862:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 哟，\n[8]。\! 谢谢昨晚收留我们过夜……\! 也谢谢你陪我度过最后这几天。\! 你真是我够格的朋友。\! \com[2]击个掌吧！\kel
+message_863:
+  text: 要和凯尔击个掌吗？
+message_864:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: 让心跳平稳下来……\!<br>别害怕。\! 没你想的那么可怕。\mar
+message_865:
+  text: 传送门已被打开。
+message_866:
+  text: 最佳选择
+message_868:
+  text: 神秘药水的作用消失了……
+message_869:
+  text: 随机选择
+message_870:
+  text: \n<收费站鳄鱼>你以为你们仨小孩凑一块儿就能从我这儿溜过去，是吧？\! 这可不是普通的合乘车道……\! 这是双倍合乘车道！
+message_871:
+  text: \n<老芽鼹鼠>你杀了我……
+message_872:
+  text: 玩偶的眼睛是空的。\! 想看看里面吗？
+message_993:
+  text: 不知为何，神秘药水在厕所里不管用。
+message_994:
+  text: 神秘药水对奥布里没有效果。
+message_995:
+  text: 神秘药水对凯尔没有效果。
+message_996:
+  text: 神秘药水对希罗没有效果。
+message_997:
+  text: 标签上写着，神秘药水只能在水下使用。
+message_998:
+  text: 神秘药水的作用消失了……
+message_1000:
+  text: 要和朋友们汇合吗？
+message_607:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: 等一下，奥默里。\! 我们应该先去看看贝瑟尔……\her
+message_343:
+  text: 你获得了\c[4]垃圾场钥匙\c[0]！
+message_200:
+  text: \n<扔东西先生>他们叫我扔东西先生。\! 我被困在土里了。\!<br>朝我扔东西吧……\! 还能听到奇怪的声音！
+message_201:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel哇，酷！这游戏我喜欢！
+message_202:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: \kel让我试试，奥默里！求你了！
+message_203:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel拜托啦，奥默里！快朝我扔！
+message_204:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: \aub等一下奥默里，我想看看这是干什么用的！
+message_345:
+  text: \n<扔东西先生>是不是很好玩？\! 改天再来玩吧！
+message_346:
+  text: \n<扔东西先生>你现在可以停下了。
+message_347:
+  text: \n<扔东西先生>这可真开始疼了……
+message_348:
+  text: \n<稻草人先生>请…别再这样了…
+message_349:
+  text: \n<稻草人先生>…
+message_350:
+  text: \n<稻草人先生>如果你现在不停下来，我可要报警了。
+message_351:
+  text: \n<稻草人先生>请住手...\!我这是在好好跟你说呢。
+message_352:
+  text: \n<稻草人先生>住手。\!我说了，马上给我住手！
+message_353:
+  text: \n<稻草人先生>哼...\!原来我说什么你都不当回事。
+message_354:
+  text: \n<稻草人先生>唉...\!我还记得以前人们是会听我说话的...\!<br>你知道…吗…高中那会儿，大家都嘲笑我没有腿。
+message_355:
+  text: \n<稻草人先生>他们会说…\!<br>“快看！稻草人先生又站在老地方了！\!拿他当靶子练练手吧！”
+message_356:
+  text: \n<稻草人先生>\sinv[1]呜哦哦哦哦哦……\sinv[0]\!小孩子真坏…真的是坏透了…
+message_357:
+  text: \n<稻草人先生>呵呵...\!你只是朝我扔球而已！\!<br>这有什么好抱怨的？\!<br>跟我以前经历的相比，这根本不算什么。
+message_358:
+  text: \n<稻草人先生>一开始总是很小的，你知道吗？\!先是\c[5]橡皮筋\c[0]…然后是\c[13]橡皮球\c[0]…\!我记得有一次，有个孩子甚至朝我扔了一张桌子。
+message_359:
+  text: \n<稻草人先生>是啊...\!没错...\!我硬生生挨了一整张桌子！\!我以前总是告诉自己…只要挨得过那个，就没什么熬不过去的！
+message_360:
+  text: \n<稻草人先生>你看啊...\!我要是有手的话…我们就能玩接球游戏了。
+message_361:
+  text: \n<稻草人先生>来，把球扔给我。\!我会试着接住的。
+message_362:
+  text: \n<稻草人先生>真不巧...\!它好像从我手指缝里溜走了...\!哈哈...\! <br>别担心...\!下次我一定能接住。
+message_363:
+  text: \n<稻草人先生>哦！我差点就接住了！\!就差一点点…你看到了吗？\!<br>来吧…再试一次。
+message_364:
+  text: \n<稻草人先生>哈哈...\!啊，老兄…真是美好的时光啊…
+message_365:
+  text: \n<稻草人先生>难道说…我也没有真正的手臂吗？\!我有点好奇…
+message_366:
+  text: \n<稻草人先生>唉...\!真希望我能动起来…
+message_367:
+  text: \n<稻草人先生>我就能环游世界...\!和爱的人安定下来...\!组建一个家庭…
+message_368:
+  text: \n<稻草人先生>不...\!这样乱想很危险。\!<br>为什么我必须被困在这里？\!<br>我连一点美好的东西都不配拥有吗？
+message_369:
+  text: \n<稻草人先生>命运为什么这么残酷？我做错了什么？\!<br>这太不公平了...\!我讨厌这样…
+message_370:
+  text: \n<稻草人先生>啊…这是什么感觉？\!我好像在哭。\!我在哭吗？\!<br>我没有泪腺，所以自己也分不清。\!<br>唉...\!就当我什么都没说，好吗？
+message_371:
+  text: \n<稻草人先生>他们叫我稻草人先生。\!我被困在了地里。\!<br>朝我扔东西吧...\!还能听到奇怪的声音！
+message_154:
+  text: 这里感觉是个放松的好地方。\!<br>要休息一下吗？
+message_155:
+  text: 已经该走了吗？
+message_156:
+  text: 再待一会儿…
+message_178:
+  text: 有一道电场挡着，让你无法再靠近。
+message_341:
+  text: \n<???>好吧...?\!刚才好奇怪...
+message_506:
+  text: \n<ROSA>你们永远抓不到我，竹竿腿！
+message_342:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: 快点，奥默里！追上她！<br>我们需要那盘\c[4]特别混音带\c[0]！\kel
+message_51:
+  text: 铁轨缺了一段。
+message_52:
+  text: 要在这里放上一段\c[4]木板轨道\c[0]吗？
+message_344:
+  text: 你得到了\c[4]火柴盒\c[0]。
+message_625:
+  text: 你得到了\c[4]木板轨道\c[0]。
+message_623:
+  text: 要点燃这根蜡烛，需要\c[4]火柴盒\c[0]。
+message_157:
+  text: 月亮笑话
+message_158:
+  text: 稻草人笑话
+message_159:
+  text: 自行车笑话
+message_160:
+  text: 企鹅笑话
+message_161:
+  text: 奶酪笑话
+message_162:
+  text: 海洋笑话
+message_163:
+  text: 施工笑话
+message_188:
+  text: 水面泛着粼粼波光。
+message_189:
+  text: 要把10个蛤币扔进湖里吗？\$
+message_190:
+  text: 你一个蛤币都没有。
+message_191:
+  text: '...'
+message_192:
+  text: 这里有一本空的\c[4]笑话书\c[0]。\!要捡起来吗？
+message_193:
+  text: 手边备几个笑话总归是好事。\!<br>要是你有一本\c[4]笑话书\c[0]能把它们记下来就好了...
+message_194:
+  text: 棒极了！\!<br>你把这个笑话记进了\c[4]笑话书\c[0]里。
+message_507:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 28
+  text: 这到底是什么鬼东西啊！?\!<br>它……有点黏黏的……\!还散发着一股烂苹果味。 \kel
+message_508:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: 这坨东西后面还有一片森林。<br>\!加油，奥布里！把这玩意儿砸得粉碎！\kel
+message_509:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: 哦？这是怎么了？你居然要找我帮忙，凯尔？\!真是稀奇！\aub
+message_510:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 2
+  text: 让开让开！我给你们露一手！\aub
+message_511:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: \Com[2]我要用尽全力把这坨怪东西砸扁！\aub
+message_512:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 26
+  text: \kel...
+message_513:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: \aub...
+message_514:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel嗯……\!真是丢人。\!<br>我看我们得另想办法绕过这东西了。
+message_630:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: 好啊……\!就这么办吧……\aub
+message_800:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 7
+  text: \com[2]奥默里，你要去哪儿！？\!别把我一个人丢在这里……\aub
+message_515:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: 呃……奥默里？\!你是不是把谁给忘了……\kel
+message_516:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 48
+  text: 奥默里……\!我可能……需要一点帮助……\her
+message_380:
+  text: \n<骨头>我在这儿被困太久了，感觉连一块肌肉都动不了……
+message_381:
+  text: \n<骨头>……\!咦？\!你那是什么表情？
+message_395:
+  text: \n<参赛者>不！我们该怎么办！？\!<br>从来没人能从\c[11]地牢\C[0]里逃出去！
+message_517:
+  text: \n<粉？鼹鼠>\com[2]\sinv[1]\{\{救——命——啊！！
+message_518:
+  text: \n<管家鼹鼠>我犯下了大错，现在必须承担后果。
+message_519:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: \kel哎呀，天呐……\!看看这人群规模！
+message_520:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub这样下去我们永远过不去的！\!我们找找别的出口吧……
+message_852:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her嗯……也许人群总会散去的……\!我们晚点再回来看看这里。
+message_244:
+  text: \n<马克西马斯爵士>住手，冒牌货！<br>我知道你们是什么……你们才不是芽鼹鼠！\!<br>哼哼！你们一定想知道我是怎么看出来的吧……<br>听着……我可比那些软弱无能、毫无经验的哈罗德和马莎们强多了！<br><br>我是马克西马斯爵士……凭借高贵的血统，我必将获胜，为家族带来荣耀！
+message_245:
+  text: \n<马克西马斯二世>住手，冒牌货！我知道你们是什么……你们才不是芽鼹鼠！<br><br>哼哼！你们一定想知道我是怎么看出来的吧……<br>\!听着……我是传说中的传奇战士之子，<br>马克西马斯……<br>你们也许打败了我父亲，但我比他更强！\!凭借高贵的血统和父亲在我身边，我必将获胜！
+message_246:
+  text: \n<马克西马斯三世>住手，冒牌货！我知道你们是什么……你们才不是芽鼹鼠！<br><br>哼哼！你们一定想知道我是怎么看出来的吧……<br>\!听着……我是传说中的传奇战士之子，<br>马克西马斯二世，也是马克西马斯的孙子……<br>你们也许打败了我的父亲和祖父，但这只会点燃我的怒火与复仇的渴望！<br><br>凭借高贵的血统，以及父亲和祖父在我身边，我必将获胜，为家族复仇！
+message_522:
+  text: 这座雕像是由甜心的敌人们的眼泪结晶而成的。
+message_391:
+  text: 你成为了艺术。
+message_523:
+  text: 芽鼹鼠神情惆怅地凝视着甜的画像。
+message_524:
+  text: \n<管家鼹鼠>真希望她也能把我挂到墙上去。
+message_525:
+  text: \n<管家鼹鼠>快给我滚出房间，不然我就报警了！
+message_526:
+  text: \n<女仆鼹鼠>哦，弗朗索瓦！\!你说的一句话我都听不懂，但你真是迷死人啦！
+message_527:
+  text: \n<芽鼹鼠>真该死……\!我怎么落到这个地步了？
+message_528:
+  text: \n<芽鼹鼠>一个长得挺吓人的、名叫马莎的芽鼹鼠突然把我从家里拽走，说我要来替换这里的几个不合格的员工。
+message_529:
+  text: \n<芽鼹鼠>听说上一个家伙因为叛国被扔进了\c[11]地牢\C[0]……\!这里的员工流失率一定高得可怕。
+message_530:
+  text: \n<管家鼹鼠>\com[2]别做梦了，蠢货！<br>要娶甜心的人是我！
+message_531:
+  text: \n<管家鼹鼠>\com[2]你才是在说胡话，双胞胎兄弟！\!<br>要娶甜心的人明明是我才对！
+message_532:
+  text: \n<管家鼹鼠>哦，拜托！这根本没什么好比的！\! 我们俩当中，我明显更潇洒帅气！
+message_533:
+  text: \n<管家鼹鼠>别犯傻了，哥哥！我们长得一模一样！\! 我知道甜心一定会爱上……我的内在！
+message_534:
+  text: \n<管家鼹鼠>啧、啧、啧……胡说八道，哥哥！\! 等时机成熟，她就会为我那\sinv[1]时髦时髦\sinv[0]的新胡子倾倒！
+message_535:
+  text: \n<管家鼹鼠>哼！\sinv[1]时髦\sinv[0]的胡子？！<br>\!什么胡子！？\!我只看到两根鼻毛！
+message_536:
+  text: \n<管家鼹鼠>亲爱的哥哥……\! \com[2]你真是快把我气到断茎了！\!<br>不过我知道该怎么解决这件事！
+message_537:
+  text: \n<管家鼹鼠们>\{\{芽鼹鼠同胞们！！
+message_660:
+  text: \n<管家鼹鼠们>\{\{奇怪的生物们！！
+message_538:
+  text: \n<管家鼹鼠们>你们觉得我们俩谁和甜心更配！？
+message_539:
+  text: \n<管家鼹鼠>哈！我说对了吧！\!<br>我现在就去向甜心求婚！
+message_540:
+  text: \n<管家鼹鼠>\com[2]我才不信这套鬼话！
+message_541:
+  text: \n<管家鼹鼠>哈！果然如此！\!<br>我现在就去向甜心求婚！
+message_542:
+  text: \n<管家鼹鼠>我才不信这套鬼话！
+message_543:
+  text: \n<管家鼹鼠>哦，我真是命苦啊！\!<br>我要为失去的兄弟哀悼。
+message_544:
+  text: \n<管家鼹鼠>就他那副长相……<br>我已经猜到他要被送去\c[11]地牢\C[0]了。
+message_545:
+  text: \n<管家鼹鼠>就像我们已经过世的三弟一样……
+message_546:
+  text: \n<管家鼹鼠>真不敢相信我的计划成功了！\! 现在我终于能独占这个房间了……
+message_547:
+  text: \n<女仆鼹鼠>\sinv[1]嗯……清空你的思绪……！\!<br>嗯……与宇宙合而为一……！\!<br>嗯……回归你的自然状态……
+message_548:
+  text: \n<女仆鼹鼠>\sinv[1]嗯……变成……！\! \c[3]豆腐\c[0]吧……
+message_549:
+  text: \n<女仆鼹鼠>\com[2]喂！你没看到我在冥想吗！？
+message_550:
+  text: \n<女仆鼹鼠>你们这群人真没礼貌！
+message_551:
+  text: \n<管家鼹鼠>甜心真是太酷了……！\! 我真希望能永远在这里工作！
+message_552:
+  text: \n<管家鼹鼠>甜心好可怕！\! 我好想回家……
+message_553:
+  text: \n<管家鼹鼠>隔壁房间有那两个人，根本睡不着！
+message_554:
+  text: \n<管家鼹鼠>要是这里有天花板就好了……
+message_555:
+  text: \n<管家鼹鼠>\sinv[1]呼噜噜噜噜噜噜噜……
+message_556:
+  text: \n<女仆鼹鼠>亲爱的日记……！\! 今天……！\! 我……！\! ……\! ……
+message_557:
+  text: \n<女仆鼹鼠>哎呀……！\! 我今天都干了些什么？
+message_558:
+  text: \n<卡斯特拉>呼……！\! 呼……！\! 呼……
+message_901:
+  text: \n<CASTELLA>倒抽一口冷气！你在这里干什么！？\! 普通的芽鼹鼠是不被允许进入甜心的寝室的... 你知道规矩的！
+message_902:
+  text: \n<CASTELLA>啊...\! 等一下...\! 也许你能帮上我。
+message_559:
+  text: \n<CASTELLA>甜心让我在她回来之前把这尊雕像搬出她的卧室，可我根本搬不动它！
+message_560:
+  text: \n<CASTELLA>要是这东西突然又凑巧地碎成一小块一小块的就好了...
+message_561:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel嗯，夫人...\! 听你的意思... 你是需要有人搞点破坏...\! 而这里的奥布里恰好就是一位破坏专家！
+message_903:
+  text: \n<CASTELLA>奥布里？\! 嗯，这对芽鼹鼠来说真是个奇怪的名字...\! 不过话说回来，甜心最近也快没新名字可以起了。
+message_562:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub等一下，凯尔……\!那不是太空男孩队长的雕像吗？\!<br>把它弄坏我会很过意不去的。
+message_563:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel切……反正他这辈子都不会知道了！\! 太空小子队长和甜心都已经是过去式了……\! 自己活也让别人活，我一直都是这么说的！
+message_564:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 9
+  text: \aub你才不是一直这么说呢！\!<br>不过算了……我就试一次吧。
+message_565:
+  text: \n<CASTELLA>我会盯着这尊雕像，希望在这期间我的超能力能觉醒。
+message_566:
+  text: \n<CASTELLA>呼……你们可真是救了我一命！\!<br>我早该想到，这种事就该交给专家处理！
+message_635:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub好...\! 我要上了...\! 这一次...\! 我不会再失败了！
+message_636:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: \aub...
+message_567:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 26
+  text: \kel...
+message_569:
+  text: \n<CASTELLA>我的天！\! 你做到了！
+message_570:
+  text: \n<CASTELLA>那么...\! 该收拾一下了！
+message_308:
+  text: \n<嘉丝提拉>哎呀，哎呀……真是让人意外呢！\!<br>原来我只需要从底下把它抬起来就行了！
+message_571:
+  text: \n<逃跑的鼹鼠>\}嘘……\! 我其实不在这里……\! ……\!<br>你什么都没看见。
+message_572:
+  text: \n<大师鼹鼠>\com[2]不、不、不、不、不、不、不！\!这样完全不行！\!<br>中间左边那个！你管那叫唱歌！？\!<br>我表妹的塑料火烈鸟唱得都比你好！
+message_573:
+  text: \n<大师芽鼹鼠>也别以为我看不见你们在后排放合唱的时候打瞌睡！\! 都给我打起精神来，不然甜心会把我们扔进 \c[11]地牢\C[0]的！
+message_574:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: \n<希罗>嗯...\! 这些芽鼹鼠好像遇到了点麻烦...\! 不知道我们能不能帮上忙。
+message_575:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel\com[2]嘿，伙计们！需要帮忙吗？\!<br>我们可是专业帮手，随叫随到！
+message_576:
+  text: \n<大师芽鼹鼠>哦，谢天谢地！专业人士终于来了！
+message_577:
+  text: \n<大师芽鼹鼠>我们必须在甜心的正式演出前把合唱团准备好，可根本就来不及了！
+message_578:
+  text: \n<大师芽鼹鼠>是这样的... 我们芽鼹鼠一听音乐就会变得很困...\! 所以你可以想象，合唱团总是自己就睡着了！
+message_579:
+  text: \n<音乐家鼹鼠>唉……恐怕我们不得不采取……\!<br>\quake[1]一些别的手段……\!\quake[0]来让他们全都保持清醒……
+message_580:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel原来如此！\! 别担心，亲爱的芽鼹鼠同胞！<br>\!我知道...\! \quake[1]就是...\quake[0]\! 你说的那个意思！
+message_900:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: \her你-你...\! 真的吗？
+message_581:
+  text: \n<演奏家>谢天谢地，我们得救了！<br>\!我早就该想到，专业人士果然名不虚传。
+message_640:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel交给我吧，先生。您可以相信我！
+message_582:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 16
+  text: \kel演奏家先生……\! 我已经准备好了。
+message_583:
+  text: \n<演奏家>谢谢你，亲切的专业人士！\!<br>我们真是欠你一份大情。
+message_584:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel这简直是小菜一碟。\! 只要派我上场就行！\! 我\quake[1]非常清楚……\quake[0]\!接下来该怎么做。
+message_585:
+  text: \n<演奏家>\Com[2]对，对，对，对，对，对！干得漂亮！\! 有你的帮助，正式演出一定会无比辉煌！
+message_586:
+  text: \n<演奏家>打扰一下，专业人士……\! 恕我直言……你好像几乎什么都没做……
+message_587:
+  text: \n<演奏家>哦……还是不行……\! 这种情况恐怕没希望了……
+message_588:
+  text: \n<演奏家>啊，我已经感觉到进步了！
+message_589:
+  text: \n<演奏家>不过……我在想我们能不能做得更好！\!<br>专业人士，你想再试一次吗？
+message_590:
+  text: \n<演奏家>啊，看起来活动快要开始了！
+message_591:
+  text: \n<演奏家>这就是说，我们只够时间再排练一次了。\! 你想给我们最后的机会吗？
+message_592:
+  text: \n<演奏家>我相信你，专业人士！\! 快把我们训练成才吧！
+message_593:
+  text: \n<演奏家>谢谢你的时间。\!<br>我们会尽力用现有的阵容凑合一下。
+message_373:
+  text: \n<跳舞的鼹鼠>唉……\! 我也好想跳舞，可是没有人愿意当我舞伴……
+message_374:
+  text: \n<跳舞的鼹鼠>……\! 你们有人愿意和我一起跳吗？
+message_375:
+  text: \n<跳舞的鼹鼠>好的！我不会让你失望的！
+message_376:
+  text: \n<跳舞的鼹鼠>真的好开心……\! 啊……\! 这是什么感觉？\!<br>我的心跳得好快……
+message_377:
+  text: \n<跳舞的鼹鼠>谢谢，嘿嘿……
+message_378:
+  text: \n<跳舞的鼹鼠>你还想再和我跳一次吗？
+message_379:
+  text: \n<跳舞的鼹鼠>耶……
+message_799:
+  text: \n<跳舞的鼹鼠>唉……\! 我到底做错了什么，要受这种孤单的报应？
+message_594:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel\sinv[1]呜呼！我们终于逃出甜心的城堡了！\!\sinv[0]<br>不知道大家在准备的那个大型活动是怎么回事……
+message_595:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub奇怪……我看不到入口处的那些芽鼹鼠了。\! 它们全都跑哪儿去了？
+message_596:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \n<希罗>一定有什么隐藏的出口！\! 我们把看起来可疑的地方都翻翻看吧。
+message_309:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: \kel\{\{\quake[1]哎哟！！好痛啊！！\}\}
+message_310:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 7
+  text: \aub大家都没事吧！？\! 发生什么事了！？
+message_650:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: \kel呃……\! 刚才那个甜心绿植雕像朝我们发射激光了！
+message_311:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \n<HERO>唔……\! 一定有办法收拾这些家伙的...
+message_312:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 25
+  text: \kel好吧，甜心……这是你自找的！
+message_313:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: \kel\com[2]\{\{\sinv[1]哈——呀啊啊！！
+message_314:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 24
+  text: \kel……\! 糟糕……没打中。
+message_315:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 14
+  text: \aub哎呀，傻凯尔！\! 就你这种扔法，什么也砸不中的！
+message_316:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: \aub你这次试着瞄准了再扔，好不好？
+message_317:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel啥？\! 瞄准？\! 我也可以吗？
+message_318:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: \aub当然啦！\! 连你都能瞄准的，凯尔！
+message_319:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: \kel好！我会全力以赴的！
+message_597:
+  text: \n<园丁芽鼹鼠>这些藤蔓要了我的命啦！
+message_598:
+  text: \n<园丁芽鼹鼠>该死的藤蔓！怎么都砍不完！
+message_599:
+  text: \n<园丁芽鼹鼠>我们每天都在砍这些藤蔓，可好像什么活儿都没干成。
+message_600:
+  text: \n<园丁芽鼹鼠>我快看到另一边了……还是说并没有？
+message_601:
+  text: \n<园丁芽鼹鼠>这些藤蔓和我一样坚韧！
+message_602:
+  text: \n<园丁芽鼹鼠>快到了……我想……
+message_603:
+  text: \n<园丁芽鼹鼠>我们一直砍这些藤蔓……<br>可它们不停地长回来！
+message_604:
+  text: \n<园丁芽鼹鼠>砍……砍……砍……
+message_605:
+  text: \n<园丁芽鼹鼠>小心别割到自己！这些藤蔓很锋利的！
+message_606:
+  text: \n<园丁芽鼹鼠>咦……好奇怪……\! 我什么都看不见……
+message_0:
+  text: \n<尊敬的亚历克斯>一共有四个密码，要对甜心雕像说出来才能揭开秘密通道。<br><br>当然，作为被选中的精英之一，我受命守护其中第三个！
+message_1:
+  text: \n<尊敬的亚历克斯>咦？\! 你想知道密码？\!<br>不行哦……\! 很抱歉……\! 我不能告诉任何人……
+message_2:
+  text: \n<尊敬的亚历克斯>咦？你真的很需要吗？\! 是真的很需要、很需要的那种吗？\!<br>是真的很需要、很需要、很需要的那种吗？\! 是真的很需要、很需要、很需要、很需要、很需要、很需要、很需要、很需要、很需要的那种吗？
+message_3:
+  text: \n<尊敬的亚历克斯>……\! 嗯……\! 嗯————……\!<br>那我也没办法了……\!<br>但你得保证不能告诉别人哦！<br>\Com[2]\{拉钩发誓！
+message_4:
+  text: \n<尊敬的亚历克斯>搞定！\!<br>呼……我还担心你是那种不可信的人呢！<br>现在……\! 再靠近一点……\!<br>\}我被托付的密码是……\! "FILLED"。\!<br>记住了吗？\! 答应我，不能告诉任何人哦？
+message_5:
+  text: \n<尊敬的亚历克斯>很抱歉，你得先学会保守秘密，我才能告诉你秘密密码。
+message_400:
+  text: \n<尊贵的布莱恩>一共有四个密码，要对甜心雕像说出来才能揭开秘密通道。<br><br>当然，作为被选中的精英之一，我受命守护其中第二个！
+message_6:
+  text: \n<尊贵的布莱恩>你想打听密码啊，嗯？\!<br>\com[2]别急嘛，朋友。\!<br>不得不说……你一个芽鼹鼠，块头未免也太大了吧……
+message_7:
+  text: \n<尊贵的布莱恩>\com[2]我怎么知道你是不是我们这样聪明又高贵的生物呢？\! 你以为我会把密码告诉一个潜在的间谍吗？ \!哈！\! 别逗我笑了！
+message_8:
+  text: \n<尊贵的布莱恩>你既然这么笃定自己是芽鼹鼠，怎么不证明一下？\! 只要你能猜出我现在正在想什么，我就告诉你密码……
+message_9:
+  text: 豆腐
+message_10:
+  text: 甜心
+message_151:
+  text: 生存
+message_152:
+  text: \n<尊贵的布莱恩>\com[2]啊哈！\! 我就知道你有问题！
+message_153:
+  text: \n<尊贵的布莱恩>谁不知道芽鼹鼠是永生不灭的！<br>\!卫兵，把这几个蠢货拖走！
+message_401:
+  text: \n<尊贵的布莱恩>一共有四个密码，必须对甜心雕像说出它们，才能揭开密道的秘密。<br><br>当然，作为被选中的精英之一，我受命守护其中的第二个！
+message_11:
+  text: \n<尊贵的布莱恩>哦……\! 嗯……\! 美味的\c[3]豆腐\c[0]……
+message_12:
+  text: \n<BRIAN THE DISTINGUISHED>哦……\! 嗯……\! 我刚才还在想\c[3]豆腐\c[0]呢……\! 不过……\!<br>算了吧……你说得对！
+message_13:
+  text: \n<尊贵的布莱恩>我当然是在想甜心！<br>说不定你比我更像芽鼹鼠呢！
+message_14:
+  text: \n<伟大的布莱恩>很抱歉之前怀疑你。\! 看来世界上芽鼹鼠真是无奇不有啊！<br><br>现在……\! 凑近一点……\!<br>\}我一直被委托保管的密码是……\! "果冻"。\!<br>记住了吗？\! 答应我绝对不要告诉别人，好吗？
+message_402:
+  text: \n<显赫的卡罗尔>一共有四个密码，必须对甜心雕像说出它们，才能揭开密道的秘密。<br><br>当然，作为被选中的精英之一，我受命守护其中的第一个！
+message_15:
+  text: \n<显赫的卡罗尔>今天花园里的天气真好，不是吗，兄弟姐妹们？
+message_16:
+  text: \n<显赫的卡罗尔>啊！\! 你是想打听密码吗？\!<br>很抱歉。\! 恐怕这不在我的管辖范围内。
+message_17:
+  text: \n<显赫的卡罗尔>不过……\! 我想，如果有香喷喷、奶白白的方块状好东西，说不定我就改主意了……
+message_20:
+  text: 要给显赫的卡罗尔\c[3]豆腐\c[0]吗？
+message_18:
+  text: \n<显赫的卡罗尔>哦……\! 嗯……\! 美味得让人无法抗拒的\c[3]豆腐\c[0]……<br>\! 好吧，就这一次，我就泄露天机吧……
+message_19:
+  text: \n<尊贵的卡罗尔>那么……\! 再靠近一点……\!<br>\}我被托付的这个暗号是……\!"SWEET"。\!<br>记住了吗？\! 答应我绝对不许告诉别人，好吗？
+message_624:
+  text: 你没有\c[3]豆腐\c[0]。
+message_403:
+  text: \n<多灾多难的海伦>一共有四个密码，必须对甜心雕像说出它们，才能揭开密道的秘密。<br><br>当然，作为被选中的精英之一，我受命守护其中的第四个！
+message_21:
+  text: \n<多灾多难的海伦>可是，呃！\! 我的任务不是要守住这个超级机密密码什么的嘛？可是，那个密码跟食物有关，所以我现在满脑子都是吃的……<br>饿死我了，我都开始啃草来压食欲了！难以置信吧！？他们真该给附近的卫兵提供点食物！
+message_22:
+  text: \n<HELEN THE CALAMITOUS>还有啊，什么嘛，“甜甜圈”算什么密码？\!就是那种，那个奇怪的蓝家伙老是拿来叫甜心的蠢昵称之类的吧？<br>\com[2]拜托啦！\!那根本算不上秘密！谁都能猜出来！他们老是在这儿晃来晃去，腻得像对小情侣一样，互相叫来叫去的……<br>还老说什么“你怎么还不向我求婚嘛？”“对不起，我朋友不同意我们在一起……”之类的……呃！好烦人！
+message_23:
+  text: \n<HELEN THE CALAMITOUS>算了，反正……\!我还是得和另外三个卫兵一起守在这里守密码……\!那几个人嘴巴松得要命，根本保守不了秘密！<br>哼！就是啊！想同情就同情吧！我才不在乎呢！\!我居然被困在花园这个孤零零的小角落里，就为了看守“甜甜圈”这种词！\!真是够了！
+message_24:
+  text: 你盯着雕像的侧面看。
+message_405:
+  text: \n<气派雕像>\Com[2]\quake[1]\{\{嘿！！看这边！！！
+message_25:
+  text: 甜心那尊气派的雕像给花园投下了令人不适的阴影。
+message_26:
+  text: \n<气派雕像>\quake[1]\{\{密码是什么？
+message_27:
+  text: 魔法
+message_28:
+  text: 烈焰
+message_29:
+  text: 浪漫
+message_30:
+  text: 美丽
+message_31:
+  text: 星球
+message_32:
+  text: 火烈鸟
+message_33:
+  text: 鼹鼠
+message_34:
+  text: 菠萝
+message_35:
+  text: 进食
+message_36:
+  text: 尺寸
+message_37:
+  text: 吸入
+message_38:
+  text: 召唤
+message_39:
+  text: 雕像
+message_40:
+  text: 烤焦
+message_41:
+  text: 鲸鱼
+message_42:
+  text: 电梯
+message_43:
+  text: 甜蜜
+message_44:
+  text: 果冻
+message_45:
+  text: 夹心
+message_46:
+  text: 甜甜圈
+message_47:
+  text: \n<气派雕像>……然后呢？
+message_48:
+  text: '...\. ...\. ...\. ...\. ...\.'
+message_49:
+  text: \n<气派雕像>你说的是，\"\v[101] \v[102] \v[103] \v[104]\"\c[0]。
+message_50:
+  text: \n<令人印象深刻的雕像>\Com[2]\quake[1]\{\{错！！！
+message_404:
+  text: \n<令人印象深刻的雕像>\Com[2]\quake[1]\{\{好吧！！！！
+message_411:
+  text: \n<令人印象深刻的雕像>哼...\. ...\. ...
+message_412:
+  text: 你盯着雕像的背面看。
+message_173:
+  text: \n<囚犯鼹鼠>好哇！\! 经过无数次的失败，我终于快要逃出去了！\! 现在我只需要找到出口就行了！
+message_211:
+  text: 芽鼹鼠
+message_212:
+  text: 其他芽鼹鼠
+message_228:
+  text: 这个人好像很忙。
+message_229:
+  text: 烤焦。
+message_230:
+  text: \fn<OMORI_GAME>\who\quake[1]离我...\| 远一点...
+message_429:
+  text: 土豆勺 (5)
+message_430:
+  text: 塑料勺 (10)
+message_431:
+  text: 木勺 (15)
+message_432:
+  text: 银勺 (20)
+message_433:
+  text: 金勺
+message_434:
+  text: \n<恐龙>嘿，你要去哪儿？\! \com[2]难道你不想去\sinv[1]冒险\c[0]吗！？
+message_435:
+  text: 你获得了恐龙币。
+message_436:
+  text: 你获得了 \v[1001] 恐龙币。
+message_439:
+  text: \n<恐龙>想买个\c[4]勺子\c[0]吗？\!<br>只要1个恐龙币！
+message_441:
+  text: \n<恐龙>用你的\c[4]勺子\c[0]挖一挖，发现奇妙的宝藏吧！
+message_444:
+  text: 你获得了\c[4]土豆勺\c[0]。
+message_442:
+  text: \n<恐龙>\com[2]什么！？\! 你确定挖完了吗？
+message_443:
+  text: \n<恐龙>我不太懂，不过好吧！
+message_428:
+  text: \n<查德>那是我爷爷。
+message_413:
+  text: \n<恐龙>哟！我这儿有些上好的货要卖！有兴趣吗？
+message_416:
+  text: \n<布雷特>你已经有一把\c[4]勺子\c[0]了，伙计！\! 等它坏了再来，我看看能帮你做点什么。
+message_417:
+  text: 你获得了\c[4]塑料勺\c[0]。
+message_418:
+  text: 你获得了 \c[4]木勺\c[0]。
+message_419:
+  text: 你获得了\c[4]银勺\c[0]。
+message_420:
+  text: 你获得了\c[4]金勺\c[0]。
+message_421:
+  text: 你获得了\c[13]安全帽\c[0]。
+message_422:
+  text: 你获得了\c[3]恐龙浆果\c[0]。
+message_423:
+  text: 你获得了\c[3]恐龙蜜瓜汽水\c[0]。
+message_424:
+  text: 你获得了\c[3]恐龙块\c[0]。
+message_425:
+  text: 你获得了\c[3]恐龙意面\c[0]。
+message_426:
+  text: 你获得了\c[5]恐龙果酱\c[0]。
+message_60:
+  text: 买勺子！
+message_61:
+  text: 买恐龙商品！
+message_62:
+  text: 你想买点什么？
+message_63:
+  text: 塑料勺（1 DD）
+message_64:
+  text: 木勺（5 DD）
+message_65:
+  text: 银勺（10 DD）
+message_66:
+  text: 金勺子（15 DD）
+message_67:
+  text: 安全帽（30 DD）
+message_68:
+  text: 恐龙浆果（10 DD）
+message_69:
+  text: 恐龙蜜瓜（10 DD）
+message_70:
+  text: 恐龙鸡块（10 DD）
+message_71:
+  text: 恐龙意面（10 DD）
+message_72:
+  text: 恐龙果酱（10 DD）
+message_73:
+  text: 没事了
+message_76:
+  text: 新鲜面包的香气弥漫在空气中。
+message_77:
+  text: 你想献出 \c[3]\v[102]\c[0] 吗？
+message_78:
+  text: 你找到了\c[4]灾难食谱\c[0]。\!要拿走吗？
+message_383:
+  text: 你想把\c[4]灾难食谱\c[0]放回去吗？
+message_407:
+  text: 你手里拿着\c[4]灾难食谱\c[0]。
+message_79:
+  text: 你想献祭\c[4]真正的鼹鼠\c[0]吗？
+message_298:
+  text: 你把\c[3]\v[102]\c[0]放下了……但什么也没发生。
+message_299:
+  text: 你把\c[3]\v[102]\c[0]捡了回来。
+message_74:
+  text: 你想捡起\c[3]\v[102]\c[0]吗？
+message_75:
+  text: 你正拿着\c[3]\v[102]\c[0]。
+message_88:
+  text: 你想把\c[3]\v[102]\c[0]放回去吗？
+message_80:
+  text: \n<帕帕薯片>帕帕薯片看到你在盯着那盘燕麦饼干看。\! 帕帕薯片现在就要警告你，这都是为了你好……\! 别吃！
+message_81:
+  text: \n<PAPA CHIP>都给我听好了……\! 帕帕薯片可是拯救过许多探险家的，它总会提前警告大家这些陵墓里潜藏着各种危险。
+message_82:
+  text: \n<PAPA CHIP>你最好听一听PAPA CHIP的建议。
+message_83:
+  text: \n<PAPA CHIP>\quake[1]退...\!开...\!离\c[3]燕麦饼干\c[0]远一点。
+message_84:
+  text: \n<PAPA CHIP>拜托了，旅行者们...\! PAPA CHIP 求求你们了！\! 别这么做！\!<br>别把你们宝贵的年轻生命浪费在这种毫无意义的事情上！
+message_85:
+  text: 你不听帕帕脆片的警告，拿走了\c[3]燕麦饼干\c[0]。
+message_86:
+  text: \n<薯片爸爸>哦！你闯大祸了！\! 哦，面团儿，你闯大祸了！\!<br>薯片爸爸不敢看！
+message_87:
+  text: \n<PAPA CHIP>嗯……\! 薯片爸爸本该警告你，邪恶薯片有多危险……\! 但看来邪恶薯片根本不是你对手。<br>那薯片爸爸大概就是个没用的废物了。
+message_179:
+  text: \n<薯片老爹>\sinv[1]嘿嘿！\sinv[0]\! 薯片老爹给你带来了好消息！
+message_180:
+  text: \n<薯片爸爸>为了表示善意，薯片爸爸要给你一样薯片爸爸知道你一定会喜欢的东西！
+message_521:
+  text: 薯片爸爸给了你\c[3]面包\c[0]！
+message_181:
+  text: \n<薯片爸爸>我是薯片爸爸！
+message_406:
+  text: \n<坏蛋薯片>\com[2]\{\sinv[1]叭，叭，叭，叭，叭！
+message_182:
+  text: \n<真正的鼹鼠>替换
+message_183:
+  text: \n<真正的鼹鼠>替换
+message_184:
+  text: \n<真正的鼹鼠>\quake[1]\{\{这究竟是什么东西！？！
+message_185:
+  text: \n<ACTUAL MOLE>REPLACE
+message_186:
+  text: \n<真实鼹鼠>替换
+message_187:
+  text: \n<真正的鼹鼠>替换
+message_213:
+  text: \n<面团>……
+message_214:
+  text: \n<DOUGHIE>你是幽灵吗？
+message_215:
+  text: \n<BISCUIT>很有可能。\! 看来我们那些闹鬼的糕点里，有一部分又回到我们身边了。
+message_216:
+  text: \n<DOUGHIE>也许它们是来复仇的？\! 那可就太……
+message_217:
+  text: \n<BISCUIT>……真是遗憾。
+message_218:
+  text: \n<DOUGHIE>哦，原来你们不是鬼啊。
+message_219:
+  text: \n<BISCUIT>呃，有点尴尬。\! 这次通灵之旅虽然挺好玩的，但我觉得也差不多该继续前进了。
+message_220:
+  text: \n<BISCUIT>我们在下面和你们会合，会给你们准备好逃跑的路线。
+message_221:
+  text: \n<DOUGHIE>抱歉给你们添麻烦了。
+message_222:
+  text: \n<DOUGHIE>我真不知道当时为什么会以为你们是鬼。
+message_223:
+  text: \n<BISCUIT>烘焙很有趣，不过我也挺享受和你们这一战的。
+message_224:
+  text: \n<DOUGHIE>回见。
+message_225:
+  text: \n<BISCUIT>还是……再也不会相见？
+message_226:
+  text: \n<DOUGHIE>不管怎么说……
+message_227:
+  text: \n<BISCUIT>再会了。
+message_293:
+  text: \n<SIGN>"冰封的心或许会融化，但破碎的心将永远碎成一片……"
+message_294:
+  text: \n<SIGN>"别来找我……<br>如今只有寒冷能陪着我……"
+message_295:
+  text: \n<SIGN>"这里没什么值得你找的……走开！"
+message_296:
+  text: \n<SIGN>"走开！让我独自过我那痛苦的日子！"
+message_297:
+  text: \n<SIGN>"没想到你居然走到了这里。<br>祝你长满冻疮然后冻死吧。"
+message_249:
+  text: 这座桥已经失修了，不过要是有\c[4]工具箱\c[0]，就能把它修好。
+message_384:
+  text: \n<TOLL GATOR>这条道只准拼车通行，小孩。<br>带上朋友再来吧！
+message_385:
+  text: \n<TOLL GATOR>\{\{\sinv[1]嘿嘿嘿！
+message_386:
+  text: \n<TOLL GATOR>你以为你们俩小孩就能偷偷溜过这条拼车道？\! 这可不是普通的拼车道……\! 这是双人拼车道！
+message_387:
+  text: \n<TOLL GATOR>你们得凑够四个人才行，不然就从原路爬回去吧。
+message_388:
+  text: \n<TOLL GATOR>……\! 你真的有三个朋友？\!<br>哼……好吧，好吧……大家快点走吧。
+message_389:
+  text: \n<TOLL GATOR>希望你身上带了几个蛤币……嘿嘿嘿……
+message_390:
+  text: \n<TOLL SNAKE>\sinv[1]嘶嘶嘶嘶嘶嘶嘶嘶嘶嘶……<br>\sinv[0] （这就是蛇打呼噜的声音。）
+message_165:
+  text: \n<TOLL SNAKE>呼！\! 终于可以放松了……\! 把身体绷得这么笔直，嘶……这活儿可真是辛苦啊！
+message_166:
+  text: \n<TOLL SNAKE>我是条蛇，但我没有毒的！\!<br>恰恰相反，我其实相当友好！
+message_167:
+  text: \n<TOLL SNAKE>结束我的痛苦吧。
+message_89:
+  text: \n<TOLL GATOR>这里的过路费可不便宜……\! 让我看看……\! \v[1012] 蛤币！\! 你带够了没？
+message_90:
+  text: \n<收费站鳄鱼>嘿，好朋友们！\! 很高兴见到你们，嘿嘿。
+message_91:
+  text: \n<收费站鳄鱼>你们这些小孩想过那条收费公路？\! 嗯……当然可以！\! 不过嘛，咱们顺便来点乐子。
+message_92:
+  text: \n<收费站鳄鱼>你帮我转一下这个轮盘怎么样？
+message_93:
+  text: \n<收费站鳄鱼>\{\sinv[1]转得漂亮，伙计！
+message_94:
+  text: \n<收费站鳄鱼>你的过路费是 \v[1012] 蛤币。\! 这个价你满意吗？
+message_95:
+  text: \n<收费站鳄鱼>\v[1012] 蛤币！？\! 这可是某人的幸运数字啊！
+message_96:
+  text: \n<收费站鳄鱼>这也将会是你的过路费价格。\!<br>你打算付钱吗？
+message_97:
+  text: \n<收费站鳄鱼>\com[2]\{\{\sinv[1]哇哦，我们有个赢家！！！
+message_98:
+  text: \n<收费站鳄鱼>\v[1012] 蛤币是我的最终报价！<br>来吧！你必须接受！\$
+message_99:
+  text: \n<收费站鳄鱼>这就爱听了！<br>\!和你做生意真愉快……\! 一群笨蛋。
+message_100:
+  text: \n<收费站鳄鱼>哼……\! 逃跑可改变不了价格，小子。
+message_101:
+  text: \n<收费站鳄鱼>等一下……\!<br>这数字不太对啊……\!<br>你得再转一次。
+message_102:
+  text: \n<收费站鳄鱼>再多转一次图个吉利，怎么样？
+message_103:
+  text: \n<收费站鳄鱼>来吧！你付得起的！<br>\!要不给你爸妈打个电话？
+message_104:
+  text: \n<收费站鳄鱼>哎呀，真遗憾……\! 不转盘可赢不了哦。
+message_105:
+  text: \n<收费站鳄鱼>哎呀，别这样嘛……\! 别这么小气。
+message_106:
+  text: \n<收费站鳄鱼>回见啦，小鳄鱼……
+message_107:
+  text: \n<收费站鳄鱼>哇，哇，哇！你要去哪儿，伙计？
+message_108:
+  text: \n<收费站鳄鱼>慢慢往后退……<br>这儿是收费公路，懂吧？\!<br>\com[2]掏出蛤币，或者滚蛋！
+message_109:
+  text: \n<收费站鳄鱼>所以你想让我打开闸门，嗯？\!<br>我很乐意效劳！\! 只要 2000 蛤币就行。\$
+message_110:
+  text: \n<收费站鳄鱼>你们这些小孩真聪明！\v[1001] 蛤币简直是白送！\!<br>\}……\! 呵……\! 就像从婴儿手里抢\c[3]糖果\c[0]一样……
+message_111:
+  text: \n<收费站鳄鱼>你是说你们身上没带 2000 蛤币？<br>那可太惨了……\! 我跟你讲，真是倒霉透了……
+message_112:
+  text: \n<收费站鳄鱼>不过，嘿！\! 没必要这么沮丧！<br>我有个绝对管用的办法帮你们脱离苦海，懂吧？
+message_113:
+  text: \n<收费站鳄鱼>咳咳……\! 你只需要在这些文件上签字，这些，这些，还有这些……\! 然后奇迹就出现了！你就有 \v[979] 蛤币了，就这么简单！
+message_114:
+  text: 你要在文件上签字吗？
+message_115:
+  text: \n<收费站鳄鱼>这就对了！\! 2000 蛤币！\! 就是这么简单！
+message_116:
+  text: \n<收费站鳄鱼>嘿，顺便说一句……\! 小心利息哦。\!<br>我们会来收债的……
+message_117:
+  text: \n<收费站鳄鱼>别这样嘛！以后常来往啊！
+message_118:
+  text: \n<收费鳄鱼>想让我帮你把门打开吗？\!<br>只要5000蛤币就行。\$
+message_119:
+  text: \n<收费鳄鱼>你们就是签了那些贷款单的小孩吧！\!<br>相信我……以后你们会感谢我的！
+message_120:
+  text: \n<收费鳄鱼>蛤币不够，是吧？\! 没事的，老兄……<br>谁都遇到过。
+message_121:
+  text: \n<收费鳄鱼>怎么了？\! 你是说我涨价了？
+message_122:
+  text: \n<收费鳄鱼>没错，是我涨的。\! 怎么了？
+message_123:
+  text: \n<收费鳄鱼>祝你今天愉快！
+message_124:
+  text: \n<收费鳄鱼>我可看见你们几个想爬大门了！\!<br>快下来！这是私人财产！
+message_168:
+  text: \n<收费鳄鱼>好，好。\!<br>给……3000蛤币全给你！
+message_169:
+  text: \n<收费鳄鱼>啧……\! 等你攒够蛤币再来吧……
+message_170:
+  text: \n<收费鳄鱼>想让我帮你把门打开吗？\!<br>只要10000蛤币就行。\$
+message_171:
+  text: \n<收费鳄鱼>我等着。
+message_172:
+  text: \n<收费鳄鱼>……
+message_125:
+  text: \n<收费鳄鱼>\sinv[1]呼噜噜噜噜噜噜噜噜噜噜噜噜……
+message_126:
+  text: \n<收费鳄鱼>嗯？我在哪儿？
+message_127:
+  text: \n<收费鳄鱼>哦，糟了！
+message_128:
+  text: \n<收费鳄鱼>老大，你听我说！我没睡……我只是-
+message_129:
+  text: \n<收费鳄鱼>哦……你们只是一群小孩啊……\!<br>估计就是想让我开门吧。
+message_130:
+  text: \n<收费鳄鱼>呃，我跟你说实话吧……这过路费涨得太狠了。\!要3000蛤币，不过换我是你，我就另想办法绕过去。<br>那你还想让我开门吗？\$
+message_131:
+  text: \n<收费鳄鱼>真的？\! 你手边就有这么多闲钱？
+message_132:
+  text: \n<收费鳄鱼>你真是富得流油啊……
+message_133:
+  text: \n<收费鳄鱼>好吧，门开了。
+message_134:
+  text: \n<收费鳄鱼>没带钱？\! 我就这么想的……<br>还是走吧，小孩。这附近净是些鲨鱼。
+message_135:
+  text: \n<收费鳄鱼>明智的选择。\! 留着钱买辆酷酷的自行车什么的吧。
+message_136:
+  text: \n<收费鳄鱼>嘿，你又回来了！\! 过路费3000蛤币，跟以前一样。\$
+message_137:
+  text: \n<收费鳄鱼>现在的小孩真是了不得啊……
+message_138:
+  text: \n<收费鳄鱼>嘿，别碰那个！<br>要是弄坏了，他们会扒了我的皮的！
+message_139:
+  text: \n<出租车司机>嘿，小孩！想去什么酷地方吗？
+message_140:
+  text: \n<出租车司机>那儿叫\c[11]最后度假村\c[0]！\! 是最热门、最时髦的去处，真正的宝藏之地……\!<br>你不可能没听说过吧！
+message_141:
+  text: \n<TAXI DRIVER>只要3000蛤币的低价，我就能载你去那里！<br>来吧...别害羞嘛\!我不会咬人的...\!嗯...大概不会...
+message_142:
+  text: 这趟出租车费真是贵得离谱。\! 真可惜你没有朋友可以一起分摊……
+message_143:
+  text: \n<出租车司机>嗯……你好像还差一点钱……\!<br>不过没关系……你身上所有的钱我都收下了\！呵呵呵\！
+message_144:
+  text: \n<出租车司机>嗯……你好像还差一点钱……\!<br>不过没关系……我就把你身上所有的
+message_145:
+  text: \n<出租车司机>哇……你真的一点钱都没带啊，是吧？\!<br>你肯定被狠狠骗了一顿。\! 我同情你。
+message_146:
+  text: \n<出租车司机>嘿，小子！\! 想去\c[11]深井\c[0]吗？<br>只要1,500蛤币就行。
+message_292:
+  text: 欢迎来到美杜莎滑水道！\!<br>按住方向键，顺着水流前进吧！
+message_231:
+  text: 展现\! 奇异的生长\!<br>特性\! 被砸碎后还能再生
+message_626:
+  text: 警告\! 不要戳那块玻璃
+message_164:
+  text: 展品\!奇异的生长\!<br>特性\!能够化身为桥梁
+message_232:
+  text: 展示\! 兔子\!<br>特性\! 柔软又易塑形
+message_233:
+  text: \n<RECEPTIONIST HUMPHREY>欢迎光临！\! 玛丽娜现在没有在接待任何人……\! 不过如果你很喜欢这个展览，不妨爬进笼子里，等着下一场实验开始。
+message_234:
+  text: \n<接待员 汉弗莱>等尖叫声停下来，你自然就知道了。
+message_372:
+  text: \n<汉弗莱>我喜欢这个地方\！
+message_621:
+  text: \n<汉弗莱>我听说这里面有很多好吃的西瓜，所以我把它们全吃光了\！唔……太好吃了\！
+message_235:
+  text: \n<HUMPHREY>出来游泳吗？\!我也是！
+message_236:
+  text: \n<汉弗莱>嘿，看这个，人类们。
+message_237:
+  text: \n<HUMPHREY>你知道吗，我们汉弗莱家的人力气大得能顶住瀑布的急流？\! 看我的！
+message_238:
+  text: \n<HUMPHREY>天呐！\! 不过那家伙应该不算吧……<br>\!算了！这就是自然选择嘛。
+message_239:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel嘿，你知道吗？\! 我刚想到一个主意！\!<br>我打赌……如果我们能收集到足够多的汉弗莱
+message_905:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: \aub那也许……我们可以用他们搭一座桥到对面\！
+message_906:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: \kel\com[2]嘿\！那句话本该是我说的\！
+message_240:
+  text: \n<汉弗莱>我认为美杜莎的实验有十四乘七加四十四除以十一减二的百分比成功率\！
+message_241:
+  text: \n<汉弗莱>生物是我最差的科目，但这从来没拦住过我\！
+message_242:
+  text: \n<大莫利奥>我是大莫利奥。
+message_243:
+  text: \n<大莫利奥>作为你找到我的回报，我赐予你巨大的好运。
+message_904:
+  text: \n<大莫利奥>我的使命已经完成。
+message_327:
+  text: \n<汉弗莱>我的朋友们全都丢下我，跑去建桥了...\! 不过我要建一座更大的桥，让他们刮目相看！
+message_328:
+  text: \n<汉弗莱>如果你看到有汉弗莱在到处闲逛，一定要把他们带到我这儿来。
+message_397:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 48
+  text: 呼...\! 呼...\! 呼...\her
+message_398:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 48
+  text: 我……\! 真的希望……\! 你们能尽快把这事了结掉……\! 越快越好……\!\her
+message_399:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 48
+  text: 不着急...\! 我只是觉得...\! 我好像...\! 呜...\! 有点不舒服...\her
+message_147:
+  text: \n<MOLLY>\com[539]哦，你好呀，MARINA...\!<br>\com[539]你这次也是来偷我的东西的吗？<br><br>\com[539]不过这一次可不一样。\! \com[539]我今天为你准备了\com[539]特别的东西哦... \sinv[1]呵呵呵～
+message_149:
+  text: \n<MOLLY>\com[539]你知道的，\com[539]我是个非常忙的人，\!<br>\com[539]但可惜啊……你是我的妹妹。<br><br>\com[539]我会准许你进入\com[539]我的房间……\!<br>只要你能\com[539]解开我送的\com[539]小礼物。
+message_150:
+  text: \n<MOLLY>\com[539]\com[539]希望很快就能再见到你哦，亲爱的……\!\com[539]如果你还活着的话，\com[539]我是说！
+message_392:
+  text: \"类型... 拼图\"<br>\"主题... 图案\"<br>\"难度... 简单\"
+message_393:
+  text: \"类型... 拼图\"<br>\"主题... 记忆\"<br>\"难度... 困难\"
+message_394:
+  text: \"类型... 拼图\"<br>\"主题... 选择题\"<br>\"难度... 中等\"
+message_496:
+  text: 要启动这个谜题吗？\!<br>在解开之前，你无法选择其他谜题。
+message_497:
+  text: \"类型... 拼图\"<br>\"状态... 已解开\"
+message_498:
+  text: 要输入密码吗？
+message_622:
+  text: \n<说话者>你还真以为自己很聪明，是吧？
+message_907:
+  text: 密码是什么？
+message_499:
+  text: 要剪断\c[8]红色的线\c[0]吗？
+message_500:
+  text: 要剪断\c[11]蓝色的线\c[0]吗？
+message_501:
+  text: 要剪断白色的线吗？
+message_502:
+  text: 要剪断\c[3]绿色的线\c[0]吗？
+message_503:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 0
+  text: 加油吧！\!我们相信你！\aub
+message_504:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: 你可以的！让这个谜题见识见识谁才是老大！\kel
+message_505:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 36
+  text: 你可以的！我们支持你！\her
+message_445:
+  text: \n<RECEPTIONIST HUMPHREY>欢迎光临！\! 你即将进入莫莉的检测中心，她会在里面进行各种检查和分析！
+message_477:
+  text: \n<操作员汉弗莱>根据我们的测试，看来芽鼹鼠是从\c[3]豆腐\c[0]里长出来的！\! 谁能想到呢！？
+message_478:
+  text: \n<OPERATOR HUMPHREY>啊...这些结果实在出乎意料...\!有了这些发现，我说不定就能找到治愈“必有一死”的方法了！
+message_479:
+  text: \n<OPERATOR HUMPHREY>天哪！这些数据肯定不对！\!<br>......\! 哦……等等……\! 看来是我算错了……\!<br>我想它们确实不对。
+message_480:
+  text: \n<操作员汉弗莱>我们对这个世界的了解实在太少了，所以我们去研究它...\!可研究得越多，疑问反而越多！\!<br>这是一个永无止境、毫无结果的循环！
+message_481:
+  text: \n<操作员汉弗莱>这里是汉弗莱呼叫汉弗莱... 听得到吗？
+message_482:
+  text: \n<操作员汉弗莱>嗯嗯...\! 有了...\!<br>你试过把它关掉再重新打开吗？
+message_483:
+  text: \n<汉弗莱操作员>在这儿根本没法安心做研究，因为莫莉老是来捣乱……<br><br>真希望我被分到美杜莎那个区……\!<br>那里都是些拼命工作、拼命玩的人……<br>听说他们还有水上滑梯！
+message_484:
+  text: \n<操作员汉弗莱>就是说啊...\! 根据实时画面，她正在自己的\"工作室\"里忙着搞什么东西...\! 好吧，行吧...\!<br>我会盯着看看的。
+message_485:
+  text: \n<操作员汉弗莱>玛丽娜好像刚跟客户大吵了一架。\! 情况不太妙啊...
+message_396:
+  text: \n<芽鼹鼠>真不敢相信我居然报名了这种事。
+message_446:
+  text: \n<汉弗莱>各位访客好！\! 想看点厉害的东西吗？\!<br>这台机器可以进行远程传送！
+message_454:
+  text: \n<汉弗莱>靠着现代科技的力量，我能把这只芽鼹鼠送到网格的另一边！\! 快看！
+message_455:
+  text: \n<汉弗莱>\com[2]什么！？出错了？\! ...\!<br>肯定有人乱动了程序。<br><br>唉...\! 估计又是莫莉干的...\!<br>她老是搞这种花样...
+message_456:
+  text: \n<汉弗莱>该死的莫莉！\! 今天早上明明一切都运行得好好的...
+message_447:
+  text: \n<汉弗莱>嗨，访客们！\! 我一直在主持一项\"汉弗莱穿越汉弗莱\"移动实验！\! 你们来得正好，能亲眼看到我们的最终测试！
+message_448:
+  text: \n<汉弗莱>大家都准备好了吗？\! 就照我们练习的那样，开始吧！
+message_449:
+  text: \n<汉弗莱>这... 这根本不在我的计划里...
+message_451:
+  text: \n<汉弗莱>大家都跑哪儿去了？
+message_457:
+  text: \n<汉弗莱>我们要开始测试啦！
+message_458:
+  text: \n<汉弗莱>我迫不及待想展示我们的研究成果了！
+message_459:
+  text: \n<汉弗莱>我已经准备好了！
+message_460:
+  text: \n<汉弗莱>我真该再把笔记最后过一遍的...
+message_476:
+  text: \n<汉弗莱>准备好被震撼吧！
+message_452:
+  text: \n<汉弗莱>啊！你们好，访客们！\! 经过好几个月辛辛苦苦的努力，我终于成功造出了史上第一台汉弗莱全息投影机！<br>它们是不是跟真的一模一样？\!<br>吸了吸鼻子...\! 我真是无比自豪...
+message_453:
+  text: \n<汉弗莱>莫莉叫我站在这儿，但我完全不知道是为什么！
+message_461:
+  text: \n<汉弗莱>嗯...\| 唔...\| 呃...\| 唔...\| 诶？
+message_462:
+  text: \n<汉弗莱>嗯？干嘛这么看着我？\!<br>看不出来我很忙吗？
+message_463:
+  text: \n<汉弗莱>...
+message_700:
+  text: \n<汉弗莱>其实... 我刚想到一个主意！\! 不然这样，你们几个谁能替我跑过这些金属板试试？\!<br>我只是想做点测试。
+message_701:
+  text: \n<汉弗莱>你们几个商量一下吧，然后投票决定？
+message_702:
+  text: 该由谁来帮汉弗莱做实验呢？
+message_465:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 好吧... 既然你这么肯定，奥默里。\! 一定要小心啊！\! 我对这件事有种不好的预感。\aub
+message_466:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 诶？\! 我吗？\! 好吧... 但我对这事的预感不太好。\aub
+message_467:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: 什么！？为什么非我去！？\!<br>好吧... 可我对这事有种不祥的预感。\kel
+message_468:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: 交给我吧...\! 反正我对这事也没什么好感觉。\her
+message_469:
+  text: \n<HUMPHREY>快点快点！我可没空一直等着！
+message_470:
+  text: \n<HUMPHREY>\com[2]哈！我就知道这些尖刺里有一个是坏的...
+message_471:
+  text: \n<HUMPHREY>要是我现在能来杯咖啡，我肯定得慢慢品一口！
+message_472:
+  text: \n<HUMPHREY>谢谢你自愿来冒这个险。
+message_473:
+  text: \n<HUMPHREY>好吧... 看来现在只能我去修了。
+message_474:
+  text: \n<HUMPHREY>嗯...\| 唔...\| 呃...\| 嗯...\| 咦？
+message_475:
+  text: \"输入... 控制台\"<br>\"状态... 损坏\"
+message_174:
+  text: 奥默里
+message_175:
+  text: 奥布里
+message_176:
+  text: 凯尔
+message_177:
+  text: 希罗
+message_450:
+  text: \n<HUMPHREY>哎哟，别急！慢慢来，伙计。你还没弄完呢！\! 记得把每一个都检查一遍！
+message_486:
+  text: \n<博学的汉弗莱>一位智慧鲸鱼曾经说过...<br>"数清你的敌人，就能看见通往胜利的道路！"\! 大概是这类的话吧...
+message_608:
+  text: \n<博学的汉弗莱>需要我帮忙吗？
+message_609:
+  text: \n<博学的汉弗莱>只要把注意力放在这台显示器上，你就能看到四个不同传送门的位置。数一数房间里的敌人数量，就能知道哪个位置才是对的！
+message_487:
+  text: \n<博学的汉弗莱>一位智慧鲸鱼曾经说过...<br>"路线的顺序会指引你找到答案！"\! 大概是这类的话吧...
+message_329:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel嘿，又是这帮家伙！\! 该你施展魔法了，希罗！
+message_330:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: \n<HERO>嘿，你说得对！
+message_331:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 49
+  text: \n<HERO>咳咳...\! 您好，传送带机器人先生...\! 我和我的同伴们<br>需要您帮忙改变传送带的方向...\! 您和您的朋友们能帮我们吗？
+message_332:
+  text: \n<传送带机器人先生>\quake[1]滋滋...\! 哼...\! 好人...\quake[0]
+message_333:
+  text: \n<传送带机器人先生>\quake[1]给我... 滚开...\quake[0]
+message_334:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \n<HERO>哈？这... 好奇怪...\! 以前这招很管用的...
+message_335:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 29
+  text: \kel别这么沮丧嘛，希罗！\! 他可能只是齿轮全搅乱了之类的！
+message_336:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub你能不能别喊这么大声？\! 这下他要更生我们的气了！
+message_337:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: \kel嘿，废铁堆！<Br>你帮我们把那些皮带转个向，好不好呀？
+message_338:
+  text: \n<传送带机器人>\quake[1]滋滋滋！\! 啊...\! 嗯...\! 没礼貌的人...\!<br>呵呵...\! 就像莫莉一样...\quake[0]
+message_339:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: \aub……\!真不敢相信这居然成功了。
+message_340:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel哟，还真没想到吧？<br>看来我在「魅力」这方面也挺有一手的嘛！
+message_382:
+  text: \n<HERO>把球传给我！我知道该怎么做！
+message_999:
+  text: 所有传送带机器人现在都会为你改变方向。
+message_488:
+  text: \n<HUMPHREY>莫莉让我们在背上写字，然后按这个顺序站好！
+message_489:
+  text: \n<HUMPHREY>至少，我觉得是这个顺序……
+message_490:
+  text: \n<HUMPHREY>我确定我应该跟你右边那个人换位置……
+message_491:
+  text: \n<HUMPHREY>还有，我说的「你右边」是指你，就是站在我前面的那个人……不是什么躲在屏幕后面偷看的假想观众。
+message_492:
+  text: \n<HUMPHREY>这肯定又是莫莉那些疯狂谜题中的一个……
+message_493:
+  text: \n<HUMPHREY>那女孩太爱玩游戏了。要是她能专心一点，说不定能造福全世界呢！
+message_494:
+  text: \n<HUMPHREY>还好我在写这个「M」之前检查了一下，不然我差点又写成一个「B」了……
+message_495:
+  text: \n<HUMPHREY>那可就太糟糕了，对吧？
+message_57:
+  text: \n<HUMPHREY>我当然会去！我还以为你不会提呢！
+message_58:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel嘿，汉弗莱！你想不想去瀑布那边和你的好朋友汉弗莱一起玩？
+message_610:
+  text: \n<汉弗莱桥>\i[14]\i[14]\i[14]\i[13]\i[13]\i[13]
+message_611:
+  text: \n<汉弗莱大桥>\i[14]\i[14]\i[14]\i[14]\i[13]\i[13]
+message_612:
+  text: \n<汉弗莱大桥\i[14]\i[14]\i[14]\i[14]\i[14]\i[13]
+message_613:
+  text: \n<汉弗莱大桥>\i[14]\i[14]\i[14]\i[14]\i[14]\i[14]
+message_614:
+  text: \n<汉弗莱大桥>\i[14]\i[14]\i[13]\i[13]\i[13]\i[13]\i[13]\i[13]
+message_615:
+  text: \n<汉弗莱大桥>\i[14]\i[14]\i[14]\i[13]\i[13]\i[13]\i[13]\i[13]
+message_616:
+  text: \n<汉弗莱桥>\i[14]\i[14]\i[14]\i[14]\i[13]\i[13]\i[13]\i[13]
+message_617:
+  text: \n<汉弗莱大桥>\i[14]\i[14]\i[14]\i[14]\i[14]\i[13]\i[13]\i[13]
+message_618:
+  text: \n<汉弗莱大桥>\i[14]\i[14]\i[14]\i[14]\i[14]\i[14]\i[13]\i[13]
+message_619:
+  text: \n<汉弗莱桥>\i[14]\i[14]\i[14]\i[14]\i[14]\i[14]\i[14]\i[13]
+message_620:
+  text: \n<汉弗莱大桥>\i[14]\i[14]\i[14]\i[14]\i[14]\i[14]\i[14]\i[14]
+message_250:
+  text: \n<RECYCULTIST>垃圾桶是我的救主，我绝不浪费。
+message_251:
+  text: \n<RECYCULTIST>他在青翠的牧场中拾起垃圾。<br>他引领我走在清澈的水边。
+message_252:
+  text: \n<RECYCULTIST>他回收我的灵魂。<br>他引领我走上洁净之道。
+message_253:
+  text: \n<回收教徒>愿这把可降解的叉子将我们的罪孽带给它，让我们得以净化。
+message_254:
+  text: \n<回收教徒>愿有一天我们也能被回收，从而被送往那个没有垃圾的世界。
+message_255:
+  text: \n<回收教徒>哦，天上伟大的垃圾桶啊，请净化我们的垃圾吧！
+message_256:
+  text: \n<回收教徒>愿橡胶手套之灵借我行事，<br>让我离天上的垃圾桶与无垃圾的世界更近一些。
+message_257:
+  text: \n<RECYCULTIST>因为圣垃圾桶如此爱这个世界，甚至赐下了他独生的、洁净的可降解叉子，使凡信他的都不再乱扔垃圾，而得享无垃圾的永生……
+message_258:
+  text: \n<回收教徒>兄弟姐妹们，我们必须都承认，我们就是垃圾。
+message_259:
+  text: \n<RECYCULTIST>虽然我们是垃圾，但只要还能降解，我们就仍有得救的希望。
+message_260:
+  text: \n<回收教徒>以可降解叉子的名义…\!<br>减少使用、重复利用、循环回收。
+message_261:
+  text: \n<回收教徒>请原谅我，垃圾桶……\! 因为我乱丢垃圾了……
+message_262:
+  text: \n<回收教徒>我竟然被垃圾打败了！\! 饶恕我吧，神圣的垃圾桶！我不洁之身，不配踏入这个没有垃圾的世界！
+message_263:
+  text: \n<回收教徒>糟糕！我把免洗洗手液忘在家里了！
+message_264:
+  text: \n<RECYCULTIST>我知道他是我们的领袖啦，但堆一座那么大的垃圾塔感觉有点亵渎神明啊，你不觉得吗？
+message_265:
+  text: \n<回收教徒>嗅...嗅...\! 好恶心...\!<br>我有点脏了。得回家洗个澡。
+message_266:
+  text: \n<回收教徒>哟...\! 你大概并不在意吧...<br>其实我压根不信这些东西。
+message_267:
+  text: \n<RECYCULTIST>我女朋友硬把我拉来的……\!她对回收垃圾这事儿有时会上头得很……
+message_268:
+  text: \n<RECYCULTIST>可恶……我输了……
+message_269:
+  text: \n<回收教徒>嘿，别评判我，好吗！？<br>我只是在为了大学学分才做这个……
+message_281:
+  text: \n<回收教徒>见识一下我们大军的规模，然后颤抖吧！\! 没有属于你自己的忠诚追随者，你就永远不可能打败我们！
+message_247:
+  text: \n<回收教徒>就算你是……\! 也确实挺有魅力的。
+message_248:
+  text: \n<回收教徒>等你们的数字超过我们再来吧！\! 到时候我们再一决高下。
+message_282:
+  text: \n<回收教徒>糟糕了...\! 你们现在好像比我们人多。
+message_283:
+  text: \n<回收教徒>看来我们只能投降了……\! 好吧，走吧。\! 今晚有谁想来点烧烤吗？
+message_284:
+  text: \n<已入教？回收教徒>所以，我想，呃……\! 我们也该走了。
+message_285:
+  text: \n<回收教团>我花了八个小时才搭出这块坚不可摧的方块。\! 有本事你就来试试看啊！
+message_286:
+  text: \n<RECYCULTIST>哦……
+message_287:
+  faceset: MainCharacters_Faraway
+  faceindex: 37
+  text: 这个地方不适合你……\!我们先把这堆烂摊子收拾了，免得事态失控，怎么样？\her
+message_288:
+  text: \n<RECYCULTIST>嗯，你大概是对的。
+message_289:
+  text: \n<RECYCULTIST>我很想和你一起去，但好像没有地方容纳我了……
+message_290:
+  text: \n<RECYCULTIST>肮脏的塑料使用者竟敢要求我效忠？\!绝不可能！\!<br>……\!不过……\!如果你更有魅力一些，或许还有商量。
+message_291:
+  text: \n<RECYCULTIST>我该好好反省我的人生了……
+message_270:
+  text: \n<RECYCLEPATH>你好……\!欢迎来到废墟塔的顶端。
+message_271:
+  text: \n<RECYCLEPATH>就是我……
+message_272:
+  text: \n<RECYCLEPATH>回收之道……
+message_273:
+  text: \n<RECYCLEPATH>唯一被选中以圣桶之名发言的人！
+message_274:
+  text: \n<RECYCLEPATH>我昨晚做了一个梦。
+message_275:
+  text: \n<RECYCLEPATH>橡胶手套的亡灵告诉我，这个世界已不再适合我们。\!我们必须建造，正如天空中的圣桶所命令的那样……
+message_276:
+  text: \n<RECYCLEPATH>去抵达那个没有垃圾的世界，在那里人类与可降解材质能和谐共存！
+message_277:
+  text: \n<RECYCLEPATH>你们这些小鬼已经爬到了这座高塔的顶端……\!但恐怕你们的旅程就到此为止了。
+message_278:
+  text: \n<RECYCLEPATH>毕竟，你们不过是垃圾……\!<br>脏兮兮、毫无意义的塑料使用者！
+message_279:
+  text: \n<RECYCLEPATH>愿可降解叉子的恩典借由我显现！
+message_280:
+  text: \n<RECYCLEPATH>准备好被\com[2]回收吧！
+message_300:
+  text: \n<RECYCLEPATH>不……\!这怎么可能？\!可是……\!你们全都只是垃圾……
+message_301:
+  text: \n<RECYCLEPATH>我们注定要抵达没有垃圾的世界……\!难道圣桶抛弃我们了吗？
+message_302:
+  text: \n<RECYCLEPATH>不……\!一定是我误解了它的讯息。\!毕竟圣桶绝不会犯错。
+message_303:
+  text: \n<RECYCLEPATH>一定是我错了……
+message_304:
+  text: \n<RECYCLEPATH>等等……\!我明白了！
+message_305:
+  text: \n<RECYCLEPATH>圣桶一定是在告诉我，没有垃圾的世界并不存在！\!我们只能好好经营脚下这个世界……
+message_306:
+  text: \n<RECYCLEPATH>没错……\!来吧，兄弟姐妹们！\!没有垃圾的世界不在天上，而在我们脚下的土地上。
+message_307:
+  text: \n<RECYCLEPATH>让我们一起把它变成没有垃圾的世界！
+message_320:
+  text: \n<RECYCLEPATH>让我们祈祷吧……
+message_321:
+  text: \n<RECYCULTIST>圣桶啊，你在天上，远离污秽与腐坏。
+message_322:
+  text: \n<RECYCULTIST>愿你的洁净降临，愿你的旨意成就，行在地上，如同行在没有垃圾的世界。
+message_323:
+  text: \n<RECYCULTIST>我们日用的手套，今日赐给我们，并宽恕我们的罪过，就像我们洁净那些冒犯我们的人所制造的垃圾一样。
+message_324:
+  text: \n<RECYCULTIST>不要引领我们受到诱惑，救我们脱离乱丢垃圾的人。
+message_325:
+  text: \n<RECYCULTIST>奉可降解叉子的名……
+message_326:
+  text: \n<RECYCULTIST>减少、复用、回收。

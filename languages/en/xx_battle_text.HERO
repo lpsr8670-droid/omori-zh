@@ -1,0 +1,2072 @@
+message_1000:
+  text: '奥默里没有被击败。
+
+    '
+message_1001:
+  text: '奥默里不会被击败。
+
+    '
+message_1002:
+  text: '你昏过去了……
+
+    '
+message_1:
+  text: '太空前男友已经开心到极致了！
+
+    '
+message_2:
+  text: ''
+message_3:
+  text: ''
+message_4:
+  text: ''
+message_5:
+  text: ''
+message_10:
+  text: '\>风筝小子：\<让你见识我和我风筝的真正实力！
+
+    '
+message_11:
+  text: '\>风筝小子：\<你以为你们能打败我们？
+
+    '
+message_12:
+  text: '\>风筝小子：\<再好好想想吧！
+
+    '
+message_13:
+  text: '\>风筝小子：\<不……这不可能……
+
+    '
+message_14:
+  text: '\>风筝小子：\<风……\!<br>越来越弱了！
+
+    '
+message_15:
+  text: '\>风筝小子：\<但我和风筝之间有着牢不可破的羁绊……
+
+    '
+message_16:
+  text: '\>风筝小子：\<我们怎么会输呢？
+
+    '
+message_17:
+  text: '\>风筝小子：\<哈哈！就像风预测的那样！\!我和风筝是不可战胜的。
+
+    '
+message_19:
+  text: '\>???: \<\<<br>\sinv[2]呃啊\{哈哈哈哈\{哈哈哈哈！！！
+
+    '
+message_20:
+  text: '\>???: \<\<<br>好一场精彩的实力展示！
+
+    '
+message_21:
+  text: '\>???: \<\<哼……\!<br>你们几个打得不错。
+
+    '
+message_22:
+  text: '\>???: \<\<但是……\!呼……\!呼……\!<br>我不会这么轻易倒下的……
+
+    '
+message_23:
+  text: '\>???: \<\<哼……\!<br>你们几个打得不错……\!但你们缺乏训练。
+
+    '
+message_25:
+  text: '\>太空前男友：\<<br>啊\!你们怎么还在动！？
+
+    '
+message_26:
+  text: '\>太空前男友: \<<br>我……\! 我不会让你打败我的！
+
+    '
+message_27:
+  text: '\>太空前男友: \<<br>给我让开，地球来的渣滓！
+
+    '
+message_28:
+  text: '\>太空前男友: \<<br>这是你最后的机会！
+
+    '
+message_29:
+  text: '\>太空前男友: \<<br>呃……\! 我的心……
+
+    '
+message_30:
+  text: '\>太空前男友: \<<br>它……\! 好痛……
+
+    '
+message_31:
+  text: '\>太空前男友: \<<br>挑战我之前，你该三思才是。
+
+    '
+message_32:
+  text: '\>太空前男友: \<<br>你不过是地球来的渣滓！
+
+    '
+message_33:
+  text: '\>爬虫王: \<<br>\quake[1]\}嗤嗤嗤嗤嗤嗤嗤嗤嗤……
+
+    '
+message_34:
+  text: '\>爬虫王: \<<br>\quake[1]\}嘶嘶嘶嘶嘶嘶嘶嘶嘶嘶……
+
+    '
+message_35:
+  text: '\>爬虫王: \<<br>\quake[1]\}嗤！嗤！嗤！嗤！嗤！！
+
+    '
+message_36:
+  text: 'X
+
+    '
+message_37:
+  text: 'X
+
+    '
+message_38:
+  text: 'X
+
+    '
+message_39:
+  text: 'X
+
+    '
+message_40:
+  text: 'X
+
+    '
+message_41:
+  text: '\>马克西马斯爵士: \<看好了！我家族世代钻研，将这一招式练至巅峰……
+
+    '
+message_42:
+  text: '\>马克西马斯爵士: \<<br>这就是我的终极招式！
+
+    '
+message_43:
+  text: '\sinv[1]喝啊\{h啊啊\{啊啊啊！！
+
+    '
+message_44:
+  text: '\>马克西马斯爵士: \<不……\! 我……\!<br>我不能在这时候失败。
+
+    '
+message_45:
+  text: '\>马克西马斯爵士: \<我儿子还需要我！
+
+    '
+message_46:
+  text: '\>马克西马斯爵士: \<不……\! 不该是这样的结局。
+
+    '
+message_47:
+  text: '\>马克西马斯爵士: \<我的儿子……\! 他会为我报仇的……
+
+    '
+message_48:
+  text: '\>马克西马斯爵士: \<你们别想就这么算了！
+
+    '
+message_49:
+  text: '\>马克西马斯爵士: \<我家的格斗术世代未曾一败！
+
+    '
+message_50:
+  text: '\>马克西马斯爵士: \<挑战我，你真是太蠢了！
+
+    '
+message_51:
+  text: '\>马克西马斯二世: \<见识一下祖先的力量吧！
+
+    '
+message_52:
+  text: '\>马克西马斯二世: \<我能感觉到父亲就站在我身边！
+
+    '
+message_53:
+  text: '\>马克西马斯二世: \<<br>这就是我们家的终极招式！
+
+    '
+message_54:
+  text: '\sinv[1]喝啊\{h啊啊\{啊啊啊！！
+
+    '
+message_55:
+  text: '\>马克西马斯二世: \<不……我不能让父亲的死白费！
+
+    '
+message_56:
+  text: '\>马克西马斯二世: \<父亲……<br>原谅我。
+
+    '
+message_57:
+  text: '\>马克西马斯二世: \<对不起……\!<br>我辜负您了。
+
+    '
+message_58:
+  text: '\>马克西马斯二世: \<啊，父亲的大仇已报！
+
+    '
+message_59:
+  text: '\>马克西莫斯二世爵士：\<今天对我的人民来说是光荣的一天！
+
+    '
+message_60:
+  text: '\>马克西莫斯三世爵士：\<见识一下我祖先的力量吧！
+
+    '
+message_61:
+  text: '\>马克西莫斯三世爵士：\<我的父亲和祖父就在我身旁！这就是我们的终极一击！
+
+    '
+message_62:
+  text: '\sinv[1]喝啊啊\{hHHHH\{HHHHH！！
+
+    '
+message_63:
+  text: '\>马克西莫斯三世爵士：\<不……我不能让父亲和祖父的死白白牺牲！
+
+    '
+message_64:
+  text: '\>马克西莫斯三世爵士：\<父亲……祖父……
+
+    '
+message_65:
+  text: '\>SIR MAXIMUS III: \<I''m sorry...\!<br>I have failed you.
+
+    '
+message_66:
+  text: '\>马克西穆斯三世大人：\<唉，我的家人终于得报了！
+
+    '
+message_67:
+  text: '\>马克西姆斯三世爵士：\<对我的人民来说，这是光荣的一天！
+
+    '
+message_68:
+  text: '\sinv[1]\{哦呵呵呵\{哦呵呵呵呵！！\}
+
+    '
+message_69:
+  text: '\>甜心： \<你竟敢对我挥起拳头！？
+
+    '
+message_70:
+  text: '\>甜心： \<蠢货！\! 你们应该跪下来磕头求饶！
+
+    '
+message_71:
+  text: '\>甜心： \<哦吼！\! 我的美貌与优雅无穷无尽、永不褪色……
+
+    '
+message_72:
+  text: '\>甜心： \<真可惜，你们再也欣赏不了多久了！
+
+    '
+message_75:
+  text: '\>SWEETHEART: \<Hmph! I see you are still standing.
+
+    '
+message_76:
+  text: '\>SWEETHEART: \<Cockroaches are resilient, I suppose!
+
+    '
+message_77:
+  text: '\sinv[1]\{OHOHOH\{OHOHOHO!!\}
+
+    '
+message_78:
+  text: '\sinv[1]\{OHOHOH\{OHOHOHO!!\}
+
+    '
+message_79:
+  text: '\>甜心: \<不...\! 这是...\!<br>人们所说的失败吗？
+
+    '
+message_80:
+  text: '\>甜心: \<<br>我无法接受这一点！\!<br>我绝不接受！
+
+    '
+message_81:
+  text: '\>甜心: \<<br>你们全是一群卑微的农民！
+
+    '
+message_82:
+  text: '\sinv[1]\{咕噜咕噜\{咕噜咕噜!!\}
+
+    '
+message_83:
+  text: '\>甜心: \<这太简单了！\! 你们全是一群卑微的农民！
+
+    '
+message_112:
+  text: '\>甜心: \<<br>带你们去\c[11]地下城\c[0]！
+
+    '
+message_84:
+  text: '\>逆美人鱼: \<你们的挣扎就是力量。
+
+    '
+message_85:
+  text: '\>逆美人鱼: \<放弃最大的弱点。
+
+    '
+message_86:
+  text: '\>逆美人鱼: \<死亡的另一面，但生命的一部分。
+
+    '
+message_87:
+  text: '\>逆美人鱼: \<除非学会了赢，否则你无法输。
+
+    '
+message_88:
+  text: '\>超赞先生：\<伙计们……\!能行行好，给这些小鬼指条出去的路吗？
+
+    '
+message_89:
+  text: '\>超赞先生：\<我们需要更多人手，听明白了吗！？
+
+    '
+message_90:
+  text: '\>超赞先生：\<我是说\quake[1]马上！
+
+    '
+message_91:
+  text: '\>贾森先生：\<我要这些小鬼马上消失，听懂了没！？
+
+    '
+message_92:
+  text: '\>大牙先生：\<那个把他们赶出去的鳄鱼佬，披萨免费……\!<br>\quake[1]算我的！
+
+    '
+message_93:
+  text: '\>大嘴先生：\<什么？我们的小弟快不够用了！？\!这不可能！
+
+    '
+message_94:
+  text: '\>大嘴先生：\<你们居然被一群小鬼给耍得团团转！？
+
+    '
+message_95:
+  text: '\>神颚先生：\<我到底为什么要雇你啊！？
+
+    '
+message_96:
+  text: '\sinv[2]\{哈\{哈\{哈！！！
+
+    '
+message_97:
+  text: '\>神颚先生：\<这就是惹神颚先生的下场！
+
+    '
+message_98:
+  text: '\>普鲁托：\<见识一下...\!<br>这是我的最终形态。
+
+    '
+message_99:
+  text: '\>普鲁托：\<你能...\! 感受到这股热度吗？
+
+    '
+message_100:
+  text: '\>普鲁托：\<\<哼...\!
+
+    '
+message_101:
+  text: '\>普鲁托: \<\<...\! 哦。\! 我明白了。
+
+    '
+message_102:
+  text: '\>普鲁托: \<\<你们都变强了。
+
+    '
+message_103:
+  text: '\>普鲁托: \<\<但...\! 我也是。
+
+    '
+message_104:
+  text: '\>普鲁托: \<\<哼。\! 做得好，孩子们。\!<br>你们走过了很远的路。
+
+    '
+message_105:
+  text: '\>PLUTO: \<\<但...\!<br>我还没完成呢。
+
+    '
+message_106:
+  text: '\>普鲁托: \<\<我向孩子们道歉。
+
+    '
+message_107:
+  text: '\>普鲁托: \<\<你们应该为自己的努力鼓掌。
+
+    '
+message_108:
+  text: 'X
+
+    '
+message_109:
+  text: '\>ABBI: \<\fn<OMORI_GAME>\quake[1]唔……
+
+    '
+message_110:
+  text: '\>ABBI: \<\fn<OMORI_GAME>\quake[1]请求...\! 放过 ABBI...
+
+    '
+message_111:
+  text: '\>ABBI: \<\fn<OMORI_GAME>\quake[1]再见...
+
+    '
+message_113:
+  text: 'X
+
+    '
+message_114:
+  text: '\>美杜莎: \<哼...\! 小家伙们比预期的更有韧性。
+
+    '
+message_115:
+  text: '\>玛丽娜: \<你知道的意思。\! 是时候认真对待了！
+
+    '
+message_116:
+  text: '\>MOLLY: \<哦……<br>好开心~！
+
+    '
+message_117:
+  text: '\>MARINA: \<Hey, MEDUSA!<br>Are you thinkin'' what I''m thinkin''?
+
+    '
+message_118:
+  text: '\>美杜莎: \<是的，姐姐...\! 是时候改换花样了。
+
+    '
+message_119:
+  text: '\>MOLLY: \<Just relax, children...\!<br>This won''t hurt a bit~
+
+    '
+message_120:
+  text: '\>玛丽娜： \<你们这些小家伙……比看上去耐打多了。
+
+    '
+message_121:
+  text: '\>莫莉： \<哼……\! 真是麻烦死了。
+
+    '
+message_122:
+  text: '\>美杜莎：\<唉……\! 真是个大麻烦……\! 我们现在要怎么喂汉弗莱呢？
+
+    '
+message_123:
+  text: '\>玛丽娜：\<现在你们属于我们了！
+
+    '
+message_124:
+  text: '\>莫莉：\<嘘，嘘，亲爱的们……<br>别哭……\! 你们很快就会习惯新生活的～
+
+    '
+message_125:
+  text: '\>奥布里: \<该把小的拆解了。\! 好了，娃娃们，开始吧。
+
+    '
+message_126:
+  text: '\>ROBOHEART: \<体内有机物，是细胞。
+
+    '
+message_127:
+  text: '\>ROBOHEART: \<来自外面的营养。
+
+    '
+message_128:
+  text: '\>ROBOHEART: \<<br>营养液
+
+    '
+message_129:
+  text: '\>ROBOHEART: \<有机物，人类。
+
+    '
+message_130:
+  text: '\>MUTANTHEART: \<\}\sinv[1]呕……？
+
+    '
+message_131:
+  text: '\>MUTANTHEART: \<\}\sinv[1]噗...？
+
+    '
+message_132:
+  text: '\>MUTANTHEART: \<\}\sinv[1]Bloooohhhh...'
+message_133:
+  text: '\>MUTANTHEART: \<}\sinv[1]呃!
+
+    '
+message_134:
+  text: '\>PERFECTHEART: \<<br>记住，孩子们……\! 你们自找的！
+
+    '
+message_135:
+  text: '\>PERFECTHEART: \<哦……\! 你们很强。
+
+    '
+message_136:
+  text: '\>PERFECTHEART: \<看来我得更用点力。
+
+    '
+message_137:
+  text: '\>PERFECTHEART: \<嗯……\! 哇、这是什么\! 汗珠？
+
+    '
+message_138:
+  text: '\>PERFECTHEART: \<哎呀……\! 我难以置信。
+
+    '
+message_139:
+  text: '\>PERFECTHEART: \<啊\! 你们战胜了我。
+
+    '
+message_140:
+  text: '\>PERFECTHEART: \<好，然后。\! 我知道什么时候认输。
+
+    '
+message_141:
+  text: '\>PERFECTHEART: \<我说过你们会后悔的，孩子们。
+
+    '
+message_142:
+  text: '\>PERFECTHEART: \<别逼我再这样做。
+
+    '
+message_143:
+  text: '\>HUSH PUPPY: \<<br>\}\quake[1]Shh...\! Be very, VERY quiet...
+
+    '
+message_144:
+  text: '\>HUSH PUPPY: \<<br>\}\quake[1]Shhhhhhhhhhhh...'
+message_145:
+  text: '\sinv[1]\{奥布里... 预备！\}\sinv[0]<br>刚出炉！
+
+    '
+message_146:
+  text: '\>NEFARIOUS CHIP: \<妈呀……
+
+    '
+message_147:
+  text: '\>邪恶芯片：\<……\! 这里……\!<br>是不是变热了，对吧？
+
+    '
+message_148:
+  text: '\>邪恶芯片：\<真是悲伤啊……
+
+    '
+message_149:
+  text: '\sinv[1]\{\{耶！哇哈哈！！\}\}
+
+    '
+message_150:
+  text: '\>DOUGHIE: \<我们注定要永远烤面包……\! 不是吗，BISCUIT？
+
+    '
+message_151:
+  text: '\>比斯吉：\<\sinv[1]哦呼……
+
+    '
+message_152:
+  text: '\>多吉：\<我们的材料快用完了！该怎么办啊，比斯吉！？
+
+    '
+message_153:
+  text: '\>比斯吉：\<\sinv[1]哦呼哦哦哦哦！
+
+    '
+message_154:
+  text: '\>面团：\<我们的材料快用完了\! 几乎什么都不剩了...
+
+    '
+message_155:
+  text: '\>饼干：\<\sinv[1]哦——...
+
+    '
+message_156:
+  text: '\>面团：\<我们的资源已经耗尽了...\! 没有食材我们该怎么办？
+
+    '
+message_157:
+  text: '\>BISCUIT: \<\sinv[1]哦——
+
+    '
+message_158:
+  text: '\>DOUGHIE: \<BISCUIT！真是奇迹！\!<br>神明救了我们！
+
+    '
+message_159:
+  text: '\>BISCUIT: \<\sinv[1]哦——
+
+    '
+message_160:
+  text: '\>DOUGHIE: \<我想回去做……\sinv[1]新鲜的面包……\! 新鲜的面包……\! 新鲜的面包……\sinv[0]
+
+    '
+message_161:
+  text: '\>BISCUIT: \<\sinv[1]哦……
+
+    '
+message_162:
+  text: '\>SPACE EX-HUSBAND: \<我什么都感觉不到……\! 我冷……\! 像冰一样。
+
+    '
+message_163:
+  text: '\>SPACE EX-HUSBAND: \<<br>
+
+    '
+message_164:
+  text: '\>SPACE EX-HUSBAND: \<<br>那种疼痛……\!我能感觉到……
+
+    '
+message_165:
+  text: '\>SPACE EX-HUSBAND: \<<br>我什么都感觉不到……\!<br>我好冷……\!像冰一样……
+
+    '
+message_166:
+  text: '\>AUBREY: \<\quake[1]哎呀！\quake[0]\! 什么嘛……
+
+    '
+message_167:
+  text: '\>AUBREY: \<那是……\!那是刀吗！？
+
+    '
+message_168:
+  text: '\>CHARLIE: \<唔……
+
+    '
+message_169:
+  text: '\>奥布里: \<我刚刚从大师那里学会了这个招式……<br>\!你们俩完了!!
+
+    '
+message_170:
+  text: '\sinv[1]\{FWWW\{WWA\{AA!!!
+
+    '
+message_171:
+  text: '\>ANGEL: \<嘿。你真让我意外，凯尔！
+
+    '
+message_172:
+  text: '\>ANGEL: \<你会成为大师的值得对手！
+
+    '
+message_173:
+  text: '\>ANGEL: \<吸溜……\!你……\!<br>你会为此付出代价的……
+
+    '
+message_174:
+  text: '\sinv[2]\{FWEFWE\{FWEFWE!!!
+
+    '
+message_175:
+  text: '\>天使：\<我的主人把我训练得很好！
+
+    '
+message_176:
+  text: '\>独行客：\<哦，凯尔，你这可怜的蠢货……\! 你根本不是独行客的对手！
+
+    '
+message_177:
+  text: '\>独行客：\<哼……\! 还不错嘛……
+
+    '
+message_178:
+  text: '\>独行客：\<不过这场战斗才刚刚开始！
+
+    '
+message_179:
+  text: '\>独行客：\<呵，不愧是我的对手！
+
+    '
+message_180:
+  text: '\>独行客：\<但我得告诉你……\! 就在你瞎胡闹、打球运动的时候……
+
+    '
+message_181:
+  text: '\>独行客：\<我一直在磨练技艺，只为这一刻。
+
+    '
+message_182:
+  text: '\>独行客：\<你永远都达不到我的水准！
+
+    '
+message_183:
+  text: '\>独行客：\<<br>你输定了，凯尔！
+
+    '
+message_184:
+  text: '\>独行客：\<哈！就只有这点本事吗！？
+
+    '
+message_185:
+  text: '\>独行客：\<我只用了10%的力量而已！
+
+    '
+message_186:
+  text: '\>独行客：\<<br>见识一下……\! 我的最终形态！
+
+    '
+message_187:
+  text: '\>独行客：\<我打赌你现在后悔了吧！
+
+    '
+message_188:
+  text: '\>独行客：\<我实在是比你帅太多了……
+
+    '
+message_189:
+  text: '\>特立独行者：\<你们不过是一群失败者！
+
+    '
+message_190:
+  text: '\>特立独行者：\<只是……\!呼哧……\!你们迟早会累垮而已！
+
+    '
+message_191:
+  text: '\>特立独行者：\<我的胜利指日可待！
+
+    '
+message_192:
+  text: '\>特立独行者：\<呼哧……\!我承认……\!你们表现得不错……\!但想打败我还差得远呢！
+
+    '
+message_193:
+  text: '\>特立独行者：\<\quake[1]呼哧……\!呼哧……
+
+    '
+message_194:
+  text: '\>特立独行者：\<不……\!<br>这不可能！\!简直荒谬！
+
+    '
+message_195:
+  text: '\>特立独行者：\<\quake[1]<br>绝对不可思议！
+
+    '
+message_196:
+  text: '\>THE MAVERICK: \<\quake[1]呼……\! 呼……\! 呼……\! 嘶吼……
+
+    '
+message_197:
+  text: '\>THE MAVERICK: \<\quake[1]Huff...\! Huff...\! Wheeze...
+
+    '
+message_198:
+  text: '\>奥布里: \<咕啊...\! 不...\!<br>我可不想就这样结束！
+
+    '
+message_199:
+  text: '\>奥默里: \<等等...\! 我赢了？\!<br>
+
+    '
+message_200:
+  text: '\>奥布里: \<果然如此！哈哈！\!<br>恐惧我吧！我是THE MAVERICK！
+
+    '
+message_201:
+  text: '\>KIM: \<你的脸让我恶心！
+
+    '
+message_202:
+  text: '\>KIM: \<我要让你知道体型不代表一切！\!我绝对不会输给你们这些书呆子！
+
+    '
+message_203:
+  text: '\>KIM: \<Grumble... Grumble...\!<br>你... 还是 nerds...
+
+    '
+message_204:
+  text: '\>KIM: \<嘿……你们根本没机会。
+
+    '
+message_205:
+  text: '\>VANCE: \<<br>这是十年前的糖果！
+
+    '
+message_206:
+  text: '\>VANCE: \<哎哟……\!好疼。
+
+    '
+message_207:
+  text: '\>VANCE: \<该死……\!我只想要一些太妃糖。
+
+    '
+message_208:
+  text: '\>VANCE: \<所以……呃……\!我们现在能要那根太妃糖吗？
+
+    '
+message_209:
+  text: '\>奥布里: \<<br>凯尔...\! \n[8]...\!<br>你来得太晚了！
+
+    '
+message_210:
+  text: '\>AUBREY: \<<br>现在你们对我来说不再重要了！
+
+    '
+message_211:
+  text: '\>AUBREY: \<<br>你们为什么会在这里？
+
+    '
+message_212:
+  text: '\>AUBREY: \<<br>为什么……\!为什么是现在？
+
+    '
+message_213:
+  text: '\>奥布里: \<<br>呃……
+
+    '
+message_214:
+  text: '\>奥布里: \<<br>算了...\!<br>你们两个不值得我花时间。
+
+    '
+message_215:
+  text: '\>AUBREY: \<<br>哼。
+
+    '
+message_216:
+  text: '\>AUBREY: \<<br>活该，凯尔。
+
+    '
+message_217:
+  text: '\>AUBREY: \<<br>现在...\! 别烦我。
+
+    '
+message_218:
+  text: '\>ANGEL: \<我和主人一直在为这一刻训练……
+
+    '
+message_219:
+  text: '\>MAVERICK: \<我们再也不会让你们当傻瓜了！
+
+    '
+message_220:
+  text: '\>VANCE: \<KIM... 准备好开打了吗？
+
+    '
+message_221:
+  text: '\>KIM: \<说得对，VANCE！\!这群书呆子活该！
+
+    '
+message_222:
+  text: '\>THE MAVERICK: \<ANGEL, remember our training! Make weakness your strength!
+
+    '
+message_223:
+  text: '\>ANGEL: \<是的，主人！<br>我不会让您失望的!
+
+    '
+message_224:
+  text: '\>VANCE: \<KIM... 你好吗？
+
+    '
+message_225:
+  text: '\>KIM: \<喘...\! 喘...\! 哈！\! 别担心，VANCE... 我还没完！
+
+    '
+message_226:
+  text: '\{\sinv[2]接招吧，书呆子们!!!
+
+    '
+message_227:
+  text: '\>奥默里: \<哈...\! 哈...\!<br>这是...\! 真的吗？
+
+    '
+message_228:
+  text: '\>ANGEL: \<How...\! How is this possible!?
+
+    '
+message_229:
+  text: '\>KIM: \<我简直不敢相信我们输了...
+
+    '
+message_230:
+  text: '\>VANCE: \<KIM……我饿了。\!<br>我们能走了吗？
+
+    '
+message_231:
+  text: '\>AUBREY: \<（沉默）…… …… ……
+
+    '
+message_232:
+  text: '\>奥默里: \<哈...\! 哈...\!<br>这是...\! 真的吗？
+
+    '
+message_233:
+  text: '\>ANGEL: \<我们赢了，主人！我们赢了！
+
+    '
+message_234:
+  text: '\>KIM: \<活该，书呆子们。
+
+    '
+message_236:
+  text: '\>VANCE: \<KIM……我饿了……我们去吃点东西吧。
+
+    '
+message_237:
+  text: '\>AUBREY: \<……\!呵。
+
+    '
+message_238:
+  text: '\>AUBREY: \<凯尔……\! \n[8]……\!<br>给我滚出去。
+
+    '
+message_239:
+  text: '\>BASIL: \fn<OMORI_GAME>\n[8]唔……
+
+    '
+message_240:
+  text: '\>BASIL: \<\fn<OMORI_GAME><br>没有办法摆脱这一切，对吧？
+
+    '
+message_244:
+  text: '\>BASIL: \<\fn<OMORI_GAME><br>告诉我，\n[8]...
+
+    '
+message_245:
+  text: '\>BASIL: \<\fn<OMORI_GAME><br>我这样做真的自私吗？
+
+    '
+message_249:
+  text: '\>BASIL: \<\fn<OMORI_GAME><br>你讨厌我吗？
+
+    '
+message_250:
+  text: '\>BASIL: \<\fn<OMORI_GAME><br>\n[8]...
+
+    '
+message_251:
+  text: '\>BASIL: \<\fn<OMORI_GAME><br>请……\! 停下……
+
+    '
+message_252:
+  text: '\>BASIL: \<\fn<OMORI_GAME><br>\quake[1]为什么！？\! 为什么不停下！？
+
+    '
+message_254:
+  text: '\>BASIL: \<\fn<OMORI_GAME><br>别挣扎了，<br>\n[8]。
+
+    '
+message_255:
+  text: '\>BASIL: \<\fn<OMORI_GAME><br>我……\! 我好累……
+
+    '
+message_256:
+  text: '\>THE RECYCLEPATH: \<<br>兄弟们！我们必须团结！<br>神圣的垃圾桶在召唤我们！
+
+    '
+message_257:
+  text: '\>THE RECYCLEPATH: \<<br>去吧，非回收者！
+
+    '
+message_258:
+  text: '\>THE RECYCLEPATH: \<<br>橡胶手套的力量将引导你！
+
+    '
+message_259:
+  text: '\>THE RECYCLEPATH: \<<br>天空中的神圣垃圾桶……
+
+    '
+message_260:
+  text: '\>THE RECYCLEPATH: \<<br>请赐予我力量去回收我的敌人！
+
+    '
+message_261:
+  text: '\>THE RECYCLEPATH: \<<br>哦，天空中的神圣垃圾桶？
+
+    '
+message_262:
+  text: '\>THE RECYCLEPATH: \<<br>你们抛弃我们了吗！？
+
+    '
+message_263:
+  text: '\>THE RECYCLEPATH: \<<br>喔耶！我们被祝福取得了胜利！
+
+    '
+message_264:
+  text: '\>THE RECYCLEPATH: \<<br>万岁！万岁！天空中的神圣垃圾桶！
+
+    '
+message_265:
+  text: '\>SPACE EX-BOYFRIEND: \<<br>我的愤怒无法控制...<br>你无法安抚我！
+
+    '
+message_266:
+  text: '\>SWEETHEART: \<放弃吧，你们这些傻瓜！\! 你们无法抑制我的正能量！
+
+    '
+message_267:
+  text: '\>奥布里: \<\sinv[1]<br>新鲜面包...\! 新鲜面包...\! 每天都是新鲜面包...
+
+    '
+message_268:
+  text: '\>BISCUIT: \<\sinv[1]<br>哦豁豁豁豁豁...
+
+    '
+message_269:
+  text: '\>PERFECTHEART: \<\sinv[1]tsk…… tsk……\sinv[0]\! 表现情绪只会让你更容易被看穿。
+
+    '
+message_270:
+  text: '\>SNOW ANGEL: \<\quake[1]万法皆虚……
+
+    '
+message_271:
+  text: '\>HUSH PUPPY: \<\quake[1]\}唔姆……\! 唔姆啊啊……\!<br>噗噜噜……\! \quake[1]唔姆姆姆姆噗噗噗噗！！\quake[0]
+
+    '
+message_272:
+  text: '\>汉弗莱: \<\sinv[1]<br>时间到吃饭了！时间到吃饭了！<br>时间到让你死亡了！
+
+    '
+message_273:
+  text: '\>HUMPHREY: \<\sinv[1]最终的战斗已经开始了！\| 但如果我们合作，你能赢吗？
+
+    '
+message_274:
+  text: '\>汉弗莱: \<\sinv[1]只是提醒一下……即将有味道了！\| 是时候让你们全部进我的肚子里了！
+
+    '
+message_275:
+  text: '\>汉弗莱: \<\sinv[1]它不在乎你多么快或多么慢...\| 你越挣扎，我们就越深！
+
+    '
+message_276:
+  text: '\>HUMPHREY: \<\sinv[1]Just relax... There''s nothing to fear.\| Hey, OMORI... is it getting stuffy in here?
+
+    '
+message_277:
+  text: '\>HUMPHREY: \<\sinv[1]Cooking meat is very fun!\| Should you be rare, medium-rare, medium, or well done?
+
+    '
+message_278:
+  text: '\>HUMPHREY: \<\sinv[1]It''s pointless to squirm. Give up, my friend.\| I''m afraid this cycle will never end.
+
+    '
+message_279:
+  text: '\>HUMPHREY: \<\sinv[1]There''s no need to squirm. Ignorance is bliss.\| How many times must we do this?
+
+    '
+message_323:
+  text: '\>HUMPHREY: \<\sinv[1]Feel free to struggle, ''cuz no matter what...\| You’ll never be able to escape my gut!
+
+    '
+message_280:
+  text: '\>HUMPHREY: \<<br>Heh! You''ll never defeat me, loser!
+
+    '
+message_281:
+  text: '\>HUMPHREY: \<<br>Heh! I''m the best!
+
+    '
+message_282:
+  text: '\>???: \<\n[8]...
+
+    '
+message_283:
+  text: '\>???: \<Take a deep breath...\!<br>Don''t be afraid.\! It''s not as scary as you think.
+
+    '
+message_284:
+  text: 'You steady yourself... and remember how to CALM DOWN.
+
+    '
+message_285:
+  text: '\>???: \<Remember, \n[8]...\! All you need to do is CALM DOWN...
+
+    '
+message_286:
+  text: '\>???: \<This is getting nowhere fast... huh, \n[8]?
+
+    '
+message_287:
+  text: '\>???: \<It seems like there''s a lot going on...
+
+    '
+message_288:
+  text: '\>???: \<You need to block out the little things...\! and figure out what''s important!
+
+    '
+message_289:
+  text: 'You clear your mind... and remember how to FOCUS.
+
+    '
+message_290:
+  text: '\>???: \<It''s hard to FOCUS when you''re all riled up.\! Remember to take a deep breath...
+
+    '
+message_291:
+  text: '\>???: \<Steady your heartbeat...\!<br>Don''t be afraid.\! It''s not as scary as you think.
+
+    '
+message_292:
+  text: '\>???: \<You have to keep going.\!<br>Don''t give up.\! No matter how impossible it seems...
+
+    '
+message_293:
+  text: 'You reach out to the voice... and remember how to PERSIST.
+
+    '
+message_294:
+  text: 'You feel BASIL thrashing in the water...<br>You can''t move!
+
+    '
+message_295:
+  text: 'BASIL stopped moving.
+
+    '
+message_296:
+  text: '\>HERO: \<Ah! It looks like this SPROUT MOLE is ANGRY! \!Like us, SPROUT MOLES also feel EMOTIONS.
+
+    '
+message_297:
+  text: '\>HERO: \<Since this SPROUT MOLE is ANGRY, its ATTACK is higher.
+
+    '
+message_298:
+  text: '\>HERO: \<But on the other hand, it lowers its DEFENSE!
+
+    '
+message_299:
+  text: '\>AUBREY: \<So what you''re saying is now is the perfect time to strike! \!Come on, OMORI!\! Let''s do this!
+
+    '
+message_300:
+  text: '\>HERO: \<Oh! \!I see... \!This SPROUT MOLE is HAPPY!
+
+    '
+message_301:
+  text: '\>HERO: \<In that case, it has a higher chance to hit our weak spots and do more damage.
+
+    '
+message_302:
+  text: '\>HERO: \<But this also means it has a higher chance of missing!
+
+    '
+message_303:
+  text: '\>HERO: \<Hmm... \!This SPROUT MOLE seems a bit SAD... \!See how it''s curled up in the fetal position?
+
+    '
+message_304:
+  text: '\>HERO: \<这意味着它造成的伤害不会像平时那样多……<br><br>但它受到的心也会减少，且会失去果汁。
+
+    '
+message_305:
+  text: '\>凯尔: \<好可怜啊...\!<br>让我们结束它的痛苦吧！
+
+    '
+message_306:
+  text: '\>HERO: \<OMORI，你注意到什么不同吗？
+
+    '
+message_307:
+  text: '\>HERO: \<屏幕底部会出现一个新的条，旁边有一个数字。
+
+    '
+message_308:
+  text: '\>HERO: \<这是我们的共同能量！
+
+    '
+message_309:
+  text: '\>HERO: \<通过我们的能量，我们可以一起击败这敌人！\! 只要攻击一下你就能看到！
+
+    '
+message_310:
+  text: '\>HERO: \<Did you see the bubbles that popped up when we attacked?\! That''s called a FOLLOW-UP!
+
+    '
+message_311:
+  text: '\>HERO: \<攻击后，在有限的时间内你可以使用能量进行跟进攻击。
+
+    '
+message_312:
+  text: '\>HERO: \<只要按任意方向键看看会发生什么！
+
+    '
+message_313:
+  text: '\>HERO: \<Phew...\! Man...\!<br>这家伙真的很难对付。
+
+    '
+message_314:
+  text: '\>HERO: \<当他攻击我们时，你注意到我们的能量条上升了吗？
+
+    '
+message_315:
+  text: '\>希罗: \<当我们受到伤害时，我们也会获得ENERGY！\! 这可以看作是一次反击的机会！
+
+    '
+message_316:
+  text: '\>HERO: \<不错……我们精力充沛！\! 现在正是使用必杀技的好时机！
+
+    '
+message_317:
+  text: '\>希罗: \<奥默里...\! 你攻击后，按\DII[down]释放能量！
+
+    '
+message_318:
+  text: '\>HERO: \<希望大家都准备好了！
+
+    '
+message_319:
+  text: '\>HERO: \<大家……<br>让我们展示我们的实力！
+
+    '
+message_320:
+  text: '那个东西把你拖了下去……
+
+    '
+message_321:
+  text: '你感觉一阵寒意顺着脊背爬上来……
+
+    '
+message_322:
+  text: '你穿越黑暗向上游动……
+
+    '
+message_340:
+  text: '\>???: \<\n[8]...\! 有时候害怕也是可以的。
+
+    '
+message_341:
+  text: '\>???: \<我就在这里陪着你。\!<br>深吸一口气，睁开眼睛。
+
+    '
+message_344:
+  text: LIFE JAM GUY正在等待你使用LIFE JAM。
+message_345:
+  text: 生命之盖的守护者等待你使用生命之盖。
+message_346:
+  text: LIFE JAM GUY正等待你使用LIFE JAM。
+message_347:
+  text: '\>LIFE JAM GUY: \<Use \c[3]LIFE JAM\c[0]!\!<br>It really works!
+
+    '
+message_350:
+  text: 'HAROLD 获得了\v[1001] 经验值！
+
+    '
+message_351:
+  text: 'HAROLD 升级了！
+
+    '
+message_352:
+  text: 'LUCIUS 获得了\v[1002] 经验值！
+
+    '
+message_353:
+  text: '奥默里升级了！
+
+    '
+message_354:
+  text: '玛莎获得了\v[1003]经验值！
+
+    '
+message_355:
+  text: '玛莎升级了！
+
+    '
+message_356:
+  text: '瑟丝丝获得了\v[1004]经验值！
+
+    '
+message_357:
+  text: '瑟丝丝升级了！
+
+    '
+message_360:
+  text: '\v[1003]的队伍掷倡议...
+
+    '
+message_362:
+  text: '这是自然20！\v[1003]的队伍占据上风！
+
+    '
+message_363:
+  text: '这是自然1！奥默里的队伍占据上风！
+
+    '
+message_364:
+  text: '这是一个\v[1002]！这可是任何人都能赢的！
+
+    '
+message_400:
+  text: '\>鳄鱼家伙：\<谁让你离开岗位的？\! 回去干活！
+
+    '
+message_401:
+  text: '\>鳄鱼家伙：\<你回来了吗？\! 我们得好好教训你一番！
+
+    '
+message_402:
+  text: '\>鳄鱼家伙：\<就到这里了！\! 玛士姆先生不会对再次看到你而高兴的。
+
+    '
+message_403:
+  text: '\>鳄鱼家伙：\<好了伙计……这次你别想溜过去了。
+
+    '
+message_404:
+  text: '\>鳄鱼家伙：\<小调皮……\! 你现在在干什么？
+
+    '
+message_405:
+  text: '\>鳄鱼家伙：\<你们都懂规矩的。\! 把他们八十六掉。
+
+    '
+message_406:
+  text: '\>鳄鱼家伙：\<你在这里干什么！？ 你违约了！
+
+    '
+message_407:
+  text: '\>鳄鱼家伙：\<现在有两个你了！？ 等老板知道这事儿！
+
+    '
+message_408:
+  text: '\>鳄鱼家伙：\<现在有三个你了！？ 等老板知道这事儿！
+
+    '
+message_409:
+  text: '\>鳄鱼家伙：\<又放弃岗位了？现在麻烦大了，嘿嘿……
+
+    '
+message_410:
+  text: '\>鳄鱼家伙：\<小鬼子，你累了吗！？ 受够被扔出去了吧！
+
+    '
+message_411:
+  text: '\>鳄鱼家伙：\<嘿，小鬼！交出\v[1001]蛤币，不然这次就放你一马。
+
+    '
+message_412:
+  text: '\>鳄鱼家伙：\<和你做生意真愉快。
+
+    '
+message_413:
+  text: '\>GATOR GUY: \<tsk，tsk... 对不起，伙计。<br>你还没有足够！
+
+    '
+message_414:
+  text: '\>鳄鱼家伙：\<咕咚咕咚……真遗憾！
+
+    '
+message_415:
+  text: '\>普鲁托：\<了不起的进步，小凯尔！\! 你的\c[1]FLEX\c[0]提升得很大！
+
+    '
+message_416:
+  text: '芽鼹鼠出现了！
+
+    '
+message_417:
+  text: 'KING CRAWLER吃掉了一只SPROUT MOLE！
+
+    '
+message_418:
+  text: '凯尔正在翻找垃圾。
+
+    '
+message_419:
+  text: '凯尔没找到任何东西。
+
+    '
+message_420:
+  text: '凯尔发现了\c[5]金币\c[0]！
+
+    '
+message_421:
+  text: '凯尔发现了一块\c[3]豆腐\c[0]。
+
+    '
+message_422:
+  text: '凯尔发现了\c[5]橡皮筋\c[0]！
+
+    '
+message_423:
+  text: '凯尔发现了一块\c[3]巧克力\c[0]！
+
+    '
+message_424:
+  text: '凯尔发现了一罐\c[3]樱桃汽水\c[0]！
+
+    '
+message_425:
+  text: '凯尔在玩老虎机。
+
+    '
+message_426:
+  text: '凯尔赢了\v[1002]蛤币！
+
+    '
+message_427:
+  text: '凯尔失去了\v[1002]蛤币...
+
+    '
+message_446:
+  text: '\>BOSS: \<\sinv[1]Hwehwehwe!\sinv[0]\!<br>你们这些弱鸡！\! 这也算攻击！？
+
+    '
+message_447:
+  text: '\>BOSS: \<嘿，这有点疼了！\! 哼！\! 这不再好玩了。
+
+    '
+message_448:
+  text: '\>BOSS: \<咕...\!<br>现在你让我愤怒了...
+
+    '
+message_449:
+  text: '\>BOSS: \<时间到了，我的特殊技能！
+
+    '
+message_450:
+  text: '\{\{\sinv[1]\quake[1]身体撞击!!\sinv[0]
+
+    '
+message_445:
+  text: '\>BOSS: \<咦!?\! 你居然还在移动!?
+
+    '
+message_451:
+  text: '\sinv[1]\{OH HERO!\{ MY HERO!!\}
+
+    '
+message_452:
+  text: '\sinv[1]\{你的微笑让我的心动了!\}
+
+    '
+message_453:
+  text: '\sinv[1]\{我将把它占为己有!!\}
+
+    '
+message_454:
+  text: '希罗害怕蜘蛛！
+
+    '
+message_455:
+  text: '怎么敢在我的面前吃一个\c[3]甜甜圈\c[0]！
+
+    '
+message_456:
+  text: '那条贻贝看见凯尔的\c[1]灵巧\c[0]后感到自卑...
+
+    '
+message_457:
+  text: '胃酸滴落下来...
+
+    '
+message_458:
+  text: '胃酸倾泻而下！
+
+    '
+message_459:
+  text: '\>汉弗莱：你不过是肉体，请让我吃了你。
+
+    '
+message_460:
+  text: '\>HUMPHREY: 不要攻击我，食物。\! 这是无效的!
+
+    '
+message_461:
+  text: '\>汉弗莱：这就是我为何不玩食物。
+
+    '
+message_462:
+  text: '\>HUMPHREY: Yum, yum, yum...\! It''s time for grub!
+
+    '
+message_463:
+  text: '\>HUMPHREY: 强者捕食弱者。\! 你不知道吗？\! 这就是生物学！
+
+    '
+message_464:
+  text: '\>HUMPHREY: 请等待被消化。\! 排队中，请稍候。
+
+    '
+message_465:
+  text: '\>HUMPHREY: 看到其他人挣扎了吗？\! 乖乖待着，食物！
+
+    '
+message_469:
+  text: 'KITE KID 修理了 KID''S KITE。
+
+    '
+message_470:
+  text: '狂风大作。
+
+    '
+message_471:
+  text: '风平浪静。
+
+    '
+message_472:
+  text: '微风拂面。
+
+    '
+message_501:
+  text: '你感到头晕。
+
+    '
+message_502:
+  text: '你的肺部收紧。
+
+    '
+message_503:
+  text: '一种下沉的感觉在你胃中扎根。
+
+    '
+message_504:
+  text: '你的心脏要从胸腔蹦出来。
+
+    '
+message_505:
+  text: '你的手指止不住颤抖。
+
+    '
+message_506:
+  text: '你的双腿开始发软。
+
+    '
+message_507:
+  text: '汗水顺着额头滴落。
+
+    '
+message_508:
+  text: '你的眼睛想要闭上。
+
+    '
+message_509:
+  text: '你听到自己的心跳声。
+
+    '
+message_510:
+  text: '你听到自己的呼吸开始平稳。
+
+    '
+message_511:
+  text: '你听到自己的心跳开始平稳。
+
+    '
+message_512:
+  text: '你鼓起所有的勇气……\!<br>并学会了克服。
+
+    '
+message_520:
+  text: '你正在坠落。
+
+    '
+message_521:
+  text: '\v[1001] 向左转……
+
+    '
+message_522:
+  text: '你撞到了地面。
+
+    '
+message_525:
+  text: '房间里灌满了水。
+
+    '
+message_526:
+  text: '你觉得自己无法呼吸。
+
+    '
+message_540:
+  text: '\}看看她的衣服……\| 这完全不适合去教堂……
+
+    '
+message_541:
+  text: '\}我真不敢相信她会把武器带到这里……\| 多么不文明……
+
+    '
+message_542:
+  text: '\}这些不良少年在干什么？\| 这里是敬拜场所！
+
+    '
+message_543:
+  text: '\}得有人阻止他们……\| 他们的父母在哪里？
+
+    '
+message_544:
+  text: '\}那个女孩是这个街区的威胁。\| 像她这样的罪人没有希望了！
+
+    '
+message_545:
+  text: '\}我一直觉得她会惹麻烦……\| 牧师早就该把她赶走了。
+
+    '
+message_546:
+  text: '\}如今的孩子都不懂礼貌了...\|<br>我希望我的孩子别变成那样。
+
+    '
+message_547:
+  text: '\>CHARLIE: \<!!!
+
+    '
+message_548:
+  text: '\>ANGEL: \<\quake[1]啊！我的眼睛！\! 师傅！我看不见了！
+
+    '
+message_549:
+  text: '\>THE MAVERICK: \<\quake[1]Huff...\! Wheeze...\! 这是什么诡计！？
+
+    '
+message_552:
+  text: '\>VANCE: \<哎……好疼。
+
+    '
+message_551:
+  text: '\>KIM: \<这是什么鬼东西！？\! \c[5]胡椒喷雾\c[0]？\! 真的吗！？
+
+    '
+message_553:
+  text: '\>AUBREY: 啊……\! 你们两个真是最差劲……
+
+    '
+message_600:
+  text: '\>PLUTO: \<这将是我们的最后一战。\! 使出你的全部实力。
+
+    '
+message_601:
+  text: '\>PLUTO: \<啊……\! 看来我又一次低估了你。
+
+    '
+message_602:
+  text: '\>PLUTO: \<很少有人能逼我到这一步……\! 而没有人能安然离开。
+
+    '
+message_603:
+  text: '\>PLUTO: \<我只想要胜利！\! 让我向你展示我的决心！
+
+    '
+message_604:
+  text: '\>PLUTO: \<很高兴能遇到你们……\! 并看着你们成长。
+
+    '
+message_605:
+  text: '\>PLUTO: \<我认可了你们的力量……\! 不再把你们当作孩子。
+
+    '
+message_606:
+  text: '\>PLUTO: \<这场战斗我必胜……\! 你无法逃脱我的审判！
+
+    '
+message_607:
+  text: '\>PLUTO: \<希望来生还能相遇。\! 再见。
+
+    '
+message_608:
+  text: 'PLUTO开始蓄力发动终极攻击！
+
+    '
+message_609:
+  text: 'PLUTO继续蓄力发动终极攻击……
+
+    '
+message_610:
+  text: 'PLUTO蓄力完成，发动终极攻击！
+
+    '
+message_611:
+  text: '\>PLUTO: \<不要悲伤。\! 你们直到最后都是值得的对手。
+
+    '
+message_612:
+  text: '\>PLUTO: \<难以置信……\! 即使全力出战……\! 我也被打败了。
+
+    '
+message_615:
+  text: '\>PLUTO: \<能与你一战是我的荣幸。\! 你的胜利实至名归。
+
+    '
+message_613:
+  text: 'PLUTO肌肉的光芒让你感到畏惧！
+
+    '
+message_614:
+  text: '所有处于悲伤状态的人变得更弱了。
+
+    '
+message_620:
+  text: '\>KITE KID: \<我们与风合一！
+
+    '
+message_621:
+  text: '\>KITE KID: \<只要风在吹，我们就无敌！
+
+    '
+message_630:
+  text: '\>SPACE EX-HUSBAND: \<唉！我看见一段记忆浮现在眼前！
+
+    '
+message_631:
+  text: '\>SPACE EX-HUSBAND: \<是我……和我的SWEETHEART……\! 在她辉煌的舞台上接吻！
+
+    '
+message_632:
+  text: '\>SPACE EX-HUSBAND: \<是我……还有我的甜心……\! 一起凝视着夜空!
+
+    '
+message_633:
+  text: '\>SPACE EX-HUSBAND: \<是我……还有我的甜心……\! 互相凝视着对方的眼睛!
+
+    '
+message_634:
+  text: '\>SPACE EX-HUSBAND: \<是我……独自一人……\! 扔掉我的 \c[4]特别混音带\c[0]……
+
+    '
+message_635:
+  text: '\>SPACE EX-HUSBAND: \<是我……独自一人……\! 在特大号床上哭泣……
+
+    '
+message_636:
+  text: '\>SPACE EX-HUSBAND: \<是我……独自一人……\! 拿着我亲爱的甜心的照片……
+
+    '
+message_637:
+  text: '\>SPACE EX-HUSBAND: \<是我的甜心……但她……\! 正朝我挥舞链锤!
+
+    '
+message_638:
+  text: '\>SPACE EX-HUSBAND: \<是我的甜心……但她……\! 在另一个男人的怀里!
+
+    '
+message_639:
+  text: '\>SPACE EX-HUSBAND: \<是我的甜心……但她……\! 把我的东西扔得到处都是!
+
+    '
+message_640:
+  text: '\>SPACE EX-HUSBAND: \<我只剩下回忆了……
+
+    '
+message_641:
+  text: '\>SPACE EX-HUSBAND: \<但即使它们，也无法让我再感受到什么。
+
+    '
+message_642:
+  text: '\>SPACE EX-HUSBAND: \<啊……\! 我仍然怀念那些时光……
+
+    '
+message_643:
+  text: '\>SPACE EX-HUSBAND: \<哦……\! 我简直不敢相信她真的走了……
+
+    '
+message_644:
+  text: '\>SPACE EX-HUSBAND: \<啊啊！\! 她竟敢这样对我！
+
+    '
+message_646:
+  text: '\>SPACE EX-HUSBAND: \<叹气……\! 没有人真正理解我痛苦的深度。
+
+    '
+message_647:
+  text: '\>SPACE EX-HUSBAND: \<如果我不再感觉……\! 那么痛苦就再也无法触及我。
+
+    '
+message_648:
+  text: '\>SPACE EX-HUSBAND: \<不！我必须守护我的心。\! 我必须与冰融为一体……
+
+    '
+message_660:
+  text: '\>MUTANTHEART: \<\}哈……\! 亨诺……
+
+    '
+message_661:
+  text: '\>MUTANTHEART: \<\}\sinv[1]开心……\. 请!
+
+    '
+message_662:
+  text: '\>MUTANT HEART: \<\}\sinv[1]悲伤……\. 请……
+
+    '
+message_663:
+  text: '\>MUTANT HEART: \<\}\sinv[1]愤怒……\. 请。
+
+    '
+message_664:
+  text: '\>MUTANTHEART: \<\}\quake[1]呸……\| 错了!
+
+    '
+message_750:
+  text: '你试图冷静下来……\|<br>但你的肺在挣扎着呼吸。
+
+    '
+message_751:
+  text: '你试图集中注意力……\|<br>但恶心感席卷了你。
+
+    '
+message_752:
+  text: '你试图坚持……\|<br>但你无法保持稳定。
+
+    '
+message_806:
+  text: '你想起了凯尔的话。
+
+    '
+message_807:
+  text: '你想起了奥布里的愿望。
+
+    '
+message_808:
+  text: '你想起了希罗的承诺。
+
+    '
+message_809:
+  text: '你想起了贝瑟尔的希望。
+
+    '
+message_810:
+  text: '你想起了MARI的请求。
+
+    '
+message_801:
+  text: '\>KEL: \<朋友……\! 朋友本该互相支持。
+
+    '
+message_802:
+  text: '\>AUBREY: \<希望你能找到些许安宁……\| 或者你知道……\| 些许幸福。
+
+    '
+message_803:
+  text: '\>HERO: \<上次……<br><br><br>\>HERO: \<我们犯了错误，在最需要彼此时离开了对方。<br>\>HERO: \<这次……\| 我们会待在一起。
+
+    '
+message_804:
+  text: '\>BASIL: \<也许有一天……\| 事情能回到从前。
+
+    '
+message_805:
+  text: '\>MARI: \<你会原谅自己……\|<br>对吧…… \n[8]？
+
+    '
+message_900:
+  text: '\fn<OMORI_GAME>你造成了如此多的痛苦……\|<br>却无所作为。
+
+    '
+message_901:
+  text: '\fn<OMORI_GAME>因此你一无所获。
+
+    '
+message_902:
+  text: '\fn<OMORI_GAME>你的朋友永远不会原谅你。
+
+    '
+message_903:
+  text: '\fn<OMORI_GAME>他们会像你抛弃他们一样抛弃你……\! 这也是你应得的。
+
+    '
+message_904:
+  text: '\fn<OMORI_GAME>你告诉自己不想给他人添麻烦……
+
+    '
+message_905:
+  text: '\fn<OMORI_GAME>但事实是你很自私。\! 你只是不想让别人依赖你。
+
+    '
+message_906:
+  text: '\fn<OMORI_GAME>你什么时候想过别人？\! 你打算让别人照顾你多久？
+
+    '
+message_907:
+  text: '\fn<OMORI_GAME>你说你关心，但你是个骗子。\! 你从未为任何人做过任何事。
+
+    '
+message_908:
+  text: '\fn<OMORI_GAME>你毫无用处……\| 简直一无是处。\!<br>你生病了。
+
+    '
+message_909:
+  text: '\fn<OMORI_GAME>像你这样的人不配活着。
+
+    '
+message_910:
+  text: '\fn<OMORI_GAME>你的朋友对你的看法是错的。\! 他们爱的人根本不是你。
+
+    '
+message_911:
+  text: '\fn<OMORI_GAME>你让他们相信谎言来保护自己。
+
+    '
+message_912:
+  text: '\fn<OMORI_GAME>你不过是个骗子……\! 当他们看到真相时……
+
+    '
+message_913:
+  text: '\fn<OMORI_GAME>他们会像你恨自己一样恨你。
+
+    '
+message_914:
+  text: '\fn<OMORI_GAME>如果他们知道真相，你永远无法重新赢得他们的信任。
+
+    '
+message_915:
+  text: '\fn<OMORI_GAME>无论你做什么，都将毫无希望。
+
+    '
+message_916:
+  text: '\fn<OMORI_GAME>你只会让事情变得更糟。\! 干脆死了算了。
+
+    '
+message_917:
+  text: '\fn<OMORI_GAME>干脆死了算了。
+
+    '
+message_918:
+  text: '\fn<OMORI_GAME>你杀死了MARI。\! 她爱你，而你杀了她。
+
+    '
+message_919:
+  text: '\fn<OMORI_GAME>HERO爱她，而你杀了她。
+
+    '
+message_920:
+  text: '\fn<OMORI_GAME>AUBREY爱她，而你杀了她。
+
+    '
+message_921:
+  text: '\fn<OMORI_GAME>KEL爱她，而你杀了她。
+
+    '
+message_922:
+  text: '\fn<OMORI_GAME>BASIL爱她，而你杀了她。
+
+    '
+message_923:
+  text: '\fn<OMORI_GAME>你爱她，而你杀了她。
+
+    '
+message_924:
+  text: '\fn<OMORI_GAME>你最好去死。
+
+    '
+message_925:
+  text: '你想逃跑。
+
+    '
+message_926:
+  text: 'SPACE EX-BOYFRIEND变成了愤怒！
+
+    '
+message_927:
+  text: 'SPACE EX-BOYFRIEND变成了暴怒！
+
+    '
+message_928:
+  text: 'SPACE EX-BOYFRIEND变成了狂怒！
+
+    '
+message_929:
+  text: 'SWEETHEART变成了开心！
+
+    '
+message_930:
+  text: 'SWEETHEART变成了狂喜！
+
+    '
+message_931:
+  text: 'SWEETHEART变成了躁狂！
+
+    '
+message_932:
+  text: 'UNBREAD TWINS变成了悲伤...
+
+    '
+message_933:
+  text: 'UNBREAD TWINS变成了沮丧...
+
+    '
+message_934:
+  text: 'UNBREAD TWINS变成了痛苦...
+
+    '
+message_935:
+  text: 'LIFE JAM GUY洒了一些 \c[3]LIFE JAM\c[0]！
+
+    '
+message_936:
+  text: '\>LIFE JAM GUY: \<享受你的免费样品！\! 再见，哈哈！
+
+    '
+message_937:
+  text: ''
+message_938:
+  text: 'SPACE EX-BOYFRIEND再也无法变成开心或悲伤！
+
+    '
+message_939:
+  text: 'SWEETHEART再也无法变成悲伤或愤怒！
+
+    '
+message_940:
+  text: 'UNBREAD TWINS再也无法变成开心或愤怒！
+
+    '
+message_941:
+  text: '\>???: \<\fn<OMORI_GAME>\n[8]...
+
+    '
+message_942:
+  text: '\>???: \<\fn<OMORI_GAME>\n[8]...\| \n[8]...\| \n[8]...
+
+    '
+message_943:
+  text: '\>???: \<\fn<OMORI_GAME>\n[8]...\| 我……\| 对不起……
+
+    '
+message_944:
+  text: '\>???: \<\fn<OMORI_GAME>\n[8]...\. 我……对不起……
+
+    '
+message_950:
+  text: '\>SNALEY: \<我的第一次战斗！\! 我来了！
+
+    '
+message_951:
+  text: '\>SNALEY: \<哇，战斗好难。\!<br>让我再试一次！
+
+    '
+message_952:
+  text: '\>SNALEY: \<我不知道自己是否适合这个……
+
+    '
+message_953:
+  text: '\>SNALEY: 好了，够了。\!<br>谢谢你的教导。
+
+    '
+message_954:
+  text: '\>SNALEY: 我上次之后学了一些新技能！\! 你们最好小心点！
+
+    '
+message_955:
+  text: '\>SNALEY: 是不是很酷！
+
+    '
+message_956:
+  text: '\>SNALEY: I also learned how to do FOLLOW-UP SKILLS!\! Here let me show you!
+
+    '
+message_957:
+  text: '\>SNALEY: How was that!\! I am almost as strong as you guys now!
+
+    '
+message_958:
+  text: '\>SNALEY: I am excited to show you how much I''ve grown!\! Please don''t hold back!
+
+    '
+message_959:
+  text: '\>SNALEY: You guys aren''t the only ones who can use EMOTIONS!
+
+    '
+message_960:
+  text: '\>SNALEY: You really are strong\! but now it''s time for me to use my ULTIMATE ATTACK!
+
+    '
+message_961:
+  text: 'SNALEY is SAD...
+
+    '
+message_962:
+  text: 'SNALEY is HAPPY!
+
+    '

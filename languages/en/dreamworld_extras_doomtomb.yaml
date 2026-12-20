@@ -1,0 +1,256 @@
+message_0:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 20
+  text: \kel这里可真是黑啊……
+message_1:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: \her糟糕……\! 看来这里不止我们！
+message_2:
+  text: \who\Quake[1]嘶……\Quake[0]
+message_3:
+  text: \who\Quake[1]嘶……\| 嘶……\| 嘶……\| 嘶……\Quake[0]
+message_4:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: \kel嘿！他们在冲我们嘶嘶叫呢！\! 不能就这么算了！\!<br>\Com[2]给他们点颜色看看！
+message_5:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 48
+  text: \her呼……\! 呼……\! 好了，最后一只解决了。
+message_6:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 28
+  text: \kel我说……这底下怎么全是面包啊？\!<br>这人怕不是有烘焙瘾了……
+message_53:
+  text: \who\sinv[1]哦哦哦哦哦哦哦……\sinv[0]
+message_54:
+  text: \who\sinv[1]哦哦哦哦哦哦哦哦哦哦……\sinv[0]
+message_55:
+  text: \who\sinv[1]哦哦哦哦哦哦哦哦哦哦哦哦哦哦哦哦哦哦！！\sinv[0]
+message_60:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: \kel\Com[2]\sinv[1]\{噗威————！！\!\}<br>呃啊啊啊啊……\!\sinv[0] 这都是些什么东西？
+message_61:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her这个……\! 这是通用面粉！
+message_62:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 7
+  text: \aub\Com[2]\sinv[2]\{阿——嚏！！\sinv[0]\}\!<br>呃……\! 我的鼻子好痒啊……
+message_200:
+  text: \n<真·鼹鼠>站住，你们这帮坏家伙\! 你们都不看路牌的吗\!<br>你们真该好好害臊！
+message_201:
+  text: \n<真·鼹鼠>我和家人世世代代都在守着这座陵墓里的宝藏……\! 可有了你们这种人，守宝实在是太难了！
+message_202:
+  text: \n<真·鼹鼠>我现在又老又弱……眼神也不怎么好使……家里还只剩我一个了……<br><br>不过俺这活干了一辈子，守宝的工夫那是相当到家，俺是这么觉得！
+message_203:
+  text: \n<真·鼹鼠>俺连自己在守啥都记不清了，不过大概就藏在那看着就很重要的保险箱里，房间左边角落那个！
+message_204:
+  text: \n<真·鼹鼠>总之，俺得请你们老老实实地离开。\! 毕竟俺是只货真价实的鼹鼠，3秒钟就能挖条道离开这儿！
+message_205:
+  text: \n<真·鼹鼠>这地方可没什么特别的。\! 要不俺帮你们省点麻烦，把你们送出去？
+message_206:
+  text: \n<真·鼹鼠>嘿嘿，轻松搞定！\! 别眨眼！俺送你们回地面的速度，比热刀切黄油还快！
+message_207:
+  text: \n<真·鼹鼠>你们想留下来好好逛逛？\! 好吧，既然你们坚持！
+message_208:
+  text: \n<真·鼹鼠>随便参观随便看……\! 这个召唤阵虽然旧了点，但还是好使得很……\! 不过不许搞小动作……\! 不然的话！
+message_209:
+  text: \n<真·鼹鼠>嘿，老搭档！你又跑回下面来啦？\! 这得隔多少个年头了啊？
+message_210:
+  text: \n<ACTUAL MOLE>手痒了？想回地面上去逛逛？\! 不过这里柜台上的东西，你可是带不走的哦！\! 没问题吧，伙计？
+message_211:
+  text: \n<真·鼹鼠>\{\{\sinv[1]耶——哈——！！
+message_230:
+  text: \n<真·鼹鼠>俺送你们回地面的速度，比热刀切黄油还快！
+message_212:
+  text: \n<真正的鼹鼠>\com[2]你可别打那个保险箱的主意！\! 这附近绝对没有什么密码之类的东西！
+message_213:
+  text: 保险箱的密码是多少？
+message_217:
+  text: 然后呢？
+message_214:
+  text: 你想抱起\c[4]真·鼹鼠\c[0]吗\!<br>这可能是一条没有回头路……
+message_215:
+  text: \n<真·鼹鼠>\quake[1]\{\{这到底是咋回事！？
+message_216:
+  text: 你抱起了\c[4]真·鼹鼠\c[0]。
+message_220:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: \aub奥默里！你救了我！
+message_221:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: \aub谢谢你……我还以为自己死定了呢！
+message_222:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 33
+  text: \kel\quake[1]\com[2]\{啊啊啊啊！！我这是在哪！？
+message_223:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 16
+  text: \kel哦，嘿，大伙儿！我错过了什么？
+message_224:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 48
+  text: \her呃……
+message_225:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: \aub欢迎回来，希罗！你感觉怎么样？
+message_226:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 48
+  text: \her我觉得……\! 头晕晕的……
+message_227:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: \her\com[2]哇——\! 哎，我们这是在哪？
+message_228:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 27
+  text: \kel我不知道……\! 也许是所有被丢弃的烤焦该去的地方……
+message_229:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: \her反正我们肯定已经不是烤焦了！\! 快点找找离开这里的路吧！
+message_63:
+  text: \n<DOUGHIE>我们生来就要日日夜夜地做面包……\! \sinv[1]新鲜的面包……\| 新鲜的面包……\| 新鲜的面包……\sinv[0]
+message_64:
+  text: \n<DOUGHIE>生活很苦……也没什么回报……<br>但这就是我们拥有的一切……\!<Br>我们只能学会感恩，对吧，饼干？
+message_65:
+  text: \n<BISCUIT>\sinv[1]哦哦哦……\sinv[0]
+message_66:
+  text: \n<DOUGHIE>没错，兄弟……\! 这就是我们一直以来的生活……\! 被困在无尽的面包循环里。
+message_67:
+  text: \n<BISCUIT>\sinv[1]哦哦哦哦哦哦……\sinv[0]
+message_68:
+  text: \n<DOUGHIE>\sinv[1]哦哦\{哦哦哦哦哦哦\{哦哦哦……\sinv[0]
+message_69:
+  text: \n<BISCUIT AND DOUGHIE>\sinv[1]哦哦\{哦哦哦哦哦哦\{哦哦哦哦\{哦哦哦哦……\sinv[0]
+message_70:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel原来那些哭声是从这里传来的！
+message_71:
+  text: \n<DOUGHIE>\Com[2]啊！\! 面包……\! 它说话了！\!<br>我就知道，我们做的面包迟早会回来找我们算账……
+message_72:
+  text: \n<DOUGHIE>上吧，饼干！<br>我们必须先干掉他们，不然他们就先干掉我们！
+message_73:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: \kel等一下……我们不是——
+message_74:
+  text: \n<BISCUIT>\sinv[1]哦哦哦哦哦哦！\sinv[0]
+message_75:
+  text: \n<DOUGHIE>\sinv[1]哦哦\{哦哦哦哦哦哦\{哦哦哦哦！！\sinv[0]
+message_76:
+  text: \n<BISCUIT AND DOUGHIE>\sinv[1]哦哦\{哦哦哦哦哦哦\{哦哦哦哦\{哦哦哦哦！！！\sinv[0]
+message_78:
+  text: \n<DOUGHIE>呼……\! 呼……\! 我们的果汁全用完了……\!<br>看来……\| 这就是我们的终点，饼干……
+message_79:
+  text: \n<BISCUIT>\sinv[1]哦哦……\sinv[0]
+message_80:
+  text: \n<DOUGHIE>\{\sinv[1]万岁！我们胜利了！！
+message_81:
+  text: \n<BISCUIT>\sinv[1]哦哦！\sinv[0]
+message_82:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 48
+  text: 嘿……\! 大家都没事吧？\her
+message_83:
+  text: \n<DOUGHIE>兄弟！\! 活面包又复活了！
+message_84:
+  text: \n<DOUGHIE>可是我们已经没有材料了……\! 也许这就是我们的终点，饼干……
+message_85:
+  text: \n<BISCUIT>\sinv[1]哦哦哦……\sinv[0]
+message_86:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: \kel\Com[2]等一下！\! 我们不是面包……\! 我们和你们一样，都是小孩子！
+message_87:
+  text: \n<DOUGHIE>你……\! 你的意思是，你不是来毁掉我们的？
+message_88:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: \aub那是当然！\! 我们绝不会无缘无故攻击别人！
+message_89:
+  text: \n<DOUGHIE>听到了吗，饼干？\! 我们得救了！\! <br>现在可以继续烤面包了……\!<br>\sinv[1]新鲜的面包……\| 新鲜的面包……\| 新鲜的面包……\sinv[0]
+message_90:
+  text: \n<BISCUIT>\sinv[1]哦吼……\sinv[0]
+message_91:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her嘿……那个……\!你们在这儿烤了多久的面包了？\!<br>难道你们不想出去呼吸点新鲜空气吗？
+message_92:
+  text: \n<DOUGHIE>\sinv[1]哦吼……\sinv[0]\!要是能那样就好了……\!<br>从宇宙诞生开始，我们就一直被关在这里……
+message_93:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub哇……那听起来真是够久的。\!我觉得你们俩都该休息一下！
+message_94:
+  text: \n<DOUGHIE>\Com[2]什么？这太荒谬了！\!如果生命不拿来烤面包，那还有什么意义？
+message_95:
+  text: \n<BISCUIT>\sinv[1]哦吼？\sinv[0]
+message_96:
+  text: \n<DOUGHIE>如果我们离开烤面包的岗位……我们还能做什么呢？\!这是我们唯一知道的生活……
+message_97:
+  text: \n<DOUGHIE>可是……\!我那病态的好奇心快要把我淹没了……
+message_98:
+  text: \n<DOUGHIE>上面那个传送门能带我们离开这个地方。
+message_99:
+  text: \n<DOUGHIE>我们用过它无数次来召唤面包，却从没亲眼见过门的另一边……
+message_100:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel可是我们见过呀！\!而且我要告诉你们……外面的世界又大又棒！\!我看你们也该去探索新的可能性了！
+message_101:
+  text: \n<DOUGHIE>嗯……\!真诱人……
+message_102:
+  text: \n<DOUGHIE>怎么样？你怎么想，BISCUIT？
+message_103:
+  text: \n<BISCUIT>\sinv[1]哦吼……
+message_104:
+  text: \n<DOUGHIE>\}嗯嗯……\|我在听……\|嗯嗯……\|是啊……\|不过……\|啊……\|确实如此……
+message_105:
+  text: \n<DOUGHIE>好吧，我们改主意了……\!<br>我们想离开……\!这地方糟透了！
+message_106:
+  text: \n<BISCUIT>\sinv[1]哦吼！\sinv[0]
+message_107:
+  text: \n<DOUGHIE>BISCUIT……\!我们一直都不敢用那个传送门……
+message_108:
+  text: \n<DOUGHIE>但也许，是时候做出改变了……
+message_109:
+  text: \n<DOUGHIE>来吧，兄弟！\!<br>\Com[2]让我们来尝尝自由的第一口滋味！
+message_110:
+  text: \n<BISCUIT AND DOUGHIE>\sinv[1]哦吼吼吼吼\{吼吼吼吼吼\{吼吼吼吼吼\{吼吼吼吼吼！！\sinv[0]
+message_500:
+  text: 你对奥布里使用了\c[3]生命果酱\c[0]。
+message_501:
+  text: 你对凯尔使用了\c[3]生命果酱\c[0]。
+message_502:
+  text: 你对希罗使用了\c[3]生命果酱\c[0]。
+message_503:
+  text: 奥布里……\!但给的是烤焦。
+message_504:
+  text: 凯尔……\!但给的是烤焦。
+message_505:
+  text: 希罗……\!但给的是烤焦。
+message_510:
+  text: \n<ACTUAL GHOST>\com[2]是你啊！\!别以为我忘了你做过什么！\!不过嘛，就算我现在变成鬼了，也不代表我挖不出这个地方。
+message_511:
+  text: \n<ACTUAL GHOST>你想回到地面上去吗？\! 这里柜台上的东西，你可是带不走的哦。
+message_512:
+  text: \n<真正的幽灵>好吧...\! 但是不许耍花招...\! 不然的话！
+message_513:
+  text: \n<真正的幽灵>\com[2]我会把你送回地面，快得像热刀切黄油！
+message_515:
+  text: 这扇金字塔门需要一把\c[4]金字塔钥匙\c[0]。
+message_517:
+  text: 进行献祭的绝佳地点。
+message_518:
+  text: null

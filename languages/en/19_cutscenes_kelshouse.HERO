@@ -1,0 +1,190 @@
+message_0:
+  text: 凯尔！\!希罗！\!你们俩跑哪儿去了？\!<br>这么晚了……我都担心死了！\n<凯尔的妈妈>
+message_1:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: 对不起，妈妈……我们被耽搁了……\!<br>不过好消息是我们找到贝瑟尔了，他很安全。\her
+message_2:
+  text: \Com[2]哼！\!我跟你们说……我花了一整周准备今晚的烤鸡……\n<凯尔的妈妈>
+message_3:
+  text: 然后……\!吸鼻子……\!它都凉了。\n<凯尔的妈妈>
+message_4:
+  faceset: MainCharacters_Faraway
+  faceindex: 32
+  text: 哦，妈妈……\!别哭了……\her
+message_5:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 别担心，妈妈。微波炉就是干这个用的！\kel
+message_6:
+  text: \com[2]\sinv[1]哦哦哦\{哦！\!我可怜的晚餐啊！！\n<凯尔的妈妈>
+message_7:
+  text: 好了好了，亲爱的……别难过了……\n<凯尔的爸爸>
+message_8:
+  text: 今天是特殊的日子……没必要难过。\n<凯尔的爸爸>
+message_9:
+  text: 看！希罗从大学回来了！\n<凯尔的爸爸>
+message_10:
+  text: 回来真好，小子。\n<凯尔的爸爸>
+message_11:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: 谢谢，爸爸。\her
+message_12:
+  text: 吸鼻子……\n<凯尔的妈妈>
+message_13:
+  text: 哦，你爸说得对。现在可不是抽鼻子的时候。\n<凯尔的妈妈>
+message_14:
+  text: 回来真好，希罗！<br>我们都好想你！\n<凯尔的妈妈>
+message_15:
+  text: \sinv[1]\Com[2]哇\{哇\{哇啊\{啊\{啊啊啊啊！！！\who
+message_16:
+  text: 啊，听起来萨莉醒了！\!我去叫她。\n<凯尔的妈妈>
+message_17:
+  text: 来吧，孩子们。你们肯定饿了。\! <br>快来随便吃点晚饭吧！\n<凯尔的爸爸>
+message_18:
+  faceset: MainCharacters_Faraway
+  faceindex: 13
+  text: 太好了！我们去拿点吃的热一下吧！\kel
+message_40:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: 呼……\!现在事情总算平息了…… <br>我们终于可以放松一下了。\her
+message_41:
+  faceset: MainCharacters_Faraway
+  faceindex: 29
+  text: 真高兴又见到你了，\n[8]！\! <br>真的已经好久好久了！\her
+message_42:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: 哦，凯尔，也很高兴又见到你。\her
+message_43:
+  faceset: MainCharacters_Faraway
+  faceindex: 29
+  text: 那么 \n[8]，我从妈妈那儿听说你很快就要搬走了！听起来好棒啊！\her
+message_44:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 是啊，他确实是。\! 明天就是他和我们在一起的最后一天了。\kel
+message_45:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: 搬家现在可能让你有点紧张，但习惯之后其实没那么糟。\! <br>我觉得这对你有好处，\n[8]。\her
+message_46:
+  faceset: MainCharacters_Faraway
+  faceindex: 29
+  text: 搬到一个新地方能学到很多东西，<br>有个新的开始也很棒！\! 你走了我有点舍不得，但只要<br>我们保持联系，就没关系的。\her
+message_47:
+  faceset: MainCharacters_Faraway
+  faceindex: 13
+  text: 唉...\! 我们一起留下了好多回忆啊。\! 有时候我会想起那些日子...\!<br>一起偷懒...\! 一起吃东西...\! 一起喝果汁...\kel
+message_48:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: 是啊，我们什么都一起做。\!<br>去过公园、去过湖边、去过沙滩...\! 不过说实话，我最想念的是在你家待着，\n[8]！\her
+message_49:
+  faceset: MainCharacters_Faraway
+  faceindex: 29
+  text: 你们家什么都有...\!<br>大电视、最新款的玩具、还有一架三角钢琴...\!<br>当然，还有我们自己的树屋！\her
+message_50:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 哦对！树屋超棒的！\! <br>不知道它还在不在。\! 对吧，\n[8]？\kel
+message_51:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: 菜好像做好了！\! 我们去客厅吃吧。\!<br>在那儿也能继续聊！\her
+message_70:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 对了，希罗...\!<br>贝瑟尔昨天把\c[4]相册\c[0]给了\n[8]！\!<br>你想看看吗？\kel
+message_71:
+  faceset: MainCharacters_Faraway
+  faceindex: 42
+  text: 你身上带着贝瑟尔的\c[4]相册\c[0]？\!<br>好啊，我们边吃晚饭边翻相册吧！\her
+message_72:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: 可惜有些照片不见了...\! 奥布里从贝瑟尔那儿偷走了相册，不过我们后来拿回来了。\! 也许剩下的照片在她那儿。\kel
+message_73:
+  faceset: MainCharacters_Faraway
+  faceindex: 34
+  text: '... ... ...\her'
+message_74:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 嘿、嘿，希罗，怎么了？你还好吗？\kel
+message_75:
+  faceset: MainCharacters_Faraway
+  faceindex: 31
+  text: 是啊...\! 就、就是...\! 那个...\! <br>这些照片里一张玛丽都没有。\her
+message_76:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: 哦，你说得对... 她确实不在。\kel
+message_77:
+  faceset: MainCharacters_Faraway
+  faceindex: 42
+  text: 唉...\! 不过，这本相册真的勾起了好多美好回忆。\! 还是小孩子的时候，一切都很简单... 哈哈...\her
+message_78:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: \n[8]，我有件事想拜托你。\her
+message_79:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: 你走之前，能让我们再去你家看看吗？\her
+message_80:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 哦，这个主意不错！\!<br>不过你得先说服妈妈。\kel
+message_81:
+  faceset: MainCharacters_Faraway
+  faceindex: 25
+  text: 她可能会因为你都没怎么<br>好好陪她之类的而有点生气。\! 你懂的，她就是这样...\kel
+message_82:
+  text: \Com[2]呼！真是搞得一团糟！\!<br>萨莉拉了一点便便，不过现在已经清理干净了！\n<凯尔的妈妈>
+message_83:
+  text: \sinv[1]噗\{咿！\!\} 呜咕\}咕...？\n<萨莉>
+message_84:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 你好呀，萨莉...\!<br>\{\sinv[1]躲猫猫！\kel
+message_85:
+  text: \sinv[1]\Com[2]哇\{哇\{哇啊\{啊\{哈！！！\n<萨莉>
+message_86:
+  text: 别闹了，凯尔！你会吓到她的！\n<凯尔的妈妈>
+message_87:
+  faceset: MainCharacters_Faraway
+  faceindex: 37
+  text: 咳咳...\! 那个...\! 呃...\! 嘿...\! 妈妈...\! 我们在想，今天能不能去\n[8]家玩，因为他很快就搬走了。\her
+message_88:
+  text: 哦？\! 你们不是刚回来吗！\! 而且已经这么晚了。\! <br>不陪陪妈妈吗？\n<凯尔的妈妈>
+message_89:
+  faceset: MainCharacters_Faraway
+  faceindex: 32
+  text: 暑假剩下的时间我都会待在这里，而\n[8]后天就要走了！\!<br>我们还有很多时间可以好好聊聊...\her
+message_90:
+  text: 我觉得希罗和凯尔、\n[8]一起玩一会儿也没关系。\! 我已经好久没见过\n[8]了！\n<凯尔的爸爸>
+message_91:
+  text: 孩子们好久没机会一起玩了。\! 我看就让他们去吧。\n<凯尔的爸爸>
+message_92:
+  text: \sinv[1]唉……\sinv[0]\! 好吧，那就这样。\! 你们几个想去玩就去玩吧……\n<凯尔的妈妈>
+message_93:
+  text: 不过希罗接下来一个星期都得和我一起洗碗！\n<凯尔的妈妈>
+message_94:
+  faceset: MainCharacters_Faraway
+  faceindex: 37
+  text: 当-当然……\! 我想……我可以做到。\her
+message_95:
+  text: \Com[2]哼！\! 好吧……你们去吧！\n<凯尔的妈妈>
+message_96:
+  text: 算了吧，萨莉。别再为难你那几个凶巴巴的哥哥了。\! <br>他们可不想理我们，对吧，萨莉？\n<凯尔的妈妈>
+message_97:
+  faceset: MainCharacters_Faraway
+  faceindex: 35
+  text: 哎呀，妈妈……\her
+message_98:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel我得先收拾一下！\! 走之前先去我房间一趟！

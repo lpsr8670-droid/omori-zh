@@ -1,0 +1,246 @@
+message_0:
+  text: \ban玩起来太费力气了，所以看朋友们玩我就很满足了。
+message_1:
+  text: \bunNOSE是我最好的朋友。\!<br>她话不多，但真的超级聪明！
+message_2:
+  text: \dai对、对不起，请别踩到这附近……\!<br>我在帮特别的人\}摘花……
+message_3:
+  text: \dai我摘了些花\}送给一个特别的人... \!希望他会喜欢...
+message_4:
+  text: \dai我想送花给一个人，可他只对拼图感兴趣...\! 要是我能找到\c[4]花朵拼图\c[0]之类的东西就好了... \!也许他就会注意到我了。
+message_5:
+  text: \dai那是\c[4]花朵拼图\c[0]吗？\!给我的？\! <br>...\!\} 有了这个，也许NEB终于会注意到我了。
+message_6:
+  text: \dai...
+message_7:
+  text: \dai\Com[2]\{糟糕！我说出他的名字了！\} \}<br>请假装你没听见好吗...\{
+message_8:
+  text: \dai我、我在想要什么时候把这个给他...
+message_10:
+  text: \n<BROWS>\SINV[2]\Com[2]啊啊啊啊\{啊啊啊啊啊啊\{啊啊啊啊!!!\LECLEAR
+message_11:
+  text: \hap\SINV[1]蹦！ \!\}接着-\{蹦！ \!\}接着-\{蹦！ \!\}接着-\{蹦！\SINV[0]
+message_31:
+  text: \hap\SINV[1]Spin! \!\}And-a-\{Spin! \!\}And-a-\{Spin! \!\}And-a-\{Spin!\SINV[0]
+message_12:
+  text: \n<SHARLEEN>\}\}你、你们好... \!朋友们...
+message_13:
+  text: \lad我要荡秋千荡到月球上去！
+message_14:
+  text: \neb我在假装自己是一颗行星。
+message_15:
+  text: \neb我喜欢拼图。
+message_16:
+  text: NOSE好像正忙着呢。
+message_17:
+  text: \ren今晚是观星的好夜晚。
+message_18:
+  text: \shaw要不要加入我们，\n[1]？
+message_19:
+  text: \shaw这里的草地摸起来真舒服。
+message_20:
+  text: 头顶的星星闪闪发亮...<br>\!你什么烦恼都没有。
+message_21:
+  text: 奥默里学会了\c[1]观察\c[0]！
+message_30:
+  text: \n<JOKER JASH>\{\{\sinv[1]躲猫猫！！
+message_44:
+  text: \hap\Com[2]撑住啊，BANGS！\!你会没事的！
+message_45:
+  text: \banBROWS把我撞倒了，不过我现在躺在这儿是因为这样很舒服。
+message_46:
+  text: \n<VAN>没事了没事了，BROWS... \!这不是你的错...
+message_47:
+  text: \n<BROWS>\Com[2]\SINV[2]啊啊啊啊\{\Com[2]啊啊啊\{\Com[2]啊啊啊啊\{\Com[2]啊啊啊啊啊!!!\LECLEAR
+message_48:
+  text: \n<VAN>我和BERLY又在玩拴球了！
+message_60:
+  text: \ber嘿，伙计们！谢谢你们帮我把\c[4]丢失的球\c[0]找回来。\!<br>如你所见，我正在好好利用它呢！
+message_61:
+  text: \n<VAN>是啊，她确实是。
+message_62:
+  text: \ber我在想啊...\!既然你们都这么好心地帮我...\!那我就大方一回，教你们我的独家\c[1]技能\c[0]吧！
+message_63:
+  text: \ber不过先问你们个问题……\!<br>你们谁的头最硬？
+message_64:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: \kel这还用说，\Com[2]\{那当然是\} \n[2]啦！
+message_65:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub\Com[2]\{你说什么！？
+message_66:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel哇，冷静点\! 别\SINV[1]太\SINV[0]往心里去……\! 懂吗？
+message_67:
+  text: \ber呵。\! 听起来差不多就是这样！
+message_68:
+  text: \ber好吧 \n[2]，我要教你一个\c[1]技能\c[0]，只教咱们这种铁头硬汉。
+message_69:
+  text: \ber这是我的绝招……\c[1]铁头功\c[0]！\!<br>其实很简单。\!你只要冲到人面前，然后……
+message_70:
+  text: \QUAKE[1]\Com[2]\{呜\{\Com[2]啊啊\{啊啊\{\Com[2]啊啊啊！！！\QUAKE[0]\ber
+message_71:
+  text: \ber现在换你试试。
+message_72:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 8
+  text: \aub感觉好痛啊……\!<br>而且会把头发弄乱。\!<br>而且还会弄坏我的蝴蝶结。
+message_73:
+  text: \ber别这么扫兴嘛，\n[2]！放松点\!<br>头发乱一点又不会伤人。\!<br>\n[4]就是最好的例子。
+message_74:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 38
+  text: \her是啊，那是当然！
+message_75:
+  text: \ber你要不要也来试试？
+message_76:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 9
+  text: \aub哼\!！好吧……
+message_77:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub但既然要做了…… \!我就要全力以赴！
+message_78:
+  text: \ber\QUAKE[1]\Com[2]\{哇\{\Com[2]哈\{哈啊\{\Com[2]啊啊啊啊啊啊————!!!\QUAKE[0]
+message_79:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: \aub呃唔……
+message_80:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: \aub\SINV[1]我觉得……\!头好晕……\SINV[0]
+message_81:
+  text: \ber\Com[2]\{哇哦！干得漂亮，奥布里！！\}\!<br>我就知道你很有天赋。
+message_82:
+  text: \ber\{\SINV[1]恭喜！！\SINV[0]\}\!<br>你以优异的成绩通过了考验！
+message_83:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: \aub\SINV[1]……咦？\!发生什么事了？\SINV[0]
+message_84:
+  text: \ber从今往后……\!<br>我正式宣布你是一名货真价实的铁头功高手。
+message_85:
+  text: \ber再把这张证书拿去。\! 拿给你的朋友们看看吧。\!<br>我相信他们一定很骄傲！
+message_86:
+  text: 奥布里学会了\c[1]铁头功\c[0]。
+message_87:
+  text: 你获得了\c[4]屁股证书\c[0]。
+message_88:
+  text: \ber加油啊，VAN！用你的头去撞啊！
+message_100:
+  text: \ban眉毛在我耳边尖叫个不停……
+message_101:
+  text: \bun那么，你今天想做点什么呢，鼻子？
+message_102:
+  text: \neb我... \!喜欢解谜。
+message_103:
+  text: \n<VAN>BERLY 也许看起来有点不近人情，但其实那只是她硬撑出来的外壳。\!有时候……你得和人相处久了，才能看到真正的她。
+message_104:
+  text: \n<VAN>你应该也能理解这一点吧？
+message_110:
+  text: \ban老板想让我干点活……可当他发现我什么都干不了时，就让我去当床铺测试员……  \!<br>唔……\!没错……\!这张床躺着可真舒服……
+message_111:
+  text: \ber哎呀，哎呀，哎呀！让我们看看这是谁！\!你想跟大老板说话？\!很遗憾要泼你冷水，我可不能随便放人进去！
+message_112:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel\sinv[1]呜呜呜呜，老兄……\sinv[0] 真的吗？\!<br>\Com[2]拜托啦，BERLY！我们认识这么多年了！\!<br>就不能帮我们这个小忙吗？
+message_113:
+  text: \ber咕哝，咕哝……\!抱歉啦，KEL！这是老板的命令……\! 今天是大日子，他不希望有任何……\!干扰。\!<br>我们还得为今晚的\c[3]豆腐\c[0]义卖做准备呢！
+message_114:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel可是 BERLY……是我啊！\!你的老朋友 KEL 啊！\!<br>我们交情可深了！<br>\!想想我们一起度过的那些美好时光……
+message_115:
+  text: \ber\Com[2]嘿，别闹了！他们让我当保安是有原因的！\!他们要的是够狠的人……\!是能做出艰难决定的人！\!是个硬邦邦的固执家伙！
+message_116:
+  text: \ber我是说……看看我的徽章……\!好亮啊！
+message_117:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 26
+  text: \kel嗯……\!快，KEL！赶紧想个办法！
+message_118:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel哦，我知道了！\! \sinv[1]嘿，BERLY……\!\sinv[0] 我们的好朋友 OMORI 想找份工作！\!你知道老板从来不会拒绝免费劳动力的！
+message_119:
+  text: \ber嗯……\!这倒是真的。\! 不过……
+message_120:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 33
+  text: \kel\com[2]求你了，BERLY！\!\SINV[2]求求你，求求你，求求你，求求你，求求你！\sinv[0]
+message_121:
+  text: \ber哦……\!好吧……\!这次就放你们进去。\!<br>但前提是你们得先给我弄瓶\c[3]瓶装水\c[0]！\!<br>我快渴死了！
+message_122:
+  text: \ber嘿！你给我拿了\c[3]瓶装水\c[0]？\!谢啦！欠你一个人情！\!走吧，兄弟们！听说休息室里还有披萨呢！
+message_123:
+  text: \n<GATOR GUY>好啊！免费的披萨！
+message_124:
+  text: \n<GATOR GUY>呃……\!希望上面没有菠萝……
+message_107:
+  text: \ber你拿到\c[3]瓶装水\c[0]了吗？\!<br>快点快点！我们真是渴死了！
+message_105:
+  text: \n<GATOR GUY>你想过去的话，得先说服 BERLY。
+message_106:
+  text: \n<GATOR GUY>BERLY 不动，我也不会动。
+message_125:
+  text: BERLY 正忙着狼吞虎咽，没注意到你。
+message_126:
+  text: \n<GATOR GUY>我喜欢各种各样的披萨。
+message_127:
+  text: \n<GATOR GUY>呃……\!菠萝……
+message_128:
+  text: \ber嘿，是你们啊！\!我听老板说了，你们都要离开\c[11]最后乐园\c[0]了……\!你们一定要抽空来看看我们。这里真的很舍不得你们！
+message_129:
+  text: \n<BROWS>\SINV[2]\Com[2]啊啊啊啊\{HHHHHHHH\{HHHHHHH！！！\LECLEAR
+message_130:
+  text: \bun唉……\!<br>这地方的客人们可真会搞得一团糟。
+message_132:
+  text: \bun有份工作真不容易。\!<br>希望 NOSE 没有我也能应付得来……
+message_133:
+  text: \n<SHARLEEN>\}\}嘿、嘿…… \!不许在泳池里玩水花…… \!好吗？
+message_134:
+  text: \dai老板说想画什么就画什么，所以我画了些花！
+message_135:
+  text: \hap\SINV[1]干净…… \!\}还有-\{干净…… \!\}还有-\{干净…… \!\}还有-\{干净……\SINV[0]
+message_136:
+  text: \lad我要把这里建得高高的，高到能碰上月亮！
+message_137:
+  text: \neb工程学…… \!就像拼图一样…… \!我最喜欢拼图了。
+message_138:
+  text: \nos鼻子说了算！
+message_139:
+  text: \n<SHAWN and REN>希望您在\c[11]最后的度假胜地\c[0]玩得开心！有什么需要请尽管告诉我们！
+message_140:
+  text: \n<VAN>老板本来想让我去保安部，可说我太心软了。
+message_141:
+  text: \n<VAN>听说她们让BERLY当保安队长啦！\!<br>据说她特别刚强、绝不低头！
+message_151:
+  text: \n<VAN>我想BERLY了……
+message_142:
+  text: \ban叹气……<br>\!我好怀念在\c[11]最后的度假胜地\c[0]当试床员的日子……\!<br>我终于觉得自己找到了真正的使命。
+message_143:
+  text: \ber嘟囔，嘟囔…… \!看来我又得变回普通小孩了。\!保安队长这活儿挺好玩的，不过不能一直陪着VAN待着也挺没劲的。
+message_144:
+  text: \bun哦，NOSE！我好想你！\!你也想我了吧？
+message_145:
+  text: \n<SHARLEEN>\}\}你好…… \!又见面了……
+message_146:
+  text: \dai画花挺好玩的，但我更喜欢闻花香。
+message_147:
+  text: \neb我真的、真的、真的好喜欢拼图。
+message_148:
+  text: \n<VAN>知道BERLY当上保安队长后也没忘了我，真好。
+message_149:
+  text: \ber我怎么可能忘了你，你这个大块头！
+message_150:
+  text: \n<VAN>呜哇，简直跟从前一模一样……
+message_200:
+  text: \who\com[2]这是哪门子的胡闹！？\!我命令你马上让我见到我的家人！
+message_201:
+  text: \n<LEMON JASH>我看起来像是\"TOM\"吗？\!在我耳边大喊可不能让火车跑得更快，女士。

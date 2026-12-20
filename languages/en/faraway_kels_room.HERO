@@ -1,0 +1,84 @@
+message_1:
+  faceset: MainCharacters_Faraway
+  faceindex: 16
+  text: \kel怎么了，希罗？
+message_2:
+  faceset: MainCharacters_Faraway
+  faceindex: 36
+  text: \her……
+message_3:
+  faceset: MainCharacters_Faraway
+  faceindex: 13
+  text: \kel哦……我知道了……\! 这房间里肯定有只蜘蛛。\!<br>别担心，希罗！交给我吧！
+message_4:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel让我看看那只讨厌的小东西跑到哪了……
+message_5:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: \kel啊哈！看你往哪儿跑！
+message_6:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: \kel没事了，希罗。\! 你可以放松了。\!<br>蜘蛛跑掉了！
+message_7:
+  faceset: MainCharacters_Faraway
+  faceindex: 36
+  text: \her\}……\! 给我看看。
+message_8:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel嗯？\!你刚才说什么了吗，希罗？
+message_9:
+  faceset: MainCharacters_Faraway
+  faceindex: 36
+  text: \her让我看看那只蜘蛛。
+message_10:
+  faceset: MainCharacters_Faraway
+  faceindex: 16
+  text: \kel哦，对哦。
+message_11:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: \kel给，你看。\!看到了吧？\!它真的死了。
+message_12:
+  faceset: MainCharacters_Faraway
+  faceindex: 36
+  text: \her...
+message_13:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel我现在要去把它冲进马桶里，好吗？
+message_14:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel\sinv[1]然后……我回来啦！\sinv[0]\! 可是蜘蛛不见了！\! 简直像变魔术一样！
+message_15:
+  faceset: MainCharacters_Faraway
+  faceindex: 36
+  text: \her... ... ...
+message_16:
+  faceset: MainCharacters_Faraway
+  faceindex: 36
+  text: \her... ... ... ... ... ... ...
+message_17:
+  faceset: MainCharacters_Faraway
+  faceindex: 37
+  text: \her呼……\! 谢天谢地……
+message_18:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel希罗……\! 我觉得你怕蜘蛛的毛病好像更严重了……
+message_19:
+  faceset: MainCharacters_Faraway
+  faceindex: 18
+  text: \kel你真的该好好改一改了！\! 要是我不在的时候突然冒出只蜘蛛怎么办？
+message_20:
+  faceset: MainCharacters_Faraway
+  faceindex: 35
+  text: \her倒吸一口气……你、你真的觉得会发生那种事吗？
+message_21:
+  faceset: MainCharacters_Faraway
+  faceindex: 22
+  text: \kel老兄，希罗啊……\! 这种时候可真少见，感觉我像个哥哥一样！

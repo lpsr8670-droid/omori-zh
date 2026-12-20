@@ -1,0 +1,116 @@
+message_0:
+  text: \n<汉弗莱>我正在为我们激动人心的新项目准备入口，但还没弄好。\!你晚点再来吧……\!比如明天再来！
+message_1:
+  text: \n<BOSS>嘿，还记得我吗？\!我是BOSS，欢迎来到BOSS连战挑战！\!自从离开操场之后，我可做了不少深刻的自我反省。
+message_2:
+  text: \n<BOSS>运用最新的技术发明，我设计出了一个终极挑战，只献给最酷的挑战者。
+message_3:
+  text: \n<BOSS>在这里，你能体验到以往那些战斗的模拟版……\!不过它们更强！
+message_4:
+  text: \n<BOSS>那么，你有兴趣接受BOSS连战挑战吗？
+message_5:
+  text: \n<BOSS>\sinv[1]太棒啦！\sinv[0] 我来给你安排好一切。
+message_12:
+  text: \n<BOSS>啊……\!好吧。那就下次再来吧！
+message_13:
+  text: \n<BOSS>嘿，伙计们！最近怎么样？\!你们已经通关BOSS连战挑战了……\!不过还想再挑战一次吗？
+message_6:
+  text: \n<BOSS>\sinv[1]搞定收工！\sinv[0]
+message_7:
+  text: \n<BOSS>一路往右走，找到传送器就行。\!你的第一场战斗马上就会开始。
+message_8:
+  text: \n<BOSS>哦，还有，记得把血补满！\!玛丽人真好，带来了她的野餐篮……\!顺便在邮箱那儿多备点\c[3]零食\c[0]和\c[5]玩具\c[0]吧。
+message_9:
+  text: \n<BOSS>祝你好运！\! \com[2]去干掉他们吧！
+message_14:
+  text: \n<BOSS>我相信肯定还有更有创意的挑战方式。
+message_22:
+  text: \n<BOSS>我个人推荐只用\c[5]大橡皮筋\c[0]！
+message_10:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar你们打算挑战BOSS连战吗？\! 加油！我们会为你们加油的。
+message_11:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas真高兴BOSS终于找到了自己的使命。\! 你也去接受挑战吧！我知道你做得到！
+message_15:
+  text: \n<BOSS>嘿，这次你表现得相当不错……\! 但你不可能每次都赢。
+message_16:
+  text: \n<BOSS>下次再来吧！
+message_17:
+  text: \n<BOSS>哇！你真的完成了BOSS连战挑战！\! 恭喜，酷家伙们！\! 说真的，你们是最酷的！
+message_18:
+  text: \n<BOSS>\com[539]\sinv[1]嘿，恭喜\!\com[539]\sinv[0]你获得了\c[4]酷奖杯\c[0]\! \com[539]我会先把它\com[539]摆在大厅里展示给你看。
+message_19:
+  text: \n<BOSS>\com[539]\sinv[1]嘿，恭喜\!\com[539]\sinv[0]你获得了\c[4]更酷奖杯\c[0]\! \com[539]我会先把它\com[539]摆在大厅里展示给你看。
+message_20:
+  text: \n<BOSS>\com[539]\sinv[1]嘿，恭喜\!\com[539]\sinv[0]你获得了\c[4]最酷奖杯\c[0]\! \com[539]我会先把它\com[539]摆在大厅里展示给你看。
+message_21:
+  text: \n<BOSS>干得漂亮！\! 不过让我们看看你下一个挑战表现如何！
+message_100:
+  text: \c[4]酷奖杯\c[0]。\! 这座奖杯挺酷的。
+message_101:
+  text: \c[4]更凉爽的奖杯\c[0]。\!<br>这座奖杯比\c[4]凉爽奖杯\c[0]还要凉爽。
+message_102:
+  text: \c[4]最酷奖杯\c[0]。\! 这座奖杯是最酷的。
+message_103:
+  text: 一条\c[4]参与丝带\c[0]。\! 它不太酷。
+message_150:
+  text: 玛丽和贝瑟尔的高档双人桌。
+message_151:
+  text: \n<BOSS>没能坚持到最后吗？\! 没关系。下次还有机会！
+message_200:
+  text: \n<PLUTO>啊，真意外能在这里见到你们，孩子们。
+message_201:
+  text: \n<PLUTO>经营交通枢纽的梦想带我环游了宇宙……\! 但偶尔回家看看还是很不错的。
+message_202:
+  text: \n<PLUTO>有时候，我会想念我的朋友们……\! 比如这里的地球。
+message_203:
+  text: \n<PLUTO>我和地球是老交情了。\! 在我们被束缚在这个太阳系之前……\! 我们曾穿越一个又一个星系，把挡路的一切都碾得粉碎。
+message_204:
+  text: \n<PLUTO>我依然很怀念那段时光。
+message_205:
+  text: \n<地球>...
+message_206:
+  text: \n<PLUTO>怎么了，地球？
+message_207:
+  text: \n<PLUTO>嗯……\! 原来如此。
+message_208:
+  text: \n<PLUTO>地球告诉我，她一直在旁观你们的旅程。\! 她说你们的成长激励了她，而且……\! 她想向你们发起挑战。
+message_209:
+  text: \n<PLUTO>我们上一场战斗被中断了……\! 但也许现在可以把它打完。\! 你们意下如何？
+message_215:
+  text: \plu\Com[2]\sinv[2]\{G哇哈哈\{哈哈哈\{哈哈哈哈！！\}
+message_210:
+  text: \n<PLUTO>那么我和地球就要再次联手了！\! 做好准备吧，孩子们。\! 胜利可没那么容易！
+message_211:
+  text: \n<地球>……
+message_212:
+  text: \n<PLUTO>看来学生已经超越了老师。\! 我早就知道这一天终会到来……\! 只是没想到这么快。
+message_214:
+  text: \n<PLUTO>谢谢你们给我们上了一课，孩子们。
+message_213:
+  text: \n<PLUTO>我们在宇宙中的时光并非永恒。\! 即使像我这样的年纪，不断学习和成长也很重要。\! 没错！这就是活着的意义！
+message_220:
+  text: \n<PLUTO>去吧，孩子们……\! 像银河里的星星一样闪耀吧！\! 有许多人都相信着你们。\! 比你们想象的还要多！
+message_216:
+  text: 嗯。\! 原来如此。\! 那就改天再说吧。\n<PLUTO>
+message_230:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar恭喜大家通过了BOSS RUSH！\! 这是我送给大家的小礼物。\! 是我满怀爱意做的！呵呵……
+message_231:
+  text: 你获得了\c[3]玛丽的饼干\c[0]。
+message_232:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar你们真的带来了一场精彩的演出！\! 贝瑟尔和我在那边的大屏幕上看完了全程。\! 我们都紧张得坐不住了！
+message_233:
+  faceset: MainCharacter_Basil
+  faceindex: 1
+  text: \bas真不敢相信你们通过了BOSS RUSH！\! 你们太酷了。\! 能交到你们这么强的朋友，我真是太幸运了。
+message_234:
+  text: \c[3]玛丽的饼干\c[0]外层香脆得恰到好处，内里香甜软糯。
+message_235:
+  text: \c[3]玛丽的饼干\c[0]提升了10点心、10点果汁、10点攻击、10点防御、10点速度和10点运气！

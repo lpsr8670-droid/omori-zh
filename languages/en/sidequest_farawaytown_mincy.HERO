@@ -1,0 +1,232 @@
+message_1:
+  faceset: MainCharacters_Faraway
+  faceindex: 13
+  text: \kel\com[2]哇！你画的公园画得真不错！
+message_2:
+  text: \who\Com[2]啊！\! 哦——哦！\! 你好。\!<br>谢谢…… \!我只是在练习……
+message_3:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel这叫练习！？\! 但看起来太逼真了……\!<br>我打赌你甚至可以把它卖掉换钱！\!<br>你不觉得吗， \n[8]？
+message_4:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel看吧？\! 连 \n[8] 都同意我的看法！
+message_5:
+  text: \who……
+message_6:
+  faceset: MainCharacters_Faraway
+  faceindex: 16
+  text: \kel哦， \n[8]！你真会开玩笑！\! 他只是在开玩笑。\!<br>你的画真的很棒，真的！
+message_7:
+  faceset: MainCharacters_Faraway
+  faceindex: 24
+  text: \kel我现在就想从你那儿买下来。\!<br>嘿， \n[8]，你能借我 20.00 美元吗？
+message_8:
+  text: \who哈哈……\! 谢谢……\! 你真是太好了，但这幅画不卖。\!<br>它-它是用来放进作品集的……\! 我明年想进艺术学校。
+message_9:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel哎呀，真可惜。那太遗憾了……\!<br>这幅画挂在我卧室墙上一定很好看。
+message_10:
+  text: \min你真的这么认为吗？\!<br>我叫 MINCY。你叫什么？
+message_11:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: \kel我是 KEL，这是 \n[8]！
+message_12:
+  text: \min你好，KEL 和 \n[8]。\! 很高兴认识你们两位。
+message_13:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: \kel很高兴认识你，MINCY。
+message_14:
+  text: \min……\! 唉……
+message_15:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel嗯？怎么了？
+message_16:
+  text: \min哦，没什么……\! 你是第一个对我画作说正面话的人。
+message_17:
+  text: \min有时候当我心情低落时，会让我怀疑自己，然后就很难动笔了。
+message_18:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel不、不可能！我根本不信这事儿！\!<br>我真的觉得你的画很棒！\!<br>我根本一百年也做不来这事儿！
+message_19:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel别太苛责自己了，MINCY！\! 我和\n[8]都相信你！
+message_20:
+  text: \min唉……\! Y-Yeah！\! 你是对的！\!<br>我只需要把那些坏情绪甩掉！\!<br>我……\! 我现在就努力把这事儿做完！
+message_21:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel就是那股子劲儿！\!<br>以后见，MINCY。你一定行的！
+message_22:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: \kel嘿，陌生人！你这回画什么了？
+message_23:
+  text: \minHi……嗯……\! KEL！\! ……\! 还有\n[8]吗？\! 对、对不起，我名字记不住。\! 我只是……\! 试着画些水果……\! 可是我画得不太好。
+message_24:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel没错，你真的很棒！\!<br>我其实不太喜欢水果，但我会吃掉这些的！\!<br>你也会吃的，对吧，\n[8]？
+message_25:
+  faceset: MainCharacters_Faraway
+  faceindex: 16
+  text: \kel当然会！\! 别开玩笑了，\n[8]！
+message_26:
+  text: \minHehe... 您们真的会吗！？\! 谢谢您。
+message_27:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: \kel不客气，敏西。\!<br>加油！你一定可以的！
+message_28:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: \kel嘿，陌生人！你的最新杰作画得怎么样啦？
+message_29:
+  text: \min凯尔！\! \n[8]！\! 又见到你们真好。\! 一切都很顺利……\!<br>我正在这里画各种各样的\c[3]糖果\c[0]。
+message_30:
+  text: \min它们看起来都太诱人了。\! 我想我肯定忍不住要给自己买一份点心。
+message_31:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel你的画真棒！\!<br>应该拿给主人坎蒂丝小姐看看。\!<br>我相信她一定会很喜欢的。
+message_32:
+  text: \min哦，真的吗\!？我不知道...\!？我该去吗\?
+message_33:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel是啊，那是当然！\! 你不也这么觉得吗，\n[8]？
+message_34:
+  faceset: MainCharacters_Faraway
+  faceindex: 24
+  text: \kel嗯，嗯……是啊，\n[8]。我同意！
+message_35:
+  faceset: MainCharacters_Faraway
+  faceindex: 16
+  text: \kel你可是不想那样说的，\n[8]！
+message_36:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: \kelMINCY，你一定要把它展示给她看……\! 否则我就自己去看了！
+message_37:
+  text: \min\Com[2]哦、不！\! P-please don't！
+message_38:
+  faceset: MainCharacters_Faraway
+  faceindex: 15
+  text: \kel行吧，我不会那样对你的……\!<br>但等你画完了，我真的觉得你应该展示一下。
+message_39:
+  text: \min嗯、好吧……\! 我会的……
+message_40:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel去吧，MINCY！你一定行的！
+message_41:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: \kel哎呀，你猜怎么着？<br>MINCY的画又自己跑掉啦！
+message_42:
+  text: \min嘿，大家。最近怎么样？
+message_43:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: \kelHey, MINCY!\!<br>Nothing much... Just hanging out, as usual.\!<br>I see that you're drawing flowers this time!
+message_44:
+  text: \min为什么! 这里有这么多种类的花，我正试着每一种都画一个。
+message_45:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel奥布里太棒了，就像往常一样，MINCY！\! 你应该知道我是你的\#1粉丝！\! 而\n[8]是你的\#2粉丝……\! 大概！\!<br>你可以做到，MINCY！我们在为你加油！
+message_46:
+  text: \min是啊！\! 谢谢，KEL！\! 谢谢，\n[8]！
+message_47:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: \kelMINCY，你怎么又开始拿铅笔和纸了！\!<br>你真的不停啊，MINCY？
+message_48:
+  text: \minI guess, I don't! Haha!\! I'm all fired up... That's all...\!<br>Just trying to get all that artistic energy out before it goes away.
+message_49:
+  text: \min这次，我要画彩绘玻璃窗。\! 它们真的好漂亮，光线透进来的时候。
+message_50:
+  text: \min其中一个看起来颜色稍微有点不同。\!<br>我想知道为什么会这样……
+message_51:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel我知道为什么！\! 我小时候เคย来过这里，当时它们正在更换玻璃窗……
+message_52:
+  faceset: MainCharacters_Faraway
+  faceindex: 25
+  text: \kelI...\! uh...\! heard that the old window got broken when a kid accidentally threw a baseball into it.\!<br>\}大概应该瞄得更准一点...
+message_53:
+  faceset: MainCharacters_Faraway
+  faceindex: 16
+  text: \kelErr...\! I-I mean...\! I'm talking about the kid!\!<br>Not me...\! Heh heh...
+message_54:
+  text: \min嘿嘿……\!你撒谎的技术可真差呀，凯尔。\!<br>别担心，我不会告诉任何人的。\!<br>我怎么会告我\#1粉丝的密呢！
+message_55:
+  text: \min不过我反正还挺喜欢这样的……<br>\!这让这个地方独一无二。
+message_56:
+  faceset: MainCharacters_Faraway
+  faceindex: 15
+  text: \kel哈哈，是啊...\! 好像还真是呢？
+message_57:
+  faceset: MainCharacters_Faraway
+  faceindex: 13
+  text: \kel又来啦，敏西？\!<br>这次打算画点什么呀？
+message_58:
+  text: \min嘿，凯尔和\n[8]！\!这次我没有在画画哦……\!<br>我只是坐在这儿，吹吹风。
+message_59:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: \kel太好了！你整个周末都在努力画画。\! 也该好好放松一下啦。
+message_60:
+  text: \minY-Yeah...\! I'm still really anxious though.\! I hope my portfolio will be good enough to get into art school.
+message_61:
+  text: \min成为一名艺术家一直是我的梦想，但有时我会自己给自己设限。
+message_62:
+  text: \min这几天多谢你啦。\!<br>我想我真的很需要这些。
+message_63:
+  faceset: MainCharacters_Faraway
+  faceindex: 16
+  text: \kelHuh?\! What did I do?
+message_64:
+  text: \minHaha...\! It's nothing really, but...\! I guess...\! just telling me to keep going and stuff.\! I feel like I need a little push sometimes, you know what I mean?
+message_65:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: \kelHmm...\! Not really...
+message_66:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kelBut I'm still glad I could help you out somehow!
+message_67:
+  text: \minHaha...\! I thought you wouldn't...\! but that's okay.\!<br>Umm... \!Here's a sketch I made of you guys.\!<br>It's not much, but I hope you like it.
+message_68:
+  text: You got a \c[4]SMALL SKETCH\c[0].
+message_69:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel\Com[2]No way! Is this really for us!?\! Wow, this is so amazing!\!<br>I look better in this drawing than in real life!
+message_70:
+  faceset: MainCharacters_Faraway
+  faceindex: 15
+  text: \kelThank you so much, MINCY!\!<br>You've made your \#1 and \#2 fans very happy!
+message_71:
+  text: \minNo problem...\! You two are such a funny pair.\! If everyone had friends like you, I bet the world would be a much happier place.
+message_72:
+  faceset: MainCharacters_Faraway
+  faceindex: 13
+  text: \kelWow...\! That's the nicest thing anyone's ever said to us...<br>huh, \n[8]?
+message_73:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kelWe hope you get into art school, MINCY!\!<br>Don't forget us when you become a famous artist!
+message_74:
+  text: \minHaha...\! You don't have to worry about that...\!<br>I definitely won't forget you guys.\! Not ever...
+message_75:
+  text: \minThanks for helping me this weekend.\! I definitely won't forget you guys.\! Not ever...

@@ -1,0 +1,464 @@
+message_0:
+  text: 没人在家。
+message_1:
+  text: \who\Sinv[1]喂~~~~~……\! 喂~~~~~~~？\! 有人在吗？
+message_2:
+  text: 你从门后听到一个陌生的沙哑声音。
+message_3:
+  text: 贝瑟尔正在摆弄他的\c[4]相册\c[0]。\!<br>他的手在发抖……
+message_4:
+  faceset: MainCharacter_Basil
+  faceindex: 17
+  text: \bas哦！\! 你好，\n[8]……
+message_5:
+  text: 这是台卡拉OK机。\!<br>你想让谁唱？
+message_6:
+  text: 你指向了凯尔。
+message_7:
+  text: 你指向了奥布里。
+message_8:
+  text: 你指向了希罗。
+message_9:
+  text: \bas呼……\! 呼……\! 好……\! 完成了。
+message_10:
+  text: \bas现在我们把所有东西都藏好了，再也没人会发现了……
+message_11:
+  text: \bas别、别这么害怕，\n[8]……\!<br>至少我们还有彼此……\!<br>我会保护你的！你可以依靠我！
+message_12:
+  text: \bas一切都会好起来的……\! 对吧？
+message_13:
+  text: \n<RAI>我是RAI！我很自豪自己算是个音乐鉴赏家。
+message_14:
+  text: \n<RAI>如果你在那边的\c[4]点唱机\c[0]上放一张\c[4]CD\c[0]，我敢打赌我能听出这首歌的歌手是谁！
+message_15:
+  text: \n<RAI>我是RAI！我很自豪自己算是个音乐鉴赏家……\! 同时我也很自豪自己算是个卡牌游戏鉴赏家！
+message_20:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel你跑去衣柜里干嘛，\n[8]？\! 家务可以晚点再做。\! 走吧，让我们把最后一天过得有意义点！
+message_21:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel那样可去不了\c[11]手工店\c[0]哦！记住，\n[8]，它就在这北边的\c[11]城镇广场\c[0]！
+message_22:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel走吧，\n[8]，我们先去\c[11]HOBBEEZ\c[0]！
+message_23:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel那不是去\c[11]贝瑟尔家\c[0]的路！\! 记得吗，\n[8]？在从十字路口看过去，和我们家斜对角的那条街上。
+message_30:
+  text: 你卷起了袖子……
+message_31:
+  text: 你要先洗什么？
+message_32:
+  text: 金属叉子
+message_33:
+  text: 金属勺子
+message_34:
+  text: 筷子
+message_35:
+  text: 烤盘
+message_36:
+  text: 煎锅
+message_37:
+  text: 锅铲
+message_38:
+  text: 小碗[S]
+message_39:
+  text: 超大碗[S]
+message_40:
+  text: 精致碗[S]
+message_41:
+  text: 华丽盘子[S]
+message_42:
+  text: 高脚杯[S]
+message_43:
+  text: 玻璃杯[S]
+message_44:
+  text: \"最佳妈妈\"马克杯[S]
+message_45:
+  text: 圆点马克杯[S]
+message_46:
+  text: 无聊的盘子[S]
+message_60:
+  text: 你拿起了\v[806]。
+message_80:
+  text: '...\! 哎呀。\! 你把\v[806]摔碎了。'
+message_90:
+  text: 也许妈妈不会发现...
+message_101:
+  text: 你洗完了\v[806]。
+message_102:
+  text: 现在你想洗什么？
+message_91:
+  text: 碗碟洗得干干净净。
+message_92:
+  text: 一堆脏碗碟。
+message_93:
+  text: 空荡荡的洗碗槽。
+message_110:
+  text: 你终于把碗全洗完了。\!<br>指尖皱得像葡萄干一样。
+message_121:
+  text: 要停止洗碗吗？
+message_122:
+  text: 你要洗碗吗？
+message_123:
+  text: 你看了看自己的待办清单。\!<br>今天的家务是洗碗。
+message_124:
+  text: 碗全都洗干净了。\!<br>你也该把自己收拾一下了。\!<br>也许该去泡个澡了。
+message_125:
+  faceset: MainCharacter_Basil
+  faceindex: 13
+  text: \her看来搬走之前，你还有几件家务要做呢，\n[8]。
+message_126:
+  faceset: MainCharacter_Basil
+  faceindex: 14
+  text: \her别担心，我一个人能搞定！\! 反正早上我也不知道该干什么。\! 就当作是临别的礼物吧！
+message_127:
+  text: 哇...
+message_130:
+  text: 你装备了\c[13]妈妈的扫帚\c[0]。\!<br>地板到底有多脏，这下看得更清楚了。
+message_131:
+  text: 要停止扫地吗？
+message_132:
+  text: 你放下了\c[13]妈妈的扫帚\c[0]。\!<br>你不再盯着地板上的脏污看了。
+message_133:
+  text: 地板总算是干净了。
+message_134:
+  text: 你看了看自己的待办清单。\!<br>今天的家务是打扫房子。
+message_135:
+  text: 现在就开始吗？
+message_137:
+  text: '...\! 你觉得有点头晕。'
+message_138:
+  text: '...\| ...\| ...'
+message_140:
+  text: 太空男孩队长手办[TOY]
+message_141:
+  text: 积木[TOY]
+message_142:
+  text: 一袋弹珠[TOY]
+message_143:
+  text: 悠悠球[TOY]
+message_144:
+  text: 干掉的造型黏土[TOY]
+message_145:
+  text: 彩虹弹簧圈[TOY]
+message_146:
+  text: 芽鼹鼠玩偶[TOY]
+message_147:
+  text: 甜心娃娃[TOY]
+message_148:
+  text: 玩具车遥控器[TOY]
+message_149:
+  text: 玩具车[TOY]
+message_150:
+  text: 破损的风筝[TOY]
+message_151:
+  text: 塑料收银机[TOY]
+message_152:
+  text: 彩虹木琴[TOY]
+message_153:
+  text: 迷你玩具钢琴[TOY]
+message_154:
+  text: 金属抓子球[玩具]
+message_155:
+  text: 小风车[玩具]
+message_156:
+  text: 《太空男孩队长的冒险》漫画[书]
+message_157:
+  text: 《饥饿的汉弗莱》书[书]
+message_158:
+  text: 《甜心的复仇》漫画[书]
+message_159:
+  text: 《挖洞恐龙》涂色书[书]
+message_160:
+  text: 《太阳系指南》书[书]
+message_161:
+  text: 《钢琴与小提琴二重奏》书[书]
+message_162:
+  text: 《食物金字塔》书[书]
+message_163:
+  text: 《垂柳》书[书]
+message_164:
+  text: 《橙色乔的嗅嗅贴纸书》[书]
+message_165:
+  text: 《宠物石头》攻略书[书]
+message_166:
+  text: 《大黄猫》书[书]
+message_167:
+  text: 《男孩和他的风筝》书[书]
+message_168:
+  text: \"森林里的游乐场\"书[BOOK]
+message_169:
+  text: \"孤独的稻草人\"书[BOOK]
+message_170:
+  text: \"豆腐的好处\"书[BOOK]
+message_171:
+  text: 一罐放久了的橙味汽水[TRASH]
+message_172:
+  text: 一片拼图[TRASH]
+message_173:
+  text: 一只发臭的旧袜子[TRASH]
+message_174:
+  text: 一个笔帽[TRASH]
+message_175:
+  text: 一团乱糟糟的电线[TRASH]
+message_180:
+  text: 这个箱子是装玩具的。
+message_181:
+  text: 这个箱子是装书的。
+message_182:
+  text: 这个箱子是装垃圾的。
+message_183:
+  text: 你是想把你旧的\v[810]放进这里吗？
+message_184:
+  text: 你是想把\v[810]放进这里吗？
+message_186:
+  text: ……捡起了你旧的\v[810]。
+message_187:
+  text: 你在离开前放下了\v[810]。
+message_188:
+  text: 你在离开前放下了\v[810]。
+message_191:
+  text: 要继续整理吗？
+message_192:
+  text: 要停止整理吗？
+message_200:
+  text: 你伸手进了那个大纸箱……
+message_201:
+  text: ……拿起了\v[810]。
+message_202:
+  text: 你是想把你旧的\v[810]扔掉吗？
+message_203:
+  text: 你是想把\v[810]扔掉吗？
+message_204:
+  text: 你把旧物整理得井井有条。\! <br>妈妈会很满意的。
+message_205:
+  text: 你把旧物整理得还算不错。\!<br>虽然还有几样东西没放对地方，但暂时应该够用了。
+message_206:
+  text: 你整理了你的旧物。\! 本来可以做得更好，不过也没那么重要。
+message_207:
+  text: 你整理了旧物，但不知怎么反而比之前更乱了……\! 妈妈待会儿可能会因为这个骂你……
+message_136:
+  text: 你已经拿着\v[810]了。
+message_185:
+  text: 你看了看你的待办清单。\!<br>今天的家务是整理你的旧物。
+message_190:
+  text: 大纸箱里已经什么都不剩了。
+message_208:
+  text: 要在玛丽的墓前留下\c[4]花\c[0]吗？
+message_209:
+  text: 你在玛丽那里留下了一些\c[4]花\c[0]。
+message_210:
+  text: 现在还不能出去。此处替换为摇头动作
+message_211:
+  text: 你觉得想吐……
+message_236:
+  text: 金和万斯的爸爸送来的探病礼物。
+message_237:
+  text: \"送上我美好的祝愿。\"\!<br>\"就像一颗大橡皮球，你会重新弹起来的！\"
+message_221:
+  text: 金和万斯的妈妈送来的探病礼物。
+message_252:
+  text: \"祝你早日康复，\n[8]。\"\!<br>\"请多和KIM还有VANCE相处哦。\"\!<br>\"他们需要一个像你这样的好榜样！\"
+message_222:
+  text: 布伦特家人送来的花。
+message_238:
+  text: \"嗨，\n[8]……希望你每天都感觉更有精神。\"\!<br>\"这个夏天你帮了布伦特很大的忙。\"\!<br>\"他在学校一直表现得很棒。\"
+message_223:
+  text: 乔伊家人送来的花。
+message_239:
+  text: \"你好，\n[8]。祝你早日康复。\"\!<br>\"谢谢你暑假期间给JOY补课。\"\!<br>\"她所有的功课都很出色。\"
+message_224:
+  text: 克里斯家人送来的花。
+message_240:
+  text: \"好好休息哦，\n[8]。\"\!<br>\"医院生活也没那么糟啦。\"\!<br>\"这只是宇宙在提醒你该多看电视！\"
+message_225:
+  text: 贝贝家人送来的花。
+message_241:
+  text: \"\n[8], 谢谢你给我买那盏 \c[4]落地灯\c[0]！\"\!<br>\"我到现在都没再见过我儿子比利。\"\!<br>\"希望他过得还好……\"
+message_226:
+  text: 肖恩和凯伦送来的花。
+message_242:
+  text: \"祝你一切顺利，\n[8]。\"\!<br>\"我们已经都搬进新家了，有空一定要来玩哦！\"
+message_227:
+  text: 艺术家送来的探病礼物。
+message_243:
+  text: \"你好呀，\n[8]。希望你慢慢来，好好休息。\"\!<br>\"祝你早日康复，记得来找我们玩哦。\"\!<br>\"我还想再问你一些意见呢...\"
+message_228:
+  text: 莎拉家人送来的花。
+message_244:
+  text: \"嘿，\n[8]。谢谢你挽救了我的婚姻。\"\!<br>\"我相信你很快就会重新振作起来的！\"
+message_229:
+  text: 夏琳家人送来的花。
+message_245:
+  text: \"亲爱的， \n[8]...\! 感谢你在夏天帮了我的忙。\"\!<br>\"祝你早日康复！\"
+message_230:
+  text: 杰西和杰西的爸爸送来的花。
+message_246:
+  text: \"要好好照顾自己哦，\n[8]。\"\!<br>\"杰西最近经常找我聊天。\"\!<br>\"你一定是挑到很棒的生日礼物了吧！\"
+message_231:
+  text: 店主送来的花。
+message_247:
+  text: \"嘿，\n[8]……\"\!<br>\"给你送上满满的健康祝福。\"\!<br>\"HOBBEEZ随时欢迎你！\"
+message_232:
+  text: 这是达芙妮和鲍文送来的探病礼物。
+message_248:
+  text: \"吃下这块面包，恢复体力吧。\"\!<br>\"然后再和我们一起玩……\"
+message_233:
+  text: 凯尔和希罗的家人送来的花……还有奥布里的。
+message_249:
+  text: \"给你送来一点康复的阳光。\"\!<br>\"我们想你了，\n[8]。\"
+message_234:
+  text: 敏西送来的花。
+message_250:
+  text: \"谢谢你鼓励我继续画画。\"\!<br>\"希望你早日康复。\"\!<br>\"我一直想着你！\"
+message_235:
+  text: 万斯、金、查理、安琪……<br>还有独行客送来的探病礼物。
+message_251:
+  text: \"祝你早日康复，\n[8]！\"\!<br>\"我们会等你再比一场的！\"
+message_253:
+  text: 一张非常、非常舒服的床……\!<br>但现在不是睡觉的时候。
+message_254:
+  text: 一台旧电视\! 能听到音箱里传出低沉的嗡嗡声。
+message_255:
+  text: 一张空床。
+message_220:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel现在去我家有点晚了，不过你要是想的话，我们明天可以再一起玩！<br>\!走吧，\n[8]……我送你回家！
+message_404:
+  text: 明天你就要搬走了。\!<br>你想做点什么？
+message_405:
+  text: 返回白色空间
+message_406:
+  text: 睡到早上
+message_407:
+  text: 什么都不做
+message_400:
+  text: 你看到一个男孩在自己房间里睡觉。\! 他叫什么名字？
+message_401:
+  text: 你没有新消息。
+message_402:
+  text: 一张非常舒服的床。\! 要睡觉吗？
+message_403:
+  text: \n<VOICEMAIL>你有1条新消息。
+message_410:
+  text: 这个男孩的名字是\v[1]吗？
+message_500:
+  text: 啊，一块很棒的全熟牛排。\! 要吃一点吗？
+message_501:
+  text: 呃……\! 你的胃好像不太舒服……
+message_502:
+  text: 你需要装备\c[13]牛排刀\c[0]。
+message_503:
+  text: 你想吐……
+message_504:
+  text: \mar嘿，\n[8]！是玛丽！\!<br>我终于回家了，可是我忘带钥匙了……\!<br>能帮我开下门吗？
+message_505:
+  text: \mar\n[8]……\! 你在吗？\! 我……\! 我好冷……
+message_506:
+  text: 你需要一把\c[13]牛排刀\c[0]。
+message_600:
+  faceset: MainCharacters_Faraway
+  faceindex: 16
+  text: \kel等一下，\n[8]！\!还有那么多事没做呢，还不能回家！
+message_601:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel打起精神！今天又是新的一天！
+message_610:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: \kel玛丽……\!感觉已经是很久以前的事了。 \!我一直都还想着她。\!我想你也是吧。
+message_612:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \kel你知道吗……\!玛丽去世后……\!希罗……\!希罗真的什么都不在乎了。<br><br>他不想下床上学，连饭也不想吃。\!他不再照顾自己，不再烤点心、做饭……
+message_613:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: \kel那种样子持续了差不多一年。
+message_614:
+  faceset: MainCharacters_Faraway
+  faceindex: 18
+  text: \kel爸爸妈妈也不知道该怎么办。\!我们都想帮他、陪着他，可是……\!完全没什么用。
+message_615:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: \kel有一天晚上……\!他整个人缩在被窝里，我走过去，开始说了一堆话。
+message_616:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \kel比如我们都很想念他，希望他好起来……\!说大家都很担心他……\!说玛丽肯定不希望看到他这样……
+message_617:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: \kel我以为我是在帮他，可是……
+message_618:
+  faceset: MainCharacters_Faraway
+  faceindex: 18
+  text: \kel但是希罗……\!希罗生气了。
+message_619:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: \kel他突然坐起来，冲我大喊大叫，说了一堆话。\!有些话真的很伤人……\!不过我觉得我忘了很多。
+message_621:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \kel他的眼睛已经红得不行了……\!但他越是冲我喊，就哭得越厉害。
+message_622:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: \kel我拼命想让他冷静下来……\!可我不管说什么，都让他更难受。
+message_623:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \kel我以前从没见过希罗这样。\!真的把我吓到了。\!然后我太害怕了……\!那个……\!我也哭了起来。
+message_624:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel最后，爸爸妈妈跑到我们房间，赶紧抱住他、安慰他……
+message_632:
+  faceset: MainCharacters_Faraway
+  faceindex: 15
+  text: \kel但是他们……\!完全没理我……\!嘿，嘿嘿……
+message_625:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel我想希罗就是在那时候恢复过来的，因为他马上跑过来抱住了我。\!还一直不停地说对不起……
+message_626:
+  faceset: MainCharacters_Faraway
+  faceindex: 24
+  text: \kel不过……\!希罗在那之后真的好了很多。\!他又开始照顾自己了……\!上学也专心多了……\!还参加了一堆课外活动。
+message_627:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel他不管做什么都很有天赋，但还是特别努力，我真为他骄傲！
+message_628:
+  faceset: MainCharacters_Faraway
+  faceindex: 24
+  text: \kel他现在可能比以前内敛了一点，不过……\!我真的很高兴我的弟弟回来了。
+message_629:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel总之，不好意思说这么长。\!我觉得我好像从来没跟别人说过这些。
+message_631:
+  faceset: MainCharacters_Faraway
+  faceindex: 18
+  text: \kel不是他的错，可是……\!我还是觉得希罗一直在为玛丽的死责怪自己。
+message_611:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \kel希罗从来没来过这里……\!一次都没有。\!我知道这真的很让人难过，但也许对他有好处。\!我也不确定……
+message_620:
+  faceset: MainCharacters_Faraway
+  faceindex: 40
+  text: \her抱歉……\!我不知道自己是不是已经准备好了。
+message_630:
+  text: 由于神秘的力量，你无法离开。
+message_640:
+  text: 你小睡了一会儿。\!<br>你该早点开始做家务了。

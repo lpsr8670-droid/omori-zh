@@ -1,0 +1,84 @@
+message_0:
+  text: 墙上贴着一张招聘启事。\! 要看看吗？
+message_1:
+  text: “招聘家教！\! 为我儿子布伦特找一位本地的数学家教！\! 一天20美元！\! 请把这张传单送到我家，进行简短面试！”
+message_3:
+  text: 要把墙上的\c[4]绿色传单\c[0]取下来吗？
+message_4:
+  text: 背面画着去那栋房子的地图。
+message_5:
+  text: \n<校长>哦，你好！有什么事吗？
+message_100:
+  text: 你把\c[4]绿色传单\c[0]交给了校长。
+message_101:
+  text: \n<校长>啊，原来是这样！你是来给我儿子布伦特当家教的吧！
+message_6:
+  text: \n<校长>嗯...！\! 你们不止一个人啊，不过看起来都挺可靠的。
+message_7:
+  text: \n<校长>我想两个家教也许比一个好...！\! 只要你们平分报酬就行！哈哈！
+message_8:
+  text: \n<校长>请进吧。\! 布伦特正在楼上的房间里等你。
+message_200:
+  text: \n<校长>别客气，就当自己家一样！\! 布伦特正在楼上的房间里等你。
+message_9:
+  text: \n<聪明的男孩>嘿，你一定是我的新家教吧！\!<br>很高兴见到你。我叫布伦特。\!<br>我们现在就开始吗？
+message_10:
+  text: \n<聪明的男孩>好了，这就是让我头疼的练习题。
+message_11:
+  text: \n<聪明的男孩>你能帮我一下吗？
+message_12:
+  text: \n<聪明的男孩>这道方程式把我难住了……
+message_13:
+  text: 4 x 51 =
+message_14:
+  text: A) 244
+message_15:
+  text: B) 204
+message_16:
+  text: C) 404
+message_17:
+  text: \n<聪明的男孩>这道呢？
+message_18:
+  text: 5 x 3 + 15 - 1 + 6 / 2 =
+message_19:
+  text: A) 32
+message_20:
+  text: B) 33
+message_21:
+  text: C) 34
+message_22:
+  text: \n<聪明的男孩>这道呢？
+message_23:
+  text: -3x + 4 = 7x + 24。‘x'等于多少？
+message_24:
+  text: A) 2
+message_25:
+  text: B) 2.8
+message_26:
+  text: C) -2
+message_1000:
+  text: 随机选择
+message_27:
+  text: \n<看起来聪明的男孩>哦...\! \sinv[1]我想出来了...\sinv[0]\! 我明白了！
+message_28:
+  text: \n<看起来聪明的男孩>嗯...\! 可是正确答案不是32吗？
+message_29:
+  text: \n<看起来聪明的男孩>嗯...\! 我明明很确定是204啊？
+message_30:
+  text: \n<看起来聪明的男孩>哦哦...\! 我以为答案是-2呢？
+message_31:
+  text: \n<看起来聪明的男孩>呵呵...\! 你只是在考我吧\!<br>这样也能锻炼我的批判性思维\!<br>哇\! 家教真的都好聪明...
+message_32:
+  text: \n<看起来聪明的男孩>呼...\! 我觉得我比之前掌握得好多了...\! 谢谢你！
+message_33:
+  text: \n<校长>嘿，布伦特！你过得怎么样？
+message_34:
+  text: \n<校长>哦！我看到你已经做完练习题了！
+message_35:
+  text: \n<校长>干得好，家教...\! 这是给你的报酬！
+message_36:
+  text: \n<校长>明天随时欢迎再来！
+message_37:
+  text: \n<校长>你好。\! 你是因为家教海报才来的吗？\! 不是？这样啊...
+message_50:
+  text: 呃...\! 数学...

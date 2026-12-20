@@ -1,0 +1,114 @@
+message_0:
+  text: \n<PINKBEARD>\Com[2]呸！那小子又跑哪儿去了？\!<br>我早就警告过他，那个甜心女孩只会带来麻烦！
+message_1:
+  text: \n<PINKBEARD>你见过我儿子吗？\! 他叫太空男孩队长，不过我不确定他现在改叫什么了...\! 那个笨蛋脑袋里总是搞出些状况...
+message_100:
+  text: \n<太空海盗首领>呼哧...\! 呼哧...\! 呼哧...
+message_101:
+  text: \n<粉胡子>太空海盗首领！我最信任的军师！\!<br>怎么样？\!找到他了吗？
+message_102:
+  text: \n<太空海盗首领>情况有点不太妙啊，船长……\!这次他可能永远都不会回来了……\!不过……\!我找到了这些。
+message_103:
+  text: \n<粉胡子>嗯？这是什么？
+message_104:
+  text: \n<粉胡子>\com[2]\c[4]电池\c[0]？\!我让你去找我儿子……\!<br>\quake[1]你居然给我带回了\c[4]电池\c[0]？！\quake[0]
+message_105:
+  text: \n<粉胡子>这东西可帮不了我找太空小子船长！
+message_106:
+  text: \n<粉胡子>嗯……\!还是说，能帮上忙呢？
+message_107:
+  text: \n<太空海盗首领>呼……\!抱歉，船长。\!我会继续找的！<br>\!\}就算他有时候真是个麻烦精……
+message_108:
+  text: 你得到了\c[4]电池\c[0]！
+message_2:
+  text: \spxh啊，真是意外。\!是你们啊。\!<br>你好。\!今晚真是个好夜晚。
+message_3:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 28
+  text: \kel呃……\!嘿……\!你现在是……\!呃……\!太空前夫先生，对吧？\!<br>你看起来……\!有点不太妙啊……
+message_4:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub是啊……\!这里好冷啊……\!你……\!那个……\!还好吗？
+message_5:
+  text: \spxh哦，我吗？\!别担心，孩子们。\!<br>我的心已经冻住了。\!我是纯洁的。\!我像冰一样冰冷。\!<br>我什么也感觉不到。\!我再也不会感觉到任何东西了。
+message_6:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her哦，不……\!他比上次还严重……
+message_7:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub太空男孩船长...\! 走吧... 我们送你回家。
+message_8:
+  text: \spxh太空小子船长？\!那是谁？\!<br>我什么都不是。\!我是纯洁的。\!我像冰一样冰冷。
+message_9:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 5
+  text: \aub唉……照这样下去，他根本不会听我们说话……\!<br>我们该怎么办？
+message_10:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: \kel这还用问吗！？\!<br>我们得把雪从他身上打出来……就像上次一样！\!<br>来吧，伙计们！我们能行！
+message_11:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 5
+  text: \aub\Com[2]什——什么！？你确定吗？\!一定还有别的办法……
+message_12:
+  text: \spxh啊……\!这寒冷……\!我太能理解它了……\!<br>它……\!它正在慢慢占据我的灵魂……<br>\!我正在和冰……\!融为一体……
+message_13:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her嗯……\!平时我不会同意凯尔的做法，但<br>再这样下去，他会一个人在上面冻僵的！\!<br>有时候你就是需要一点严厉的爱……
+message_14:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel\Com[2]爱听你这么说！\!<br>别担心，太空小子船长！我们会救你的！
+message_15:
+  text: \spxh抽鼻子……\!抽鼻子……\! \sinv[1]呜哦哦哦哦……
+message_16:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub太空小子船长……你感觉怎么样？
+message_17:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her嘿……\!我希望我不是第一个跟你说这事的人，不过……\!<br>也许是时候放下甜心，开始享受生活中更美好的事物了！
+message_18:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel没错！\!你有更值得担心的事……\!比如你的船员！\!你可是个太空海盗啊，拜托！
+message_19:
+  text: \spxh我的……\! 船员？\! 啊……\! 是的……\! 我的船员。\!<br>我差点忘了……\! 我真糟糕……\!<br>他们一定很担心……\! 我应该回去找他们……
+message_20:
+  text: \spxh拿着，这个给你……\!我……\!抽鼻子……\!已经不需要它了……
+message_21:
+  text: 你得到了\c[13]婚戒\c[0]。
+message_22:
+  text: \spxh我要走了。\!<br>别为我担心……我会找到回家的路……\!<br>抽搭……\! 我知道怎么回去。
+message_23:
+  text: \n<PINKBEARD>\Com[2]儿子！\! 你在这儿！\!<br>你这小子跑哪儿去了！？<br>我到处都在找你！
+message_24:
+  text: \spxh哦……\! 爸爸……
+message_25:
+  text: \n<PINKBEARD>\Com[2]我不是跟你说过那个甜心女孩吗？\!<br>我一直说你比她好得多……\!<br>你这次就该听你老爸的话！
+message_26:
+  text: \spxh……\! 抽搭……\! 我好累……\! 我能去睡觉吗？
+message_27:
+  text: \n<PINKBEARD>\Com[2]哼！\! 别胡闹了！\!<br>别把感情浪费在那种人身上，臭小子！\!<br>真正的爱情来了，你自然会知道。
+message_28:
+  text: \n<PINKBEARD>眼下，你还有你的船员……而且你还有老爸！
+message_29:
+  text: \n<PINKBEARD>你得答应我，再也不许改名字，听见了没？\! 从现在起……直到永远，你都是太空小子船长！
+message_30:
+  text: \cap好吧……\! 抽搭……\! 对不起，爸爸……
+message_32:
+  text: 墙上挂着一条塑料鱼。
+message_33:
+  text: 嗯……\! 它需要\c[4]电池\c[3]。
+message_34:
+  text: 你把\c[4]电池\c[0]装进了塑料鱼里。
+message_35:
+  text: 这个活板门被封死了。
+message_36:
+  text: 你得让塑料鱼把歌唱完。

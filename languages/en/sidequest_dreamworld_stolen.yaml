@@ -1,0 +1,72 @@
+message_80:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her嘿，又是你啊！
+message_81:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 25
+  text: \kel你就是那个把\c[4]勒索信\c[0]交给罗莎的人！
+message_82:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub你现在又想干什么……\! \Com[2]可疑鼹鼠？\! 又在打什么坏主意吧？
+message_83:
+  text: \n<可疑鼹鼠>\}倒吸一口冷气！\! 你误会我了，孩子！\!<br>要说的话，我其实是个乐善好施的大好人呢！
+message_84:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: \aub我可不确定……
+message_85:
+  text: \n<可疑鼹鼠>\}瞧，我甚至能证明给你看。\! 一只可疑鼹鼠会告诉你极其有用、能改变你人生的重要情报吗？\! 我觉得不会！
+message_86:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 25
+  text: \kel嗯……\! 好吧，我们听着呢……
+message_87:
+  text: \n<可疑鼹鼠>\}很高兴你们听进去了！\! 那么……\! 最近这附近都在传，蛤币马上就要过时了，会被一种更新更好的货币取代……\! 叫做——克莱姆币！
+message_88:
+  text: \n<可疑鼹鼠>\}根据我可靠的消息，\. 这个变化随时都可能发生，到时候你所有的蛤币都会变得一文不值！\! 你不会希望这种事发生的，对吧？
+message_89:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: \her嗯，我...
+message_90:
+  text: \n<可疑地鼠>\}是啊！那可真够糟的，对吧？\! 不过最妙的是...
+message_91:
+  text: \n<可疑地鼠>\}自从听说这件事，我就一直在偷偷囤积一种叫CLEMS的新式贵重货币！
+message_92:
+  text: \n<可疑地鼠>\}出于我这位好心人的美德，我很乐意把它们全换给你，只要你的蛤币！
+message_93:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: \kel哇，真的吗！？\! 你愿意为我们这么做？
+message_94:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub凯尔！别听他的。\!<br>这……\! 太可疑了……\! 这简直是……\! 犯罪啊……
+message_95:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel可是奥布里……你没听到吗！？\!<br>他们要把所有蛤币都换成CLEMS！\!<br>到时候我们没钱了该怎么办！？
+message_96:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 16
+  text: \kel你觉得呢，奥默里？\!<br>我们要不要把全部蛤币都换成CLEMS？
+message_97:
+  text: \n<可疑地鼠>\}太好了……\! 你不会后悔的。\!<br>谢谢你所有的蛤币……\!<br>那么……\! 这些CLEMS就交给你了……
+message_98:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub奥默里！你为什么同意凯尔？\!<br>我敢肯定这根本就不是真钱……
+message_99:
+  text: \n<可疑地鼠>\}你为什么想留着过时的蛤币？\!<br>CLEMS才是未来的方向！\! 你必须重新考虑！
+message_100:
+  text: \n<可疑地鼠>\}请好好享受你的CLEMS！\! <br>现在我得去帮助其他需要CLEMS的人了！\! 拜拜！
+message_102:
+  text: 你获得了\c[4]CLEMS\c[0]……\! 未来的货币……
+message_103:
+  text: 你找回了被偷走的蛤币！
+message_105:
+  text: \n<地鼠市长>\Com[2]哎呀！小心点，孩子！\! 你可能会毁掉一份极其精密的调配物。
+message_106:
+  text: \n<地鼠市长如果这个实验的配比不是110%精确……\! 化学反应引发的爆炸威力足以摧毁整个村庄！

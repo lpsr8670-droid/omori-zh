@@ -1,0 +1,232 @@
+message_0:
+  text: 你摸了摸口袋，想找找黑色钥匙...\!<br>可是并不在里面。
+message_1:
+  text: \swh\Com[2]\{这里就没人能做点事吗！？？？
+message_2:
+  faceset: MainCharacter_Basil
+  faceindex: 0
+  text: \bas嗯……真是的……\!<br>这些照片的顺序我好像记不清了……
+message_3:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 38
+  text: \her什么都别担心，贝瑟尔。\! 奥默里的记性可好了，我相信我们很快就能想出办法的！
+message_4:
+  text: 你看见镜子里只有你自己。\!<br>你不喜欢这样。
+message_5:
+  text: 你凝视着刀面上的倒影。\!<br>它很了解你。
+message_6:
+  text: 一台闪亮的望远镜。\! 要看看远处的景色吗？
+message_20:
+  text: \c[11]雨镇\c[0]的居民遇到危险了！\! 太多的雨水蔓延在他们的土地上，让他们十分难受！
+message_21:
+  text: 找到地图左上角的喷嘴，然后调查它。
+message_22:
+  text: 雨淅淅沥沥地下着，\c[11]雨镇\c[0]的居民们又舒服起来了。
+message_40:
+  text: \n<垂柳>唉……\! 是我，垂柳，湖之女神。\!<br>蛤币我就收下了，大概吧。
+message_41:
+  text: \n<垂柳>人们说金钱能买来幸福，<br>可好像并不管用……
+message_42:
+  text: \n<垂柳>能为我做点有趣的事吗？\!<br>比如讲个笑话？
+message_43:
+  text: \n<垂柳>...\! 你身上好像没什么素材啊。\!<br>攒够一两个笑话再来吧。
+message_44:
+  text: \n<垂柳>唉……\! 好吧，怎么了？
+message_45:
+  text: 你想从\c[4]笑话书\c[0]里挑个笑话，<br>讲给垂柳听吗？
+message_46:
+  text: 你想读哪个笑话？
+message_47:
+  text: 你打开了\c[4]笑话书\c[0]……
+message_48:
+  text: 这本书的内容太让人难为情了，念不出口。\! 也许年纪大一点的人才能念吧。
+message_49:
+  text: \n<垂柳>真的吗？\! 你把我叫到这里来就为了这个？
+message_50:
+  text: \n<垂柳>唉……\! 真是浪费时间……
+message_60:
+  text: \"你听说月球上那家餐厅的事了吗？\"
+message_61:
+  text: \"菜很好吃，就是没有大气层。\"
+message_62:
+  text: \"为什么稻草人能得奖？\"
+message_63:
+  text: \"因为它在田里出类拔萃。\"
+message_64:
+  text: \"为什么自行车自己站不起来？\"
+message_65:
+  text: \"因为它有两个轮子，太累了。\"
+message_66:
+  text: \"企鹅是怎么盖房子的？\"
+message_67:
+  text: \"用冰砖一块块砌起来的。\"
+message_68:
+  text: \"不是你的奶酪要叫什么？\"
+message_69:
+  text: “不是你的芝士。”
+message_70:
+  text: “海底有什么东西在抽搐？”
+message_71:
+  text: “一艘紧张的沉船。”
+message_72:
+  text: “想听个关于工地施工的笑话吗？”
+message_73:
+  text: “我还在施工中。”
+message_74:
+  text: 你把那个笑话记在了\c[4]笑话书\c[0]里。
+message_75:
+  text: 你得到了\c[4]笑话书\c[0]！
+message_90:
+  text: \n<垂泪柳树>抽噎……\!那个笑话……\!那个笑话实在太烂了……\!<br>这让我只想……
+message_91:
+  text: \n<垂泪柳树>抽噎……\!抽噎……\!\SINV[1]呜啊啊啊啊……\SINV[0]
+message_92:
+  text: \n<垂泪柳树>\SINV[1]呜嗬嗬……\SINV[0]\!\Com[2]\SINV[2]呜啊\{啊啊啊啊\{呜呜呜呜呜呜!!\SINV[0]
+message_93:
+  text: \n<垂泪柳树>\Com[2]\Quake[1]呜\{\Com[2]啊啊啊\{\Com[2]呜呜呜\{呜呜\{呜呜呜!!!\Quake[0]
+message_94:
+  text: \n<垂泪柳树>抽噎…… \!抽噎…… \!呵呵……
+message_95:
+  text: \n<垂泪柳树>嘿、嘿……\!那个笑话其实还挺好笑的……
+message_96:
+  text: \n<垂泪柳树>\sinv[1]呵呵呵呵……
+message_97:
+  text: \n<柳树>啊……\!我感觉好多了。
+message_98:
+  text: \n<柳树>谢谢你们让我振作起来，旅人们。
+message_99:
+  text: \n<柳树>这是给你们勇敢表现的奖励。
+message_100:
+  text: \n<柳树>这是一件拥有无法言喻之力的古老武器。
+message_101:
+  text: \n<柳树>只有真正的英雄才能挥舞它。
+message_102:
+  text: \n<WILLOW>啊...神明在召唤我了。\!<br>恐怕是时候告辞了。
+message_103:
+  text: \n<柳树>我们共处的时光很短暂，但这……\!<br>大部分……\!还算是一次愉快的经历。
+message_104:
+  text: \n<WILLOW>也许我们会在下辈子再相见。\!<br>再见了，旅人们！这一趟真开心！
+message_110:
+  text: 你获得了\c[13]爆笑之剑\c[0]。
+message_120:
+  text: 你想玩捉迷藏吗？
+message_121:
+  text: 5...\! 4...\! 3...\! 2...\! 1...
+message_122:
+  text: 找到你啦！
+message_123:
+  text: 你还想再玩一次吗？
+message_140:
+  text: \n<出租车司机>嘿，小鬼！想去\SINV[1]凉快凉快\SINV[0]吗？\!<br>你应该去\c[11]最后的度假村\c[0]！<br>那可是现在最火、最潮的地方！
+message_141:
+  text: \n<出租车司机>要是你愿意，我可以载你去，小鬼！\! 现在可流行了。
+message_142:
+  text: \n<出租车司机>来吧...\! 别害羞嘛！\! 我又不会咬人...\! 基本上不会。
+message_143:
+  text: \n<出租车司机>嘿，小鬼！想坐车回\c[11]深井\c[0]吗？\! 想坐多久我就开多久！\! 这对我来说不算什么... 我拿工资的嘛！嘿嘿！
+message_144:
+  text: \n<出租车司机>嗯...\! 你好像还差了一点钱啊...\!<br>不过没关系。\! 我就把你身上所有的东西都拿走好了——
+message_145:
+  text: \n<出租车司机>嘿，等一下！你啥都没有啊！\!<br>肯定是被骗得惨了吧，小鬼... 我同情你。
+message_150:
+  text: \n<出租车司机>有点颠簸，但也不算太糟。\! 随时再来啊，小鬼。
+message_151:
+  text: \n<出租车司机>随时再来啊，小鬼。
+message_152:
+  text: \n<出租车司机>需要坐车回\c[11]最后的度假村\c[0]吗？\!<br>为老板的心腹效劳，在所不辞！
+message_153:
+  text: \n<出租车司机>需要坐车回\c[11]最后的度假村\c[0]吗？\!<br>为您效劳，老板！
+message_154:
+  text: \n<出租车司机>需要坐车回\c[11]深井\c[0]吗？\!<br>为老板的心腹效劳，在所不辞！
+message_155:
+  text: \n<出租车司机>需要坐车回\c[11]深井\c[0]吗？\!<br>为您效劳，老板！
+message_200:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel\Com[2]\{\{我先来！！！\}\}
+message_201:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 48
+  text: \her呼……呼……\! 梯子……
+message_202:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 48
+  text: \her就这样一直……\! 呼……呼……\! 没完没了……
+message_203:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel\sinv[1]\{\{哇哈哈哈哈！！！\}
+message_204:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: \kel\Com[2]这是凯尔的一小步...\.<br>却是凯尔一族的一大步！！
+message_205:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub不是这样的！
+message_206:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel轮不到你来决定该怎么排...<br>你又不是第一个来的！
+message_207:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 9
+  text: \aub等等，等一下...\!<br>\Com[2]\{那是我的\c[4]屁股证书\c[0]吗？？\}\!
+message_208:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub\{马上把那个东西给我摘下来！\}
+message_209:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: \aub要是被别人看到了怎么办？
+message_210:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel才不会呢！<br>看这东西在风中飘得多欢。
+message_211:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 23
+  text: \kel\sinv[1]好雄伟……\| 好美丽……
+message_212:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 6
+  text: \aub\Com[2]\{希罗！快想想办法啊！\}
+message_213:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 48
+  text: \her\}呼……呼……\!\{ 等……等一下……\!\}呼……呼……\!\{ 让……让我……\}呼……呼……\!\{ 喘口气……\}呼……呼……
+message_214:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 48
+  text: \her其实……\!\} 呼……呼……\{\! 给我一分钟……
+message_215:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: \aub…… …… ……\! 算了。
+message_216:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her怪了，我知道我们从没爬过这东西肯定有个理由，可我就是想不起来……
+message_217:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her 就在嘴边了……
+message_218:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 36
+  text: \her好吧……\! 拼了！
+message_219:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: \kel喂奥默里，那不是去贝瑟尔家的路！
+message_250:
+  text: 要来一段太空步吗？
+message_252:
+  text: 背面写着一些字。
+message_253:
+  text: \"拜托……别犯和我一样的错……<br>\!-M\"
+message_300:
+  text: 地球看起来一片祥和。\!<br>要打扰它吗？
+message_400:
+  text: 这张网太结实了，剪不断。

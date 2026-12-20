@@ -1,0 +1,48 @@
+message_1:
+  text: \n<ORANGE GUY>哈……\! 哈……\! 哈……\! 哈……\! \Com[2]喝 \c[3]橙汁\c[0]！
+message_2:
+  text: \n<ORANGE GUY>你听过这句话吗……<br>“橙色是最快乐的颜色”？
+message_3:
+  text: \n<ORANGE GUY>……没听过？\! 没关系！\!<br>只要知道同样的道理也适用于 \c[3]橙汁\c[0] 就行！
+message_4:
+  text: \n<ORANGE GUY>\c[3]橙汁\c[0] 有助于补水！\! \c[3]橙汁\c[0] 能强化你的情感身体，带来普遍的喜悦、幸福和愉悦感！
+message_5:
+  text: \n<ORANGE GUY>它含有维生素 C，对健康的免疫系统功能至关重要！
+message_6:
+  text: \n<ORANGE GUY>它也是一种抗氧化剂，可能通过保护你的细胞免受自由基损伤而带来健康益处！
+message_7:
+  text: \n<ORANGE GUY>你手里拿的是 \c[3]苹果汁\c[0] 吗？\!<br>\Com[2]那是垃圾！\! 别喝那玩意儿！
+message_8:
+  text: ORANGE GUY 扔掉了你的 \c[3]苹果汁\c[0]……
+message_9:
+  text: \n<ORANGE GUY>哈！这下让他知道厉害了！
+message_10:
+  text: \n<ORANGE GUY>那么... 想买点 \c[3]橙汁\c[0] 吗？2美元。\$
+message_100:
+  text: 得到了 \c[3]橙汁\c[0]！
+message_11:
+  text: \n<ORANGE GUY>好！ \Com[2]喝 \c[3]橙汁\c[0]！\! 你会喜欢的！
+message_12:
+  text: \n<ORANGE GUY>好吧...\! 没关系...\!<br>只要你不买 \c[3]苹果汁\c[0]...
+message_13:
+  text: \n<ORANGE GUY>哈...\! 哈...\! 哈！\! 正如我所料...\! \c[3]橙汁\c[0] 比 \c[3]苹果汁\c[0] 好得多！\! 我哥哥很快就会明白他有多愚蠢！
+message_14:
+  text: \n<ORANGE GUY>我哥哥不停地夸耀他 \c[3]苹果汁\c[0] 摊位的生意...
+message_15:
+  text: \n<ORANGE GUY>哈...\! 不管怎样...\! 哈...\! 我永远是 \c[3]橙汁\c[0] 的坚定信徒！\! 没人能从我这里夺走这一点！
+message_16:
+  text: \n<ORANGE GUY>嗯...\! 看起来你买不起一杯营养的 \c[3]橙汁\c[0] 了...
+message_21:
+  text: \n<ORANGE GUY>等等... 那是...\! \c[13]红头带\c[0]...\! 你戴着？除非你把它摘下来，否则我拒绝给你卖 \c[3]橙汁\c[0]！
+message_101:
+  text: \n<ORANGE GUY>\{\{\sinv[1]呼——哈——哈——哈——哈——哈——哈——哈——哈！！
+message_17:
+  text: \n<ORANGE GUY>送你这份礼物，感谢你是如此好的顾客！\! 这是一个 \c[13]橙色头带\c[0]，橙子的颜色！
+message_18:
+  text: \n<ORANGE GUY>哼！我看你的一个朋友戴着 \c[13]红头带\c[0]...\! 这次我原谅你，就这一次！
+message_19:
+  faceset: MainCharacters_Faraway
+  faceindex: 37
+  text: \her嘿嘿...\! 对不起...
+message_20:
+  text: 得到了 \c[13]橙色头带\c[0]！

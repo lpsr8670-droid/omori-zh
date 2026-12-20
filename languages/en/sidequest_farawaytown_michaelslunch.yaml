@@ -1,0 +1,52 @@
+message_1:
+  text: \n<浓眉>嘿，孩子们……\! 我有个请求。\!<br>能帮我把这个 \c[4]便当盒\c[0] 送给 \c[11]广场\c[0] 那个带吉他的男孩吗？
+message_40:
+  text: \n<浓眉>唉……\! 那个孩子做梦太远大了……\! 他一定是遗传了他母亲。
+message_50:
+  text: \n<浓眉>哦……\! 嗯……\! 但说再见太难了……
+message_2:
+  text: \n<THICK EYEBROWS>谢谢...\! 我很感激。
+message_3:
+  text: 你得到了 \c[4]便当盒\c[0]。
+message_4:
+  text: \n<GUITAR GUY>今天就是那天...\! 我终于要离开小镇去当音乐家了...\! 我曾大言不惭地说要成为巨星...
+message_5:
+  text: \n<GUITAR GUY>我要兑现那个诺言，在大城市里尽力而为！\! 祝我好运！
+message_6:
+  text: 你把 \c[4]便当盒\c[0] 给了 GUITAR GUY。
+message_7:
+  text: \n<GUITAR GUY>呼？这、这是什么？\! 这……\! 这是爸爸的奶酪通心粉！\! <br>自从我还是个小孩以来，他就没为我做过这道菜了……
+message_8:
+  text: \n<GUITAR GUY>抽泣...\! 抽泣...\! 谢谢你，爸爸...\! 我总有一天会回来，让你骄傲的！\! 我保证！
+message_9:
+  text: \n<GUITAR GUY>啊！\! 抱歉，有点煽情了...\! 其实...\! 我给爸爸写了一封信，但我没勇气亲手交给他。
+message_10:
+  text: \n<GUITAR GUY>能帮我送过去吗？
+message_11:
+  text: \n<GUITAR GUY>谢谢...\! 我很感激。
+message_12:
+  text: 你得到了 \c[4]给爸爸的信\c[0]。
+message_13:
+  text: \n<GUITAR GUY>里面有一张我的歌曲 \c[4]CD\c[0]...\! <br>其实，你也可以拥有一份副本！
+message_14:
+  text: 你得到了 \c[4]秘密CD\c[0]！
+message_15:
+  text: \n<GUITAR GUY>再次感谢。\! 下次见到我时，我会出现在大银幕上！
+message_16:
+  text: \n<GUITAR GUY>哦...\! 但说再见太难了...
+message_42:
+  text: \n<THICK EYEBROWS>我看你把 \c[4]便当盒\c[0] 送出去了。\! 怎么样？他喜欢吗？
+message_41:
+  text: 你把 \c[4]给爸爸的信\c[0] 给了 THICK EYEBROWS。
+message_17:
+  text: \n<THICK EYEBROWS>这……\! 这是我儿子写的……
+message_18:
+  text: \n<THICK EYEBROWS>哦……\! 我这几年对他太苛刻了……\! 我……
+message_19:
+  text: \n<THICK EYEBROWS>咳咳……\! 谢谢你帮我送这个。\! 我……\! 我希望有一天能再见到他……\! 也许还能在电视上看到他！哈哈！
+message_30:
+  text: \n<THICK EYEBROWS>不知道我儿子在 \c[11]镇广场\c[0] 过得怎么样...\! 他总是弹着那把旧吉他...
+message_31:
+  text: \n<GUITAR GUY>多亏了这些捐款，我明天终于能动身去城市了！
+message_32:
+  text: \n<GUITAR GUY>多亏了这些捐款，我后天终于能动身去城市了！

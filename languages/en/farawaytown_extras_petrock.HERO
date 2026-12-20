@@ -1,0 +1,244 @@
+message_0:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel哇！等一下，\n[8]！\! <br>你刚买的是块\c[13]宠物石头\c[0]吗？
+message_1:
+  faceset: MainCharacters_Faraway
+  faceindex: 13
+  text: \kel哇！\! 真不敢相信……\! 我们从小时候以后就没再玩过这个了，所以真的很奇怪……\! 不过我刚好也有我的一块！
+message_2:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: \kel就在这里！
+message_3:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel真是奇怪的巧合，对吧？
+message_4:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel嘿，我有个好主意！\! 我们用\c[13]宠物石\c[0]来对战怎么样？\! 你还记得怎么玩吧？
+message_5:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel太棒了！\! 我还以为你会答应呢…
+message_6:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: \kel\sinv[1]啊啊，太赞啦……\!\sinv[0] 我好兴奋！
+message_7:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: \kel\com[2]\sinv[1]\{\{现在，来对战吧！！
+message_8:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: \kel哈哈……\! 别担心。\! 就算你不会，也很容易上手的……\! 你马上就能学会！
+message_9:
+  faceset: MainCharacters_Faraway
+  faceindex: 13
+  text: \kel哎呀，我输了……\! 看来我生疏了不少……\! <br>不过没关系啦。
+message_10:
+  faceset: MainCharacters_Faraway
+  faceindex: 24
+  text: \kel反正你一直都很擅长电子游戏嘛！\! 果然你还是那个老样子的\n[8]啊！
+message_12:
+  faceset: MainCharacters_Faraway
+  faceindex: 13
+  text: \kel嘿嘿……\! 看来你也挺生疏的嘛？\! <br>不过没关系啦。\! 我相信你很快就能上手的。
+message_13:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: \kel我知道你有一阵子没玩了，让我给你复习一下。\! \c[13]宠物石\c[0]是一款和你的宠物组队对战，也就是“对战”的游戏！
+message_14:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: \kel只要把你的\c[13]宠物石\c[0]当作挂饰戴上……\! 你就能找到其他带着\c[13]宠物石\c[0]的玩家，向他们发起挑战！
+message_15:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel我听说……\! 现任冠军就住在这附近……\! 但没人知道他们长什么样。
+message_16:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel有点神秘呢，是吧！\! 谁知道呢！\! <br>说不定哪天我们就能见到他！
+message_20:
+  text: \n<COLORFUL GIRL>哦！\! 我看到你有\c[13]宠物石\c[0]了！\! 你想来一场对战吗？
+message_21:
+  text: \n<COLORFUL GIRL>好吧！\! 我从小时候就开始训练我的番茄女孩了！\!<br>我不会输给你的！
+message_22:
+  text: \n<COLORFUL GIRL>啊……真可惜……\! 没关系的，番茄女孩。这不是你的错……\! 你已经尽力了！
+message_23:
+  text: \n<COLORFUL GIRL>耶！\! 我们赢了！\! 我就知道你能赢，番茄女孩！
+message_150:
+  text: \n<COLORFUL GIRL>没问题！想对战的话随时来找我哦！
+message_140:
+  text: \n<CREEPY GUY>我看你满怀敬畏地注视着这顶帽子……那就把它赠予你吧……！\! 现在，走吧！
+message_35:
+  text: \n<PRETTY BOY>嘿，那是\c[13]宠物石\c[0]吗？\! 我也有一块哦！\!<br>你想来一场对战吗？
+message_36:
+  text: \n<PRETTY BOY>耶，听起来很有趣！我们都尽力吧！\! 加油，玫瑰小子！我相信你！
+message_37:
+  text: \n<PRETTY BOY>玫瑰小子，你还好吗？\! 好啦好啦……现在好好休息一下吧。
+message_38:
+  text: \n<PRETTY BOY>哈哈……真好玩！\! 谢谢你向我挑战。\! 看来我还得多训练一下玫瑰小子……
+message_39:
+  text: \n<PRETTY BOY>嘿，你瞧！\! 那场战斗很精彩，不过你也许还需要多练习一下……\! 我们做到了，玫瑰小子！\! 你最棒了！
+message_40:
+  text: \n<PRETTY BOY>啊……可是对战真的好好玩哦……\! 下次再来吧！
+message_42:
+  text: \n<ANGEL>哇，等等！你有\c[13]宠物石\c[0]？\! 你一定要跟我对战一场！\! 没人能打败我的麻辣K<br>他是最棒的\c[13]宠物石\c[0]，我会证明给你看！
+message_43:
+  text: \n<ANGEL>你可真是自不量力！\! 上啊，麻辣K！\! 让他们看看这里到底谁更强！
+message_44:
+  text: \n<ANGEL>真是的……随便你！\! 胆小鬼！
+message_45:
+  text: \n<ANGEL>\com[2]\{\sinv[1]麻辣K！！\! 不\{要啊\{要啊\{要啊！！
+message_46:
+  text: \n<ANGEL>抽鼻子...\! 你欺负人！
+message_47:
+  text: \n<ANGEL>我说了吧！\! 麻辣K是最棒的！\! <br>想打败我们？还差得远呢！
+message_50:
+  text: \n<RAI>哇，你也有\c[13]宠物石\c[0]？\! 我最近才刚开始玩\c[13]宠物石\c[0]...
+message_51:
+  text: \n<RAI>我的才刚起步，但我相信总有一天它会变得很强！\! 想来一场对决吗？
+message_52:
+  text: \n<RAI>太好了！\! 来吧，邦尼！\! 我们联手吧！
+message_53:
+  text: \n<RAI>可恶...\! 你的\c[13]宠物石\c[0]挺厉害的。\! 我和邦尼还得再练练才能追上你。
+message_54:
+  text: \n<RAI>哇，我们赢了！\! 真没想到...不过赢了就是赢了！哈哈！
+message_200:
+  text: \n<RAI>啊...\! 可是我和邦尼还得练习呢...
+message_55:
+  text: \n<A TWIN>\sinv[1]啊... 我看出你也有\c[13]宠物石\c[0]。
+message_56:
+  text: \n<THE OTHER TWIN>\sinv[1]你...\! 或许...\! 想要...\! 对决吗？
+message_57:
+  text: \n<A TWIN>嗯...\! 嗯...\! 很有自信嘛？\! 想赢可没那么容易...
+message_58:
+  text: \n<THE OTHER TWIN>薯片老爹！\! 让他们见识我们的力量！
+message_59:
+  text: \n<THE OTHER TWIN>败北？
+message_60:
+  text: \n<A TWIN>嗯...\! 是的...\! 看来这一局我们输了...
+message_61:
+  text: \n<THE OTHER TWIN>遗憾...
+message_65:
+  text: \n<THE OTHER TWIN>胜利？
+message_66:
+  text: \n<A TWIN>嗯...\! 是的...\! 看来我们赢了...
+message_67:
+  text: \n<THE OTHER TWIN>很好。
+message_71:
+  text: \n<SHOPKEEP>嘿，\n[8]！\! 我听说你一直在镇上各处和\c[13]宠物石\c[0]对决！
+message_72:
+  text: \n<SHOPKEEP>想要真正的挑战，我知道\c[11]远方广场\c[0]里有几个人是\c[13]宠物石\c[0]的老手...\! 准确说是四个！
+message_75:
+  text: \n<SHOPKEEP>他们平时可不接受新手的挑战...不过为了你，我相信他们会破例的！
+message_73:
+  text: \n<SHOPKEEP>你应该去和那附近的店员和常客聊聊...\! 他们一定会把你的实力逼到极限！
+message_85:
+  text: \n<CUTE GIRL>哦...哦！\! 你...你好...
+message_86:
+  text: \n<CUTE GIRL>嗯...原来如此...\! 你带着\c[13]宠物石\c[0]，那就说明你想对决！
+message_87:
+  text: \n<可爱女孩>...
+message_88:
+  text: \n<CUTE GIRL>你要知道，我们这些老手可比普通玩家厉害一点哦。\! 你还想挑战我吗？
+message_89:
+  text: \n<CUTE GIRL>好...好吧！\! 来吧，章鱼塔可！\! 让他们见识一下老手的实力！
+message_93:
+  text: \n<CUTE GIRL>这可以理解。\! 等你觉得自己准备好了，随时来找我。
+message_90:
+  text: \n<可爱女孩>我、我们...\!输了？\!哇...\!真是太让人震惊了...
+message_91:
+  text: \n<可爱女孩>看来店主把你派到我们这儿来是对的。\!你好像很有潜力。\!我相信你一定会大有出息！
+message_92:
+  text: \n<可爱女孩>干得不错！\!你打得很好，但我和奥可塔可一起对决已经好几年了！\!只要继续练习……你一定会更强的，我保证！
+message_94:
+  text: \n<眼镜男>哦嘿，你手上那个是\c[13]宠物石\c[0]啊！
+message_95:
+  text: \n<眼镜男>既然你来了...\!那就说明你知道\c[11]远方广场\c[0]的那些老将吧。
+message_96:
+  text: \n<眼镜男>如果是店主派你来的，那就说明你一定很厉害...\!呵，呵...
+message_97:
+  text: \n<眼镜男>好吧，我就在这儿！\!很惊讶吧？\!我的真实称号是吉诺，贾什对决之王！\!你想和我来一场对决吗？
+message_98:
+  text: \n<眼镜男>既然如此...\!我，吉诺，\c[11]远方广场\c[0]四大老将之一，就让你见识见识什么才是真正的职业水准！\!<br>上吧，小G！！
+message_99:
+  text: \n<眼镜男>\com[2]\{小G！\!小G！\!跟我说话啊！！
+message_100:
+  text: \n<眼镜男>...
+message_101:
+  text: \n<眼镜男>哦等等...\!你不能这么做吧？
+message_102:
+  text: \n<眼镜男>唉，真是场硬仗啊。\!不过还是恭喜你，挑战者！\!你和你的\c[13]宠物石\c[0]表现得很棒！
+message_103:
+  text: \n<眼镜男>也许其他几位老将能和你打得更有来有回一些！
+message_104:
+  text: \n<眼镜男>太好了！我们做到了，小G！\!呵……好吧，不可能场场都赢。\!你努力过了……这就够了！
+message_300:
+  text: \n<眼镜男>\com[2]可、可、可、可是为什么！？
+message_105:
+  text: \n<修理男>呵...\!看来你在秀你的\c[13]宠物石\c[0]啊！\!我工作的时候一般不把我的\c[13]宠物石\c[0]拿出来的...\!不过既然是店主派你来的，你一定很厉害。
+message_106:
+  text: \n<修理男>你准备好接受一场\sinv[1]真正\sinv[0]的挑战了吗？
+message_107:
+  text: \n<修理男>作为\c[11]远方广场\c[0]四大老将之一，我可是要维护声誉的！\!既然你想来一场对决，我可不会这么轻易就倒下！
+message_108:
+  text: \n<修理男>\com[2]不可能！这一定是哪里搞错了...\!佩特里...\!我们怎么会输呢？\!\sinv[1]唉...\sinv[0]\!算了...\!<br>还是回去干活吧...
+message_109:
+  text: \n<修理男>不错嘛，小鬼。\!打得挺开心的，但佩特里才是更强的对决者！\!下次再来吧！
+message_110:
+  text: \n<修理男>哈！我就知道！
+message_115:
+  text: \n<店主>啊...\n[8]...\!你来了！\!我从其他老将那里听说，你已经把他们全都打败了...
+message_132:
+  text: \n<店主>没错，就是那样...\!我说的...\!是其他老将！
+message_116:
+  text: \n<店主>我也终于该现身了！\!<br>我就是店主，\c[11]远方广场\c[0]最强的老将！
+message_117:
+  text: \n<店主>真是了不起，\n[8]...\!这么短的时间里，你就打败了我们这片的顶尖高手...\!除了我...
+message_118:
+  text: \n<店主>\n[8]...\!我必须亲自验证一下你的实力！\!你现在就得就在这里、就现在和我打一场！
+message_133:
+  text: \n<店主>呵...我就知道你会这么说...
+message_121:
+  text: \n<店主>\com[2]\sinv[1]\{\{来对决吧！！
+message_122:
+  text: \n<店主>太棒了...\! 你真是太棒了，\n[8]...
+message_123:
+  text: \n<店主>你甚至可能比...\! 不...\! <br>算了...\! 我可能已经说得太多了。
+message_124:
+  text: \n<店主>作为你获胜的奖品，收下这个吧。
+message_125:
+  text: \n<店主>还有...\! 在\c[11]远方广场\c[0]有一位老将，她比我还强...
+message_126:
+  text: \n<店主>有人说她甚至可能是全世界最强的碰撞者...\! 但是...\! 她神出鬼没，身份成谜...
+message_127:
+  text: \n<店主>不过...\! 我相信如果你现在找到她，她也会像我一样感受到你的实力。
+message_128:
+  text: \n<店主>如果你决定去找她，你可能会后悔的...\! 但我不会拦着你。
+message_129:
+  text: \n<店主>小心一点...\! 她真的是个不容小觑的对手...\! ...\! 警告完毕。
+message_130:
+  text: \n<店主>那真是一场精彩的战斗，\n[8]！\! 你和JASH都拼尽了全力，但可惜，我依然获胜了！
+message_131:
+  text: \n<店主>不过，我还是得恭喜你。\! 你能走到这一步已经很了不起了！\! 我觉得你该和JASH好好休息一阵子了！
+message_135:
+  text: 超市阿姨瞪着你\c[13]的宠物石头\c[0]。
+message_136:
+  text: \n<超市阿姨>...
+message_160:
+  text: \n<超市阿姨>\com[2]\{\{哈！哈！哈！哈！哈！哈！哈！
+message_137:
+  text: \n<超市阿姨>好吧。\! 你赢了。
+message_143:
+  text: \n<超市阿姨>拿着吧。
+message_138:
+  text: \n<超市阿姨>...
+message_141:
+  text: \n<超市阿姨>干得不错。
+message_142:
+  text: 你获得了\c[13]\"你最棒了\"帽子\c[0]！

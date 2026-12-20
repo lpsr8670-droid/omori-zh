@@ -1,0 +1,324 @@
+message_0:
+  text: 哟，奥布里！你还好吗？\kim
+message_1:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: 嘿，金……我没事……\!谢谢你把大家都带过来。\aub
+message_2:
+  text: \Com[2]\{嘿，大家！大家！！\!奥布里来啦！！\kim
+message_3:
+  text: 哟，奥布里。感觉好点了吗？<br>我们还给你留了一块太妃糖。\van
+message_4:
+  text: 里面发生什么事了！？你脸怎么这么红……\!<br>\Com[2]需要我去教训他们一顿吗！？\mav
+message_5:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: 别担心我啦，大家……\!<br>刚才把你们都晾在一边，抱歉啦。\aub
+message_6:
+  text: 呃，没什么大不了的！只要你没事就好。<br>\!对吧，查理？\ang
+message_7:
+  text: \}……\! 是啊。\{\cha
+message_8:
+  text: 奥布里，奥布里！我们去公园玩吧！\! 我想给你看看我自创的超酷新招式！\! 我练了一整晚呢。\ang
+message_9:
+  faceset: MainCharacters_Faraway
+  faceindex: 1
+  text: 哈哈……听起来挺不错的，不过……\!<br>改天再说吧。\! 我还有件事要先去处理。\aub
+message_10:
+  faceset: MainCharacters_Faraway
+  faceindex: 1
+  text: 我们明天再一起玩，我保证。\aub
+message_11:
+  text: 唉……好吧……\! 那我们回头见啦。\ang
+message_12:
+  text: 奥布里……别让我们等太久哦！\kim
+message_13:
+  faceset: MainCharacters_Faraway
+  faceindex: 11
+  text: 我知道啦，金。\! 我一眨眼就回来了。\aub
+message_30:
+  faceset: MainCharacters_Faraway
+  faceindex: 29
+  text: 嘿，波莉！贝瑟尔怎么样了？\! <br>我们想问问今天能不能和他一起玩！\her
+message_31:
+  text: 哦，大家好呀！\!<br>恐怕贝瑟尔现在不在家。\! <br>他……\! 在医院呢。\n<POLLY>
+message_32:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: \Com[2]什么！？\! 出什么事了？\kel
+message_33:
+  text: 哦，真抱歉！\! 让我说清楚一点……\n<POLLY>
+message_34:
+  text: 贝瑟尔在医院探望他的奶奶……\! <br>昨晚她被紧急送进了重症监护室。\n<POLLY>
+message_36:
+  faceset: MainCharacters_Faraway
+  faceindex: 32
+  text: 哦，不……\! 听到这个消息我真的很难过。\her
+message_37:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: 你知道他什么时候会回来吗？\kel
+message_38:
+  text: 我、我不太确定……\! 也许是下午吧。\! ……\! 抱歉……\n<POLLY>
+message_39:
+  faceset: MainCharacters_Faraway
+  faceindex: 32
+  text: 我们晚点再过来看他，可以吗？\!<br>我们都很担心他。\her
+message_40:
+  text: 完全不介意。\! 请常来探望他。\n<POLLY>
+message_41:
+  text: 我想贝瑟尔会很欢迎朋友们来看他的。\n<POLLY>
+message_42:
+  text: 很高兴知道贝瑟尔有这么关心他的朋友。\n<POLLY>
+message_43:
+  faceset: MainCharacters_Faraway
+  faceindex: 15
+  text: 哦，没什么啦。\!<br>朋友……\! 就该互相陪伴、互相扶持……\!<br>对吧，奥布里？\kel
+message_44:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: 嗯、嗯……\! 是啊……\aub
+message_45:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 总之，我们晚点再来。\! 再见了，波莉！\kel
+message_46:
+  text: 好的，再见！\n<POLLY>
+message_47:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: 唉，看来我们只能等他回来了……\! <br>那在等的时候，你们想做点什么？\her
+message_48:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: 我就想这么待着，随便干点什么也行。\aub
+message_49:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 那我投室内一票！\! 今天实在太热了。\kel
+message_50:
+  faceset: MainCharacters_Faraway
+  faceindex: 29
+  text: 好啊，我们可以先去我家待一会儿。\! 等晚一点凉快了，我们再一起去看树屋！\her
+message_51:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 哦耶！这个主意不错！\!<br>尤其是现在奥布里也和我们一起。\kel
+message_52:
+  faceset: MainCharacters_Faraway
+  faceindex: 2
+  text: 我们的旧树屋，对吧？\! 我好久都没去过了……\aub
+message_53:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: 是啊，我们也还没去过呢！\! 我们昨天本来想去的，可外面太黑了。\kel
+message_54:
+  faceset: MainCharacters_Faraway
+  faceindex: 30
+  text: 那你呢，\n[8]？\! 你今天想做什么？\! 这是你最后一天了，你说了算！\her
+message_55:
+  faceset: MainCharacters_Faraway
+  faceindex: 13
+  text: 是啊！\! 你该决定怎么度过你在\c[11]远方镇\c[0]的最后一天。\! 带路吧，\n[8]。\kel
+message_70:
+  faceset: MainCharacters_Faraway
+  faceindex: 18
+  text: ……\! 这里就是玛丽-\kel
+message_71:
+  faceset: MainCharacters_Faraway
+  faceindex: 34
+  text: 是啊……\! 就是这里。\her
+message_72:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: ……\aub
+message_73:
+  faceset: MainCharacters_Faraway
+  faceindex: 2
+  text: 感觉像是很久以前的事了……\!<br>但我还清楚地记得那一天。\aub
+message_74:
+  faceset: MainCharacters_Faraway
+  faceindex: 34
+  text: 那天……\! 那天真的好忙。\! 早上，我和妈妈出去买了漂亮的衣服和鞋子。\! 我们逛了一整天，直到下午才回家。\her
+message_75:
+  faceset: MainCharacters_Faraway
+  faceindex: 18
+  text: 我也记得那一天……\!<br>我和爸爸出去剪头发了。\kel
+message_76:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 哦，对！奥布里，你也是和爸爸一起去的！\! <br>我们当时是在为什么事做准备，对吧？\kel
+message_77:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: 是啊，我们在做准备。\!<br>我们本来要去看玛丽和\n[8]的音乐会……\aub
+message_78:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: 本该是那天晚上的……\! 可是……\! 等我们晚上回到家……\aub
+message_79:
+  faceset: MainCharacters_Faraway
+  faceindex: 2
+  text: …… ……\aub
+message_80:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: 都过了这么久……\!<br>我、我还是不明白她为什么要那么做。\kel
+message_81:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: 我……\! 我觉得我们谁都不会明白了。\aub
+message_82:
+  faceset: MainCharacters_Faraway
+  faceindex: 40
+  text: ……\! 嘿，大家……\! 我们……\! 我们继续往前走吧。\her
+message_83:
+  text: '...'
+message_100:
+  faceset: MainCharacters_Faraway
+  faceindex: 42
+  text: 哇……这地方真是今非昔比了……\! 不过看起来所有东西都还在老地方。\her
+message_101:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \Com[2]我们以前的东西都还在这里！\kel
+message_102:
+  faceset: MainCharacters_Faraway
+  faceindex: 13
+  text: 嘿，看！我们的扑克牌在这儿！\! <br>我打牌最厉害了，对吧，各位？\kel
+message_103:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: 普兰泰格先生……\! 哦，你太脏了……\aub
+message_104:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: 看看这些旧书……\!<br>原来我的烹饪书都在这里啊！\her
+message_105:
+  faceset: MainCharacters_Faraway
+  faceindex: 16
+  text: \Com[2]哎呀！我刚才好像踩到一张J牌！\kel
+message_106:
+  faceset: MainCharacters_Faraway
+  faceindex: 13
+  text: 啊，老兄……真是美好的时光。\kel
+message_107:
+  faceset: MainCharacters_Faraway
+  faceindex: 34
+  text: 嗯……\! 我们为什么会在里面放个烤面包机？\her
+message_144:
+  text: 你把\c[4]玩具箱钥匙\c[0]放进了口袋里。
+message_108:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: 嘿……快看……\! \n[8]找到了一张我们的合照。\aub
+message_109:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: 我们看起来……\! 都好开心啊……\aub
+message_110:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: \c[4]相册\c[0]里不是少了一张照片吗？\!<br>肯定就是这张！\kel
+message_111:
+  faceset: MainCharacters_Faraway
+  faceindex: 38
+  text: 嘿，你说得对，凯尔！\! 快把你的\c[4]相册\c[0]拿出来，\n[8]。<br>我们应该把它放进去！\her
+message_112:
+  faceset: MainCharacters_Faraway
+  faceindex: 1
+  text: 好了……\! 现在\c[4]相册\c[0]又完整了。\aub
+message_113:
+  faceset: MainCharacters_Faraway
+  faceindex: 29
+  text: 知道吗……这 probably 是我们最后一次在这座树屋里聚齐了。\! 既然\c[4]相册\c[0]已经完整了……\! 我们就最后再翻一遍吧。\her
+message_114:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 好主意，希罗！\! \c[4]相册\c[0]都拿出来了，那就……对吧，\n[8]？\! 我们从最前面开始看吧。\kel
+message_115:
+  faceset: MainCharacters_Faraway
+  faceindex: 32
+  text: ……\! 啊，玛丽……\! 我好想她。\her
+message_116:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: ……\! 我……\aub
+message_117:
+  faceset: MainCharacters_Faraway
+  faceindex: 8
+  text: 我也很想她……\aub
+message_118:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 嘿……拜托啦，各位！干嘛都愁眉苦脸的？\kel
+message_119:
+  faceset: MainCharacters_Faraway
+  faceindex: 13
+  text: 看看我们又一次聚在了一起……<br>\!玛丽一定会为我们开心的！\kel
+message_120:
+  faceset: MainCharacters_Faraway
+  faceindex: 35
+  text: 是啊，你说得对……她一定会的。\her
+message_121:
+  faceset: MainCharacters_Faraway
+  faceindex: 32
+  text: 唉……\! 要是贝瑟尔也能在这儿就好了。\her
+message_122:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: ……\aub
+message_123:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: 嗯？\! 嘿，奥布里！怎么了？\kel
+message_125:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: 看起来太阳快要落山了。\!<br>你现在想去看看树屋吗，\n[8]？\her
+message_130:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: \aub哇……\! 看来你真的要搬走了呢，\n[8]？
+message_131:
+  faceset: MainCharacters_Faraway
+  faceindex: 2
+  text: \aub看到这间空空的房子，我觉得这一切都好突然。\! 但对你来说……\! 搬走这件事应该早就有了打算吧。
+message_132:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: \aub希望你在外面能找到一些平静……\! 或者说……\! 找到一些幸福。
+message_133:
+  faceset: MainCharacters_Faraway
+  faceindex: 31
+  text: \her这几年里有很多话都没说出口……\! 也有很多我们藏在心里的痛苦回忆。
+message_134:
+  faceset: MainCharacters_Faraway
+  faceindex: 42
+  text: \her但即使这样……\! 我们还能重新成为朋友，我真的很欣慰。\! 我很高兴大家都来了……\! 可以一起面对这些。
+message_135:
+  faceset: MainCharacters_Faraway
+  faceindex: 40
+  text: \her……
+message_136:
+  faceset: MainCharacters_Faraway
+  faceindex: 18
+  text: \kel没关系的，希罗。\! 我先去吧。
+message_137:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: \aub嘿，\n[8]……\! 你搬走之后……\! 你说能不能麻烦你——
+message_138:
+  text: \kel\com[2]奥布里！\! \n[8]！\! 你们要一起吗？
+message_139:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: \aub……\! 事、其实算了……\! 没什么。
+message_140:
+  faceset: MainCharacters_Faraway
+  faceindex: 31
+  text: \her这张照片在树屋里放了好久了吧。\! 颜色都褪得快看不清了。
+message_141:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel是啊……\! 也不知道它是怎么到这里的。\! 你上次和贝瑟尔一起玩是什么时候，\n[8]？

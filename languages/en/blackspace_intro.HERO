@@ -1,0 +1,228 @@
+message_0:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar嗯……\! 我们到了。
+message_1:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her大家……\! 我觉得这样不太妙。
+message_2:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar哦，希罗！别告诉我你要临阵退缩了！
+message_3:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 28
+  text: \kel拜托啦，兄弟！你都已经答应了……
+message_4:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: \aub只要我们在一起，就一定能做到！\!<br>这不是一直以来你都说的话吗？
+message_5:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her是啊，我知道……可是……
+message_6:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar别害怕，希罗。\! 我们都会陪着你的。\!<br>至少，也为了我做好吗……\! 求你了？
+message_7:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 42
+  text: \her……\! 哦……\! 那好吧。
+message_8:
+  faceset: MainCharacter_Mari
+  faceindex: 6
+  text: \mar\sinv[1]谢谢你哦，希罗~ 嘿嘿……
+message_9:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: 前面带路吧，弟弟。\mar
+message_10:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 29
+  text: \kel等一下，各位。\! 希罗呢？
+message_11:
+  faceset: MainCharacter_Mari
+  faceindex: 5
+  text: \mar真是的……他跑掉了？\!<br>我们不是好不容易才劝好他的吗？
+message_12:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 20
+  text: \kel……\! 这不像是希罗的风格。\!<br>他要走的话，一定会告诉我们的。
+message_13:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub别说了！听得我毛骨悚然……\!<br>他大概只是在野餐那边等我们吧。\!<br>我们等会儿再去找他就行！
+message_14:
+  text: 要继续穿过迷雾吗？
+message_20:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 20
+  text: \kel喂，各位……我有点不太想走了。\!<br>我开始担心起来了。
+message_21:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 8
+  text: \aub凯尔？\! 担心？\! 这完全不像你的作风啊。
+message_24:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 29
+  text: \kel只是……\! 希罗不会这样跑掉的。
+message_25:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar你确定要回去吗，凯尔？\!<br>刚才你不是还很兴奋要去看那栋空房子吗！
+message_26:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar希罗知道怎么照顾自己……\!<br>你可以相信他！
+message_27:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 22
+  text: \kel是啊……\! 也是，你说得对。
+message_28:
+  text: 要继续穿过迷雾吗？
+message_15:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub嗯……\! 那我们回去找希罗吗？
+message_16:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: \mar哦，我肯定他没事的……
+message_17:
+  faceset: MainCharacter_Mari
+  faceindex: 5
+  text: \mar再说……\! 要是他就这么丢下我们，那他活该等着！
+message_18:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar走吧，奥默里。\! 我们继续前进！
+message_40:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub\com[2]好痛……凯尔！你踩到我脚了！
+message_41:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub咦？\! 凯尔呢？
+message_42:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar嗯……你说他会不会回去找希罗了？
+message_43:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub也许吧……
+message_44:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 5
+  text: \aub你知道吗……\! 人多一点的时候，这片森林就没那么吓人了……
+message_45:
+  faceset: MainCharacter_Mari
+  faceindex: 1
+  text: \mar你是想回去了吗，奥布里？
+message_46:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 5
+  text: \aub是想回去，可是……\! 我不想一个人回去。
+message_47:
+  text: 要继续穿过迷雾吗？
+message_48:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar唉……\! 奥布里，别害怕。\! 我们一起经历了那么多事。\! 没有什么能难倒我们！
+message_49:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar就算真的发生了最坏的情况……\!<br>你要知道，我和奥默里一定会保护你的。
+message_50:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar对吧，奥默里？
+message_60:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar咦？\!奥布里呢？\!<br>真奇怪……\!她刚才还牵着我的手呢。
+message_61:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar大概大家都回去了吧……\!<br>那我们现在怎么办，奥默里？\!<br>你还想继续往前走吗？
+message_62:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: 好吧！只要你想，我就陪你走到底，老弟！\mar
+message_63:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: 可是奥默里……\!我们明明都快走到了！\mar
+message_64:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: 等回去的时候，大家都在等我们呢。\mar
+message_65:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: 我保证会保护好你！\mar
+message_70:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar怎么了，奥默里？\!你是想回去了吗？
+message_80:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar那么……\!我们终于到了。
+message_82:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar看来这里真的什么也没有呢。\!<br>不知道为什么，我有点难过。
+message_83:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar陪我坐一会儿吧，奥默里！
+message_84:
+  text: 你想和玛丽一起坐着吗？
+message_85:
+  faceset: MainCharacter_Mari
+  faceindex: 3
+  text: \mar现在只剩我们两个人了。\!<br>这样的时光已经很少有了呢，是吧？
+message_86:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar大家在一起的时候总是闹哄哄的。\!<br>有时候我会想念安静的时候。
+message_87:
+  faceset: MainCharacter_Mari
+  faceindex: 2
+  text: \mar怎么了，奥默里？你好像在想事情……
+message_88:
+  text: 下面还很深呢……\| 你要跳下去吗？
+message_89:
+  faceset: MainCharacter_Mari
+  faceindex: 5
+  text: \mar奥默里，小心！\!你刚才差点掉下去了。
+message_90:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar要小心一点哦，好吗？\!我不想再失去你一次……
+message_91:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar这里好像不太安全呢。\!<br>我们回去找大家吧。
+message_92:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar我会在外面等你！
+message_93:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar这下面看起来真的好深啊……
+message_94:
+  faceset: MainCharacter_Mari
+  faceindex: 4
+  text: \mar这里好像不太安全。\!我们回去找大家吧。
+message_95:
+  faceset: MainCharacter_Mari
+  faceindex: 0
+  text: \mar我会在外面等你！
+message_100:
+  text: 你不想跳下去。

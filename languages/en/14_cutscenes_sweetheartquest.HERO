@@ -1,0 +1,252 @@
+message_0:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: 奥默里！欢迎回来！\aub
+message_1:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: 看到没，希罗？我说过别担心吧。\!<br>奥默里总会在我们需要的时候出现！\kel
+message_2:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 你没事吧，奥默里？<br>我们都很担心你……\aub
+message_3:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: 既然你来了，我们就出发去找贝瑟尔吧！\!<br>他一直指望着我们呢！\kel
+message_4:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: 别急嘛，凯尔！ <br>我们得先确认奥默里没事才行！\aub
+message_5:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: 还是说……你和希罗自己去就好了。\aub
+message_6:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 2
+  text: 拜托了，奥默里！我们一起去探险嘛……\aub
+message_7:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: 就我们两个去！\aub
+message_8:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: 喂，你们不能把我们丢下啊！\kel
+message_9:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: 他说得对，奥布里。这件事得我们大家一起才行。\her
+message_10:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 38
+  text: 谁知道什么时候就需要别人帮忙呢。\! <br>大家在一起才更强大！\her
+message_11:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 9
+  text: 哼！我和奥默里两个人就够了。\aub
+message_12:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: 你会保护我的吧，奥默里？\aub
+message_13:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: 噫……好恶心……你俩去找个房间独处吧。\kel
+message_14:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: 好啦，奥布里。现在该认真点了。\!<br>我们去告诉玛丽，奥默里没事吧。\!<br>你知道她总是很担心他……\her
+message_15:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 8
+  text: 好啦好啦……行了吧……\!<br>我只是想逗逗她嘛……\aub
+message_30:
+  text: 哦哦，太棒了！\!这场活动我可等了好久！\!<br>今天真是个好日子！\n<SPROUT MOLE>
+message_31:
+  text: 哦哦，太赞了！\!终于，我们伟大的甜心公主就要登场了！\n<SPROUT MOLE>
+message_32:
+  text: 哎呀，哎呀！\!我激动得都快忍不住了。\!<br>这场演出一定会是最精彩的！\n<SPROUT MOLE>
+message_33:
+  text: 天哪，天哪！\!我们得快点！\! <br>我们四张第一排的\c[4]演出门票\c[0]就在这儿！\!<br>这会是我们最难忘的一天，可不能迟到！\n<SPROUT MOLE>
+message_34:
+  text: 那么……我们该往哪边走 again？\n<SPROUT MOLE>
+message_43:
+  text: \n<SPROUT MOLE>哦哦，太棒了！
+message_44:
+  text: \n<SPROUT MOLE>哦哦，太赞了！
+message_45:
+  text: \n<SPROUT MOLE>哎呀，哎呀！
+message_46:
+  text: \n<SPROUT MOLE>天哪，天哪！
+message_35:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: 啊！是一群迷路的芽鼹鼠！\! \Com[2]上吧，干掉它们！\kel
+message_36:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: 嘿，酷！这些芽鼹鼠掉了一些票！\kel
+message_37:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: 让我看看！\!<br>哦，是某种演出的前排票…… \aub
+message_38:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 0
+  text: 主演是……\! 甜心？\aub
+message_39:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: 那不是太空小子队长的前女友吗？\her
+message_40:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 2
+  text: 没错！看起来像是某种比赛之类的！\aub
+message_41:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: 要是刚好路过，我们就停下来看看吧！\! <br>毕竟我们手里可是有前排的\c[4]演出票\c[0]呢！\aub
+message_42:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 36
+  text: 嗯……\! 好吧。\!<br>要是刚好经过，我们可以去瞧瞧。\her
+message_60:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 27
+  text: 呃……\! 再想想…… 我们去别处找贝瑟尔吧。\! 这地方让我毛骨悚然。\kel
+message_61:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: 别这么胆小嘛，凯尔。\!<br>这儿那儿只不过有些蜘蛛网而已！\aub
+message_62:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: \{\quake[1]啊啊啊啊啊！！\!<br>你头发里有只蜘蛛！！\kel\quake[0]
+message_63:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 6
+  text: \{\Com[2]什-什么？ \Com[2]在哪儿？ \Com[2]快把它弄掉！！\aub\quake[0]
+message_64:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: 哈哈！开玩笑的啦！<br>现在看看谁在害怕呀！\kel
+message_65:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 8
+  text: 哼！这一点都不好玩，凯尔……\aub
+message_80:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 2
+  text: 哇，看这个巨大的舞台！<br>简直和我想象中的一样精彩！\aub
+message_81:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: 我们入座吧。<br>看起来演出就要开始了！\aub
+message_100:
+  text: 女士们、绅士鼹鼠们……\!<br>欢迎来到特别节目……\!<br>\"甜心寻心记！\"\smm
+message_101:
+  text: 在演出开始前，我们想借此机会缅怀一位激励了我们所有人的生命。\!<br>我们敬爱的领袖，古老的芽。\smm
+message_102:
+  text: 他真是一位我们无人配得上的父亲。\! <br>让我们静默片刻，以示缅怀。\smm
+message_103:
+  text: …\| …\| …\| …\| …  \smm
+message_104:
+  text: 愿他安息。\smm
+message_105:
+  text: \sinv[1]\{那么现在……\. 演出开始！！\smm
+message_106:
+  text: 上期的\"甜心寻心记\"……\!<br>我们最爱的公主殿下……\! 又一次……\! 没能看上我们任何一位合适的单身汉！\smm
+message_107:
+  text: 而这一次……\! 我们找来了三位全新的、极具魅力的参赛者！\! 他们中会有人赢得甜心的芳心吗？\! 现在就让我们来揭晓吧！\smm
+message_108:
+  text: 1号参赛者来自芽鼹鼠村！\smm
+message_109:
+  text: 他的身高是三英尺！\! 他最喜欢的食物是\c[3]豆腐\c[0]。他收藏了大量塑料火烈鸟……还喜欢在狭窄的隧道里长途散步！\smm
+message_110:
+  text: \Com[2]\{掌声欢迎1号参赛者！\smm
+message_111:
+  text: 2号参赛者嘛……没错，你们猜对了！\! <br>同样是芽鼹鼠村的本地人！\smm
+message_112:
+  text: 小心！他以三英尺又一整英寸的身高大热登场！\!<br>他的爱好包括走路、跑步和爬行！\smm
+message_113:
+  text: 他最喜欢的颜色组合是棕色和绿色，周末他都会躺在脏衣堆里打滚！<br>\!嗯……好辣。\smm
+message_114:
+  text: \Com[2]\{掌声欢迎\#2号选手！\smm
+message_115:
+  text: 接下来是截然不同的节目！\smm
+message_116:
+  text: \#3号选手远道而来，来自\c[11]异世界\c[0]！\smm
+message_117:
+  text: 他简直像是从天上掉下来的……字面意义上的！\!<br>按他和我们自己的说法，这反倒成了他的优点。\! <br>让我们为斯纳利欢呼吧！\smm
+message_118:
+  text: 现在……\! 就是大家期待已久的时刻……\smm
+message_119:
+  text: \{\sinv[1]请把灯光调暗！！\smm
+message_120:
+  text: \sinv[1]她散发着……\| 美丽…… \|她透出……\| 优雅……\|<br>她真的拥有……\| 最娇美的容颜……\smm
+message_121:
+  text: 没错！\! 大家知道我们在说谁！<br>\!她就是那个集奇妙与美好于一身的人，而她即将踏上这个舞台！\smm
+message_122:
+  text: 请……\! 献上最热烈的掌声，欢迎……<br>\!那位…… \!唯一的…… \!伟大的……\smm
+message_123:
+  text: \{\{\{\Com[2]甜心—\smm
+message_124:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 哦，不！停电了！\!<br>那我们现在该怎么办？我一定要知道接下来会发生什么！\aub
+message_125:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 36
+  text: 我们再等等吧……芽鼹鼠们肯定很快就会把电送回来的！\her
+message_126:
+  text: 救命！我们不知道该怎么办！\n<芽鼹鼠>
+message_127:
+  text: 救命！我们也不知道该怎么办！\n<芽鼹鼠>
+message_128:
+  text: 救命！\n<芽鼹鼠>
+message_129:
+  text: \{救命！！\n<芽鼹鼠>
+message_130:
+  text: \Com[2]\{\{救命！！！\n<芽鼹鼠>
+message_131:
+  text: \Com[2]\{\{\{救命！！！！\n<芽鼹鼠>
+message_132:
+  text: \quake[1]\{救\{\Com[2]命啊——\Com[2]\{救命啊！！！！！\quake[0]\n<芽鼹鼠>
+message_133:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 42
+  text: ……\! 好吧……\! 也许我们该四处看看，以防万一。\her
+message_150:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: 哇……看来停电也波及了整个\c[11]芽鼹鼠村\c[0]！\her
+message_151:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 希罗，我们现在该怎么办？\aub
+message_152:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: 别担心，奥布里。这就是我这种万能小帮手派上用场的时候了！\! 这种情况，我们大概该去找……\! 某种备用发电机！\her
+message_153:
+  text: \n<典狱鼹鼠>快点，孩子们！我们必须抓紧！
+message_154:
+  text: \n<芽鼹鼠>我们已经尽力了，典狱长！
+message_155:
+  text: \n<芽鼹鼠>我们已经是最快的了！
+message_156:
+  text: \n<芽鼹鼠>为什么还是不行！？我觉得不舒服。
+message_157:
+  text: \n<芽鼹鼠>继续跑啊，鼹鼠们！\!不流汗可什么都做不成！
+message_158:
+  text: 这根电线没插在插座上。\!要插上去吗？
+message_159:
+  text: \n<监工鼹鼠>\Com[2]我说过吧，鼹鼠们？努力终有回报！<br>\!继续跑起来！
+message_160:
+  text: \n<芽鼹鼠>呼……呼……呼……呼……
+message_161:
+  text: \n<监工鼹鼠>再快点，伙计们！\!我们必须突破极限，为更光明的明天奋斗！
+message_162:
+  text: 一个非常大、非常开心的插座。

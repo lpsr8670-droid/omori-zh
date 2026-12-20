@@ -1,0 +1,328 @@
+message_1:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: \aub等一下,我想买瓶饮料。\!<br>...\!嗯...\!不要...\!不要...\!这瓶不行...
+message_2:
+  faceset: MainCharacters_Faraway
+  faceindex: 22
+  text: \kel什么!\!你买饮料居然不要经典的\c[3]橙味乔\c[0]?\!你怎么能这样!?
+message_3:
+  faceset: MainCharacters_Faraway
+  faceindex: 4
+  text: \aub呕!你居然还喝\c[3]橙味乔\c[0]?\!甜得恶心...\!简直是给小婴儿喝的!
+message_4:
+  faceset: MainCharacters_Faraway
+  faceindex: 21
+  text: \kel哦?要是给小婴儿喝的,为什么会含...\!每罐150毫克咖啡因!?\!啧啧...做点功课吧,奥布里!
+message_5:
+  faceset: MainCharacters_Faraway
+  faceindex: 2
+  text: \aub哼...随便啦!\!谁都知道\c[3]橙味乔\c[0]难喝得要命。\!你大概是全世界唯一买这种垃圾的人。
+message_6:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: \kel嘿,你这可就人身攻击了!\!竟敢侮辱我亲爱的朋友\c[3]橙味乔\c[0]!\!你上次喝它是什么时候的事!?\!呃...我证明给你看!
+message_7:
+  faceset: MainCharacters_Faraway
+  faceindex: 6
+  text: \aub凯尔!\!你-你在干什么!?
+message_8:
+  faceset: MainCharacters_Faraway
+  faceindex: 6
+  text: \aub...
+message_9:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel喂...\!这罐子的包装是五年前的设计吧...\!而且...它...\!过期了...
+message_10:
+  faceset: MainCharacters_Faraway
+  faceindex: 2
+  text: \aub我早说了...\!根本没人买这种东西...
+message_11:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel别担心,我亲爱的朋友\c[3]橙味乔\c[0]...\!无论如何,我都会把你喝掉!
+message_12:
+  text: 咕咚咕咚咕咚
+message_13:
+  faceset: MainCharacters_Faraway
+  faceindex: 25
+  text: \kel\sinv[1]嗯~~~~~~...\!好喝...\sinv[0]
+message_14:
+  faceset: MainCharacters_Faraway
+  faceindex: 5
+  text: \aub你...\!真恶心...
+message_15:
+  faceset: MainCharacters_Faraway
+  faceindex: 15
+  text: \kel嘿嘿...
+message_16:
+  faceset: MainCharacters_Faraway
+  faceindex: 2
+  text: \aub而-而且你还欠我一块钱!
+message_17:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel知道啦知道啦...\!回头再给你!
+message_30:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: \aub嗨,玛丽...\!又是我。\!这次是我和\n[8]、凯尔、希罗一起来的。
+message_31:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel奥布里,你经常来玛丽墓前吗?
+message_32:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: \aub嗯...我一直有在来,虽然有些日子挺难的。\!<br>你们偶尔也会来吧...对吧?
+message_33:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: \kel隔一段时间来一次。\!<br>不过我可能该来得更勤一点...
+message_41:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: \kel嘿，希罗。\! 你感觉怎么样？
+message_34:
+  faceset: MainCharacters_Faraway
+  faceindex: 31
+  text: \her……我没事。\! 很高兴我们都能来见她。
+message_35:
+  faceset: MainCharacters_Faraway
+  faceindex: 31
+  text: \her玛丽……\! 对不起，我到现在都没来看过你。\!<br>我想……是我太自私了……
+message_36:
+  faceset: MainCharacters_Faraway
+  faceindex: 31
+  text: \her已经过了这么久，可我还是比任何时候都想你。\!<br>我……\! 对不起，我没在你身边。
+message_42:
+  faceset: MainCharacters_Faraway
+  faceindex: 40
+  text: \her我只是……\! 真的很抱歉……
+message_37:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: \aub希罗……\! 你别对自己这么苛刻。
+message_38:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: \kel就是……只要你需要，我们都在。
+message_39:
+  faceset: MainCharacters_Faraway
+  faceindex: 29
+  text: \her呵……\! 谢了，你们……\! 别太为我担心了，好吗？
+message_40:
+  text: 要和玛丽一起野餐吗？
+message_50:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: \kel嘿，奥布里！
+message_51:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: \aub干嘛啊，凯尔？
+message_52:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel我最近一直在想……\! 我们老是吵架，对吧？
+message_53:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: \aub是啊……
+message_54:
+  faceset: MainCharacters_Faraway
+  faceindex: 13
+  text: \kel但就算闹成这样，我们还是朋友，对吧？
+message_55:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: \aub是啊……\! 我想是的……
+message_56:
+  faceset: MainCharacters_Faraway
+  faceindex: 16
+  text: \kel咦……这不是很奇怪吗？
+message_57:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: \aub也许吧……\! 我也说不好……
+message_58:
+  faceset: MainCharacters_Faraway
+  faceindex: 29
+  text: \her呵呵……\! 哎呀，你们两个……\! 这说明你们俩相处得特别自在啊。
+message_59:
+  faceset: MainCharacters_Faraway
+  faceindex: 30
+  text: \her有点羡慕你们，认识这么久了还能这么直白。\! 我觉得这真的很珍贵。
+message_60:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel是吗？\! 我正想说我觉得挺烦人的呢……
+message_61:
+  faceset: MainCharacters_Faraway
+  faceindex: 3
+  text: \aub……\! 呃……\! 你真是个笨蛋。
+message_80:
+  faceset: MainCharacters_Faraway
+  faceindex: 18
+  text: \kel是时候彻底证明谁才是更高的哥哥了！
+message_81:
+  faceset: MainCharacters_Faraway
+  faceindex: 38
+  text: \her又来，凯尔？\! 我以为这事早就翻篇了呢！
+message_82:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: \kel来吧，希罗！\! 像以前那样背靠背站好！
+message_83:
+  faceset: MainCharacters_Faraway
+  faceindex: 18
+  text: \kel那么 \n[8]……\! 我们谁更高？
+message_84:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel哈哈哈！看来我终于成了更高的哥哥！
+message_85:
+  faceset: MainCharacters_Faraway
+  faceindex: 22
+  text: \kel哇……\! 我的人生好圆满……\! 却又这么空虚……
+message_86:
+  faceset: MainCharacters_Faraway
+  faceindex: 30
+  text: \her看来我不在的这段时间，你真的长大了。\!<br>可惜成绩还是不太行啊……
+message_87:
+  faceset: MainCharacters_Faraway
+  faceindex: 21
+  text: \kel你这也太过分了，希罗！\! 聪明又不是全部！
+message_88:
+  faceset: MainCharacters_Faraway
+  faceindex: 29
+  text: \her呵，呵……我只是逗你玩……\! 我觉得你也很聪明，凯尔！\! 以你自己的方式聪明……
+message_89:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel哈哈！就是嘛，我就这么觉得！
+message_90:
+  faceset: MainCharacters_Faraway
+  faceindex: 29
+  text: \her那个……抱歉啦，凯尔。\! 明年一定更走运……
+message_91:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \kel唉……\! 我本来还确信这次肯定能长高的……
+message_92:
+  faceset: MainCharacters_Faraway
+  faceindex: 37
+  text: \her都是你喝的那些\c[3]橙子乔\c[0]害的！\! 你不知道咖啡因会让人长不高吗？
+message_93:
+  faceset: MainCharacters_Faraway
+  faceindex: 22
+  text: \kel哎呀，别都怪橙子乔啦！\! 只要配上适量的牛奶就能中和了！
+message_94:
+  faceset: MainCharacters_Faraway
+  faceindex: 25
+  text: \kel可是……我真的超讨厌牛奶。\! 也许我可以把它们混在一起喝掉……
+message_95:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel你就等着瞧吧...\! 明年一定行，希罗！\!<br>明年就是那一年！我有种强烈的预感！
+message_96:
+  text: 凯尔
+message_97:
+  text: 希罗
+message_110:
+  faceset: MainCharacters_Faraway
+  faceindex: 16
+  text: \kel嘿，\n[8]……我刚想起了一件事。
+message_111:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: \kel还记得我们小时候吗？你和我半夜偷偷溜出家门，跑去\c[11]趣味屋\c[0]玩？
+message_112:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: \kel第二天早上我们总是起不来去上学，希罗和玛丽老是问我们为什么看起来那么累。
+message_113:
+  faceset: MainCharacters_Faraway
+  faceindex: 13
+  text: \kel我敢肯定他们早就怀疑了，但还好他们从没告诉我们的妈妈……
+message_114:
+  faceset: MainCharacters_Faraway
+  faceindex: 15
+  text: \kel我们那时候真是够大胆的，哈？哈哈……
+message_115:
+  faceset: MainCharacters_Faraway
+  faceindex: 15
+  text: \kel总之，我们该去把我妈交代的差事办完了……！\! 她等了一整天了！
+message_130:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: \aub嘿，\n[8]……\! 对不起，我之前对你那么凶。
+message_131:
+  faceset: MainCharacters_Faraway
+  faceindex: 2
+  text: \aub我看到你，一下子愣住了……\! 虽然这理由听起来挺烂的。
+message_132:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: \aub希望你这段时间过得还好……\! 我知道那些事对你来说一定很难熬。
+message_133:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: \aub有时候我觉得，本该陪在你身边的人是我。
+message_137:
+  faceset: MainCharacters_Faraway
+  faceindex: 2
+  text: \aub我不知道我们能不能真的走出玛丽离世的阴影……\! 但慢慢来也没关系。
+message_138:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: \aub允许自己去感受每一种情绪……\! 然后耐心一点。
+message_134:
+  faceset: MainCharacters_Faraway
+  faceindex: 1
+  text: \aub总、总之，我只是想让你知道……\! 我还是很在乎你的。
+message_135:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: \aub自从见到你之后我就一直在想，你看起来有点苍白……\! 而且好像也瘦了。
+message_136:
+  faceset: MainCharacters_Faraway
+  faceindex: 1
+  text: \aub你搬走以后，答应我多出门走走，好吗？
+message_140:
+  faceset: MainCharacters_Faraway
+  faceindex: 38
+  text: \her嘿，快看！你们还记得这里吗？\! 就在我们遇见你的那个地方附近，奥布里。
+message_141:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: \aub呃、嗯，怎么了？
+message_142:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel哦，我想起来了！\! 你在人行道上哭，因为你的鞋丢了。
+message_143:
+  faceset: MainCharacters_Faraway
+  faceindex: 13
+  text: \kel\sinv[1]啊……好可爱的小奥布里，戴着她的粉色小蝴蝶结！\!<br>我记得她，就像昨天才发生的一样……
+message_144:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: \aub哼！你觉得我很可爱，是吧？
+message_145:
+  faceset: MainCharacters_Faraway
+  faceindex: 10
+  text: \aub所以你才老是欺负我吗？
+message_146:
+  faceset: MainCharacters_Faraway
+  faceindex: 22
+  text: \kel哈-哈？你这想法是从哪来的？
+message_147:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: \kel\com[2]我们小时候我从来没欺负过你！
+message_148:
+  faceset: MainCharacters_Faraway
+  faceindex: 3
+  text: \aub嗯哼……\! 是啊，凯尔。

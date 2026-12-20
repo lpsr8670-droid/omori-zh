@@ -1,0 +1,12 @@
+message_0:
+  text: \n<MUSH>你好，陌生人。\!我是MUSH，我一生的梦想就是被吃掉、被好好享用。\! <br>你愿意终于实现我的愿望，把我吃掉吗？
+message_1:
+  text: \n<MUSH>哦，谢谢你，陌生人。\!<br>你不知道我有多么感激！
+message_2:
+  text: \c[3]MUSH\c[0]被咀嚼着，满心都是兴奋。
+message_3:
+  text: \c[3]MUSH\c[0]赋予了1点心、1点果汁、1点攻击力、1点防御力、1点速度和1点运气！
+message_5:
+  text: 你获得了\c[3]MUSH\c[0]。
+message_4:
+  text: \n<MUSH>哦……\!那好吧。

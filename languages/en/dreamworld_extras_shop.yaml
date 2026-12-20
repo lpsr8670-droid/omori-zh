@@ -1,0 +1,330 @@
+message_1:
+  text: \n<JASH>我是多才多艺的贾须，各行各业样样精通。<br>\!今天想需要点什么？
+message_2:
+  text: \n<JASH>感谢您的惠顾。
+message_3:
+  text: \n<JASH>你的蛤币不够。
+message_4:
+  text: \n<JASH>我是多才多艺的贾须，各行各业样样精通。
+message_5:
+  text: \n<JASH>请稍等，这位客人。\!在走之前……<br>我想感谢您成为贾须的顾客。
+message_6:
+  text: \n<JASH>请收下这个\c[13]促销标签\c[0]。\!在这里你拿不到任何折扣，但我相信它总能派上用场。
+message_7:
+  text: 你获得了\c[13]促销标签\c[0]。
+message_203:
+  text: \n<SNO-CONE JASH>你的蛤币不够。
+message_204:
+  text: \n<SNO-CONE JASH>我是多才多艺的贾须，各行各业样样精通。
+message_205:
+  text: \n<SNO-CONE JASH>请稍等，这位客人。\!在走之前……<br>我想感谢您成为贾须的顾客。
+message_206:
+  text: \n<SNO-CONE JASH>请收下这个\c[13]促销标签\c[0]。\!在这里你拿不到任何折扣，但我相信它总能派上用场。
+message_213:
+  text: \n<TOFU JASH>你的蛤币不够。
+message_214:
+  text: \n<TOFU JASH>我是多才多艺、行行精通的JASH。
+message_215:
+  text: \n<TOFU JASH>请稍等，先生或女士。\! 在离开之前……<br>我想感谢您光临JASH的小店。
+message_216:
+  text: \n<TOFU JASH>请收下这张\c[13]促销标签\c[0]。\! 在我这里可拿不到什么折扣，但我相信它总能派上用场的。
+message_223:
+  text: \n<LEMON JASH>你的蛤币不够。
+message_224:
+  text: \n<LEMON JASH>我是多才多艺、行行精通的JASH。
+message_225:
+  text: \n<LEMON JASH>请稍等，先生或女士。\! 在离开之前……<br>我想感谢您光临JASH的小店。
+message_226:
+  text: \n<LEMON JASH>请收下这张\c[13]促销标签\c[0]。\! 在我这里可拿不到什么折扣，但我相信它总能派上用场的。
+message_233:
+  text: \n<DEALER JASH>你的蛤币不够。
+message_234:
+  text: \n<DEALER JASH>我是多才多艺、行行精通的JASH。
+message_235:
+  text: \n<DEALER JASH>请稍等，先生或女士。\! 在离开之前……<br>我想感谢您光临JASH的小店。
+message_236:
+  text: \n<DEALER JASH>请收下这张\c[13]促销标签\c[0]。\! 在我这里可拿不到什么折扣，但我相信它总能派上用场的。
+message_243:
+  text: \n<PARTY JASH>你的蛤币不够。
+message_244:
+  text: \n<PARTY JASH>我是多才多艺、行行精通的JASH。
+message_245:
+  text: \n<PARTY JASH>请稍等，先生或女士。\! 在离开之前……<br>我想感谢您光临JASH的小店。
+message_246:
+  text: \n<PARTY JASH>请收下这张\c[13]促销标签\c[0]。\! 在我这里可拿不到什么折扣，但我相信它总能派上用场的。
+message_247:
+  text: \n<SMUGGLER JASH>请稍等，先生或女士。\! 在离开之前……<br>我想感谢您光临JASH的小店。
+message_248:
+  text: \n<SMUGGLER JASH>请收下这张\c[13]促销标签\c[0]。\! 在我这里可拿不到什么折扣，但我相信它总能派上用场的。
+message_10:
+  text: \who嘘……\! 喂！\! 喂……
+message_11:
+  text: \who说你呢！\! 对，就是你，那边那个！
+message_12:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub呃……\! 奥默里……\! 我觉那个邮筒好像在跟我们说话……\! <br>我们要不要过去看看……
+message_13:
+  text: \mai是啊，是啊！你好，尊贵的顾客……<br>欢迎光临小店！请买点什么吧！\}\sinv[1]咯咯咯……
+message_14:
+  text: \mai是啊，是啊！你好，尊贵的顾客……<br>欢迎光临小店！请买点什么吧！\}\sinv[1]咯咯咯……
+message_15:
+  text: \mai谢谢你，尊贵的顾客！\!<br>我衷心感谢您的光顾。<br>\}\sinv[1]咯咯咯……
+message_16:
+  text: \mai多谢惠顾！
+message_17:
+  text: \mai我可得让你知道，我最讨厌只看不买的人……
+message_18:
+  text: \mai等一下……\!<br>你的蛤币不够买这个！\!<br>你以为我开的是什么？慈善机构吗！？
+message_19:
+  text: \mai\Com[2]你以为我开的是什么？慈善机构吗！？
+message_184:
+  text: \mai一共是<SHOPTOTAL>\G。
+message_185:
+  text: \mai这个东西你已经装不下了……\! 先扔掉别的什么东西吧！
+message_186:
+  text: 你要买几个？\^
+message_187:
+  text: 你要卖几个？\^
+message_188:
+  text: \mai拿你的货来换，我出这个价……\! 怎么样？
+message_189:
+  text: \mai什么？谈了这么多你就这么走掉了！？
+message_200:
+  text: \mai啊，这不是希罗嘛，我最喜欢的帅哥顾客！给你打折是永远的！所以……买点什么吧！ \}\sinv[1]呵呵呵……
+message_70:
+  text: \mai嘿，你们几个小家伙！想不想看看这根\c[13]泳池浮条\c[0]？\!<br>它看着平平无奇，但说不定会是一件非常强力的武器哦！
+message_71:
+  text: \mai就算知道了这些……\! 我基本上等于是以5000蛤币这个便宜得不能再便宜的价格卖给你啦！
+message_72:
+  text: \mai那个价格的话，你简直就是在抢我了！
+message_73:
+  text: \mai你觉得怎么样？\! 你想要吗？\$
+message_74:
+  text: \mai太好了！\! 请一定要好好珍惜它！\! <br>\}\sinv[1]咯咯咯……\LECLEAR
+message_75:
+  text: \mai哦，原来是这样……\! 但是这个\c[13]泳池浮条\c[0]可是很稀有、很珍贵的……\!<br>你就考虑考虑吧！\! 要不我把条件再给你优惠一点，价格降到2,500蛤币怎么样？
+message_76:
+  text: \mai这个听起来怎么样？\!你想要吗？\$
+message_77:
+  text: \mai你……\! \Com[2]你还是不想要吗？？\!<br>\QUAKE[1]这个价格都不要！？\QUAKE[0]
+message_78:
+  text: \mai可恶……哼……
+message_79:
+  text: \mai好吧，好吧... \!我真的在偷工减料了，不过还是继续吧...
+message_80:
+  text: \mai准备好接受这辈子最划算的交易吧！<br>1000蛤币，爱买不买！\$
+message_81:
+  text: \mai你...\! 你真是个硬骨头...
+message_82:
+  text: \mai呼...\! 怎么样...\! 500 蛤币...\$
+message_83:
+  text: \mai250蛤币？\$
+message_84:
+  text: \mai你知道吗……\! \Com[2]好吧！\!<br>我都不知道自己干嘛这么拼命……
+message_85:
+  text: \mai既然你不买这根 \c[13]泳池浮棒\c[0]，那就直接拿走好了！
+message_87:
+  text: \mai快把这东西扔掉...\! 我再也不想看到它了！
+message_88:
+  text: 你得到了 \c[13]泳池浮棒\c[0]。
+message_95:
+  text: \n<GOOMAN>嘿，说你呢！\! 没错，就是那个一脸严肃的家伙！
+message_96:
+  text: \n<GOOMAN>嘿，说你呢！\! 对，就是那个戴漂亮蝴蝶结的！
+message_97:
+  text: \n<GOOMAN>喂，说你呢！\! 对，就是那个个子矮的！
+message_98:
+  text: \n<古曼>嘿，说你呢！\! 对，就是那个脸蛋漂亮的小子！
+message_99:
+  text: \n<GOOMAN>要不要来一瓶货真价实、纯天然的\c[3]瓶装水\c[0]？\!我们正在清仓大甩卖！
+message_100:
+  text: \n<GOOMAN>只要\v[635]个蛤币，这瓶\c[3]瓶装水\c[0]就是你的了！\!怎么样，你要不要？\$
+message_101:
+  text: \n<GOOMAN>只要\v[635]个蛤币，这瓶\c[3]瓶装水\c[0]就是你的了！\!怎么样，你要不要？\$
+message_102:
+  text: \n<GOOMAN>\sinv[1]太好了！\!\sinv[0]这瓶\c[3]瓶装水\c[0]拿去，它是你的了！
+message_103:
+  text: \n<GOOMAN>好吧……\!但你一定会后悔错过这个一生难遇的机会！
+message_104:
+  text: \n<GOOMAN>还在找\c[3]瓶装水\c[0]吗？\!<br>我这儿可能还有存货……
+message_105:
+  text: \n<GOOMAN>你的蛤币不够……
+message_106:
+  text: \n<GOOMAN>请慢用你的\c[3]瓶装水\c[0]！
+message_107:
+  text: \n<GOOMAN>你的蛤币不够……
+message_108:
+  text: \n<GOOMAN>哦……所以\sinv[1]现在\sinv[0]你想买\c[3]瓶装水\c[0]了？
+message_109:
+  text: \n<GOOMAN>很遗憾，从咱们上次谈过之后价格涨了……现在是\v[635]了，不过我还是希望你能接受我的报价！嘿嘿……\$
+message_94:
+  text: 你得到了\c[3]瓶装水\c[0]。
+message_110:
+  text: \n<SNO-CONE JASH>我是身怀绝技、多才多艺的贾什先生。<br>\!今天能为您做些什么？
+message_111:
+  text: \n<SNO-CONE JASH>感谢您的惠顾。
+message_112:
+  text: \n<SNO-CONE JASH>我尊重您的决定。
+message_113:
+  text: \n<SNO-CONE JASH>看起来您的蛤币不太够……
+message_114:
+  text: \n<SNO-CONE JASH>太好了！一共是 <SHOPTOTAL>\G。
+message_115:
+  text: \n<SNO-CONE JASH>您已经装不下这个了……
+message_116:
+  text: 您要买几个？\^
+message_117:
+  text: 您要卖几个？\^
+message_118:
+  text: \n<SNO-CONE JASH>棒了！\!您要的这些一共是这个价！
+message_119:
+  text: \n<SNO-CONE JASH>我尊重您的决定。
+message_120:
+  text: \n<TOFU JASH>您好，先生或女士。有兴趣买些上好的\c[3]豆腐\c[0]吗？\!只要整整1个蛤币。\$
+message_121:
+  text: \n<TOFU JASH>感谢您的惠顾。
+message_122:
+  text: \n<TOFU JASH>我尊重您的决定。
+message_123:
+  text: \n<TOFU JASH>您连区区1个蛤币都没有？\!我真替您感到难过。\!这块\c[3]豆腐\c[0]还是送给您吧。
+message_124:
+  text: \n<TOFU JASH>太好了！一共是 <SHOPTOTAL>\G。
+message_125:
+  text: \n<TOFU JASH>您装不下那个了！
+message_126:
+  text: 你要买几个？\^
+message_127:
+  text: 你要卖几个？\^
+message_128:
+  text: \n<TOFU JASH>妙极了。\!你买的东西一共是这个价钱！
+message_129:
+  text: \n<TOFU JASH>我尊重你的决定。
+message_130:
+  text: \n<LEMON JASH>您好，欢迎光临。\!不好意思，\c[4]火车票\c[0]已经卖光了，不过我们还有\c[3]柠檬汁\c[0]。\!要来点\c[3]柠檬汁\c[0]吗？
+message_131:
+  text: \n<LEMON JASH>感谢您的光临。
+message_132:
+  text: \n<LEMON JASH>我尊重你的决定。
+message_133:
+  text: \n<LEMON JASH>看来你的蛤币不太够……
+message_134:
+  text: \n<LEMON JASH>太好了！总共是<SHOPTOTAL>\G。
+message_135:
+  text: \n<LEMON JASH>你的背包放不下那么多！
+message_136:
+  text: 你要买几个？\^
+message_137:
+  text: 你要卖几个？\^
+message_138:
+  text: \n<LEMON JASH>妙极了。\!你买的东西一共是这个价钱！
+message_139:
+  text: \n<LEMON JASH>我尊重你的决定。
+message_140:
+  text: \n<PARTY JASH>我是多才多艺、身兼数职的JASH。<br>\!今天需要点什么？
+message_141:
+  text: \n<PARTY JASH>感谢您的光临。
+message_142:
+  text: \n<PARTY JASH>真是扫兴……
+message_143:
+  text: \n<PARTY JASH>看来你的蛤币不太够……
+message_144:
+  text: \n<PARTY JASH>太好了！总共是<SHOPTOTAL>\G。
+message_145:
+  text: \n<PARTY JASH>你的背包放不下那么多！
+message_146:
+  text: 你要买几个？\^
+message_147:
+  text: 你要卖几个？\^
+message_148:
+  text: \n<PARTY JASH>妙极了。\!你买的东西一共是这个价钱！
+message_149:
+  text: \n<PARTY JASH>我尊重你的决定。
+message_170:
+  text: \n<DEALER JASH>我是多才多艺、身兼数职的JASH。<br>\!今天需要点什么？
+message_171:
+  text: \n<DEALER JASH>感谢您的光临。
+message_172:
+  text: \n<DEALER JASH>这么好的买卖你也要拒绝？\!真可惜……
+message_173:
+  text: \n<DEALER JASH>看来你的蛤币不太够……
+message_174:
+  text: \n<DEALER JASH>好极了。一共是<SHOPTOTAL>\G。
+message_175:
+  text: \n<DEALER JASH>你没地方放了……
+message_176:
+  text: 你要买几个？\^
+message_177:
+  text: 你要卖几个？\^
+message_178:
+  text: \n<DEALER JASH>好极了\。\! 你要买的东西总共是这个数！
+message_179:
+  text: \n<DEALER JASH>我尊重你的决定。
+message_150:
+  text: \n<ELEANOR>欢迎光临\c[11]芥末潜艇堡\c[0]！\! 请问要点什么？
+message_151:
+  text: \n<ELEANOR>这次不买东西吗？\!<br>没问题！欢迎下次再来！
+message_152:
+  text: \n<ELEANOR>这可是我们的招牌！\! 一共是<SHOPTOTAL>\G。
+message_193:
+  text: \n<ELEANOR>谢谢惠顾，祝你今天愉快！
+message_194:
+  text: \n<ELEANOR>这可是我们的招牌！\! 这个怎么样？
+message_195:
+  text: \n<ELEANOR>你没地方放了……
+message_196:
+  text: 你要买几个？\^
+message_197:
+  text: 你要卖几个？\^
+message_198:
+  text: \n<ELEANOR>没问题，亲爱的！\! 你要买的东西总共是这个数！
+message_199:
+  text: \n<ELEANOR>抱歉……\! 你的蛤币不够……
+message_160:
+  text: 一台自动贩卖机。\!<br>要花100蛤币买一瓶\c[3]美味汽水\c[0]吗？\$
+message_162:
+  text: 你的蛤币不够。
+message_164:
+  text: 你的口袋里放不下那么多东西。
+message_163:
+  text: 自动贩卖机掉出了一瓶冰凉的\c[3]美味汽水\c[0]！
+message_161:
+  text: 一台自动贩卖机。\!<br>什么都卖光了。
+message_250:
+  text: \n<SMUGGLER JASH>我走私被关过地牢，但这老毛病还是改不掉。
+message_251:
+  text: \n<SMUGGLER JASH>明智的选择！
+message_252:
+  text: \n<SMUGGLER JASH>我尊重你的决定。
+message_253:
+  text: \n<SMUGGLER JASH>看来你的蛤币不够……
+message_254:
+  text: \n<SMUGGLER JASH>痛快！一共是<SHOPTOTAL>\G。
+message_255:
+  text: \n<SMUGGLER JASH>你没地方放那个了！
+message_256:
+  text: 你要买几个？\^
+message_257:
+  text: 你要卖多少个？\^
+message_258:
+  text: \n<走私贩贾什>很好。\! 你买的东西总共是这个数！
+message_259:
+  text: \n<走私贩贾什>我尊重你的决定。
+message_300:
+  text: 一个可疑的蓝色邮箱。
+message_350:
+  text: \n<GOOMAN>你看起来想要点新鲜的\c[3]牛奶\c[0]，刚从\c[11]海牛农场\c[0]挤出来的！\! 最新鲜的\c[3]牛奶\c[0]，只要500蛤币就能让你神清气爽！\$
+message_351:
+  text: \n<古曼>这可是最新鲜的！
+message_352:
+  text: \n<古曼>想和这个独一无二的手工纸板立牌合影吗？\! 只要100蛤币！\$
+message_353:
+  text: \n<古曼>太好了，谢谢。\! 就在那边，想用的话随便用。
+message_354:
+  text: \n<古曼>我这里有非常、非常独特的\c[3]汽水\c[0]，是用最上等的\c[3]屁桃\c[0]做的。\! 我说的是世界闻名的\c[3]屁桃汽水\c[0]，现在只要600蛤币就能买到！\$
+message_355:
+  text: \n<古曼>你一定会爱上这个味道的。\! 因为里面有屁股！我是说好的那种屁股。
+message_356:
+  text: \n<古曼>你看起来很喜欢刺激。\! 我这儿有些质量不错的\c[5]炸药\c[0]正等着被用上……\! 而且只要1500蛤币。\! 有兴趣吗？\$
+message_357:
+  text: \n<古曼>想开始爆破的时候随时回来找我！

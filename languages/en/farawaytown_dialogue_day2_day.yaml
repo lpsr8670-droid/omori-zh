@@ -1,0 +1,168 @@
+message_0:
+  faceset: MainCharacters_Faraway
+  faceindex: 2
+  text: \aub...
+message_1:
+  text: 奥布里一直低着头，不肯从盘子上抬起眼来。
+message_10:
+  faceset: MainCharacter_Basil
+  faceindex: 32
+  text: \bas嗨、嗨... 凯尔...\! 嗨... \!\n[8]...
+message_11:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: \kel嘿，贝瑟尔？很高兴看到你出门了！\!<br>昨天之后你感觉好点了吗？
+message_12:
+  faceset: MainCharacter_Basil
+  faceindex: 35
+  text: \bas诶？\! 昨、昨天？\! <br>你、你是什么意思？
+message_13:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \kel你肚子疼得厉害，对吧？\!<br>所以你必须跑去厕所...
+message_14:
+  faceset: MainCharacter_Basil
+  faceindex: 35
+  text: \bas啊、啊...\! 哦，对...\!<br>嗯，我现在好多了。
+message_15:
+  faceset: MainCharacters_Faraway
+  faceindex: 13
+  text: \kel你今天想和我们一起玩吗？\! \n[8]待在这里的时间不多了，你知道的...
+message_16:
+  faceset: MainCharacter_Basil
+  faceindex: 34
+  text: \bas...\! 我不知道...
+message_17:
+  faceset: MainCharacter_Basil
+  faceindex: 33
+  text: \bas明、明天再说吧...
+message_18:
+  faceset: MainCharacter_Basil
+  faceindex: 43
+  text: \bas对不起...
+message_19:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel啊... 别担心。\! 你不用勉强自己。<br>\!我们以后随时都能再聚！
+message_20:
+  faceset: MainCharacter_Basil
+  faceindex: 34
+  text: \bas...\! 嗯，你说得对...\! 那、那好吧...
+message_21:
+  faceset: MainCharacter_Basil
+  faceindex: 33
+  text: \bas那就回头见吧...
+message_30:
+  text: \n<ANGEL>\Com[2]\SINV[1]呼哇\{啊啊\{啊\{啊啊啊啊!!
+message_31:
+  text: \n<ANGEL>\n[8]和凯尔！你们在这儿干什么！？\!<br>难道不知道别人吃饭的时候打扰人家很没礼貌吗！？
+message_40:
+  text: \n<CHARLIE>\}你-你好...
+message_50:
+  text: \n<KIM>\sinv[1]呸~~~~...\sinv[0] 是个书呆子！\!<br>嘀咕，嘀咕...别来烦我们！<br>我们今天可没空理你！
+message_60:
+  text: \n<THE MAVERICK>啊...\! 我的舌头...
+message_70:
+  text: \n<VANCE>啊呜...\! 啊呜...\! 啊呜...\! 啊呜...\! 啊呜...\! 啊呜...\! 啊呜...\! 啊呜...\! 披萨...\! 啊呜...\! 啊呜...\! 啊呜...\! 啊呜...\! 啊呜...\! 啊呜...\! 啊呜...\! 啊呜...
+message_80:
+  text: \n<ARTIST>唉...\! 卢卡斯...\! 别这样让我担心...
+message_90:
+  text: \n<SHORT HAIR GIRL>天呐...\! 我的意中人就坐在那边...\!<br>我该怎么办？该怎么办？\!<br>冷静，贝贝... 你要保持镇定！
+message_100:
+  text: \n<FASHIONABLE MOM>我大女儿今晚就放假从大学回家了！\!<br>她肯定知道现在时兴什么、什么才够酷...
+message_101:
+  text: \n<FASHIONABLE MOM>呵呵！我迫不及待想跟她聊聊近况了！
+message_110:
+  text: \n<RECYCULTIST>兄弟姐妹们...<br>\!我们都必须接受，我们就是\c[4]垃圾\c[0]。
+message_111:
+  text: \n<RECYCULTIST>但是... 虽然我们是\c[4]垃圾\c[0]...\!<br>只要我们还能降解，我们就还有救。
+message_120:
+  text: \n<看起来聪明的男孩>\{\SINV[1]这也太好玩了！！\SINV[0]
+message_130:
+  text: \n<校长>\}正如我刚才所说...\!你敢相信吗...\!还有她...\!然后呢...\!嗯哼...
+message_140:
+  text: \n<老胡子>最近空气里有点不对劲...\!<br>那些灵魂...它们在嚎叫。
+message_141:
+  text: \n<老胡子>听起来像是在筹备一场欢迎派对...\!<br>附近可能有人很快就要加入它们了。
+message_142:
+  text: \n<老胡子>咦?干嘛那种表情?<br>你觉得我疯了吗还是怎么着?
+message_143:
+  text: \n<老胡子>别这么快下结论嘛!\!<br>你要是见过我见过的东西,你也会信的!
+message_150:
+  text: \n<包子头奶奶>又见面啦!\!真得再谢谢你昨天帮我拿药...\!你知道吗,你们这些孩子让我想起我两个儿子小时候!
+message_151:
+  text: \n<包子头奶奶>那俩个性子完全不同,感情却特别好。\!大家总说他们正好互补...呵...呵...
+message_152:
+  text: \n<包子头奶奶>别看这样,我今年都64岁啦!\!我一辈子生了七个孩子,不过除了大儿子和小女儿,其他人都搬出去了。
+message_153:
+  text: \n<包子头奶奶>不过我大儿子从不出房门,所以他大概永远都不会出来了...
+message_160:
+  text: \n<美国大叔>呼...\!做肉饼真是累人...\!不过等我一口咬下那鲜嫩多汁的汉堡,那就\sinv[1]完全\sinv[0]值了。
+message_161:
+  text: \n<美国大叔>嗯...\!我几乎已经尝到那个味道了...
+message_162:
+  text: \n<美国大妈>\Com[2]亲爱的,注意点!\!肉饼要糊了!
+message_163:
+  text: \n<美国大叔>哦糟糕!\!谢啦,老婆。好险!
+message_170:
+  text: \n<美国大妈>真是适合野餐的好天气!\!<br>我带了我的拿手菜...鸡肉派、柠檬派,当然,还有我世界闻名的苹果派!
+message_180:
+  text: \n<可爱女孩>我在\c[11]糖果店\c[0]打工，不过休息的时候我喜欢来这里！\! 这里总有新鲜的东西可看，所以我从来不觉得无聊。
+message_190:
+  text: \n<眼镜男>...
+message_200:
+  text: \n<赫克托>\Com[2]汪！ \{汪！ \{汪！\}\} 汪！\! \Com[2]\{汪！ \}汪！ \}汪？<br>\!(我是只好狗吗？)
+message_210:
+  text: \n<皱纹额头>嘿，伙计们！真高兴见到你们。\! 最近出现的这些新回收教徒，让这一带有了不小的变化！
+message_211:
+  text: \n<皱纹额头>我第一次见到这么多人主动去捡\c[4]垃圾\c[0]！\! 我的工作轻松多了……哈哈……
+message_212:
+  text: \n<皱纹额头>不过他们总让人觉得有点可疑……
+message_220:
+  text: \n<小女孩>\SINV[1]跳！ \!\}再跳一下\{跳！ \!\}再跳一下\{跳！ \!\}再跳一下\{跳！\SINV[0]
+message_230:
+  text: \n<THICK EYEBROWS>嗨妈，你今天好吗？
+message_231:
+  text: \n<OTHERMART LADY>有点忙，但还可以! JOY 好吗?
+message_232:
+  text: \n<THICK EYEBROWS>她正在读书... 很努力!
+message_233:
+  text: 你完全听不懂他们在说什么。
+message_240:
+  text: \n<双马尾女士>我们正在贴新墙纸呢……\!<br>贴完之后，我们打算去\c[11]其他超市\c[0]买点明天要用的食材……\! 忙得很，忙得很！
+message_250:
+  faceset: MainCharacters_Faraway
+  faceindex: 16
+  text: \kel糟糕……\! 嘿……\! 呃……\! \n[8]……\! 我们去别的地方吧！
+message_251:
+  text: \n<凯尔的爸爸>\Com[2]凯尔！儿子，是你吗？\! 你来这儿干什么？\!<br>你不是该去帮你妈妈跑腿吗？
+message_252:
+  faceset: MainCharacters_Faraway
+  faceindex: 16
+  text: \kel哦，爸爸好！我没看到您在那儿！嘿嘿……
+message_253:
+  faceset: MainCharacters_Faraway
+  faceindex: 16
+  text: \kel快走吧，\n[8]……我们不是还有件特别重要的事要去办吗？\! 对……我们该走了！\! 可不能迟到！
+message_254:
+  text: \n<凯尔的爸爸>哦，那好吧。回头见，小子！
+message_260:
+  text: \n<红眼镜女士>\}就像我们那次……\! 是啊……\! 然后呢……\! 说实话，我觉得那个……\! 对，绝对是……
+message_270:
+  text: \n<好狗狗>\Com[2]\{汪！ \}汪！\! \{汪！ \{汪！ \}汪！ \}汪！
+message_280:
+  text: \n<波莉>我最喜欢向日葵。
+message_281:
+  text: \n<波莉>唉……\! 贝瑟尔最近都没好好照顾他的花。\! 希望他快点好起来。\! 他的花还需要他呢……
+message_290:
+  text: \n<传教士>今天一整天，我从这里的墓地那边总感觉到一阵奇怪。
+message_300:
+  text: \n<马尾女孩>最近爸爸妈妈老是吵架……\!<br>希望他们没事。
+message_310:
+  text: \n<笨手笨脚的男人>我老婆一直说我越来越胖了，可是住得离\c[11]吉诺披萨\c[0]这么近，我根本管不住自己啊！
+message_311:
+  text: \n<笨手笨脚的男人>唉……\! 我还是不该点东西吃。\! 昨晚我老婆闻到我嘴里的辣香肠味，气得半死……
+message_320:
+  text: \n<马尾女士>我老公真是个笨蛋！\! 我们不是说好全家一起减肥的吗，结果昨晚我闻到他嘴里有辣香肠味！
+message_330:
+  text: \n<格子衫男人>呼……\! 呼……\! 这活儿真累人，不过一切都值得！

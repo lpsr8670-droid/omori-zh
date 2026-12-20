@@ -1,0 +1,96 @@
+message_0:
+  text: 黑猫睡得正香。
+message_1:
+  text: 你感觉好像有人在盯着你。
+message_2:
+  text: \sinv[1]嘶嘶嘶嘶嘶嘶……？\sinv[0]\! （在等什么事情发生吗？）
+message_10:
+  text: \ban玩闹太费力气了，所以看着朋友们玩得开心就够啦。
+message_11:
+  text: \bunNOSE是我最好的朋友。\!<br>她虽然不太会说话，但真的很聪明！
+message_12:
+  text: \dai对、对不起，能不能请你别走这边？<br>我在采花 \}要送给一个特别的人……
+message_13:
+  text: \dai我采了一些花 \}要送给一个特别的人……<br>希望他会喜欢……
+message_14:
+  text: \ber加油啊，VAN。\! 用心一点！
+message_15:
+  text: \n<BROWS>\Com[2]啊啊啊啊\{哈哈哈哈哈哈\{哈哈哈哈哈！！！
+message_16:
+  text: \hap蹦！\}接着-\{蹦！\}接着-\{蹦！蹦！蹦！
+message_20:
+  text: \ber嘿，伙计们！谢谢你们帮我把球找回来。\!<br>你们看，我正把它用在刀刃上呢！
+message_21:
+  text: \n<VAN>是啊，她的确如此。
+message_22:
+  text: \ber我在想啊……\! 既然你们都这么好心地帮了我，<br>那我就大方一点，教你们我的特别\c[1]技能\c[0]吧。
+message_23:
+  text: \ber不过先等等，我有个问题想问你们...
+message_24:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \kel嗯，\{那不是废话嘛！\}那当然是 \n[2]！
+message_25:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: \aub\Com[2]\{你说什么！？
+message_26:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \kel哇，冷静点！\!<br>别\{生气\}嘛……懂吗？
+message_27:
+  text: \ber嘿！\! 这话说得在理！
+message_28:
+  text: \ber好吧 \n[2]，我来教你一个 \c[1]技能\c[0]，只教咱们这种硬骨头。
+message_29:
+  text: \ber这是我的绝招……\c[1]铁头功\c[0]！<br>\!其实很简单。你只要冲过去撞一下……
+message_30:
+  text: \Com[2]\{啊啊\{\Com[2]啊啊\{啊啊啊\{\Com[2]啊啊啊!!!
+message_31:
+  text: \ber现在换你来试试。
+message_32:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub那看起来很疼诶……\!<br>还会把我的头发弄乱。\!<br>还会弄坏我的蝴蝶结。
+message_33:
+  text: \ber别这么扫兴嘛，\n[2]！活得洒脱一点！<br>头发乱一点又不会伤人。\!<br>\n[4] 就是最好的证明。
+message_34:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: \her是啊，没错！
+message_35:
+  text: \ber你何不试试看？
+message_36:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 0
+  text: \aub哼！好吧……
+message_37:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: \aub不过既然要撞……我就用全力！
+message_38:
+  text: \Com[2]\{哇\{\Com[2]啊啊\{啊啊啊\{\Com[2]啊啊啊啊！！！
+message_39:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub呃唔……
+message_40:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub糟糕……\! 我觉得……头好晕……
+message_41:
+  text: \ber\{好家伙！撞得漂亮！！\}<br>我就知道你很有天赋。
+message_42:
+  text: \ber\{恭喜你！！\}<br>你以优异的成绩通过了考验！
+message_43:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: \aub……咦？\! 这是怎么了？
+message_44:
+  text: \ber从今天起……<br>我正式宣布，你是一名合格的\c[1]铁头人\c[0]。
+message_45:
+  text: \ber来，拿着这张证书。<br>拿给你的朋友们看看吧。他们一定会为你骄傲的！
+message_46:
+  text: 奥布里学会了\c[1]铁头功\c[0]。
+message_47:
+  text: 你获得了\c[4]铁头证书\c[0]。

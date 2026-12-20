@@ -1,0 +1,956 @@
+message_1:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: \aub等一下，各位。我有点渴了。<br>\!嗯……\! 我该买哪个呢？
+message_20:
+  text: 你把\c[4]\c[4]园艺剪刀\c[0]\c[0]交给了红眼镜女士。
+message_30:
+  text: 你在沙发底下看到了一个\c[4]电视遥控器\c[0]。\! 你暂时先不管它。
+message_31:
+  text: 你在浴室柜子里的毛巾之间看到了一个\c[4]电视遥控器\c[0]。\! 你暂时先不管它。
+message_32:
+  text: 你在派里看到了一个\c[4]电视遥控器\c[0]。\! ……\! 你暂时先不管它。
+message_33:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel喂，你手里那个是\c[4]电视遥控器\c[0]吗，\n[8]？\!<br>偷东西可不好哦，知道吗？
+message_40:
+  text: 奇怪的男人给了你$50.00，让你去买一盏\c[4]落地灯\c[0]。
+message_41:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 等一下，\n[8]！我们不能就这么带着这些钱走！\! 我们得先买一盏\c[4]落地灯\c[0]！
+message_42:
+  text: \n<修理店老板>所以你们几个想买一盏\c[4]落地灯\c[0]，是吧？\! 嗯，你们看的这盏大概要……\! 呃……\! $50.00。\! 到底买不买？
+message_43:
+  text: \n<修理店老板>不错，这是你们全新的\c[4]落地灯\c[0]。\!<br>概不退换，好吗？\! 这是公司规定。
+message_51:
+  text: \n<橙色男>哎哟！\! 那个是……\! \c[13]红色发带\c[0]……\! 你头上戴的吗？\! 你不把它摘下来，我绝不卖给你任何 \c[3]橙汁\c[0]！
+message_52:
+  text: \n<橙子男>哦，对了！走之前，这是给忠实顾客的小礼物！\! 是一条\c[13]橙子发带\c[0]，橙子的颜色！\! 没有比这更棒的了！
+message_53:
+  text: \n<橙子男>我看到你的一个朋友戴着\c[13]红色发带\c[0]……\! 虽然我通常不赞成，但很适合他。\! 我就原谅他这一次，下不为例！
+message_54:
+  faceset: MainCharacters_Faraway
+  faceindex: 37
+  text: \her哇！谢谢！
+message_55:
+  text: 你获得了\c[13]橙子发带\c[0]！
+message_60:
+  text: \n<苹果男>天哪！\! 那是……\! 你戴着的\c[13]橙子发带\c[0]……\! 在你把它摘下来之前，我拒绝卖给你任何\c[3]苹果汁\c[0]！
+message_61:
+  text: \n<苹果男>哦，对了！走之前，这是给忠实顾客的小礼物！\! 是一条\c[13]红色发带\c[0]，苹果的颜色！\! 骄傲地戴上它吧！
+message_62:
+  text: \n<苹果男>我看到你的一个朋友戴着\c[13]橙子发带\c[0]……\! 虽然我通常不赞成，但很适合他。\! 我就原谅他这一次，下不为例！
+message_63:
+  faceset: MainCharacters_Faraway
+  faceindex: 37
+  text: \her哇！谢谢！
+message_64:
+  text: 你获得了\c[13]红色发带\c[0]！
+message_70:
+  text: \n<不高兴男>这是$1.00，孩子们。\! 去给自己买点\c[3]糖果\c[0]什么的吧。
+message_71:
+  text: 你朝那个人形的洞里看……\! 发现了一个\c[4]贝壳\c[0]！
+message_72:
+  text: \n<GRUFF GUY>谢谢你陪我度过最难的日子。\! 真希望能有机会报答你……\!<br><br>哦，我知道了！前几天我找到一张\c[4]CD\c[0]！<br>\! 这个应该够意思了吧！
+message_73:
+  text: \n<不高兴男>\sinv[1]嘟囔，嘟囔……
+message_74:
+  text: 你朝那个人形的洞里看……
+message_80:
+  text: \n<皱纹额头>今天是我儿子的生日！\! ……\! 要是能把他从房间里劝出来一起庆祝就好了！
+message_81:
+  text: \n<皱纹额头>唉……\! 我连\c[3]蛋糕\c[0]都买好了……
+message_82:
+  text: 你获得了\c[3]蛋糕\c[0]！
+message_90:
+  text: \n<冒失鬼>给！拿些\c[3]糖果\c[0]吧，谢谢你帮忙！\!我老婆应该不会介意分你一点的！
+message_91:
+  text: \n<冒失鬼>给！拿些\c[3]焦糖苹果\c[0]吧，谢谢你帮忙！\!我老婆应该不会介意分你一点的！
+message_92:
+  text: \n<冒失鬼>给！拿些\c[3]巧克力\c[0]吧，谢谢你帮忙！\!我老婆应该不会介意分你一点的！
+message_93:
+  text: 什么当纪念日礼物最好呢？
+message_94:
+  text: \c[3]巧克力\c[0]
+message_95:
+  text: \c[3]糖果\c[0]
+message_96:
+  text: \c[3]焦糖苹果\c[0]
+message_100:
+  text: 这里什么也没有。
+message_101:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel等一下，去\c[11]HOBBEEZ\c[0]不是这条路啦！\!<br>你不记得了吗，\n[8]？\!<br>就在这北边的\c[11]城镇广场\c[0]！
+message_102:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel来吧，\n[8]，我们先去\c[11]HOBBEEZ\c[0]吧！
+message_103:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel嘿！去\c[11]贝瑟尔家\c[0]可不是这么走的！<br>还记得我教你的吗？\! 从十字路口看过去，就是和我们家斜对角那条街上的第一栋房子！\!<br>是不是很好记？
+message_104:
+  text: 晚上不该打扰别人。\!该回家了。
+message_105:
+  text: 这么晚了不该打扰别人。
+message_106:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel我先送你回家吧！
+message_107:
+  text: 要摸摸这只狗吗？
+message_108:
+  text: 吉他男的捐款箱里装满了钱！
+message_110:
+  text: 要进\c[11]教堂\c[0]看看吗？
+message_111:
+  text: 布道的时候不该打扰别人。
+message_112:
+  text: 布道的时候不该打扰别人。
+message_130:
+  faceset: MainCharacters_Faraway
+  faceindex: 24
+  text: 咔嚓…咔嚓…咔嚓…咔嚓…\!<br>你怎么这么久才来！？\kel
+message_131:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 我和波利可是为此努力了好久！<br>\!快点坐下吧，\n[8]！\kel
+message_132:
+  text: 波莉和凯尔的自制晚餐。\!<br>要来一点吗？
+message_133:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel\sinv[1]贝——瑟——尔——！\!哦，贝——瑟——尔！
+message_134:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: \kel唉…真可怜。\!他肠胃一直不好。\!希望他快点好起来…
+message_135:
+  faceset: MainCharacter_Basil
+  faceindex: 33
+  text: \bas走吧，\n[8]！我们吃饭吧…
+message_140:
+  text: \n<波莉>唉…\!我以为他会来的…
+message_150:
+  text: 你得到了\c[4]落地灯\c[0]！
+message_151:
+  text: 喂！你想上哪儿去啊？
+message_152:
+  text: 我以为我们说好了的！\! 把陈列修好就能拿到工钱！
+message_153:
+  text: \n<修理工>好好看看你身后那些货架，你就会发现所有东西都乱成了一团！
+message_154:
+  text: \n<修理工>货架上面明明挂着指示牌，东西该放哪一目了然，可现在的人就是不当回事...\! 唉...\! 我真讨厌干零售...
+message_155:
+  text: \n<修理工>总之，货架上方的牌子写着该陈列什么商品。\! 你的工作就是把所有东西放回原位，明白吗？\! 就靠你了，小子。
+message_160:
+  text: 一辆停着的车。
+message_161:
+  text: 糟糕...
+message_170:
+  text: 一张有趣的海报。
+message_171:
+  text: 你把\c[4]希罗的礼物\c[0]从货架上拿了下来。
+message_172:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel\n[8]，你忘了吗？\! 我们手里还拿着准备送给希罗的礼物呢。\! 不能就这么大摇大摆地离开！
+message_173:
+  text: \n<店主>啊... \c[4]超级无敌芽鼹鼠终结者 - 鼹鼠的复仇 III\c[0]...\! 未来的经典之作！
+message_174:
+  text: \n<店主>哟，小子们！就是随口一问，你们有兴趣买下我最后一块\c[13]宠物石头\c[0]吗？
+message_177:
+  text: \n<店主>一般要卖$25.00...\! 不过你看起来正好适合这一块...\! 所以我$10.00就卖给你吧！\! 怎么样？\$
+message_175:
+  text: \n<SHOPKEEP>太好了。\! 你和你的新\c[13]宠物石头\c[0]真是绝配。\!<br>一定要好好照顾它！
+message_176:
+  text: 你要向这个怪物发起战斗吗？
+message_180:
+  text: \art嘿，陌生人！\! 你来得正好，帮我点评一下我最新的未完成作品吧！
+message_190:
+  text: 你得到了一顶\c[13]软呢帽\c[0]...
+message_200:
+  text: \n<粗眉毛>我儿子退学去\c[11]城镇广场\c[0]弹吉他了。\! 虽然我们合不来，但我每天都想着他。
+message_201:
+  text: \n<吉他男>太好了！我的募捐目标马上就要达成了！\! 用赚到的钱，我终于明天就能动身去城里了！
+message_202:
+  text: \n<吉他男>哇，我的募捐目标快达成了！\! 用赚到的钱，我很快就能去城里了...
+message_203:
+  text: \n<粗眉毛>唉...\! 那小子就是不放弃...
+message_210:
+  text: \n<丸子头奶奶>哦...\! 原来是这样...\!<br>那样的话，希望我女儿能快点出现...
+message_220:
+  text: \n<波莉>今晚的晚餐我做鸡肉蔬菜汤哦！\! 怎么样？
+message_221:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel汤和蔬菜？！\! 听起来又有营养又好吃！
+message_222:
+  text: \n<波莉>真、真的吗？\! 我还怕你会有点失望呢...\! 大家总说我的口味太淡了...
+message_223:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel别管别人怎么想！<br>\!什么好吃的我都喜欢！\! 你给什么我都吃！
+message_230:
+  text: \n<JOCK>嘿呀...\! 那个...你最近过得怎么样？
+message_231:
+  text: \n<美男>我挺好的。\! 一个人来公园能让我放松，整理思绪...\! 不过，我也很高兴能碰到你...
+message_232:
+  text: \n<壮汉>哦、哦，是吗？那真是太好了...\!<br>我... 呃...\! 我也很高兴能碰到你...
+message_240:
+  text: \n<怪人>啊哈！当然不是！\! 你在我面前瑟瑟发抖吧！
+message_241:
+  text: 要给那个看起来很有学问的男孩补课吗？
+message_242:
+  text: 要给那个小个子的女孩补课吗？
+message_243:
+  text: 你得到了$20.00。
+message_244:
+  text: 购买
+message_245:
+  text: 卖出
+message_246:
+  text: 什么都不做
+message_250:
+  text: \n<店主>嘿，小子们！有兴趣买下我最后这块\c[13]宠物石头\c[0]吗？\! 这种玩具五年前在孩子们中间可火了。<br>现在一般能卖$25.00，不过……你看起来就是适合它的人，所以$10.00就卖给你了……\! 怎么样？
+message_251:
+  text: \n<店主>好吧，好吧……但这块\c[13]宠物石头\c[0]在呼唤你呢！\!<br>我能感觉到。
+message_252:
+  text: \n<老太太>这是谢谢你的帮忙，$\v[650].00！呵呵呵！
+message_253:
+  text: \n<冒失鬼>\com[2]\{谢谢你，谢谢你，谢谢你！！
+message_254:
+  text: \n<冒失鬼>拜托了……\! 我可不想再给我老婆多添一个生气的理由！
+message_260:
+  text: 这里有用粉笔写的涂鸦。
+message_261:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: \Com[2]什么鬼！？这里发生什么事了！？<br>\!该死……肯定是奥布里和滑板车帮干的……\kel
+message_262:
+  faceset: MainCharacters_Faraway
+  faceindex: 25
+  text: ……\! \n[8]，说实话！我身上有味道吗？\kel
+message_263:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: 等一下，\n[8]！我们走之前应该给希罗挑件礼物！\kel
+message_264:
+  faceset: MainCharacters_Faraway
+  faceindex: 16
+  text: \n[8]……你在干什么？\!<br>没付钱可不能扭头就走！\kel
+message_270:
+  text: 一个空的野餐篮。\! 要保存吗？
+message_271:
+  text: 要摸摸那只狗吗？
+message_272:
+  text: 你摸了摸那只狗。
+message_273:
+  text: \n<好狗狗>\com[2]\{汪，汪……\{ 汪！
+message_274:
+  text: 狗看起来很满足。
+message_275:
+  text: \n<赫克托>\com[2]\{汪，汪……\{ 汪！
+message_276:
+  text: 你没有摸那只狗……
+message_277:
+  text: 你把\c[4]落地灯\c[0]交给了时尚妈妈。
+message_278:
+  faceset: MainCharacters_Faraway
+  faceindex: 21
+  text: \n[8]，奥布里交给我来对付。\! 你得去帮贝瑟尔！\kel
+message_279:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel哦！你要接这份工作？\! 太好了。\! 那我们先去别的地方玩一会儿。\! 回头见，\n[8]！
+message_280:
+  text: 你的辛苦换来了$30.00的报酬。
+message_281:
+  text: \n<披萨男>总之，这是给你的报酬。\!<br>也许你可以拿它去买点\c[3]披萨\c[0]！
+message_282:
+  text: 你的辛苦换来了$20.00。
+message_283:
+  text: 你得到了\c[13]宠物石头\c[0]！
+message_284:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel哦！你要接这份工作？\! 那太好了。\! 我先去别的地方玩一会儿。\! 回头见，\n[8]！
+message_290:
+  text: 你找到了\c[4]泰迪熊\c[0]！
+message_291:
+  text: 你得到了\v[101]个蛤币！
+message_300:
+  text: \n<波莉>我照顾贝瑟尔已经两年了，可我对他几乎一无所知……\! 真希望他能多说说自己的事。\! 我只是想帮他……
+message_310:
+  text: \pes\Com[2]\{\quake[1]我……\| 爱着……\| 甜心！\quake[0]\}
+message_311:
+  text: \pes爱得如此深沉……\! 以至于我拿到了最盛大的\"甜心寻心之旅\"活动的门票！
+message_312:
+  text: \pes虽然我没能买到那张极其稀有、根本不可能到手的头排门票……
+message_321:
+  text: \pes我那位信誉良好的销售员向我保证，我的票依然能让我坐在绝佳的位置！
+message_317:
+  text: \pes他还保证活动很快就开始，所以我已经在这里排了好多好多个小时的队！
+message_313:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: \aub嗯……\! 我在想要不要告诉他……
+message_314:
+  text: \pes我确信活动随时都会开始，而引导我入座的，正是甜心本人！
+message_315:
+  text: \pes那么……\! 作为最忠实的甜心粉丝，我怎么可能不带我最珍贵的宝物就来参加活动呢！\! 快看看我漂亮的-
+message_316:
+  text: \pes\com[2]\quake[1]\{这—这—这是怎么回事！？\! 它……\| 不见了！？！
+message_318:
+  text: \pes不……\! 我最珍贵的宝物……\! 没有它，我就没法参加我梦想中的活动了！
+message_319:
+  text: \pes你们四个！\! 既然你们显然是没那么忠实的甜心粉丝，我必须请你们帮我找到我的宝物并还给我！\! 你们一看到就会认出来的！
+message_320:
+  text: \pes\sinv[1]\{哦吼\{哦吼\{哦吼\quake[1]呃咳呃咳...\quake[0]
+message_322:
+  text: \pes\sinv[1]\{哦，你们找到了！我的宝物！
+message_911:
+  text: 你把\c[4]佩西的东西\c[0]交给了佩西。
+message_323:
+  text: \pes谢谢你……\! 我说……\! 谢谢你！\! 我再说一次……
+message_324:
+  text: \pes为报答你无私的行为，我将赐予你终极的礼物。
+message_325:
+  text: 你得到了\c[13]甜心半身像\c[0]。
+message_326:
+  text: \pes\sinv[1]啊……\! 它很美吧？
+message_327:
+  text: \pes\sinv[1]愿它在你的余生里带给你喜悦！
+message_328:
+  text: \n<可疑的鼹鼠>\}那么……\! 这事别说是我说的，但是……\! 刚才，我好像看到一个戴着大粉色蝴蝶结的芽鼹鼠在翻可怜的佩西的口袋……
+message_329:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \aub戴着大粉色蝴蝶结的芽鼹鼠？\! \com[2]那听起来像是罗莎啊！
+message_330:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: \kel那个麻烦精罗莎又来啦！\! 加油，奥默里！我们无论如何都得让她交出\c[4]佩西的东西\c[0]！
+message_340:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: \kel\{\com[2]罗莎！！你的把戏被拆穿了！
+message_341:
+  text: \n<罗莎>你们来干什么！？ \!我很生气！快走开！
+message_342:
+  text: \n<罗莎>都怪你们，我亲爱的甜心跟那个讨厌的太空小子队长跑了……\! \com[2]又是这样！
+message_344:
+  text: \n<罗莎>唉……\! 甜心明明只隔了几条街……\! 现在却飞到星系之外去了！\! 我现在要怎么去追她！？\! 我看起来像是会飞的样子吗！？
+message_345:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: \her我……我也不确定这真的是我们的错……
+message_346:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: \kel\com[2]罗莎，我们知道是你偷了\c[4]佩西的东西\c[0]！现在，还给我们！
+message_347:
+  text: \n<罗莎>又来这一套？\! 你们为什么老是盯上我的甜心周边！？\! 这是我堂堂正正找到的，所以……
+message_348:
+  text: \n<罗莎>\{\com[2]谁捡到就是谁的！
+message_909:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 43
+  text: \her别担心，各位。\! 让我来处理吧……
+message_349:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 49
+  text: \her喂……\! 罗莎……
+message_350:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 49
+  text: \her不如我们两个商量个解决办——
+message_351:
+  text: \n<罗莎>\sinv[1]噫——————…\sinv[0]\com[2] 不！我不想听！
+message_352:
+  text: \n<罗莎>我才不可能把我收藏里最珍贵的新藏品交给你们……
+message_353:
+  text: \n<罗莎>\{\quake[1]马上给我滚出我家！！
+message_354:
+  text: \n<可疑的芽鼹鼠>\}呵……\! 罗莎又在闹脾气了，是吧？\!<br>意料之中……她一直都是那副德行……
+message_908:
+  text: \n<可疑的芽鼹鼠>\}给。\! 拿着这个去给她看。\!<br>看过这东西之后，她可没理由拒绝你们。
+message_910:
+  text: 你得到了\c[4]把柄\c[0]。
+message_355:
+  text: \n<可疑的芽鼹鼠>\}行了，别再打扰我和我的新\c[4]B.E.D.\c[0]了。<br>我们的买卖到此为止！
+message_356:
+  text: \n<罗莎>又来了？\! 哼……\! 你还真有趣……\!<br>真是白费力气！
+message_357:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: \kel让开一下，各位。我来对付她！
+message_358:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: \her等一下，凯尔……
+message_359:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: \her罗莎确实挺烦人的...\!但我对拿\c[4]勒索\c[0]来当手段这种做法很有意见-
+message_360:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 17
+  text: \kel\{\{\Com[2]喂，罗莎！！
+message_361:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \kel\{\{\Com[2]看看这个！！
+message_362:
+  text: 凯尔拿出来了\c[4]把柄\c[0]。
+message_363:
+  text: \n<罗莎>你、你、你在哪儿弄来的？
+message_364:
+  text: \n<罗莎>\Com[2]我……我改主意了！\!<br>求求您了，好心先生……\! 您要什么我都给！\!<br>就请您立刻把那个\c[4]把柄\c[0]恭恭敬敬地交出来吧！
+message_365:
+  text: \n<ROSA>\Com[2]啊，对！\! 你是想要\c[4]贝瑟尔的东西\c[0]，对吧？
+message_366:
+  text: \n<ROSA>好吧，随便你。\! 拿走吧！给你就是了……<br>现在把那个\c[4]把柄\c[0]给我……
+message_367:
+  text: \n<ROSA>\{\{\Com[2]\quake[1]快点，赶紧的！！！
+message_368:
+  text: 你用\c[4]把柄\c[0]换到了\c[4]贝瑟尔的东西\c[0]。
+message_369:
+  text: \n<ROSA>我现在要你马上从我家里出去。\!<br>你已经拿到你想要的东西了，不是吗？
+message_370:
+  text: \n<ROSA>\{\{\Com[2]马上滚出去！我叫你滚出去！
+message_371:
+  text: \n<ROSA>走开！我在生你的气！
+message_380:
+  text: \n<美国大兵>\com[2]嘿，让开点！\!<br>没看到我在看电视吗！？
+message_390:
+  text: 要看纸条吗？
+message_391:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel这些\c[4]CD\c[0]看起来挺酷的，但我觉得希罗会更喜欢更有纪念意义的东西！\! 我们再找找吧。
+message_392:
+  text: 一台看起来很酷的街机……\!<br>但你连$1.00的游戏币都没有。
+message_393:
+  text: 要玩这个游戏吗？\$
+message_394:
+  text: 一个叫"太空男孩队长的太空冒险"的游戏。\!<br>玩一次要$1.00。
+message_395:
+  text: 妈妈的待办清单。\!<br>你现在一点都不想做家务。
+message_396:
+  text: 你有一封新消息。
+message_397:
+  text: 这里以前有过什么东西。
+message_398:
+  text: 你没有新消息。
+message_399:
+  text: 你得到了\c[4]家常菜\c[0]……\! 但是已经凉了。\!<br>你可以用微波炉把它加热。
+message_400:
+  text: \sinv[1]呼噜……\| 呼噜……\| 呼噜……\| 呼噜……\kel
+message_401:
+  text: 希罗睡得很香。
+message_402:
+  faceset: MainCharacters_Faraway
+  faceindex: 12
+  text: \kel嘿 \n[8]！走吧，我们去\c[11]城镇广场\c[0]逛逛吧！
+message_403:
+  text: 一台扭蛋机。\! 一次$3.00。\!
+message_404:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel嘿 \n[8]！我们先去拿\c[4]希罗的礼物\c[0]吧。\! 待会再玩！
+message_405:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel不是那边啦！我们刚刚才路过\c[11]贝瑟尔的家\c[0]！
+message_406:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: \her嘿……\! 我真的很开心能和你一起玩……\! 但我把妈妈一个人丢在家里，心里挺过意不去的……
+message_407:
+  faceset: MainCharacters_Faraway
+  faceindex: 30
+  text: \her在去你家之前，我们去\c[11]FIX-IT商店\c[0]买束\c[4]花\c[0]给她吧！\! 我知道她一定会很开心的。
+message_434:
+  faceset: MainCharacters_Faraway
+  faceindex: 38
+  text: \her哦！我看到你已经买了\c[4]花\c[0]了！\! 不过我觉得还是该给我妈妈买些新鲜的。\! 反正\c[11]FIX-IT商店\c[0]也不远。
+message_408:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel\sinv[1]哦，希罗……\! 永远是个妈宝啊……
+message_409:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: \her你想把这些\c[4]花\c[0]送给我妈妈吗？
+message_410:
+  faceset: MainCharacters_Faraway
+  faceindex: 29
+  text: \her妈妈一定会喜欢这些\c[4]花\c[0]的！我们去我家把它们放下吧，\n[8]。
+message_411:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: \her哦，原来是这样……那我们应该买一束送给我妈妈！
+message_412:
+  faceset: MainCharacters_Faraway
+  faceindex: 29
+  text: \her嗯……\!好像已经挺晚了。\!我们最好在这之后就去你家。\!你觉得怎么样？
+message_413:
+  faceset: MainCharacters_Faraway
+  faceindex: 30
+  text: \her\sinv[1]妈……我给你带了\c[4]花\c[0]！
+message_414:
+  text: \n<凯尔的妈妈>哦……\!这些是给我的吗？
+message_415:
+  text: \n<凯尔的妈妈>真漂亮。\!谢谢你。
+message_416:
+  text: \n<凯尔的爸爸>哈！\!希罗，你真是个小帅哥。\!跟你老爸一模一样！
+message_417:
+  text: \n<凯尔的妈妈>刚才反应那么激动，真是对不起。\!<br>我知道 \n[8] 很快就要搬走了……
+message_418:
+  text: \n<凯尔的妈妈>一定要保持联系啊。\!年纪越大，朋友就越难交！
+message_419:
+  faceset: MainCharacters_Faraway
+  faceindex: 22
+  text: \kel妈……你说得好伤感……\!我们不会有事的！
+message_420:
+  text: \n<凯尔的妈妈>是啊……我相信你们会的。
+message_421:
+  text: 门锁上了。
+message_422:
+  text: \n<凯尔的妈妈>保重啊，\n[8]。\!<br>要记住，这里永远有你的家！
+message_423:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel\n[8]，快来看我们的床铺堡垒！
+message_424:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel你能再憋一会儿吗，\n[8]？\!我想先带你看看我的房间！
+message_425:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel那是爸妈的房间啦！去我房间！
+message_426:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel快点，我们得把贝瑟尔送回他家！
+message_427:
+  text: \n<棕发女士>哇……这风景真不错。
+message_428:
+  text: \n<皱纹额头>好像还是有小孩子喜欢来这个湖边玩。\!我不介意，但我得替他们收拾……
+message_429:
+  text: \n<皱纹额头>好啦，去干活了！
+message_430:
+  text: \n<太空男孩船长>最近有好多想法和情绪一直在啃噬着我...\! 但这一刻却让我感到格外平静。\!<br>我觉得心里很安宁。
+message_431:
+  text: \n<皮纳塔男>\sinv[1]\{\{WEEEEEEEEEEEEEEEEE！！\^
+message_432:
+  text: \n<皮纳塔男>\sinv[1]\{\{WOOOOOOOOOOOOOOOO！！\^
+message_433:
+  text: \n<皮纳塔男>好可惜啊……
+message_440:
+  text: \n<天使>奥布里本来要看我今天新编的舞的……\!你说她是不是故意躲着我！？
+message_441:
+  text: \n<查理>\}……
+message_442:
+  text: \n<独行客>奥布里不舒服？\!\com[2]怎么会这样！？\!这一定是某个更邪恶的东西在搞鬼……\!也许是个邪恶的主谋！\!我们得立刻把他找出来！
+message_443:
+  text: \n<KIM>\sinv[1]嘟囔，嘟囔……\! ……\! 唉……
+message_444:
+  text: \n<VANCE>别这么垂头丧气的，KIM。谁都有不顺的时候。\!<br>你知道奥布里总能重新振作起来。
+message_445:
+  text: 一位画家正在认真地写生。
+message_446:
+  text: \c[4]相册\c[0]看完了吗？
+message_447:
+  faceset: MainCharacters_Faraway
+  faceindex: 38
+  text: \her哎呀！差点忘了……\! \n[8]，这是给我妈妈买\c[4]花\c[0]的钱。\! 你不会真以为要我掏钱吧？
+message_448:
+  text: 你从希罗那里拿到了$10.00。\! 哇……
+message_449:
+  text: \n<FIX-IT GUY>你是想买点五金器材吗？
+message_450:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel哦，只是随便逛逛啦！嗯……我们不是要去看看\c[4]落地灯\c[0]那一区吗？
+message_451:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: \her去之前，我们该先把这些\c[4]花\c[0]送给妈妈！
+message_452:
+  text: 一张\c[4]激烈CD\c[0]。\! 要花$10.00买下它吗？
+message_453:
+  text: 一张\c[4]欢快CD\c[0]。\! 要花$10.00买下它吗？
+message_454:
+  text: 一张\c[4]空灵CD\c[0]。\! 要花$10.00买下它吗？
+message_455:
+  text: 一张\c[4]舒缓CD\c[0]。\! 要花$10.00买下它吗？
+message_456:
+  text: 一张\c[4]动感CD\c[0]。\! 要花$10.00买下它吗？
+message_466:
+  text: 你可以到收银台为这张\c[4]CD\c[0]付款。
+message_457:
+  text: \n<CLUMSY GUY>那、那如果你改主意了，我就在这儿等你……\!<br>而且我希望别等太久！
+message_460:
+  text: 什么都没有
+message_461:
+  text: 一本书。
+message_462:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 33
+  text: \bas\n[8]……\! 现在一切都好起来了，对吧？
+message_463:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 35
+  text: \bas\n[8]……\! 为、为什么……\! 你为什么看起来这么害怕？
+message_464:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel等一下，我马上就到！
+message_465:
+  text: 你没有$3.00。
+message_500:
+  text: 你获得了\c[3]\itemget\c[0]！
+message_501:
+  text: 你获得了\c[3]\itemget\c[0]！
+message_510:
+  text: 你获得了\c[5]\itemget\c[0]！
+message_511:
+  text: 你获得了\c[5]\itemget\c[0]！
+message_520:
+  text: 你获得了\c[13]\itemget\c[0]！
+message_521:
+  text: 你获得了\c[13]\itemget\c[0]！
+message_522:
+  text: 你获得了\c[4]\itemget\c[0]！
+message_530:
+  text: 角色学会了\c[1]技能\c[0]
+message_531:
+  text: 希罗学会了\c[1]下午茶\c[0]！
+message_532:
+  text: 希罗学会了\c[1]提神\c[0]！
+message_533:
+  text: 希罗学会了\c[1]零食时间\c[0]！
+message_534:
+  text: 希罗学会了\c[1]嫩化\c[0]！
+message_535:
+  text: 凯尔学会了\c[1]来杯果汁\c[0]！
+message_536:
+  text: 凯尔学会了\c[1]雪球\c[0]！
+message_540:
+  text: 奥默里获得了1颗心。
+message_541:
+  text: 凯尔获得了1颗心。
+message_542:
+  text: 奥布里获得了1颗心。
+message_543:
+  text: 希罗获得了1颗心。
+message_550:
+  text: \n<凯尔的妈妈>凯尔，这位漂亮的小姐是谁呀？\! \com[2]你怎么不早告诉我家里会来这么多客人！？
+message_551:
+  faceset: MainCharacters_Faraway
+  faceindex: 4
+  text: \n<奥布里>用你那榆木脑袋好好想想吧，白痴！<br>我说了那只是个意外！
+message_552:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: 奥布里，你到底在干什么！？\! <br>你已经过分到家了！\kel
+message_553:
+  faceset: MainCharacters_Faraway
+  faceindex: 31
+  text: \her快点，我们得把贝瑟尔送回他家！
+message_554:
+  text: 你想翻看\c[4]敌人资料\c[0]吗？
+message_555:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel走吧，我们去吃晚饭吧！
+message_556:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: \her我们应该去给我妈妈摘些\c[4]花\c[0]……
+message_557:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: \her等一下，\n[8]！我们应该把这些\c[4]花\c[0]送给妈妈！
+message_558:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: \her等一下，\n[8]。我们还没给妈妈拿到\c[4]花\c[0]呢。
+message_559:
+  text: \"献给全世界最棒的妈妈。\"\!<br>\"来自你的儿子，希罗。\"\! 哇……
+message_560:
+  faceset: MainCharacter_Basil_dark
+  faceindex: 7
+  text: \kel你要去哪儿，\n[8]？\! 希罗还在钢琴房等我们呢！
+message_561:
+  text: 一本讲植物的书。
+message_562:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: \her等一下，\n[8]。我们应该先去看看奥布里怎么样了。
+message_563:
+  text: 你没办法逼自己回去。
+message_564:
+  text: 你想回家。
+message_565:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel翻看这些漫画让我想起了好多回忆。\! 简直就像回到了从前，对吧 \n[8]？\! 不过希罗以前对漫画可不太感兴趣……
+message_566:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel这些DVD好多都在吃灰呢...\! 我敢肯定家里某个地方已经有大部分了...\! 大概也在吃灰...
+message_567:
+  faceset: MainCharacters_Faraway
+  faceindex: 15
+  text: \kel我一直很喜欢这些小东西...\! 不过凯尔知道我拿午饭钱买它们，肯定会生气。\!<br>还是别让他想起这事了...
+message_568:
+  faceset: MainCharacters_Faraway
+  faceindex: 16
+  text: \kel这东西太贵了吧，\n[8]！\!<br>我是很爱希罗啦，但也没爱到\sinv[1]那种\sinv[0]地步！
+message_569:
+  faceset: MainCharacters_Faraway
+  faceindex: 13
+  text: \kel要是买了这些，我觉得它们永远都到不了希罗手上...
+message_570:
+  faceset: MainCharacters_Faraway
+  faceindex: 22
+  text: \kel我已经有这台游戏机了，\n[8]！\!<br>而且我觉得我也买不起两台...
+message_571:
+  text: 你获得了\c[4]希罗的礼物\c[0]！
+message_580:
+  text: 奥布里！\! 你干嘛往后退？\kim
+message_581:
+  faceset: MainCharacters_Faraway
+  faceindex: 6
+  text: \n[8]...\! 他拿了把\c[13]牛排刀\c[0]...\aub
+message_582:
+  text: 什么！？\! 拜托，我们得把你弄出去！\kim
+message_583:
+  faceset: MainCharacters_Faraway
+  faceindex: 6
+  text: 呃...\! 你们会付出代价的。\!\aub
+message_584:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: 哇，刚才差点就变得很血腥了...\!<br>还好你带着刀，不然我们就-\kel
+message_590:
+  text: 你获得了凯尔的\c[4]面包店订单\c[0]！
+message_591:
+  text: 你获得了凯尔的\c[4]“披萨”订单\c[0]！
+message_592:
+  text: 你把\c[4]面包店订单\c[0]和\c[4]“披萨”订单\c[0]交给了凯尔的妈妈。
+message_593:
+  faceset: MainCharacters_Faraway
+  faceindex: 13
+  text: \kel\sinv[1]唉...\! 我玩牌可是最厉害的...
+message_594:
+  faceset: MainCharacters_Faraway
+  faceindex: 1
+  text: \aub好了...\! 跟新的一样...
+message_595:
+  faceset: MainCharacters_Faraway
+  faceindex: 37
+  text: \her我想起来了！\! 凯尔把这个烤面包机带进来的！\! 他说想让我用它做饭...\! 凯尔小时候真是怪得很...
+message_596:
+  text: 你身上没有\c[4]花\c[0]。
+message_597:
+  faceset: MainCharacters_Faraway
+  faceindex: 31
+  text: \her给，这是给你的，玛丽。\! 我们大家的心意...
+message_598:
+  faceset: MainCharacters_Faraway
+  faceindex: 32
+  text: \her我准备好了...\! 走吧。
+message_599:
+  faceset: MainCharacters_Faraway
+  faceindex: 1
+  text: \aub蛋先生好脏啊...
+message_600:
+  text: \n<黄包子奶奶>今天天气真好，不是吗？\! 我行动不太方便，但还是想出来呼吸点新鲜空气...
+message_601:
+  text: \n<黄包子奶奶>我这副样子实在没法去找药剂师...
+message_603:
+  text: \n<斯雷利>嗨！我是斯雷利，我天生倒霉！\! 这家伙说\c[4]火车票\c[0]全卖光了，偏偏就在我准备买的时候。\! 真是有趣的巧合！
+message_605:
+  text: \n<奥布里的妈妈>...
+message_606:
+  text: \n<凯尔的爸爸>我要给大家烤香喷喷的\c[3]汉堡肉\c[0]！\! 我可是一直在练习哦！
+message_608:
+  text: 要把\c[4]CD\c[0]放回去吗？
+message_609:
+  text: 你可以把\c[4]CD\c[0]拿到柜台去付钱。
+message_610:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel等等，\n[8]！你忘了吗？\!你刚刚才捡了一张\c[4]CD\c[0]。\!<br>我们不能到处偷东西！我们是守法的好公民！
+message_619:
+  text: \n<SHOPKEEP>哟，小子！我看你对那张\c[4]CD\c[0]感兴趣。\!$10.00怎么样？\$
+message_620:
+  text: \n<SHOPKEEP>谢谢啦，小子！你可以去隔壁的\c[4]点唱机\c[0]试试那张\c[4]CD\c[0]！
+message_621:
+  text: \n<SHOPKEEP>哇，抱歉。你身上的钱不够。
+message_622:
+  text: \n<SHOPKEEP>没问题。把那张\c[4]CD\c[0]放回你发现它的桌子上就行！
+message_623:
+  text: \n<SHOPKEEP>谢啦，小子！
+message_624:
+  text: 你还有活儿没干完，不该离开的。
+message_625:
+  text: 你把\c[4]希罗的礼物\c[0]给了希罗。
+message_626:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \her我们应该去看看玛丽...\!她一直很担心你。
+message_627:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: \her我们应该去第一个地方找找贝瑟尔
+message_628:
+  text: \n<POLLY>贝瑟尔从会走路起就一直跟奶奶住。\!<br>他爸妈好像总是很忙...\!<br>我只见过他们一次。
+message_629:
+  text: 你想回到\c[11]白色空间\c[0]吗？
+message_630:
+  text: 你想透过锁孔看看吗？
+message_631:
+  text: 敏西正在认真地画画。
+message_632:
+  text: 看看\c[4]披萨便签\c[0]？
+message_633:
+  text: \n<RAI>我是RAI！\!我是来玩卡牌游戏的，不过我也有一只\c[13]宠物石头\c[0]！
+message_634:
+  text: \n<KEL'S DAD>好久没见了，\n[8]。\!真高兴你在搬走之前能来看看凯尔和希罗！
+message_635:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel\n[8]，你已经想回家了？\!可还没到晚上呢！
+message_636:
+  text: \n<KEL'S DAD>\c[4]花\c[0]吗，希罗？\!呵...\!你总是知道该怎么做。
+message_637:
+  text: 一张招聘启事。\!也许明天可以问问这事。
+message_638:
+  text: \n<GLASSES MAN>《吃芽鼹鼠》是个老游戏，不过挺好玩的。\!玩到尽兴为止吧！\!与此同时...\!我会目不转睛地盯着这块披萨...
+message_639:
+  text: 你想往喷泉里丢一枚\c[4]硬币\c[0]吗？
+message_640:
+  text: \c[4]硬币\c[0]直接沉到了底。
+message_641:
+  text: 你还有活儿没干完，不该离开的。
+message_642:
+  text: 你找到了一枚\c[4]硬币\c[0]！
+message_643:
+  text: 你找到了$1.00！\!今天真是你的幸运日！
+message_644:
+  text: 一则招聘启事。\!<br>你今天已经做过这份工作了。
+message_645:
+  text: 你的辛苦工作换来了$20.00。
+message_646:
+  text: 要把1个蛤币丢进喷泉里吗？
+message_647:
+  text: 蛤币直接沉到了底。
+message_648:
+  text: 你捡到了1颗\c[5]珍珠\c[0]。
+message_649:
+  text: 你一个蛤币都没有。
+message_650:
+  text: 这不是水果潘趣酒。
+message_651:
+  text: 一些\c[4]园艺剪刀\c[0]。
+message_652:
+  text: 此处替换为玩家摇头动作
+message_653:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel快点，n[8]\!我们得去救贝瑟尔！
+message_654:
+  text: 回车键- \DII[ok]
+message_655:
+  text: Esc键- \DII[escape]
+message_656:
+  text: 上- \DII[up]
+message_657:
+  text: 下- \DII[down]
+message_658:
+  text: 任意键- \DII[cancel]
+message_659:
+  text: Shift键- \DII[shift]
+message_660:
+  text: 你想和赫克托尔一起玩吗？
+message_661:
+  text: 你不想伤害\n[6]。
+message_662:
+  text: \n<满脸皱纹的额头>我在这里稍微收拾一下……
+message_663:
+  text: \n<回收教徒>在领袖发话之前，我不敢离开这里！
+message_664:
+  text: $1.00
+message_665:
+  text: $5.00
+message_666:
+  text: $10.00
+message_667:
+  text: 你想捐多少钱？\$
+message_668:
+  text: 不捐
+message_669:
+  text: 你的钱不够。
+message_670:
+  text: 一台点唱机。\!目前没有任何可以播放的歌曲。
+message_671:
+  text: 确定要把$\v[1167].00捐给老流浪汉吗？
+message_672:
+  text: 确定要把$\v[1167].00捐给臭烘烘的流浪汉吗？
+message_673:
+  text: 确定要把$\v[1167].00捐给吉他男吗？
+message_675:
+  text: \n<马尾女孩>抱歉，我妈心情不好。\!她给他买了礼物，可他还没回家。\!你晚点再来吧？
+message_676:
+  text: \n<马尾女孩>抱歉，我爸心情不好。\!他给她买了礼物，可她还没回家。\!你晚点再来吧？
+message_677:
+  text: 要翻看这本\c[4]相册\c[0]吗？
+message_678:
+  text: \n<卖肉男>你身上这么多苍蝇脏东西，可别想买\c[4]肉\c[0]！
+message_679:
+  text: \n<面包师傅>可别让那些苍蝇沾到我们新鲜出炉的\c[3]面包\c[0]上了！
+message_680:
+  text: 要继续做这份工作吗？
+message_681:
+  text: \n<OTHERMART LADY>没有工作了？\! ...\! 好吧。\! 那就没钱了。
+message_683:
+  text: \n<修理男>唉……算了，就这样吧。\! 反正货架还是会变乱的。
+message_684:
+  text: \n<店主>别客气！\! 命运正在呼唤你的名字！
+message_700:
+  text: \n<鳄鱼男>呸！我今天一整天心情都要变差了。
+message_701:
+  text: \n<鳄鱼男>别告诉我妈我输了，好吗？
+message_702:
+  text: \n<鳄鱼男>别因为赢了就一脸得意！我只是还没喝\c[3]咖啡\c[0]而已……
+message_703:
+  text: \n<鳄鱼男>输了真难受……
+message_800:
+  text: 要重试吗？
+message_801:
+  text: 要继续吗？
+message_705:
+  text: \n<眼镜男>好！花点时间准备吧。\! 我会在这里等你！
+message_706:
+  text: \n<店主>那我就等着我们的对决了。\! 命运正在呼唤你的名字！
+message_707:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 快去追上凯姆和万斯吧！\kel
+message_708:
+  faceset: MainCharacters_Faraway
+  faceindex: 29
+  text: \her哇，\n[8]！你开始接活儿了？\! 真是长大了呢！\! 那样的话，我们等会儿再来找你。\! 加油干吧！
+message_709:
+  text: \ber所以你改主意了？\! 你到底要不要把\c[13]泳池浮棒\c[0]给我啊？
+message_720:
+  text: \n<皱纹额头>你那个迷你唱片挺酷的，不过我儿子喜欢一种叫电子游戏的东西……\! 你能帮我找一个那种东西吗？

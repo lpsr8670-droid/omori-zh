@@ -1,0 +1,820 @@
+message_0:
+  text: 一面漂浮的镜子。\!<br>你的朋友们在你身后温暖地笑着。
+message_1:
+  text: 一面漂浮的镜子。
+message_50:
+  text: \n[2]的\c[4]屁股证书\c[0]。\!<br>\sinv[1]好威严……\| 好美丽……
+message_51:
+  text: 头顶上悬着一个黑色的灯泡。\! 你不想碰它。
+message_52:
+  text: 头顶上悬着一个黑色的灯泡。\! 你觉得自己必须保护它。
+message_53:
+  text: 头顶上悬着一个黑色的灯泡。\! 你必须保护它。
+message_60:
+  text: 一座沙堡。
+message_61:
+  text: 一只水桶和一把铲子。
+message_71:
+  text: 一个非常难的拼图。\! 所有的碎片都是空白的。
+message_72:
+  text: 一堆小玩具车。
+message_73:
+  text: 地板上散落着卡片。
+message_74:
+  text: 鸡蛋。
+message_75:
+  text: 一个悠悠球。
+message_76:
+  text: 永恒的香蕉。
+message_77:
+  text: 一张公园长椅。
+message_78:
+  text: 积木。
+message_79:
+  text: 一把雨伞。
+message_84:
+  text: 一个浇水壶。
+message_85:
+  text: 要给植物浇点水吗？
+message_86:
+  text: 向日葵。
+message_87:
+  text: 铃兰。
+message_88:
+  text: 玫瑰。
+message_89:
+  text: 剑兰。
+message_90:
+  text: 一株仙人掌。\! 结实又顽强。
+message_91:
+  text: 白色的郁金香。
+message_92:
+  text: 一朵花。
+message_93:
+  text: 一朵花？
+message_100:
+  text: 一堆盆栽和花卉。\!<br>贝瑟尔最喜欢照顾这些东西了。
+message_101:
+  text: 大骨头。
+message_102:
+  text: 小骨头。
+message_103:
+  text: 养分。
+message_104:
+  text: 庇护所。
+message_110:
+  text: 一张看起来很舒服的床。
+message_111:
+  text: 一个壁炉。\! 火烧得很暖和。
+message_112:
+  text: 一张陌生人的照片。
+message_113:
+  text: 一堆书。\! 大多是讲怎么养花的。
+message_115:
+  text: 一盏路灯。
+message_116:
+  text: 几杯柠檬水。
+message_120:
+  text: 施工用的东西。
+message_125:
+  text: 来自不同地方的奇怪文物。
+message_126:
+  text: 小糖果。\! 非卖品。
+message_127:
+  text: 恐龙小贴士……<br>\"这是潜在宝藏的绝佳范例。\!<br>用你的 \c[4]勺子\c[0] 在这里挖一挖，解锁无限可能！\"
+message_128:
+  text: 恐龙展品……<br>\"这些是我们祖先的遗骸。\"
+message_129:
+  text: 恐龙小知识……<br>\"排队从这里开始！\"
+message_130:
+  text: 恐龙免责声明……<br>\"展出的文物仅供观赏，与恐龙挖掘场里实际能挖到的东西完全无关！\"
+message_131:
+  text: 潜在宝藏的示例。
+message_135:
+  text: 一些罐子。\! 有些是空的，有些不是。
+message_136:
+  text: 满是蔬菜小孩的苗圃！
+message_140:
+  text: 一个火坑。
+message_141:
+  text: 一盏灯笼。
+message_142:
+  text: 大面包。
+message_143:
+  text: 大甜甜圈。
+message_144:
+  text: 一个书架。\!<br>有张照片从其中一本书里露了出来...
+message_145:
+  text: '...\! 你把照片塞回了书里。'
+message_146:
+  text: 一张橙色的床。
+message_147:
+  text: 一张橙色的桌子。
+message_148:
+  text: 一盏橙色的灯笼。
+message_149:
+  text: 一个橙子。
+message_150:
+  text: 一些橙子。
+message_151:
+  text: 一株普通的室内植物。\! 没什么特别的。
+message_152:
+  text: 一台小电视。
+message_153:
+  text: 一张像橙子一样的生物的照片。
+message_154:
+  text: 一张像橙子一样的床。
+message_155:
+  text: 一张床。\! 闻起来像放久了的面包。
+message_156:
+  text: 一杯橙色的果汁。
+message_157:
+  text: 一张意外正常的床。
+message_158:
+  text: 一张床。\! 闻起来像农场。
+message_159:
+  text: 胡言乱语。
+message_177:
+  text: 热门旅游景点的宣传册。\! 其中有一份关于\c[11]最后的度假村\c[0]的广告。
+message_178:
+  text: \"快来\c[11]最后的度假村\c[0]吧，风景优美的\c[11]深井\c[0]盛大开业啦\! 享受这处豪华度假胜地，距离城市仅几英里。\"
+message_188:
+  text: \"来我们私人度假胜地享受世上最顶级的设施，让您彻底焕然一新！\"
+message_179:
+  text: 普通大小的水果。
+message_160:
+  text: 一块面包石。
+message_161:
+  text: 一块大面包石。
+message_165:
+  text: 一个毛绒玩具。
+message_166:
+  text: 一张大床。
+message_167:
+  text: 一张小床。
+message_168:
+  text: 一些拼图碎片。
+message_175:
+  text: 一辆破破烂烂的旧车。
+message_176:
+  text: 一把旧扶手椅。
+message_180:
+  text: 墙上能看到某个奇怪文明留下的痕迹。
+message_181:
+  text: 一台旧电视。\! 好像坏了。
+message_182:
+  text: 一个旧纸箱。
+message_183:
+  text: 几个旧纸箱。
+message_184:
+  text: 一个旧衣柜。
+message_185:
+  text: 一台旧落地钟。\!<br>仔细一看，好像坏了。
+message_186:
+  text: 一个旧轮胎。
+message_187:
+  text: 几个旧轮胎。
+message_194:
+  text: 马喝的水。
+message_195:
+  text: 一个交通站点。\!<br>好像没有在使用中。
+message_196:
+  text: PLUTO太空线的车站。\!<br>要在这里等PLUTO吗？
+message_197:
+  text: 一台旧电视。\! 能听到里面有人在敲电脑。
+message_198:
+  text: 一座雕像，刻着一个看起来很讨厌的家伙。
+message_199:
+  text: 一幅画，画着一个看起来很讨厌的家伙。
+message_200:
+  text: 这台收音机里正放着一首超级讨厌的歌。
+message_201:
+  text: 一个书架，摆满了关于那个讨厌家伙的书。
+message_202:
+  text: 一张桌子上摆满了那个讨厌家伙的周边。
+message_203:
+  text: 一台显示器，上面显示着一堆奇怪的符号。
+message_204:
+  text: 一个空杯子。
+message_205:
+  text: 幸福的一家人。
+message_206:
+  text: 一个书架。
+message_207:
+  text: 一张超宽的床...三口之家睡刚刚好。
+message_208:
+  text: 塞满DVD的书架。\! 这一家人什么都要录下来。
+message_210:
+  text: \"最像马奖 - 第二名\"
+message_211:
+  text: \"最迷你半人马 - 第一名\"
+message_212:
+  text: \"最小半人马 - 第一名\"
+message_213:
+  text: \"最细小半人马 - 第一名\"
+message_214:
+  text: \"最像马奖 - 第一名\"
+message_450:
+  text: \"最微型半人马 - 第一名\"
+message_451:
+  text: \"最矮半人马 - 第一名\"
+message_452:
+  text: \"最娇小半人马 - 第一名\"
+message_453:
+  text: \"最浓缩半人马 - 第一名\"
+message_454:
+  text: \"最丁点半人马 - 第一名\"
+message_455:
+  text: \"最谦逊半人马 - 第一名\"
+message_456:
+  text: \"最虾米半人马 - 第一名\"
+message_457:
+  text: \"最小巧半人马 - 第一名\"
+message_458:
+  text: \"最像人类奖 - 荣誉奖\"
+message_459:
+  text: \"最最最小半人马 - 第一名\"
+message_220:
+  text: 一张梳妆台。
+message_221:
+  text: 一台望远镜。
+message_222:
+  text: 一台收录机。\! 里面没有磁带。
+message_223:
+  text: 一盏台灯。
+message_224:
+  text: 美丽的风景。
+message_225:
+  text: 房子里到处都堆着纸箱。
+message_226:
+  text: 一个装满全宇宙知识的书架！
+message_227:
+  text: 愤怒与悲伤的痕迹...
+message_230:
+  text: 一个收纳箱。
+message_231:
+  text: 一个很酷的篮筐。
+message_232:
+  text: 一杯冰凉的汽水。
+message_233:
+  text: 一些很酷的罐装饮料。
+message_234:
+  text: 一个很酷的旅行袋。
+message_235:
+  text: 一台\c[3]刨冰机\c[0]。\!<br>看起来要投\c[4]刨冰券\c[0]才能用。
+message_236:
+  text: \"很抱歉。糖浆已经卖完了。\"
+message_237:
+  text: 一台\c[3]刨冰机\c[0]。\!<br>要用一张\c[4]刨冰券\c[0]吗？
+message_238:
+  text: \c[3]刨冰机\c[0]吐出了一份\c[3]刨冰\c[0]。
+message_240:
+  text: 一台冰箱。\! 但为什么会在这？
+message_241:
+  text: 一张冰凉的地板床。
+message_242:
+  text: 冷掉的汤。\! 但为什么会在这？
+message_243:
+  text: 几根钓鱼竿。\! 看起来经常被使用。
+message_244:
+  text: 一个装满冰的冷藏箱。\! 但为什么会在这？
+message_245:
+  text: 一盏冰凉的灯笼。
+message_246:
+  text: 冰上的一个洞，方便钓鱼！
+message_250:
+  text: 一张提醒你做回收的海报。
+message_251:
+  text: 一株发光的植物。\! 摸起来凉凉的。
+message_252:
+  text: 一本无聊的书。
+message_253:
+  text: 一幅太空男孩队长的画。\!<br>上面溅满了\c[3]果汁\c[0]。
+message_254:
+  text: 一个奇怪的装置。
+message_255:
+  text: 一个塞满奇怪装置的衣柜。
+message_256:
+  text: 地板上散落着没拆开的礼物。
+message_257:
+  text: 一尊巨大的甜心雕像。
+message_258:
+  text: 一个华丽的花艺布置。\!<br>感觉有点浮夸。
+message_259:
+  text: 一盏华丽的落地灯。
+message_260:
+  text: 一套粉色的瓷茶具。
+message_261:
+  text: 一颗完美的草莓。
+message_262:
+  text: 一个鸟屋。
+message_263:
+  text: 一尊甜心雕像。\! 到现在还能听见她的笑声。
+message_264:
+  text: 一篇介绍这里展出的其中一件艺术品的长文。\!<br>这篇讲的是《甜心吞下卷饼》。
+message_265:
+  text: 一篇介绍此处展品的长篇文章。\!<br>这篇讲的是《甜蜜时光》。
+message_266:
+  text: 一篇介绍此处展品的长篇文章。\!<br>这篇讲的是《甜心的诞生》。
+message_267:
+  text: 一篇介绍此处展品的长篇文章。\!<br>这篇讲的是《甜心的尖叫》。
+message_268:
+  text: 一篇介绍此处展品的长篇文章。\!<br>这篇讲的是《蒙娜甜心》。
+message_269:
+  text: 一篇介绍此处展品的长篇文章。\!<br>这篇讲的是《甜心的创造》。
+message_270:
+  text: 一篇介绍此处展品的长篇文章。\!<br>这篇讲的是《甜心跨越特拉华河》。
+message_271:
+  text: 一篇介绍此处展品的长篇文章。\!<br>这篇讲的是《戴珍珠耳环的甜心》。
+message_272:
+  text: 一篇介绍此处展品的长篇文章。\!<br>这篇讲的是《甜心的午后》。
+message_273:
+  text: 一篇介绍此处展品的长篇文章。\!<br>这篇讲的是《甜心之夜》。
+message_274:
+  text: \"甜心甜心你是我的女王！\! 我爱你、欣赏你所做的一切胜过任何事... \!求回复\"
+message_275:
+  text: \"我从第一眼看到你的那一刻就爱上你了!!!!\! 请永远属于我吧!!!!!\! 好吗？\"
+message_276:
+  text: 一大堆藏书……不过没什么太有意思的。
+message_277:
+  text: \"亲爱的甜心我好爱你...\! 让我们生个孩子，共度余生吧。\! 我真的非常想要这样。\! 谢谢你。\"
+message_278:
+  text: \"可爱的甜心，你是我的最爱。\! 请来我家做客吧。\!<br>一切都已经为你准备好了。\"
+message_279:
+  text: 甜心的王座。
+message_280:
+  text: 大屏幕上正播放着电影。
+message_281:
+  text: 这个书架有一部分是空的。\! 要从另一边看看吗？
+message_282:
+  text: 甜心最喜欢的茶具。
+message_283:
+  text: 一个儿童泳池。
+message_284:
+  text: 空瓶子。
+message_285:
+  text: \c[3]水果果汁\c[0]。\! 这不是给小孩喝的。
+message_286:
+  text: 一个衣帽架。
+message_287:
+  text: 一个板条箱。
+message_288:
+  text: 股票涨了。
+message_289:
+  text: 股票跌了。
+message_290:
+  text: 一个储物柜。
+message_291:
+  text: 台球，还是撞球。
+message_292:
+  text: 一个摆满各种\c[3]水果果汁\c[0]的架子。
+message_293:
+  text: 一个垃圾桶。
+message_294:
+  text: 一张台球桌。
+message_295:
+  text: 一个“O”。
+message_296:
+  text: 一顿准备上桌的盛宴！
+message_297:
+  text: 一个木桶。
+message_298:
+  text: 一个喂食区。
+message_299:
+  text: 一桶牛奶。
+message_300:
+  text: 一台奇怪的机器。
+message_301:
+  text: 一些来历可疑的设备。
+message_302:
+  text: 一个装满液体的大瓶子。
+message_303:
+  text: 大管子。
+message_304:
+  text: 一支碎掉的试管。
+message_305:
+  text: 一个奇怪的生长物。
+message_306:
+  text: 一些垃圾。
+message_307:
+  text: 几个板条箱。
+message_308:
+  text: 一座玛丽娜的雕像。
+message_309:
+  text: 一座美杜莎的雕像。
+message_310:
+  text: 一座莫莉的雕像。
+message_311:
+  text: 几支小试管。
+message_312:
+  text: 一个摆满烘焙材料的架子。
+message_313:
+  text: 几袋面粉。
+message_314:
+  text: 一张全家福。
+message_315:
+  text: 空罐头。
+message_316:
+  text: 一张简易床垫。\! 床单很廉价，硬邦邦的，还满是破洞。
+message_317:
+  text: 一张简易床垫。\! 床单还能用，只是不太舒服。
+message_318:
+  text: 一张简易床垫。\! 床单很柔软，但相当薄。
+message_319:
+  text: 一张简易床垫。\! 床单很柔软。\! 真是好床单。
+message_320:
+  text: 一张简易床垫。\! 床单柔软又蓬松。\! 比普通床单好多了。
+message_321:
+  text: 一张简单的日式床垫。\! 床单柔软顺滑，还能自动加热。\! 真是棒极了。\! 你多希望自己也有这样一套床单。
+message_322:
+  text: 一张简单的日式床垫。\! 床单用最上等的材质制成，还能自动加热和降温。\! 这是世界上最好的床单。
+message_350:
+  text: \n<STRANGER>家不在这里。
+message_352:
+  text: \n<STRANGER>这里不是家。
+message_353:
+  text: \n<STRANGER>家并不在此处所在之地。
+message_354:
+  text: \n<STRANGER>此处并非家之所在。
+message_355:
+  text: \n<STRANGER>这里不是家，可家在哪里呢？
+message_356:
+  text: \n<STRANGER>家不在这里，可这里又是哪里呢？
+message_357:
+  text: \n<STRANGER>家在哪里？
+message_365:
+  text: \”不要跟植物说话。它们会把你搞糊涂的。\”
+message_366:
+  text: 一副望远镜。\! 想看看那边的风景吗？
+message_367:
+  text: 有什么东西正从屏幕的另一边盯着你。
+message_368:
+  text: 破碎的陶器。
+message_369:
+  text: 一张没整理过的床。\! 已经好几年没人睡过了。
+message_370:
+  text: 一个旧壁炉。\! 里面漆黑一片。
+message_371:
+  text: 一盏坏掉的灯。
+message_372:
+  text: 一个脏兮兮的衣柜。\! 里面空空如也。
+message_373:
+  text: 一个衣帽架。
+message_374:
+  text: 一盆普通的室内植物。\! 叶子又硬又脆。
+message_375:
+  text: 空罐子。
+message_376:
+  text: 一把面朝墙壁的椅子。
+message_377:
+  text: 一个翻倒在地的凳子。
+message_378:
+  text: 这里没有光。
+message_379:
+  text: 你找到了\c[4]废电池\c[0]。
+message_380:
+  text: 一个小抽屉。
+message_400:
+  text: 孤零零的一只塑料火烈鸟。\! 它好像很享受这场雨。
+message_401:
+  text: 一个洁白的雅致邮筒。
+message_402:
+  text: \c[11]远方镇\c[0]的标志俯瞰着湖面。
+message_403:
+  text: 玛丽的野餐篮。\!<br>今天里面装满了花生酱果酱三明治。
+message_404:
+  text: 奥布里的毛绒玩具。\! 她走到哪都带着它。
+message_420:
+  text: 诗集。\! 甜心写的。
+message_421:
+  text: \“啊。\| 一天。\| 真是美好的一天。\| 如此美好的一天。\”
+message_422:
+  text: 你找到了一个\c[13]人体抱枕\c[0]。
+message_423:
+  text: 这不是水果潘趣酒。
+message_424:
+  text: 这不是草莓糖浆。
+message_425:
+  text: 这不是\c[3]西瓜汁\c[0]。
+message_426:
+  text: \sinv[1]唰... 唰... 唰...\sinv[0]
+message_427:
+  text: 脏衣服。
+message_500:
+  text: \“公路的尽头。\
+message_501:
+  text: \"皇家浴池\"
+message_502:
+  text: \"为你量身打造的地狱\"
+message_503:
+  text: \"注意 - 泳池施工中\"
+message_504:
+  text: \"注意 - 泳池闹鬼\"
+message_505:
+  text: 账单，账单，账单……
+message_506:
+  text: 你找到了一个\c[3]鱼肉塔可\c[0]。
+message_507:
+  text: 谷物汁。\! 儿童不宜。
+message_508:
+  text: 一根烟棒。
+message_509:
+  text: 用来撑门面的贵价书。
+message_510:
+  text: 一件非常昂贵又充满争议的艺术品。
+message_511:
+  text: 它不是活的。
+message_512:
+  text: 一个\c[4]B.E.D.\c[0]\!<br>也就是\c[4]终极疲劳毁灭者\c[0]。
+message_513:
+  text: 这部电梯打不开。
+message_520:
+  text: \n<芽鼹鼠>……
+message_521:
+  text: \n<芽鼹鼠>……\! \}\quake[1]转身……\| 回去……
+message_530:
+  text: \n<电视购物>\}现在，你能养出一整窝乐趣……\| 小兔子、小蜜蜂、小熊……\| 我好爱我的新宠物！我能带它去任何地方……\| 边玩边分享……\| 捏捏捏，捏捏捏……\| 它们喜欢，我就喜欢……
+message_531:
+  text: \n<电视购物>\}无比舒适……\| 让你暖洋洋……\| 我甚至能两只手一起用……\| 一切触手可及……\| 内含高密度泡棉……\| 真是个好主意……\| 马上致电订购，只要3000蛤币……
+message_532:
+  text: \n<INFOMERCIAL>\}本产品纯天然...\| 只需按说明涂抹即可...\| 快看看这些使用前后的对比照...\| 涂在腹肌上感觉棒极了...\| 别再用了那些没效果的产品了...\| 我爱我的新生活...
+message_533:
+  text: \n<INFOMERCIAL>\}住手！还有更好的办法...\| 终于，安全又有效的解决方案问世了...\| 这再合理不过了...\| 甚至还附赠配套的保护壳...\| 这简直不能算是工作...\| 现在就拿起那台电话...
+message_534:
+  text: 一台黏糊糊的电话。
+message_540:
+  text: 那是鼓发出的声音。
+message_541:
+  text: 那是低音号发出的声音。
+message_542:
+  text: 那是小号发出的声音。
+message_543:
+  text: 一台音乐机器。
+message_550:
+  text: 你想玩老虎机吗？
+message_552:
+  text: 一个色彩斑斓的轮盘。
+message_551:
+  text: 没有脸的娃娃仔细端详着你的五官。
+message_553:
+  text: 本机正在使用中。
+message_554:
+  text: 一台望远镜...<br>\!但镜头被胶带贴住了。
+message_555:
+  text: 一个化妆台...<br>\!但镜子里的你显得格外难看。
+message_556:
+  text: 一堆书...<br>\!但所有的书页都粘在了一起。
+message_557:
+  text: 纸箱……<br>\!它们存在的唯一理由就是占地方。
+message_58:
+  text: 一幅美丽的星空画……<br>\!但散发着融化塑料的恶臭。
+message_59:
+  text: 一面大梳妆台，专门用来打扮甜心那张美丽的脸。
+message_590:
+  text: 甜心的私人度假胜地。
+message_560:
+  text: \"JAWSUM大人\"<br>\"189X-192X\"
+message_561:
+  text: \"JAWSUM爵士\"<br>\"192X-195X\"
+message_562:
+  text: \"JAWSUM教授\"<br>\"195X-197X\"
+message_563:
+  text: \"JAWSUM博士\"<br>\"197X-198X\"
+message_564:
+  text: \"JAWSUM先生\"<br>\"198X-\"
+message_565:
+  text: \"希罗\"<br>\"199X-\"
+message_580:
+  text: JAWSUM先生最心爱的马克杯。
+message_582:
+  text: \"JAWSUM先生\"<br>\"198X-199X\"
+message_558:
+  text: 一个柜子。
+message_559:
+  text: 你找到了\c[3]瓶装水\c[0]。
+message_566:
+  text: 你找到了\c[3]变质牛奶\c[0]。
+message_567:
+  text: 你找到了\c[3]果汁\c[0]？
+message_568:
+  text: 你找到了一本\c[5]诗集\c[0]。
+message_569:
+  text: 一个储物柜。
+message_670:
+  text: 一个壁炉。\! 火是湿的。
+message_581:
+  text: 一辆很酷的自行车。
+message_570:
+  text: 你感觉比之前好了一点。
+message_571:
+  text: 你感觉自己比之前更有钱了。
+message_572:
+  text: 你感觉自己比之前更活泼了。
+message_573:
+  text: 你感觉比之前更健康了。
+message_666:
+  text: 贝瑟尔的\c[4]相册\c[0]。
+message_667:
+  text: 要上火车吗？
+message_668:
+  text: 行李。
+message_669:
+  text: 火车正在行驶。
+message_680:
+  text: \"加尔里波特的蜗牛大餐\"\!<br>\"今日特供 - 橙汁、蜜桃汽水和牛奶\"
+message_681:
+  text: \"今日菜单...\! 新鲜面包\"\!<br>\"明日菜单...\! 新鲜面包\"
+message_193:
+  text: 正在烤东西。
+message_209:
+  text: 甜面包卷。
+message_682:
+  text: 一个粉色的滑梯。\! 闻起来像泡泡糖。
+message_683:
+  text: 一个黄色的秋千架。\! 闻起来像香蕉。
+message_685:
+  text: \n<皱眉脸>\"你早该听我的。\"
+message_686:
+  text: \n<笑脸>\"你做到了\! 真棒\"
+message_687:
+  text: \n<皱眉脸>\"抱歉。忍不住。\"
+message_690:
+  text: 你得到了\c[4]藏宝图\c[0]！
+message_691:
+  text: 你找到了1枚蛤币！
+message_700:
+  text: 一个位置奇怪的吊球。
+message_800:
+  text: 可真是根大香蕉。
+message_801:
+  text: 可真是个大苹果。
+message_802:
+  text: 这些葡萄可真够大的。
+message_805:
+  text: 一栋两层小楼的蓝图。
+message_806:
+  text: 一栋两百层高楼的蓝图。
+message_807:
+  text: 偷来的家具和各种小玩意。
+message_808:
+  text: 一个金黄的潜艇三明治。
+message_809:
+  text: O.
+message_810:
+  text: 幽灵派对！
+message_811:
+  text: 装满\c[3]柠檬水\c[0]的纸杯。
+message_820:
+  text: 奇怪的橱柜。
+message_821:
+  text: 奇怪的台灯。
+message_823:
+  text: 奇怪的落地灯。
+message_824:
+  text: 奇怪的桌椅套装。
+message_825:
+  text: 巨大的单人沙发。
+message_826:
+  text: 巨大的电视。
+message_830:
+  text: 装满了鱼，不过只剩鱼骨头。
+message_831:
+  text: 鱼男孩的被褥。\! 闻起来像海藻和醋。
+message_832:
+  text: 讲鱼的多种用途、鱼露、鱼油和鱼胶的书。\! 还有不少烹饪书。
+message_833:
+  text: 小小的海洋植物。
+message_834:
+  text: 五颜六色的药水，还有各种形状的烧瓶。
+message_835:
+  text: 写满研究记录的纸张，用的是一种你看不懂的语言。
+message_836:
+  text: 一瓶可疑的混合物，最好还是别去碰。
+message_837:
+  text: 用于研究的植物。
+message_838:
+  text: 一台显微镜。
+message_839:
+  text: 装满知识的书籍，用的是一种你看不懂的语言。
+message_840:
+  text: 花生的床。
+message_841:
+  text: 果冻的床。
+message_842:
+  text: 帕姆的床。
+message_843:
+  text: 老旧的画作和各种小玩意。
+message_844:
+  text: 一个面包主题的冰箱，里面塞满了面包。
+message_845:
+  text: 帕姆伊的书柜。
+message_846:
+  text: 果冻的书柜。
+message_847:
+  text: 花生的书柜。
+message_848:
+  text: 烤焦。
+message_849:
+  text: 神秘浓汤。
+message_850:
+  text: 给幸运儿和倒霉蛋玩的游戏。
+message_851:
+  text: 梳妆台……<br>\!不过镜子里的你格外好看！
+message_852:
+  text: \"本月最佳员工\"\!<br>哇...
+message_855:
+  text: 废物。
+message_856:
+  text: 核废料。
+message_857:
+  text: 用来做...研究的工具。
+message_860:
+  text: 各种雕塑材料。
+message_900:
+  text: \"来尝尝镇上最棒的\c[3]芝士汉堡\c[0]吧……\!<br>\c[3]薯条\c[0]、\c[3]美味汽水\c[0]、\c[3]生命果酱\c[0]，只有你想不到……\!<br>或者更棒一点……\!来份\c[4]超值套餐\c[0]吧！\"
+message_901:
+  text: 广告。
+message_902:
+  text: \"年度 \c[11]深井\c[0] 表演合唱比赛 -<br>第一名授予进站旋转队\"
+message_903:
+  text: 架子上摆满了花。\!闻起来就是春天的味道。
+message_910:
+  text: 从上到下……
+message_911:
+  text: \"与甜心共度的周日\"
+message_912:
+  text: \"甜心之夜\"
+message_913:
+  text: \"甜心莫娜\"
+message_914:
+  text: \"尖叫甜心\"
+message_915:
+  text: \"甜心的创造\"
+message_916:
+  text: \"甜心尼卡\"
+message_917:
+  text: \"甜心的诞生\"
+message_918:
+  text: \"戴着心形耳环的甜心\"
+message_919:
+  text: \"甜心横渡特拉华河\"
+message_920:
+  text: \"甜心在吃墨西哥卷饼\"
+message_921:
+  text: \"秋千（甜蜜时光）\"
+message_922:
+  text: 一池橙色的水。
+message_923:
+  text: 装满小骨头的箱子。
+message_924:
+  text: 装满水晶的箱子。
+message_925:
+  text: 装满十字架的箱子。
+message_926:
+  text: 装满蜘蛛网的箱子。
+message_927:
+  text: 装满浆果的袋子。
+message_928:
+  text: 装满泥土的袋子。
+message_930:
+  text: 给\c[3]甜甜圈\c[0]睡的床。
+message_931:
+  text: 奥布里的计划本。\! 用彩色铅笔和蜡笔工整地写着接下来几周的日程，排得满满当当，还按颜色做了分类。
+message_932:
+  text: 写着留言的橙子。
+message_933:
+  text: \"致我亲爱的哥哥橙子乔。\! 希望这封信能顺利送到你手上。\! 请回家吧。\"
+message_934:
+  text: 一种像橙子的水果。
+message_935:
+  text: 一杯杯橙色的、以及像橙子一样的果汁。
+message_936:
+  text: 只是个轮胎秋千而已。
+message_937:
+  text: 一大罐一大罐的蜂蜜。
+message_938:
+  text: 神圣的厨房。
+message_939:
+  text: 芽鼹鼠的床。\! 闻起来像脏衣服。
+message_940:
+  text: 豪华的度假桌。
+message_941:
+  text: 成功实验的计划书。
+message_942:
+  text: 装满黏液的箱子。
+message_943:
+  text: 一张满是黏液的桌子。
+message_944:
+  text: 一台坏掉的电脑。
+message_945:
+  text: 失败实验的计划书。
+message_946:
+  text: 旧办公室留下的残骸。
+message_950:
+  text: 要戳一下玻璃吗？
+message_951:
+  text: 要戳一下那块大烤焦吗？
+message_952:
+  text: 我的天。
+message_953:
+  text: \n<PINK MIRROR>我是墙上的镜子，\| 我要授予你……\|<br>所有人当中最可爱的称号！

@@ -1,0 +1,886 @@
+message_1:
+  text: 一块\"出售中\"的牌子，上面贴着大大的红色\"已售出\"贴纸。\!<br>你的房子已经卖掉了。\!三天后，你就要搬去别的地方了。
+message_2:
+  text: 一块\"出售中\"的牌子，上面贴着大大的红色\"已售出\"贴纸。\!<br>你的房子已经卖掉了。\!两天后，你就要搬去别的地方了。
+message_3:
+  text: 一块\"出售中\"的牌子，上面贴着大大的红色\"已售出\"贴纸。\!<br>你的房子已经卖掉了。\!明天你就要搬去别的地方了。\!……\!你会想念这个地方的。
+message_4:
+  text: 一块\"出售中\"的牌子，上面贴着大大的红色\"已售出\"贴纸。\!<br>你的房子已经卖掉了。\!今天你就要搬去别的地方了。
+message_5:
+  text: 一个雅致的白色邮箱。
+message_6:
+  text: 一排五颜六色的垃圾桶。\!黑色的装生活垃圾，蓝色的装可回收物，绿色那个装自然的东西。
+message_7:
+  text: 凯尔的篮球架。\!<br>装在大马路上，感觉有点危险……
+message_0:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 不该在街上走路的，\n[8]！很危险的！\kel
+message_8:
+  text: 走在街上很危险。
+message_9:
+  text: 赫克托的狗屋。\!<br>里面有点闷，不过赫克托好像挺喜欢的。
+message_10:
+  text: 这个院子里装饰着塑料火烈鸟。\!<br>它们看起来心情不错。
+message_11:
+  text: 一个空鸟屋，里面全是树枝和灰尘。
+message_12:
+  text: 一座宗教人物的雕像。<br>\!……\!你感觉它好像在审视你。
+message_13:
+  text: 这里正在施工。\!<br>唉……\!有些事就是永远不会变。
+message_14:
+  text: 一个消防栓。
+message_15:
+  text: 不走斑马线很危险。
+message_16:
+  text: 一盆室内植物。
+message_20:
+  text: 房子里到处都扔着纸箱。
+message_21:
+  text: 一株小小的假盆栽。
+message_22:
+  text: 一盆普通的室内植物。\!没什么特别的。
+message_23:
+  text: 妈妈收藏的书。
+message_24:
+  text: 一台微波炉。
+message_25:
+  text: 一台冰箱。\! 要打开吗？
+message_26:
+  text: 空的。
+message_27:
+  text: 里面有一块\c[4]牛排\c[0]。
+message_28:
+  text: 一些毛巾和洗漱用品。
+message_29:
+  text: 一个浴缸。
+message_30:
+  text: 你想洗个澡吗？
+message_31:
+  text: 这个书架已经被清空了。
+message_32:
+  text: 一台旧电脑。
+message_33:
+  text: 这里除了一个叫《二十一点》的游戏外什么都没有。\!<br>你要玩吗？
+message_34:
+  text: 一台旧电脑。\! 你想玩《二十一点》吗？
+message_35:
+  text: 妈妈非要你放在房间里的电话。\!<br>几乎没用过。
+message_37:
+  text: 一些家庭照片。
+message_38:
+  text: 妈妈的煎锅。\!<br>你已经不记得上次用是什么时候了。
+message_39:
+  text: 一大堆乐谱书。\! 很多都没翻开过。
+message_40:
+  text: 一架三角钢琴。\!<br>正中央刻着\"奥默里\"这几个字。
+message_41:
+  text: 一个马桶。
+message_43:
+  text: 妈妈的床。\!<br>床垫太硬了，你睡得不舒服。
+message_44:
+  text: 一个壁炉。 \!砖缝之间钉着几根钉子。
+message_45:
+  text: 两座老式落地钟中的一座。\! 它们很久以前就不走了，但妈妈还是喜欢留着。
+message_47:
+  text: 一个衣柜。
+message_48:
+  text: 一堆书。
+message_49:
+  text: 一个马桶。
+message_108:
+  text: 一张非常、非常舒服的床。
+message_127:
+  text: 外面的天气真好……\! 不过还是屋里更舒服。
+message_50:
+  text: 一堆家庭照片。\! 凯尔的亲戚可真多啊……
+message_51:
+  text: 一个摆满手办和玩具的书架。\!<br>自你上次来过之后又多了几个新伙伴。
+message_52:
+  text: 一盆华丽的室内植物。\!<br>给房间添了一抹亮色。
+message_53:
+  text: 一堆书。\! 这些大部分是关于钓鱼或高尔夫的……
+message_54:
+  text: 桌上放着一堆新书。\!<br>《烧烤大全》……\! 《烧烤是一种生活方式》……\! 《如何完美烹制鸡肉》……<br>嗯……\! 看来凯尔的爸爸找到了新爱好。
+message_55:
+  text: 一杯没喝完的咖啡。
+message_56:
+  text: 凯尔和希罗的全家照。\!<br>真是好看的一家人……
+message_57:
+  text: 一堆脏衣服。
+message_58:
+  text: 一个篮球。
+message_59:
+  text: 一个梳妆台。
+message_60:
+  text: 一个马桶。
+message_61:
+  text: 凯尔的游戏机。\!<br>看起来用得挺久了。
+message_62:
+  text: 希罗这半边房间里到处摆着奖状和奖杯。
+message_63:
+  text: “年度吃热狗大赛 - 第一名”。
+message_64:
+  text: “州级青少年烹饪大赛 - 第一名”。
+message_65:
+  text: “州级拼字比赛 - 第一名”。
+message_66:
+  text: “州级数学奥林匹克竞赛 - 第一名”。
+message_67:
+  text: “州级辩论赛 - 进步最快奖”。
+message_68:
+  text: 凯尔唯一的奖状……\! <br>“年度吃热狗大赛 - 参与奖”
+message_69:
+  text: 一个闹钟……给有责任感的人用的。\!<br>时间被调早了5分钟。
+message_70:
+  text: 希罗的书桌。\!<br>非常整洁……连一块橡皮屑都看不到！
+message_71:
+  text: 凯尔的书桌。\!<br>看起来完全不像有人在这儿用功。
+message_72:
+  text: 凯尔的床。\! 永远都是乱糟糟的。
+message_73:
+  text: 凯尔的衣柜……\!<br>嘿，这里面有20块钱！\! 要拿走吗？
+message_74:
+  text: 你拿走了凯尔衣柜里的20块钱。
+message_75:
+  text: 你把20块钱留在了凯尔的衣柜里。
+message_76:
+  text: 凯尔的衣柜……\! 少了20块钱。
+message_77:
+  text: 一座落地钟。
+message_78:
+  text: 莎莉的摇篮。\! 上面挂着一个小小的飞机床铃。
+message_79:
+  text: 积木。\!<br>大概是凯尔或希罗传下来的。
+message_80:
+  text: 一个毛绒玩具。\!<br>大概是凯尔或希罗传下来的。
+message_81:
+  text: 一本圣书。
+message_82:
+  text: 会唱歌的鲈鱼玩具……\! 要打开吗？
+message_83:
+  text: 凯尔和希罗家的壁炉。\! 壁炉架上方挂着几条获奖绶带。\! 真是有才华的一家人……
+message_84:
+  text: 赫克托的食盆和水盆。\! 上面全是口水！
+message_85:
+  text: 一个毛绒玩具。\! 大概是赫克托的……
+message_86:
+  text: 赫克托的狗窝。\! 他好像有点睡不下了。
+message_87:
+  text: 凯尔的冰箱。\!<br>上面贴着好多五颜六色的磁铁。\!<br>真是一家人其乐融融……
+message_88:
+  text: 盐和胡椒瓶。
+message_89:
+  text: 赫克托最爱的玩具球。\! 看它有多恶心就知道了。
+message_90:
+  text: 盆栽的竹竿。\!<br>至少你是这么觉得的……
+message_91:
+  text: 一个电视遥控器。\!<br>最好别碰它……这种很容易弄丢。
+message_92:
+  text: 一个鞋架。
+message_93:
+  text: 一个衣帽架。
+message_94:
+  text: 一个球。
+message_95:
+  text: 厨房里到处都散着锅碗瓢盆。
+message_96:
+  text: 一个烤面包机。
+message_97:
+  text: 希罗的床。\! 做得整整齐齐……\! 和希罗一样。
+message_98:
+  text: 一台漂亮的大电视。
+message_99:
+  text: 一面镜子。
+message_100:
+  text: 几盆盆栽。
+message_101:
+  text: 一盆高档盆栽。
+message_102:
+  text: 一个精致的钱包。\! 要看看里面吗？
+message_103:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel在我妈包里翻什么呢，\n[8]？
+message_104:
+  text: 你找到了\c[5]防狼喷雾\c[0]。\! 要拿走吗？
+message_105:
+  text: 你获得了\c[5]防狼喷雾\c[0]！
+message_106:
+  faceset: MainCharacters_Faraway
+  faceindex: 16
+  text: \kel哇！我妈居然有\c[5]防狼喷雾\c[0]？\! 要是遇上麻烦肯定派得上用场。\! 干得好，\n[8]！
+message_107:
+  text: 一个精致的钱包。
+message_109:
+  text: 再见了，小蜘蛛。
+message_110:
+  text: 报纸和杂志……\! 这家伙真会享受。
+message_111:
+  text: 一罐谷物饮料。
+message_112:
+  text: 一个空杯子。\! 还有股茶味呢。
+message_113:
+  text: 一套大理石杯垫。\! 看起来好贵……
+message_114:
+  text: 一套白色的瓷茶具。\! 看起来好贵……
+message_115:
+  text: 一个壁炉。\! 看起来经常在用。
+message_116:
+  text: 一堆家庭照片。这家人看起来经常到处旅行。
+message_117:
+  text: 一个女孩从童年到现在的照片。\!<br>其中一张里，她把头发染成了蓝色。\!<br>咦！她看起来和你差不多大！
+message_118:
+  text: 唔，真是没想到。
+message_119:
+  text: 一个瓷花瓶。\! 看起来好脆弱……而且好贵……
+message_120:
+  text: 一个大贝壳。\! 把贝壳举到耳边，就能听到大海的声音。
+message_121:
+  text: 一堆书和杂志。
+message_122:
+  text: 一条定制的鱼尾，可以套在脚上。
+message_123:
+  text: 一个大鱼缸。\! 里面至少有两条金鱼。\!<br>它们看起来很有活力！
+message_124:
+  text: 一台中等大小的电视。
+message_125:
+  text: 一台冰箱。
+message_126:
+  text: 获奖的派。
+message_140:
+  text: 一杯红色的果汁。\! 闻起来有点像葡萄。
+message_141:
+  text: 一堆又大又重的书。\!<br>大部分封面上的文字你都看不懂。
+message_142:
+  text: 盘子里放着的不新鲜的面包。
+message_143:
+  text: 架子上放着的不新鲜的面包。
+message_144:
+  text: 一张陌生人的照片。
+message_145:
+  text: 一本圣书。\! 几乎每一页都贴着标签。
+message_146:
+  text: 这张桌上摆满了各种假发。\!<br>黄色的那顶不见了……
+message_147:
+  text: 镜子前放着一把宽齿梳。\!<br>镜子上贴满了便利贴。<br><br>\"肩膀再往后弓十五度\"...\!<br>\"摆姿势时记得每根手指都要张开\"...\!<br>\"被激怒时才露出一只眼睛\"...<br>...\! 呃……
+message_148:
+  text: 一台全新的游戏主机。\!<br>看起来又亮又时髦！
+message_149:
+  text: 一株仙人掌。\! 结实又顽强。
+message_150:
+  text: 一台秤。\!<br>你已经不记得上次用这东西是什么时候了。
+message_151:
+  text: 这张桌子的摆放和对面那张完全对称。
+message_152:
+  text: 这张床上的褶皱和另一边那张完全对称。
+message_153:
+  text: 这个书架是这个房间里唯一不完全对称的东西。
+message_154:
+  text: \"全国烘焙大赛 - 冠军\"
+message_155:
+  text: 这座奖杯是仿制品，是为了和对面那座完全对称才做的。
+message_156:
+  text: 一个壁炉。\! 看起来时不时会烧一下。
+message_157:
+  text: 一把位置奇怪的转椅。\!<br>看起来像是被人戏剧性地推到了一边。
+message_170:
+  text: 一盆盆景。
+message_171:
+  text: 一盏路灯。
+message_180:
+  text: 这栋房子里塞满了各种主题的书。\! 大部分书里都夹着书签或便签贴。
+message_181:
+  text: 一张办公桌，上面放着一些文件。\! 看起来有人批改试卷改到一半就走了……<br>\!哎呀……\! 这些学生的下场好像不太妙。
+message_182:
+  text: 一张办公桌上堆着一大叠文件。\! 上面有很多你看不懂的大词……还有很多你看不懂的潦草字迹。
+message_183:
+  text: 一台最先进的慢炖锅。\!<br>对忙碌或偷懒的妈妈来说再合适不过……<br>至少你在某则广告里听人这么说过。
+message_184:
+  text: 壁炉台上摆着几张全家福。\! 看起来有点积灰了。
+message_185:
+  text: 一幅植物的装饰画。\! 比真植物好养多了。
+message_186:
+  text: 一台微波炉。
+message_187:
+  text: 一部家用电话。
+message_188:
+  text: 一份报纸。
+message_189:
+  text: 嗯……\!<br>这些教科书中间藏着几本漫画。
+message_190:
+  text: 桌上摊着一本打开的书。<br><br><br>\"此时我们不妨简略地谈谈：初态与末态平面波之间的微扰理论矩阵元素如何用于束缚态问题。显然，我们无法直接用微扰理论计算束缚态能量。不过，我们可以先精确求解……从而得到近似的束缚态能量。\"<br>……\! 你把书合了回去。
+message_191:
+  text: 这栋房子里塞满了各种主题的书。\! 这本讲的是叫\"纳米材料\"的东西。
+message_192:
+  text: 一盆盆景。\! 这盆挺有性格的。
+message_193:
+  text: 这栋房子里塞满了各种主题的书。\! 这本讲的是叫\"有机化学\"的东西。
+message_194:
+  text: \"终身科学成就奖\"。
+message_195:
+  text: 一台小电视。
+message_196:
+  text: 一张电脑桌。
+message_197:
+  text: 这栋房子里塞满了各种主题的书。\! 这本讲的是叫\"数学科学\"的东西。
+message_198:
+  text: 桌上摊着一本打开的书。<br><br><br>\"应定期修剪，以保持盆景的造型。\"<br><br>\"每株盆景的生长速度都不同，所以必须评估每棵树长势，再相应调整修剪方式。\"
+message_199:
+  text: 一个大碗。
+message_210:
+  text: 一盆盆栽。
+message_211:
+  text: 一张办公桌。\!有人把记事本摊开着没合上……<br>\!上周那几栏写着\"KIM\"和\"VANCE\"。
+message_212:
+  text: 一张瑜伽垫。\!瑜伽对你有好处，因为它能强化身体与心灵之间的联系……\!至少妈妈以前是这么跟你说的。
+message_213:
+  text: 电视柜里有一堆瑜伽DVD。
+message_230:
+  text: 一堆杂志，上面的文字你看不懂。
+message_231:
+  text: 一堆书，上面的文字你看不懂。
+message_232:
+  text: 完好无损的水果。
+message_233:
+  text: 几瓶酱料和醋。
+message_234:
+  text: 一台放在桌上的小电视。
+message_235:
+  text: 这张床上放着一顶旧帽子。
+message_236:
+  text: 一堆教科书。
+message_237:
+  text: 一张办公桌。
+message_238:
+  text: 一个花瓶。\!里面积了好多灰。
+message_239:
+  text: 你掀开锅盖。\!<br>...\! 唔...\! 闻起来像饺子。
+message_240:
+  text: 一套木质杯垫。
+message_241:
+  text: 一个电饭煲。
+message_242:
+  text: 一本书，上面的文字你看不懂。
+message_243:
+  text: 一个乐谱架。
+message_244:
+  text: 一张办公桌。\!上面全是灰。
+message_245:
+  text: 一把吉他。
+message_250:
+  text: 一台轮椅。
+message_251:
+  text: 报纸和杂志。\!看起来是积攒了很久的。
+message_252:
+  text: 一大堆收件人写着\"妈妈\"的信。\!<br>寄件地址来自全国各地。
+message_253:
+  text: 满是包装纸。
+message_254:
+  text: 一个烟灰缸。
+message_255:
+  text: 地板上到处都是垃圾。\!<br>唔……\! 这里闻起来像腐坏的食物。
+message_256:
+  text: 一堆小摆件，保存得出奇地好。
+message_257:
+  text: 一堆书。\!<br>最下面一整排都是学校的年鉴。
+message_258:
+  text: 这面墙上摆满了证书和奖状。\!<br>最老的一张可以追溯到快二十年前。
+message_259:
+  text: 一台洗衣机和一台烘干机。
+message_260:
+  text: 一个浴缸，上面还连着一些奇怪的装置。
+message_261:
+  text: 一把给楼上用的轮椅。
+message_262:
+  text: 这张桌子上有一封情书。\!<br>嗯……\!这是写给谁的？
+message_263:
+  text: 一场两个人的豪华茶会。
+message_264:
+  text: 窗台上摆着一排漂亮的紫色花朵。
+message_265:
+  text: 一堆书、漫画和杂志。
+message_266:
+  text: 一些汽水罐。
+message_267:
+  text: 一张单人桌。\!这里有人喜欢一个人吃饭。
+message_268:
+  text: 一些奇怪的漫画。
+message_269:
+  text: 一份写着字的报纸。\!<br>\"妈，快看！我上新闻了！\"
+message_280:
+  text: 一张崭新的野餐桌。
+message_281:
+  text: 这个院子里摆着一只塑料火烈鸟。\!<br>它看起来很满足。
+message_282:
+  text: 一个风车。
+message_283:
+  text: 前院里散落着一堆交通标志和交通锥。
+message_284:
+  text: 一辆白色的中型车。
+message_285:
+  text: 一辆破旧的红色皮卡。\!<br>它看起来早就超过了建议的使用年限。
+message_286:
+  text: 一个黑色的垃圾桶。
+message_287:
+  text: 一个经典的白色邮箱。
+message_288:
+  text: 前院里散落着一堆汽车零件。
+message_300:
+  text: 一份没吃完的组合套餐。\!看起来发霉了。
+message_301:
+  text: 一台又旧又破的电视。
+message_302:
+  text: 脏盘子。
+message_303:
+  text: 一杯脏水。
+message_304:
+  text: 一桶脏水。
+message_305:
+  text: 一堆工具。
+message_306:
+  text: 一把湿拖把。
+message_307:
+  text: 这张床很软。
+message_308:
+  text: 一堆关于恐龙的书和漫画。
+message_309:
+  text: 一张凌乱的桌子，堆满了集换卡和\c[3]糖果\c[0]。
+message_310:
+  text: 这间浴室看起来状况不太好啊……
+message_311:
+  text: 一大袋垃圾。
+message_312:
+  text: 你打开了锅。\!<br>……\! \sinv[1]唔姆……闻起来像芝士通心粉。
+message_320:
+  text: 这个书架是空的。
+message_321:
+  text: 这里的墙纸还没贴完。
+message_330:
+  text: 一堆优惠券册。<br>这家人里肯定有人特别爱捡便宜！
+message_331:
+  text: 一碗健康的草莓。
+message_332:
+  text: \"要吃得健康！\"\! \"不许吃垃圾食品！\" \!真没劲。
+message_333:
+  text: 一个垃圾桶。\!<br>凑近一看，你会发现一整盒好好的甜甜圈被扔进了垃圾里。
+message_334:
+  text: 一堆文件。\!<br>有人为三个人规划健康计划花了不少心思。
+message_335:
+  text: 一个鸟笼。\! 里面有只漂亮的蓝鸟。\!<br>它看起来很健康！\! ……\! 但很紧张。
+message_336:
+  text: 过期的优惠券……
+message_337:
+  text: 这只猫正全神贯注地盯着那个鸟笼。
+message_338:
+  text: 桌上有一本翻开的书。<br><br><br>\"他缓缓抬起手，轻轻抚上她的脸……\! 两人的目光交汇，一瞬间，眼中都燃起了同样炽热浓烈的激情。\"<br>……\! 哦。\! 你不该看这个。
+message_339:
+  text: 一袋没吃完的薯片。
+message_348:
+  text: 一个装食物和水的碗。
+message_349:
+  text: 一个马桶。\! 还有一大堆优惠券……
+message_340:
+  text: 地板上散落着垃圾。
+message_341:
+  text: 一堆旧杂志和漫画书。
+message_342:
+  text: 一个纸箱。
+message_343:
+  text: \"邦邦\"
+message_344:
+  text: 一张小边桌被用来挡住墙上的洞。
+message_345:
+  text: 一台坏掉的电视。
+message_346:
+  text: 嗯……\! 看起来还能用。
+message_347:
+  text: 一个水桶。\!下雨天很有用。
+message_356:
+  text: 奥布里的床……
+message_354:
+  text: 一块空软木板。\!<br>奥布里以前就是在这里贴玛丽的照片的……
+message_355:
+  text: 一张奥布里和金的照片。
+message_350:
+  text: 一架三角钢琴。
+message_351:
+  text: 一株优雅的植物。
+message_352:
+  text: 一个讲台。
+message_353:
+  text: 一张仪式用的桌子。
+message_360:
+  text: 花。
+message_361:
+  text: 面包。
+message_362:
+  text: 一株白色的白鹭兰。\!<br>在花语里，它象征着这样一句话……<br>\!“我的思念会随你入梦。”
+message_363:
+  text: 拼图碎片。
+message_364:
+  text: 一只泰迪熊。
+message_365:
+  text: \c[11]远方镇\c[0]的象征。\!<br>它代表着通往更美好生活的大门。<br><br>你记得小学时老师在课上讲过它，但细节已经记不清了。
+message_366:
+  text: \"我们最亲爱的玛丽\"\!<br>\"她在的时候，阳光都更灿烂了。\"
+message_367:
+  text: 这座墓前该放些\c[4]花\c[0]。
+message_368:
+  text: 要在这座墓前留下\c[4]花\c[0]吗？
+message_369:
+  text: 一块墓碑。
+message_359:
+  text: 你从这个雕像上跳进湖里，已经是很久以前的事了。\!你的脑袋进水了好几个星期……\!有时候还觉得里面残留着一些。
+message_370:
+  text: 一个水桶和一把铲子。
+message_371:
+  text: 一个悠悠球。
+message_372:
+  text: 一堆玩具小汽车。
+message_373:
+  text: 一辆蓝色的皮卡车。
+message_374:
+  text: 几桶油漆。
+message_375:
+  text: 一个狗窝。
+message_376:
+  text: 肥料……\!呸，好恶心！
+message_390:
+  text: 一堆书。\!<br>大部分是关于园艺和室内植物养护的。
+message_391:
+  text: 几张贝瑟尔和他父母的照片。\!<br>你以前从来没见过他们。
+message_392:
+  text: 贝瑟尔的相机。\! 看起来积了好多灰。
+message_393:
+  text: 一个浇水桶。
+message_394:
+  text: 一辆轮椅。
+message_398:
+  text: 一张空床。
+message_396:
+  text: 贝瑟尔的奶奶呼吸得很平稳。
+message_397:
+  text: 一张看起来很舒服的床。
+message_410:
+  text: 一台掌上游戏机。
+message_411:
+  text: 一台街机。\! 看起来好像坏掉了。
+message_412:
+  text: 一台发着光的电脑主机。\! 真是超前啊！
+message_413:
+  text: 一台能放磁带的老式留声机。\!<br>太有创意了！
+message_414:
+  text: 最新款的随身听。\! 好高级！
+message_395:
+  text: 桌上摊开着一本电话簿。\!<br>这个人好像在找什么零工做。
+message_415:
+  text: 一张全新的游戏卡带。
+message_430:
+  text: 桌上放着一些饮料。\!<br>看起来主要是用来装饰的。
+message_431:
+  text: 一台咖啡机。\!<br>要来一杯\c[5]咖啡\c[0]吗？
+message_432:
+  text: 你得到了\c[5]咖啡\c[0]！
+message_433:
+  text: 一个可回收垃圾桶。
+message_434:
+  text: 一堆书和杂志。\!<br>大部分是关于室内设计和美容技巧的。
+message_435:
+  text: 几个纸箱。
+message_436:
+  text: 可回收的瓶子。
+message_440:
+  text: 卢卡斯的食盆和水盆。\! 上面全是口水！
+message_441:
+  text: 一只毛绒玩具。\! 它已经不复当年了……
+message_442:
+  text: 卢卡斯的狗窝。\! 他好像已经长大到睡不下了。
+message_443:
+  text: 卢卡斯的玩具球。\!<br>看起来他不太常玩这个。
+message_444:
+  text: 一幅没画完的画。
+message_445:
+  text: 一些便宜的颜料。
+message_446:
+  text: 墙纸被撕下来了一些。\!<br>这里有人经常在这个角落待着……
+message_447:
+  text: 桌上放着一些闪亮的卡牌。
+message_448:
+  text: 地板上散落着集换式卡牌。
+message_449:
+  text: 一副没拼完的拼图。
+message_450:
+  text: 一堆小手办。
+message_451:
+  text: 一堆美术设定集。
+message_452:
+  text: A
+message_460:
+  text: 一个喷泉。\! 底部能看到\c[4]硬币\c[0]。
+message_461:
+  text: 只是个普普通通的邮箱。
+message_462:
+  text: 一辆水果车。\! 里面装的大多是橙子。
+message_470:
+  text: 葡萄。
+message_471:
+  text: 黄橙。\! 就是黄色的橙子。
+message_472:
+  text: 橙子。
+message_473:
+  text: 苹果。
+message_474:
+  text: 苹果，不过是青苹果。
+message_475:
+  text: 蔬菜。
+message_476:
+  text: 香蕉...\! 只是有点没熟。
+message_477:
+  text: 汽水。
+message_478:
+  text: 高级汽水。
+message_479:
+  text: 冰块。\! 好冰。
+message_480:
+  text: 冷冻食品。\! 而且分量超多。
+message_481:
+  text: 包装食品和香料。
+message_482:
+  text: 麦片和烹饪食材。
+message_483:
+  text: 生肉。
+message_484:
+  text: 生海鲜肉。\! 好腥...
+message_485:
+  text: 冷藏肉。
+message_486:
+  text: 食品秤。
+message_487:
+  text: 小点心...\! 闻起来甜甜的。
+message_488:
+  text: 面包。\! 闻起来香喷喷的。
+message_489:
+  text: 派。
+message_490:
+  text: 一台收钱机器。
+message_491:
+  text: \"周日休息\"
+message_592:
+  text: \"远方镇公墓\"
+message_593:
+  text: \"通往OTHERMART药店\"
+message_594:
+  text: \"通往坎迪斯小姐糖果店\"
+message_500:
+  text: 这里的桌子都好黏。
+message_501:
+  text: 一个木桶。
+message_502:
+  text: \"请自行入座\"
+message_503:
+  text: 冰镇的汽水和饮料。
+message_504:
+  text: 嗯……\! 披萨……
+message_510:
+  text: 满满都是DVD。
+message_511:
+  text: 满满都是漫画书。
+message_512:
+  text: 一台扭蛋机。\!<br>要试试手气吗？\!只要1块钱……\$
+message_513:
+  text: 一堆旧杂志和儿童读物。
+message_514:
+  text: 一款新游戏的宣传海报，可以在各个世界之间穿梭冒险。\!也没什么新鲜的。
+message_515:
+  text: 桌上散落着纸牌。
+message_516:
+  text: 一副跳棋棋盘。
+message_517:
+  text: 一些散装糖果。
+message_518:
+  text: 一些广告。
+message_519:
+  text: 一台自动售货机。
+message_520:
+  text: 太空男孩队长的纸板立牌。
+message_521:
+  text: 一台接在电视上的老式游戏机。
+message_522:
+  text: 一款新游戏的海报，可以踩着滑板到处跑、痛打邪恶怪物……\!
+message_530:
+  text: 一个保险箱和钥匙。
+message_531:
+  text: 桌上摊开着一本书。\!<br>看起来是本教人怎么……快速……发财……的说明书？<br>\!……\!\Com[2] 嘿，这跟工作可没关系！
+message_532:
+  text: 油漆。
+message_533:
+  text: 墙纸样品展示。
+message_534:
+  text: 地板和墙面的瓷砖。
+message_535:
+  text: 几盏灯。
+message_536:
+  text: 彩色的纸。
+message_537:
+  text: 水泥。
+message_538:
+  text: 钉子、螺母和螺栓。
+message_539:
+  text: 各种各样的工具。
+message_540:
+  text: 一堆杂七杂八的五金件。
+message_541:
+  text: \"笑一个！你上镜啦！\"
+message_550:
+  text: 精致繁复的花艺布置。\!<br>感觉有点浮夸。
+message_551:
+  text: 园艺工具。
+message_552:
+  text: 一个独轮手推车之类的东西。
+message_560:
+  text: 巨大的棒棒糖。\!感觉有点夸张。
+message_561:
+  text: 好……\!多……\! \c[3]糖\c[0]……
+message_562:
+  text: 店老板的纸板立牌。\!感觉有点夸张。
+message_563:
+  text: \"哇！！甜甜的糖球！！\"
+message_564:
+  text: \"QQ弹弹的太妃糖！！\"
+message_565:
+  text: \"绝妙的酸味软糖！！\"
+message_570:
+  text: 各种各样的药。
+message_571:
+  text: \"问诊（免费）\"
+message_572:
+  text: \"拿药（收费）\"
+message_580:
+  text: 一个篮球架。
+message_581:
+  text: 一张野餐桌。
+message_582:
+  text: 一个滑梯。\!闻起来像生锈的铁。
+message_583:
+  text: 一个攀爬架。\!闻起来像生锈的铁。
+message_584:
+  text: 一套秋千。\!闻起来像生锈的铁。
+message_585:
+  text: 一根牵球柱。\!闻起来像生锈的铁。
+message_586:
+  text: 一只大铁猫。\!<br>你记得它以前要大得多。
+message_587:
+  text: 一辆水果推车。\!里面装的大部分是苹果。
+message_588:
+  text: \"远方公园\"<br>\!\"未来属于有梦想的人！\"
+message_600:
+  text: 一群风车在风中自由地转着。
+message_601:
+  text: 一个野餐篮。
+message_610:
+  text: 一个树桩。
+message_611:
+  text: 树桩上的一个风车。
+message_612:
+  text: 奥布里的垃圾桶。
+message_620:
+  text: 一本旧日历。\! 还停在四年前的夏天呢。
+message_621:
+  text: 一台旧电视。
+message_623:
+  text: 一个粉发女孩的毛绒玩偶。
+message_624:
+  text: 一根棒球棍。
+message_625:
+  text: 奥布里的毛绒玩偶。
+message_626:
+  text: 一副扑克牌。
+message_640:
+  text: 这张床有点偏硬，但总体来说还不错。\! 你会给它打7分（满分10分）。
+message_641:
+  text: 这张床有点偏软，但总体来说还不错。\! 你会给它打7分（满分10分）。
+message_642:
+  text: 这张床软硬适中，但床单似乎不太舒服。\!<br>你会给它打6分（满分10分）。
+message_643:
+  text: 这张床看起来还不错，但床单在夜里会积太多热气，你不喜欢。\!<br>你会给它打6分（满分10分）。
+message_644:
+  text: 这张床很大，但床垫摸起来凹凸不平。\!<br>你会给它打6分（满分10分）。
+message_645:
+  text: 这张床又大又豪华！床单摸起来也很凉爽清爽！\! 你会给它打9分（满分10分）。
+message_646:
+  text: 这张床有点太夸张了...\! 光看设计，你就只会给它打5分（满分10分）。
+message_647:
+  text: 这张床好脏...\! 你只会给它打1分（满分10分）。
+message_648:
+  text: 这张床挺大的，床单也还算过得去，但整张床都有点霉味。\!<br>你会给它打5分（满分10分）。
+message_649:
+  text: 这张床就直接铺在地上。\!<br>你不知道该给它打几分。
+message_650:
+  text: 一盏漂亮的灯。
+message_651:
+  text: 一盏普通的灯。
+message_652:
+  text: 一盏华丽的灯。
+message_653:
+  text: 一堆书，但没什么太有意思的内容。
+message_654:
+  text: 一盏台灯。
+message_655:
+  text: 一张办公桌。
+message_656:
+  text: 一幅古典风格的画。
+message_657:
+  text: 这张床乱糟糟的。\! 你会给它打3分（满分10分）。
+message_658:
+  text: 你掀开锅盖。\!<br>...\! 唔……\! 闻起来像果酱。
+message_659:
+  text: 一堆脏盘子。
+message_660:
+  text: 这张床黏黏的。\!床单上粘着太妃糖。\!<br>你只能给它打2分（满分10分）。
+message_661:
+  text: 这里什么也没有。
+message_665:
+  text: 一个大大的红色停止标志。
+message_666:
+  text: 通往后院的推拉门。
+message_1000:
+  text: 一只小风车在风中自由地转着。
+message_680:
+  faceset: MainCharacters_Faraway
+  faceindex: 13
+  text: 看啊希罗，我们买了你最喜欢的东西……\!巧克力豆\c[3]饼干\c[0]，还有一个超大的\c[3]希罗三明治\c[0]！\kel
+message_681:
+  faceset: MainCharacters_Faraway
+  faceindex: 37
+  text: 哎呀……好温馨……\! 和去年……一模一样呢……\her
+message_682:
+  text: 一些五颜六色的\c[4]CD\c[0]。\!也许可以在点唱机上播放。
+message_683:
+  text: 一盘没吃完的早餐。
+message_690:
+  text: \"营业时间……上午10点 - 凌晨2点\"<br>\"晚上10点之后需满21岁才能进入\"
+message_691:
+  text: \"已打烊\"<br>\!\"营业时间……上午8点 - 晚上10点（每天）\"
+message_692:
+  text: \"已打烊\"<br>\!\"营业时间……上午11点 - 晚上8点（每天）\"
+message_800:
+  text: \n<列车员贾什>\"女士们，先生们……\!我们到站了。\!欢迎来到\c[11]橙色绿洲\c[0]，这里的月亮更加明亮。\"
+message_801:
+  text: \n<列车员贾什>\"请有序下车。\!感谢您的乘坐，欢迎下次再来。\"\! \}\quake[1]嗡……
+message_1001:
+  text: 被遗忘已久的玩具，早被风雨晒得褪了色。
+message_1010:
+  text: 一辆流线型的银色踏板车。
+message_1011:
+  text: 奥布里以前的蓝色自行车。
+message_1012:
+  text: 一个蓝色的野餐篮。\!跟玛丽的那个可不一样。
+message_1013:
+  text: 你获得了\c[5]绷带\c[0]。
+message_1014:
+  text: 一个抽屉。
+message_1015:
+  text: 你获得了\c[5]急救包\c[0]。
+message_1016:
+  text: 铃兰。\!据说它能驱赶邪灵，还能让人看见更光明的未来。

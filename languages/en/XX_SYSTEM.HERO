@@ -1,0 +1,122 @@
+message_0:
+  text: '玛丽的野餐篮。\!要保存吗？
+
+    '
+message_1:
+  text: '奥默里的小队感觉很好！
+
+    '
+message_40:
+  text: '奥默里不再发呆了。
+
+    '
+message_41:
+  text: '你觉得好了一点。
+
+    '
+message_42:
+  text: '你觉得好多了。
+
+    '
+message_43:
+  text: '你觉得舒服多了。
+
+    '
+message_50:
+  text: '一个空的野餐篮。<br>\!要保存吗？
+
+    '
+message_51:
+  text: '一个空的野餐篮。<br>\!要保存吗？
+
+    '
+message_52:
+  text: '一个空的野餐篮。<br>\!要保存吗？
+
+    '
+message_53:
+  text: '一个空的野餐篮。<br>\!要保存吗？
+
+    '
+message_54:
+  text: '一个空的野餐篮。<br>\!要保存吗？
+
+    '
+message_60:
+  text: '一个空的野餐篮。<br>\!要保存吗？
+
+    '
+message_2:
+  text: 啊，是美味的水果。\!<br>要吃一点吗？
+message_3:
+  text: 你和朋友们感觉焕然一新！
+message_4:
+  text: 啊，是营养丰富的糖果。\!<br>要吃一点吗？
+message_5:
+  text: 啊，是可爱的太空管食物。\!<br>要吃一点吗？
+message_6:
+  text: 啊，是烤得恰到好处的鸡。\!<br>要吃一点吗？
+message_7:
+  text: 啊，是自制的草莓酱。\!<br>要吃一点吗？
+message_8:
+  text: 啊，是不知为何物的果冻。\!<br>要吃一点吗？
+message_9:
+  text: 啊，是腌黄瓜。\!<br>要吃一点吗？
+message_20:
+  text: 啊，是超大份的垃圾食品。\!<br>要吃一点吗？
+message_21:
+  text: 啊，是美味的刨冰。\!<br>要吃一点吗？
+message_22:
+  text: 啊，是一整块豆腐。\!<br>要吃一点吗？
+message_23:
+  text: 啊，是香浓的汤。\!<br>要喝一点吗？
+message_24:
+  text: 啊，是甘美的糖苹果。\!<br>要吃一点吗？
+message_25:
+  text: 啊，是啊，一些生海鲜。\!<br>要来点吗？
+message_26:
+  text: 啊，是啊，一个超长的英雄三明治。\!<br>要来点吗？
+message_27:
+  text: 啊，是啊，一些多汁的番茄。\!<br>要来点吗？
+message_28:
+  text: 啊，是啊，一些新鲜的面包。\!<br>要来点吗？
+message_29:
+  text: 啊，是啊，一碗甜甜的草莓。\!<br>要来点吗？
+message_31:
+  text: 啊，是啊，一桶新鲜又多果肉的海牛牛奶。\!<br>想喝点吗？
+message_32:
+  text: 啊，是啊，甜心特制的茶和烤饼。\!<br>要来点吗？
+message_33:
+  text: 一张巨大无比的粉色大床。\!<br>你想和朋友们一起在这里睡吗？
+message_30:
+  text: 啊……一块又硬又冻的牛排。\!<br>要来点吗？
+message_10:
+  text: true
+message_11:
+  text: false
+message_12:
+  text: true
+message_13:
+  text: false
+message_14:
+  text: 开门
+message_15:
+  text: 什么都不做
+message_16:
+  text: 新游戏
+message_17:
+  text: 继续
+message_18:
+  text: \C[7]继续
+message_19:
+  text: 退出
+message_1000:
+  text: 你想做什么？
+message_70:
+  text: 没事了
+message_100:
+  text: 你不再害怕高处了。
+message_101:
+  text: 你不再害怕蜘蛛了。
+message_102:
+  text: 你不再害怕溺水了。

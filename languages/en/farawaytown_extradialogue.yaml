@@ -1,0 +1,98 @@
+message_1:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel原来这就是你和新朋友们常来的据点啊？
+message_2:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: \aub是啊…… 怎么了？
+message_3:
+  faceset: MainCharacters_Faraway
+  faceindex: 16
+  text: \kel呃……\! 没什么。也不能怪你。
+message_4:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \kel这地方还挺酷的……
+message_5:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel湖水现在有点浑浊了，但我记得我们以前经常在这里游泳！
+message_6:
+  faceset: MainCharacters_Faraway
+  faceindex: 11
+  text: \aub它和以前一模一样啊……\! 只是你的标准比较低而已。
+message_7:
+  faceset: MainCharacters_Faraway
+  faceindex: 15
+  text: \kel嘿嘿…… 也许是吧，也许是吧。\!<br>那么…… 我们后来为什么不在这里游泳了来着？
+message_8:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: \aub你不记得了吗？\! 在\n[8]差点被淹死那次之后，玛丽就不想再来了……
+message_9:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: \kel哦天哪，我完全把这事忘了！
+message_10:
+  faceset: MainCharacters_Faraway
+  faceindex: 31
+  text: \her凯尔和我以前常从那个雕像上玩花样跳水，但我们叫\n[8]来试的时候……\! 他一下子僵住了，掉进了湖里。
+message_11:
+  faceset: MainCharacters_Faraway
+  faceindex: 34
+  text: \her你还记得吗，\n[8]？\! 一切都发生得太快了……
+message_12:
+  faceset: MainCharacters_Faraway
+  faceindex: 34
+  text: \her虽然我们已经跳进水里了，但救你的并不是我们。
+message_13:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: \kel不，是玛丽……\! 在我们还没反应过来之前，她就跳进去了。
+message_14:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: \aub我永远忘不了她把你从湖里抱出来的那一刻。\! 还有当你终于睁开眼睛时，她扑到你身上，放声大哭。
+message_15:
+  faceset: MainCharacters_Faraway
+  faceindex: 2
+  text: \aub……\! 我以前从没见她那样过……
+message_16:
+  faceset: MainCharacters_Faraway
+  faceindex: 31
+  text: \her玛丽真的很爱你，\n[8]。\! 你知道的，对吧？
+message_21:
+  text: 凯尔一直都在你身边。\! 虽然他有时有点粗心，但你知道他心地很好。
+message_22:
+  text: 最重要的是，他只希望身边的每个人都开心。\! 他一直都是那个能让你振作起来的人。
+message_23:
+  text: 你会很想他的。
+message_25:
+  text: 奥布里总是忠于自己的感受。\!<br>虽然她很难说出口自己有多在乎，<br>但她的行动早已说明了一切。
+message_26:
+  text: 她有时候确实让人有点捉摸不透...\! 但你可以相信，她总是会尽力做正确的事。
+message_27:
+  text: 你会很想她的。
+message_29:
+  text: 希罗一直是你可以依靠的人。\! 他明智、能干、充满爱，总是把别人放在自己前面。
+message_30:
+  text: 他是那种永远会腾出时间来帮你的人，哪怕帮过了头。
+message_31:
+  text: 你会很想他的。
+message_35:
+  faceset: MainCharacters_Faraway
+  faceindex: 22
+  text: \kel\n[8]...\! 呃...\! \n[8]...?
+message_36:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: \aub嘿，你还好吗？\! 你已经对着空气发呆快五分钟了...
+message_37:
+  faceset: MainCharacters_Faraway
+  faceindex: 38
+  text: \her哈哈...\! 你刚才在做什么美梦啊，\n[8]？
+message_38:
+  faceset: MainCharacters_Faraway
+  faceindex: 30
+  text: \her你的表情...\! 好平静。

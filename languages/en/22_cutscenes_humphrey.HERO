@@ -1,0 +1,142 @@
+message_0:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: 喂...\! 那不是...\! 甜心吗？\aub
+message_1:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \{喂，甜心！！还记得我们吗！？\!\} <br>我们就是那几个差点毁掉你婚礼的小鬼！\kel
+message_2:
+  text: \Com[2]什么？又是你们四个！？\! 为什么老是不见踪影地冒出来？\swh
+message_3:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: 那么...\! 婚后生活过得怎么样啊？\kel
+message_4:
+  text: 哈！\! 婚姻生活就是个笑话！\! 我早就跟那个废到家的船长一刀两断了！\swh
+message_5:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 29
+  text: 可是...\! 你的婚礼明明就是昨天才办的啊。\kel
+message_6:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 哦，不...\! 难道说你和太空老公已经...\aub
+message_7:
+  text: 哼！\! 现在我管他叫太空前夫！\swh
+message_8:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 27
+  text: \}哎... 那家伙好可怜...\kel
+message_9:
+  text: 唉！我的旅程终究又绕回了原点。\!<br>如今我比任何时候都确信，我完美的意中人根本不存在！\swh
+message_10:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: 别这么说，甜心！ <br>我相信你的真命天子一定在某个地方！\her
+message_11:
+  text: \sinv[1]哦，我亲爱的希罗！\!我渴望你的声音已经太久了！\swh
+message_12:
+  text: 但是不行... 我必须克制。\! 我已经决定了自己的道路。\! <br>去寻什么意中人，对我来说太老土了...\swh
+message_13:
+  text: \sinv[1]所以我决定，干脆自己造一个出来！\swh
+message_14:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: 什-什么？\! 造-造一个意中人？\! 这种事真的可能吗！？\her
+message_15:
+  text: 按普通人的规矩当然不行！\! 但像我这样的有钱人，是不必守那种规矩的！\swh
+message_16:
+  text: 我要去一个只有像我这样的豪门巨富才付得起的地方...\! 海女巫一族那里，她们专门接待有...\! 特殊需求的客人。\swh
+message_17:
+  text: 回见啦，平民们！\! 我要迟到啦！\swh
+message_18:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 28
+  text: 那么...\! 我们要不要跟着她...\! 还是怎么办？\kel
+message_19:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: 我总觉得，甜心每次一登场，就会有坏事发生。\aub
+message_20:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: 是啊...\! 一说到惹祸闯灾...\!<br>她可是无人能及的。\her
+message_42:
+  text: 鲸你好啊，朋友们！\! 我的名字是汉弗莱。\! 什么风把你们吹到我这小小的破洞穴里来了？\who
+message_43:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 1
+  text: 哦，你好呀，汉弗莱！我们只是在找一个人。\! 打扰到你了真抱歉。\aub
+message_44:
+  text: 哪的话，一点都没打扰，孩子们！我最喜欢有客人来了。\n<HUMPHREY>
+message_45:
+  text: 事实上，你们是今天第二批来找我的！\!<br>第一批只是个小女孩……一个超吵、戴着大红蝴蝶结的女孩。\n<HUMPHREY>
+message_46:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 26
+  text: 这不就是我们认识的那个人吗？\kel
+message_47:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: 咦？甜心在这儿？\! 她在哪儿？\her
+message_48:
+  text: 嗯……\! 她在哪儿？她在哪儿？\!<br>我一时就想不起来……\! ……\! \quake[1]啊呜，啊呜！\quake[0]\!<br>开玩笑的啦！\! 她就……\! 就在我身体里，你懂吧？\n<HUMPHREY>
+message_49:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 她……她在你身体里？\aub
+message_50:
+  text: 那当然！\! 她正在拜访我的客人们呢，毕竟我也是海女巫一家的住处！\n<HUMPHREY>
+message_51:
+  text: 我们整天待在一起，聊天说笑。\!<br>听她们讲每天的趣事可真开心！\! 有时候<br>她们还会好心给我送饭来呢！\n<HUMPHREY>
+message_52:
+  text: 对她们来说可方便多了，因为她们比我更贴近<br>我的肚子嘛。\! 说实话，她们肯定更喜欢有客人来！\!\n<HUMPHREY>
+message_55:
+  text: 这边！\! 我来把桥放下去吧。\n<HUMPHREY>
+message_53:
+  text: \quake[1]咕噜\{噜\{噜噜……\quake[0]\n<HUMPHREY>
+message_54:
+  text: 真是抱歉……\!<br>第一位客人好像害得我有点消化不良。\n<HUMPHREY>
+message_70:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: 哇，汉弗莱的肚子好大！\kel
+message_71:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 这里面看起来很容易迷路啊……\aub
+message_72:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: 我打赌我要是在这儿大喊，肯定会有\sinv[1]回声\{嗡————！\kel
+message_73:
+  text: \sinv[1]回\{音\{音音……\}回声……\}回声……\}回声……！\n<HUMPHREY>
+message_74:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: \Com[2]哇啊！\! 你是从哪儿冒出来的？\kel
+message_75:
+  text: 「鲸」迎来到我的巢穴。\! 见到我很意外吗？<br>\!我一直都在这儿。\! 我在我的身体里，也在你的身边！\n<HUMPHREY>
+message_76:
+  text: 我无处不在！\n<HUMPHREY>
+message_77:
+  text: 或者说，我只是在这儿！\n<HUMPHREY>
+message_78:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: 哇，好酷啊，汉弗莱！<br>\!我要是能这样就好了。\kel
+message_79:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: 要我说，这有点恶心啦。\aub
+message_80:
+  text: 真是的……\! 太没礼貌了……\n<HUMPHREY>
+message_81:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: 嗯……\! 有好几条路可以走呢……\!<br>那我们该从哪儿开始？\her
+message_82:
+  text: 左边……\! 右边……\! 上面……\! 绕过去……\! <br>这有关系吗？\! 反正都是往前走，不是吗？\! <br>随便挑一个就行！很简单的！\n<HUMPHREY>
+message_83:
+  text: \n<HUMPHREY>\{\sinv[1]呜吼————吼吼吼吼吼～！！

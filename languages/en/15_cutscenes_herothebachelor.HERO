@@ -1,0 +1,316 @@
+message_0:
+  text: 有人吗！求求你，帮帮我！\! <br>我需要一位帅气的年轻绅士！\n<胡子鼹鼠>
+message_1:
+  text: 就是你……没错！\n<胡子鼹鼠>
+message_2:
+  text: 那边那位，穿条纹裤的。\!你\quake[1]真是头迷人的野兽！\quake[0]\!<br>就是……哦呵呵呵……对，你看起来正合适！\n<胡子鼹鼠>
+message_3:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: 诶-诶？\!哇……呃……\!谢-谢谢夸奖！<br>我-我不知道该怎么说才好……\her
+message_4:
+  text: 拜托了，好心人。你愿意帮帮可怜的低位鼹鼠吗？\! <br>我非常需要你的效劳。\n<胡子鼹鼠>
+message_5:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 37
+  text: 既然你请求得这么诚恳……我怎么能拒绝呢？\her
+message_6:
+  text: 谢谢你！谢谢你，小伙子！你真是太慷慨了。\! <br>请跟我这边走。快点快点！\n<胡子鼹鼠>
+message_7:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: 等-等一下！我的朋友们也能一起来吗？\her
+message_8:
+  text: 啊，对！你的朋友们！\n<胡子鼹鼠>
+message_9:
+  text: 你们都是来看《甜心历险记》的吧？\!<br>如果是这样，你们很快就会再见到她的。\n<胡子鼹鼠>
+message_10:
+  text: 走吧，先生！我们必须抓紧。时间不多了！\n<胡子鼹鼠>
+message_11:
+  text: 希罗离开了队伍。
+message_12:
+  text: 准备好去坐第一排的座位了吗？
+message_30:
+  text: 各位甜心的粉丝们好。<br>中场休息有些短暂，我们深表歉意。\! <br>欢迎回到我们的正常节目！\smm
+message_31:
+  text: 在休息期间，我们很遗憾地通知各位，就在这个舞台上发生了一场惨剧。\smm
+message_32:
+  text: 在此我们沉痛宣布<br>\#3号选手的突然离世……\smm
+message_33:
+  text: 虽然只认识了他几秒钟，我们会永远怀念他。\!他真是一个独特而无可替代的灵魂。\smm
+message_34:
+  text: \Com[2]\{\sinv[1]但演出必须继续！！\smm
+message_35:
+  text: 请用热烈的掌声欢迎我们的新\#3号选手……\!<br>他一路从\c[11]辽阔森林\c[0]赶来……\!<br>他就是我们身披闪亮盔甲的希罗！\smm
+message_36:
+  text: 告诉你们一个消息，各位。\!<br>希罗是个真正的型男，身高足足有5英尺7英寸！\smm
+message_37:
+  text: 他的爱好包括烘焙、烹饪和打扫……\!<br>如果这还不算完美男人，那就看看他致命的微笑和温和的性格吧！\smm
+message_38:
+  text: 那么现在，再一次……<br>该介绍本场的主角登场了！\smm
+message_39:
+  text: \{\Com[2]请把灯光调暗！！\smm
+message_40:
+  text: \sinv[1]她散发着……\| 美丽……\|她流露着……\| 优雅……\|<br>她真的拥有……\| 这世上最姣好的容颜……\smm
+message_41:
+  text: 没错！\! 你们知道我们在说谁！<br>\!她就是那位集美妙与神奇于一身的女士，她即将踏上这个舞台！\smm
+message_42:
+  text: 她就是那个人…… \!唯一的那个人…… \!那位尊贵非凡的……\smm
+message_43:
+  text: \Com[2]\sinv[2]哦呵呵\{呵呵呵\{呵呵呵\{哦呵呵！！\swh
+message_44:
+  text: \Com[2]\sinv[2]\{哦呵\{哦呵呵呵呵\{哦呵呵呵呵呵！！！\swh
+message_45:
+  text: \Com[2]\sinv[2]\{\{哦\Com[2]哦呵\{呵\Com[2]呵呵\Com[2]\{呵\Com[2]呵呵呵呵呵！！！\swh
+message_46:
+  text: 精彩的登场，我的陛下！\smm
+message_47:
+  text: \sinv[2]\{\{啊————是的！！\! 就是我！！\swh
+message_48:
+  text: 大家好，我愚蠢又狂热的粉丝们！\swh
+message_49:
+  text: \sinv[1]我们爱你，甜心！<br>是啊，你是最棒的！\n<愚蠢狂热的粉丝>
+message_50:
+  text: \Com[2]\sinv[2]\{\{哦\Com[2]哦呵\{呵\Com[2]呵呵\Com[2]\{呵\Com[2]呵呵呵呵呵~！！！\swh
+message_51:
+  text: 甜心……\! 我们把世上三位最出色的单身汉请上了这个舞台。\! 今天会不会就是其中一人俘获你芳心的日子呢？\smm
+message_52:
+  text: 我们先来问几个问题。\! <br>甜心最看重伴侣的一点，就是完全而绝对的服从！\smm
+message_106:
+  text: 选手 \#1，你愿意……\! 承诺一生一世效忠于甜心吗？\!<br>选手 \#1！你的回答是？\smm
+message_53:
+  text: 呃……\! 好啊。\! 我不知道…… \!我想吧……\n<选手 \#1>
+message_54:
+  text: 故作矜持，是吧！\! 甜心，你觉得这个回应怎么样？\smm
+message_55:
+  text: 嗯……只有三英尺高？\! 哎呀，这也太矮了！\! <br>把他送走……\! \Com[2]送去\c[11]地牢\C[0]！\swh
+message_56:
+  text: 喂……你、你说什么？\! \c[11]地、地下城\c[0]？\n<参赛者 \#1>
+message_57:
+  text: \{\sinv[1]救\{救命\{命啊！！！\sinv[0]\n<选手 \#1>
+message_58:
+  text: 接下来是选手 \#2。\! 我们要问你同样的问题。\! <br>没有正确答案，也没有错误答案。诚实回答就好！\smm
+message_59:
+  text: 选手 \#2……\!<br>你愿意承诺一生一世效忠于甜心吗？\smm
+message_60:
+  text: 嗯，呃……\! 当然好！<br>如果这意味着我不会被送去\c[11]地牢\C[0]……\n<选手 \#2>
+message_61:
+  text: 哦我的天！这位……\! 他的存在本身就让我觉得被冒犯了。\! <br>把他带走，孩子们！\swh
+message_62:
+  text: 选手 \#3！看来你是最后一个站在台上的人了。\!<br>我要再问一次同样的问题。<br>当然，一点压力都没有啦。\smm
+message_63:
+  text: 希罗，你愿意承诺一生一世效忠于甜心吗？\smm
+message_64:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 43
+  text: ……\her
+message_65:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: 呃……不，这听起来一点都不公平。\!<br>我为什么要那么做？\her
+message_66:
+  text: 天哪……\!就是这位。\!他简直完美无瑕！\! <br>难道说？\!甜心……\! \sinv[1]恋爱了？\swh
+message_67:
+  text: \{\Com[2]事情的发展真是令人兴奋！\!\}<br>这一定是命运！天作之合！\smm
+message_68:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: 等等，我刚才才说过——\her
+message_69:
+  text: \sinv[1]\{啊，对，对！你肯定没问题的。\!\}<br>那么，你叫什么名字来着？\swh
+message_70:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: 诶、诶？\!我，我叫呃……\!我叫希罗，女士……\her
+message_71:
+  text: 希罗！\! \Com[2]我的希罗！\!我们得马上前往我的寝宫！\swh
+message_72:
+  text: 卫兵！我选定我的意中人了。\!<br>\{把他带走！\swh
+message_73:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 46
+  text: \{大家！求求你们……快想想办法啊！！\her
+message_74:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 19
+  text: 哇！希罗要娶甜心？\!<br>我完全没想到啊！\kel
+message_75:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: 凯尔，你在说什么啊！？我们得帮他！\aub
+message_76:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 28
+  text: 那你想我怎么样啊？ <br>我可不想去\c[11]地牢\c[0]！\kel
+message_77:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 11
+  text: 呃……凯尔。你真是没用。\aub
+message_78:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: 希罗！\!你得拒绝甜心啊！\aub
+message_79:
+  text: \sinv[1]时间到了，希罗！你的公主正等着你呢！\swh
+message_80:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: 呃……我觉得她不会听我说话的。\her
+message_81:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: \Com[2]\{你就照做吧！！\aub
+message_82:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 42
+  text: ……\her
+message_83:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 44
+  text: 好吧，我试试。\her
+message_84:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: 打扰一下……\!甜心……\!女士？\her
+message_85:
+  text: \sinv[1]啊，是的……我可爱的希罗！<br>我是多么渴望听到你那甜美的声音！<br>再念一次我的名字吧！\sinv[0]\swh
+message_86:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: 哇，哈哈……你真是太抬举我了……\!我是说——\her
+message_87:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: \}唉……我为什么要做这种事？\her
+message_88:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: 咳咳……\!<br>对不起，甜心，但是……\!我……\!不太……\!感兴趣……\her
+message_89:
+  text: 为什么……我亲爱的王子，你这话是什么意思呀？\swh
+message_90:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: 我……\!呃……\!这样说真的很让我受宠若惊，但是，你知道的……<br>我们才……才认识几分钟而已，而且……\her
+message_91:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 47
+  text: 那个……\!我不得不拒绝你的……\!呃……\!求婚？\her
+message_92:
+  text: 哦，才不是呢！哦，别傻了，希罗！ <br>我从来没听过比这更傻的话了！\swh
+message_93:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: 这是……\!这是真的。\!<br>对不起，甜心，但是……\her
+message_94:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 48
+  text: 我...\!不...\!想...\!娶你。\her
+message_95:
+  text: '... ... ... ... ... ... ... ... ... ... ... ... ... ... ... \swh'
+message_96:
+  text: 这...\!这太荒唐了...\! ...\!<br>不...\!这...\! \Com[2]这是亵渎！\swh
+message_97:
+  text: \{\Com[2]\QUAKE[1]你竟敢拒绝甜心！？！\swh
+message_98:
+  text: \{\Com[2]所有人都爱甜心！！<br>听见了没有！？所有人都爱！！\swh
+message_99:
+  text: \{SEND 把他扔进\c[11]地牢\C[0]！！\swh
+message_100:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: 喂！到此为止！\!<br>你不能带走希罗。他是我们的！\aub
+message_101:
+  text: 这又是怎么回事？\!<br>观众席里怎么会有不是甜心粉丝的人？\swh
+message_102:
+  text: 啊...\!原来如此...\!你们一定是希罗的粉丝吧！\swh
+message_103:
+  text: 你们这帮人真是胆大包天...<br>先是让我当众出丑...现在居然在我的演出上打断我！？\swh
+message_104:
+  text: 这里的规矩由我来定！\swh
+message_105:
+  text: \{\Com[2]卫兵！把他们拖下去！！\swh
+message_107:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: 奥布里，你这下闯大祸了...\kel
+message_130:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 20
+  text: 拜托...\!我们全被关进\c[11]地牢\C[0]了...\kel
+message_131:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: 对不起，大家。我们落到这个地步都是我的错。\her
+message_132:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 4
+  text: 不，不怪希罗...\!<br>谁都没想到会发生那种事。\aub
+message_133:
+  text: 哦呵呵呵呵...\who
+message_134:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 39
+  text: 喂，我记得你！<br>你就是那个叫我去参加演出的芽鼹鼠！<br>\!你以为你能把我们救出去？\her
+message_135:
+  text: 哦呵呵呵呵...\n<胡子鼹鼠>
+message_136:
+  text: \sinv[2]哦哦哦\{哦哦哦\{哦哦哦\{哦哦哦~！！\n<胡子鼹鼠>
+message_137:
+  text: \{你们这群蠢货！\n<胡子鼹鼠>
+message_138:
+  text: 认不出我了吗！？\n<胡子鼹鼠>
+message_139:
+  text: \{\Com[2]是我！\!罗莎！！\!\}<br>全世界第一的甜心粉丝！\ros
+message_140:
+  text: 我早就说过，敢惹我的人都会付出代价！\ros
+message_141:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 31
+  text: 可恶！我们被骗了！\kel
+message_142:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 30
+  text: 我就知道是你搞的鬼，罗莎！\kel
+message_143:
+  text: 果然没错... <br>\{复仇是甜蜜的！！\ros
+message_144:
+  text: 烂在原地吧，你们这些平民！永远烂在\c[11]地牢\C[0]里吧！\ros
+message_145:
+  text: \sinv[2]\{\Com[2]哦呵呵\{哦呵呵\{哦呵呵\{哦呵呵~!!\ros
+message_146:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: 真是的……我们到底要怎么出去啊？\her
+message_147:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: 我们一定能找到办法的！\!<br>大家冷静点……先好好想想办法。\aub
+message_148:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 40
+  text: 该从哪儿下手呢？\! <br>他们总不至于把门敞着不锁吧……\!<br>……不会吧？\her
+message_170:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 2
+  text: 看，那边！\aub
+message_171:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 3
+  text: 我们终于到出口了！\aub
+message_172:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 18
+  text: \{\sinv[1]哇呼——！！终于自由了！！\sinv[0]\kel
+message_173:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 42
+  text: 赶紧离开这儿吧……\!<br>我这辈子再也不想看到芽鼹鼠了。\her
+message_200:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 9
+  text: 你要去哪儿，奥默里！我们得看演出啊！\aub
+message_201:
+  faceset: MainCharacters_DreamWorld
+  faceindex: 10
+  text: 等等，奥默里！\! 不能把希罗丢下就走啊！\aub

@@ -1,0 +1,410 @@
+message_0:
+  faceset: MainCharacters_Faraway
+  faceindex: 29
+  text: \sinv[1]早——上好啊，\n[8]！该起床啦！\her
+message_1:
+  faceset: MainCharacters_Faraway
+  faceindex: 30
+  text: \her我看到你妈妈给你的待办清单了，所以我把那些家务都做完了！\!希望你不会介意！
+message_2:
+  faceset: MainCharacters_Faraway
+  faceindex: 29
+  text: 还有，我做了早餐。\!<br>趁热快下来吃吧...\! <br>\Com[2]凯尔都已经吃第二盘了！\her
+message_3:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: \Com[2]早上好呀，\n[8]！\!<br>你最好……\! 快点吃……\! 不然我就全吃完啦！\!<br>\}不过培根我已经被我吃掉了大半。\kel
+message_4:
+  faceset: MainCharacters_Faraway
+  faceindex: 29
+  text: \sinv[1]又一盘培根，趁热上桌！\her
+message_5:
+  faceset: MainCharacters_Faraway
+  faceindex: 14
+  text: 哦，太好了！全是给我的？\! 太感谢了，兄弟！嘿嘿！\kel
+message_6:
+  faceset: MainCharacters_Faraway
+  faceindex: 24
+  text: 咔嚓咔嚓……\! 会是谁呢？\! <br>我去开门看看。\kel
+message_7:
+  text: \quake[1]噗\{\Com[2]哇啊啊\{\Com[2]哈\{哈！是你啊！！\kel
+message_8:
+  text: \sinv[1]\{啊啊啊啊——\{呜呜呜呜！！\sinv[0]\!\}\}<br>这都是些什么啊！？凯尔，你搞什么啊！？\who
+message_9:
+  faceset: MainCharacters_Faraway
+  faceindex: 31
+  text: 嗯？\! 那边怎么了？\her
+message_10:
+  text: 真是的，凯尔……\! 我身上现在全是鸡蛋……\kim
+message_11:
+  faceset: MainCharacters_Faraway
+  faceindex: 22
+  text: 嗯…… \!很抱歉，但是……\!<br>我真没想到会在这里见到你。\kel
+message_12:
+  faceset: MainCharacters_Faraway
+  faceindex: 21
+  text: 那你在这里干什么？\kel
+message_13:
+  text: 嘟囔，嘟囔……\! \Com[2]我正要说这个呢！\kim
+message_14:
+  text: 只是……\! 因为那是奥布里啊。\kim
+message_15:
+  text: 她不开门……\! 后门也不开……\!<br>我们朝她窗户扔石头她也不理会。\kim
+message_16:
+  text: 她昨天真的很难过……\kim
+message_17:
+  text: \Com[2]\{我知道这肯定是你的错，肯定是！\}<br>快说你到底对她做了什么！\kim
+message_18:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: \Com[2]我们什么都没做！\! 有问题的是她才对！\kel
+message_19:
+  faceset: MainCharacters_Faraway
+  faceindex: 34
+  text: 等等，凯尔……\!<br>如果奥布里那么难过，我们至少也该试着帮帮她。\her
+message_20:
+  faceset: MainCharacters_Faraway
+  faceindex: 32
+  text: 我们说的是奥布里啊。\!<br>我们从小就是最好的朋友！\her
+message_21:
+  faceset: MainCharacters_Faraway
+  faceindex: 21
+  text: 她把贝瑟尔推进湖里的时候，你并不在场。\kel
+message_22:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: 我说过了……\! 她现在不一样了！\! <br>我们不该再去管她这种人！\kel
+message_23:
+  faceset: MainCharacters_Faraway
+  faceindex: 32
+  text: 她的确变了，但这改变不了我还在意她的事实。\her
+message_24:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: 就算她不肯表现出来，<br>我也相信奥布里心里还是在意我的。\!<br>她就是这样的人。\her
+message_25:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: 我不这么觉得……\kel
+message_26:
+  faceset: MainCharacters_Faraway
+  faceindex: 38
+  text: 今天是\n[8]走之前我们最后的机会了。\! <br>我没法就让事情这样结束！\her
+message_27:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: 我们至少该试着和她谈谈！\her
+message_28:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: ……\kel
+message_29:
+  faceset: MainCharacters_Faraway
+  faceindex: 18
+  text: 那个……\!我和\n[8]可以一起去……\!但你得负责开口谈。\kel
+message_30:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: 她最听你的话了……\kel
+message_31:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: 谢谢了，凯尔。\her
+message_32:
+  faceset: MainCharacters_Faraway
+  faceindex: 30
+  text: 嘿，金……\!谢谢你找我们帮忙。\! <br>你真是个好家伙。\her
+message_33:
+  text: 什、什么？\!呃……\!行、行吧，随便……\kim
+message_34:
+  text: ……\kim
+message_35:
+  text: \}咕哝，咕哝……\!咕哝，咕哝，咕哝……\kim
+message_36:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: 你先过去吧？我们随后就到。\her
+message_37:
+  text: 那、那好吧。\!再见……\kim
+message_50:
+  faceset: MainCharacters_Faraway
+  faceindex: 31
+  text: 有人吗？\!有人在吗？\her
+message_51:
+  faceset: MainCharacters_Faraway
+  faceindex: 32
+  text: 这么说来……我们以前进过奥布里的家吗？\her
+message_52:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: 我想没有。\!她都是来我们这儿玩的。\! <br>我完全不记得去过她家。\kel
+message_53:
+  faceset: MainCharacters_Faraway
+  faceindex: 32
+  text: 有人吗？\!奥布里？\!在家吗？\her
+message_54:
+  faceset: MainCharacters_Faraway
+  faceindex: 22
+  text: \sinv[1]有人吗\{eee\{lllll\{lllo\}ooo\}oo……？\kel
+message_55:
+  faceset: MainCharacters_Faraway
+  faceindex: 38
+  text: 哦！门好像是开着的。\!我们进去吧。\her
+message_56:
+  faceset: MainCharacters_Faraway
+  faceindex: 17
+  text: 哇……这里好乱啊……\kel
+message_57:
+  faceset: MainCharacters_Faraway
+  faceindex: 32
+  text: 我们去找找奥布里的房间吧。\!得确认她没事才行。\her
+message_70:
+  faceset: MainCharacters_Faraway
+  faceindex: 38
+  text: 嘿，奥布里！你感觉怎么样了？\her
+message_69:
+  faceset: MainCharacters_Faraway
+  faceindex: 5
+  text: ……\aub
+message_71:
+  faceset: MainCharacters_Faraway
+  faceindex: 6
+  text: \Com[2]你、你、你们来这儿干嘛啊！？\aub
+message_72:
+  faceset: MainCharacters_Faraway
+  faceindex: 7
+  text: \{\quake[1]给我滚出我的房间！！\aub
+message_73:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: 很抱歉打扰你…… \!我们只占用一点时间。\her
+message_74:
+  faceset: MainCharacters_Faraway
+  faceindex: 29
+  text: 我们只是想确认你没事。\her
+message_75:
+  faceset: MainCharacters_Faraway
+  faceindex: 6
+  text: ……\aub
+message_76:
+  faceset: MainCharacters_Faraway
+  faceindex: 7
+  text: 我没事！\aub
+message_77:
+  faceset: MainCharacters_Faraway
+  faceindex: 34
+  text: 我听到了一些事……\!<br>但我想听你亲口说。\! <br>你能告诉我昨天发生了什么吗？\her
+message_78:
+  faceset: MainCharacters_Faraway
+  faceindex: 8
+  text: ……\!什么都没发生。\aub
+message_79:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: \Com[2]是你把贝瑟尔推进湖里的！\!你知道他不会游泳！\kel
+message_80:
+  faceset: MainCharacters_Faraway
+  faceindex: 4
+  text: 我、我不是故意的...\!<br>我只是...\! 只是想把他推开而已...\aub
+message_81:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: \Com[2]\{他差点被淹死了！！\kel
+message_82:
+  faceset: MainCharacters_Faraway
+  faceindex: 4
+  text: \com[2]我说了那是意外！\aub
+message_83:
+  faceset: MainCharacters_Faraway
+  faceindex: 7
+  text: 听着...\! 对不起行了吧！？\aub
+message_84:
+  faceset: MainCharacters_Faraway
+  faceindex: 7
+  text: 老是冒出来、装得比谁都了不起的人是你才对！\aub
+message_85:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: 呵...\! 到处欺负贝瑟尔、还偷他东西的人才是你吧！\kel
+message_86:
+  faceset: MainCharacters_Faraway
+  faceindex: 7
+  text: \Com[2]别用你那副什么都知道的口气说话！\! <br>我早就说过了，这不关你的事。\aub
+message_87:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: 可是...\! 这就是我的事。\kel
+message_88:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: 你们...\! 你、还有贝瑟尔...\! 还有这里的每一个人...\!<br>你们都是我最好的朋友啊...\kel
+message_89:
+  faceset: MainCharacters_Faraway
+  faceindex: 5
+  text: '...\aub'
+message_90:
+  faceset: MainCharacters_Faraway
+  faceindex: 42
+  text: 好了好了...\! 我知道问题出在哪了...\!<br>这不就是凯尔和奥布里的常规吵架嘛。\her
+message_91:
+  faceset: MainCharacters_Faraway
+  faceindex: 38
+  text: 你俩就和好吧...\!<br>以前不也和好了好多次嘛！\her
+message_92:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: '...\kel'
+message_93:
+  faceset: MainCharacters_Faraway
+  faceindex: 4
+  text: '...\aub'
+message_94:
+  faceset: MainCharacters_Faraway
+  faceindex: 34
+  text: 喏...\ 这些就是丢失的玛丽的照片。\her
+message_95:
+  faceset: MainCharacters_Faraway
+  faceindex: 2
+  text: '... ... ... \aub'
+message_96:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: 这些照片...\! 是我留下的、关于她的唯一的东西了。\aub
+message_97:
+  faceset: MainCharacters_Faraway
+  faceindex: 34
+  text: 但你从贝瑟尔那里拿走它们还是不对。\! 这些照片是他的。\her
+message_98:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: 算了...\! 现在没用了。\! 就算有这些照片...\!<br>剩下的我早就扔掉了。\aub
+message_99:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: 现在肯定早就找不到了吧...\aub
+message_100:
+  faceset: MainCharacters_Faraway
+  faceindex: 23
+  text: 不是这样的，奥布里。\!\n[8]就在这里拿着呢！\kel
+message_101:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: \Com[2]什么？\! 他、他有？\! 怎么可能？\aub
+message_102:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: 我敢发誓我把它们扔进垃圾桶了。\!<br>除非...你和\n[8]...\aub
+message_103:
+  faceset: MainCharacters_Faraway
+  faceindex: 1
+  text: 哈哈...\! 你真为了这东西去翻我的垃圾堆？\aub
+message_104:
+  faceset: MainCharacters_Faraway
+  faceindex: 16
+  text: '...\kel'
+message_105:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: 真是...\! 有点恶心。\aub
+message_106:
+  faceset: MainCharacters_Faraway
+  faceindex: 15
+  text: 呵...\kel
+message_107:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: 奥布里...\! 我们把玛丽的照片放回\c[4]相册\c[0]里吧。\!<br>这些照片...\! 就该放在同一个地方。\her
+message_108:
+  text: 希罗拿走了你的\c[4]相册\c[0]。
+message_109:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: '...\aub'
+message_110:
+  faceset: MainCharacters_Faraway
+  faceindex: 18
+  text: '...\kel'
+message_111:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: 拜托了，大家。\!我们应该一起做。\her
+message_132:
+  faceset: MainCharacters_Faraway
+  faceindex: 42
+  text: 好了。\!现在所有东西都回到原位了！\her
+message_133:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: 好像还少了一张照片……不过至少其他的都回来了！\her
+message_134:
+  faceset: MainCharacters_Faraway
+  faceindex: 29
+  text: 现在……\!是不是舒服多了？\her
+message_135:
+  faceset: MainCharacters_Faraway
+  faceindex: 20
+  text: 唉……\!我们真的一起玩得很开心，对吧？\kel
+message_136:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: 嗯……\!我想是的。\aub
+message_137:
+  faceset: MainCharacters_Faraway
+  faceindex: 8
+  text: '... ... ... ... ... ... \aub'
+message_138:
+  faceset: MainCharacters_Faraway
+  faceindex: 9
+  text: 对不起，大家……\!我一直都很过分。\aub
+message_139:
+  faceset: MainCharacters_Faraway
+  faceindex: 19
+  text: 我也该道歉，奥布里……\!<br>我对你也很不好。\kel
+message_140:
+  faceset: MainCharacters_Faraway
+  faceindex: 29
+  text: 好啦！我接受道歉！现在我们又可以是朋友了！\!<br>\sinv[1]谁要抱抱！？\her
+message_141:
+  faceset: MainCharacters_Faraway
+  faceindex: 22
+  text: \Com[2]别闹了，希罗！现在不行！你好尴尬啊。\kel
+message_142:
+  faceset: MainCharacters_Faraway
+  faceindex: 5
+  text: 我-我不用了……谢谢。\aub
+message_143:
+  faceset: MainCharacters_Faraway
+  faceindex: 28
+  text: 现在我们要做的就是去看看贝瑟尔。\her
+message_144:
+  faceset: MainCharacters_Faraway
+  faceindex: 31
+  text: 希望他今天感觉好点了。\her
+message_145:
+  faceset: MainCharacters_Faraway
+  faceindex: 34
+  text: 奥布里……\!听了凯尔说的那些事……\!<br>我相信你知道你需要向他道歉。\her
+message_146:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: 嗯……\!我知道……\aub
+message_147:
+  faceset: MainCharacters_Faraway
+  faceindex: 30
+  text: 谢谢你，奥布里。\!你能回来真好。\!<br>现在我们离开这栋房子吧！\her
+message_148:
+  faceset: MainCharacters_Faraway
+  faceindex: 27
+  text: 哼……\!好吧……\aub
+message_150:
+  faceset: MainCharacters_Faraway
+  faceindex: 16
+  text: \kel嗯……\!真是好久违了啊。\!这些照片都放哪儿了来着？
+message_151:
+  faceset: MainCharacters_Faraway
+  faceindex: 0
+  text: \aub我们直接去问\n[8]吧？
+message_152:
+  faceset: MainCharacters_Faraway
+  faceindex: 29
+  text: \her是啊\n[8]，你还记得吧？\!你的记性一直很好。
