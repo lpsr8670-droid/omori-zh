@@ -1,4 +1,4 @@
-var SITE_CACHE = 'omori-site-bf1cd7a1bd';
+var SITE_CACHE = 'omori-site-2ef61ed9d3';
 var ASSETS_CACHE = 'omori-assets-v1';
 var SITE_CACHE_P = caches.open(SITE_CACHE);
 var ASSETS_CACHE_P = caches.open(ASSETS_CACHE);

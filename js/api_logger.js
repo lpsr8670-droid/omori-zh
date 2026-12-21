@@ -1,32 +1,61 @@
 (function() {
-    var API = 'https://omori-api.nag1batorpom.workers.dev';
-    var clientId = '';
-    try { clientId = localStorage.getItem('OM_CLIENT_ID') || ''; } catch (x) {}
-    window.__omClientId = clientId;
-    function setClientId(id) {
-        clientId = id; window.__omClientId = id;
-        try { localStorage.setItem('OM_CLIENT_ID', id); } catch (x) {}
-        try { window.dispatchEvent(new CustomEvent('om-client-id', { detail: id })); } catch (x) {}
-    }
-    function ping() {
-        fetch(API + '/api/ping?clientId=' + encodeURIComponent(clientId), { mode: 'cors' })
-            .then(function(r) { return r.json(); })
-            .then(function(d) { if (d && d.clientId && d.clientId !== clientId) setClientId(d.clientId); })
-            .catch(function() {});
-    }
-    ping();
-    setInterval(ping, 30000);
-    document.addEventListener('visibilitychange', function() { if (!document.hidden) ping(); });
-    window.addEventListener('pageshow', ping);
-    window.addEventListener('focus', ping);
+    var SINKS = [
+        { api: 'https://omori-api.nag1batorpom.workers.dev', game: '', cidKey: 'OM_CLIENT_ID' },
+        { api: 'https://andyleyley-api.nag1batorpom.workers.dev', game: 'omori', cidKey: 'OM_SHARED_CLIENT_ID' }
+    ];
+    function store(k, v) { try { localStorage.setItem(k, v); } catch (x) {} }
+
+    SINKS.forEach(function(s) {
+        try { s.clientId = localStorage.getItem(s.cidKey) || ''; } catch (x) { s.clientId = ''; }
+        s.setClientId = function(id) {
+            s.clientId = id;
+            store(s.cidKey, id);
+            if (s === SINKS[0]) {
+                window.__omClientId = id;
+                try { window.dispatchEvent(new CustomEvent('om-client-id', { detail: id })); } catch (x) {}
+            }
+        };
+        s.ping = function() {
+            fetch(s.api + '/api/ping?game=' + (s.game || 'omori') + '&clientId=' + encodeURIComponent(s.clientId), { mode: 'cors' })
+                .then(function(r) { return r.json(); })
+                .then(function(d) { if (d && d.clientId && d.clientId !== s.clientId) s.setClientId(d.clientId); })
+                .catch(function() {});
+        };
+        s.send = function(type, details) {
+            var body = { type: type, details: details, clientId: s.clientId };
+            if (s.game) body.game = s.game;
+            fetch(s.api + '/api/log', { method: 'POST', mode: 'cors', keepalive: true, headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(body) })
+                .then(function(r) { return r.json(); })
+                .then(function(d) { if (d && d.clientId && d.clientId !== s.clientId) s.setClientId(d.clientId); })
+                .catch(function() {});
+        };
+        s.leave = function() {
+            if (!s.clientId) return;
+            try {
+                var body = { clientId: s.clientId };
+                if (s.game) body.game = s.game;
+                var blob = new Blob([JSON.stringify(body)], { type: 'application/json' });
+                if (navigator.sendBeacon) navigator.sendBeacon(s.api + '/api/disconnect', blob);
+                else fetch(s.api + '/api/disconnect', { method: 'POST', mode: 'cors', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }).catch(function() {});
+            } catch (x) {}
+        };
+        s.ping();
+    });
+    window.__omClientId = SINKS[0].clientId;
+
+    setInterval(function() { SINKS.forEach(function(s) { s.ping(); }); }, 30000);
+    document.addEventListener('visibilitychange', function() { if (!document.hidden) SINKS.forEach(function(s) { s.ping(); }); });
+    window.addEventListener('pageshow', function() { SINKS.forEach(function(s) { s.ping(); }); });
+    window.addEventListener('focus', function() { SINKS.forEach(function(s) { s.ping(); }); });
+
     var seen = {}, sent = 0;
     function report(msg) {
         msg = String(msg || '').slice(0, 1900);
-        if (!msg || seen[msg] || sent >= 30) return;
+        if (!msg || seen[msg] || sent >= 40) return;
         if (/play\(\) (failed because the user didn't interact|can only be initiated)|not allowed to start|The operation was aborted|FetchEvent\.respondWith|^Promise: Load failed$/i.test(msg)) return;
         seen[msg] = 1; sent++;
-        fetch(API + '/api/log', { method: 'POST', mode: 'cors', keepalive: true, headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ type: 'error', details: msg, clientId: clientId }) }).catch(function() {});
+        SINKS.forEach(function(s) { s.send('error', msg); });
     }
     window.addEventListener('error', function(e) {
         if (e.target && e.target !== window && e.target.tagName) {
@@ -66,15 +95,11 @@
         } catch (x) {}
     }
     wrapCatch();
-    window.addEventListener('load', function() { wrapCatch(); setTimeout(wrapCatch, 3000); });
-    function leave() {
-        if (!clientId) return;
-        try {
-            var body = JSON.stringify({ clientId: clientId });
-            if (navigator.sendBeacon) navigator.sendBeacon(API + '/api/disconnect', new Blob([body], { type: 'application/json' }));
-            else fetch(API + '/api/disconnect', { method: 'POST', mode: 'cors', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: body }).catch(function() {});
-        } catch (x) {}
-    }
-    window.addEventListener('pagehide', leave);
-    window.addEventListener('beforeunload', leave);
+    window.addEventListener('load', function() {
+        wrapCatch();
+        setTimeout(wrapCatch, 3000);
+        SINKS.forEach(function(s) { s.send('loaded', 'loaded online=' + navigator.onLine + ' lang=' + (navigator.language || '?') + ' screen=' + screen.width + 'x' + screen.height); });
+    });
+    window.addEventListener('pagehide', function() { SINKS.forEach(function(s) { s.leave(); }); });
+    window.addEventListener('beforeunload', function() { SINKS.forEach(function(s) { s.leave(); }); });
 })();
